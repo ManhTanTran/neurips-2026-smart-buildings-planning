@@ -1,0 +1,32 @@
+{
+  "run_id": "baseline-reference-30x8640-v1",
+  "manifest_sha256": "4259282cc0d4a3d658769f41a2a48c87c5b97e006463b35b13be79bb84019cfd",
+  "baseline_returns_sha256": "2c5b597bc4844850ccdec2a312117d85a434dc16581f694f440e3418e65fb8ca",
+  "scorer_sha256": "2a0a0f03d5e39de44c8bc644f9bed29357c1b7a11c804bb45a0188a0010404fb",
+  "starter_kit_commit": "1fb75606d12e016463fbc63de704967c5b2bf9d5",
+  "baseline_returns_git_history": [
+    "3bb6c32 2026-10-13 Smart Buildings 2026 starter kit"
+  ],
+  "post_reference_simulator_changes": [
+    "`9567419 2026-10-17 Fix simulation tracker querying occupancy with VAV IDs` — occupancy tracker stopped querying with VAV IDs; the old path consumed random draws and changed trajectories.",
+    "`1a2ec6b 2026-11-16 Energy-balanced hot-water tank (#2)` — boiler/hot-water system added an energy-balanced tank model.",
+    "`1fb7560 2026-11-16 Mix return air by airflow, not floor area (#3)` — return-air mixing changed from area-weighted to airflow-weighted."
+  ],
+  "validation_passed": true,
+  "scenario_count": 30,
+  "reference_policy_count": 4,
+  "comparison_count": 120,
+  "steps_per_episode": 8640,
+  "scorer_baselines_mode": "default shipped baseline_returns.json",
+  "score_formula": "mean_s(abs(total_reward_s / steps_per_episode))",
+  "all_scorer_calls_passed": true,
+  "all_measured_scores_match_p2_3": true,
+  "starter_kit_working_tree_clean": true,
+  "outputs": [
+    "baseline_returns_comparison.csv",
+    "policy_reconciliation_summary.csv",
+    "official_scorer_output.txt",
+    "../baseline-reference-30x8640-v1-p2.4.md",
+    "../baseline-reference-30x8640-v1.md"
+  ]
+}

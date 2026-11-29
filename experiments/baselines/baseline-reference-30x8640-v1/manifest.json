@@ -1,0 +1,200 @@
+{
+  "schema_version": 1,
+  "run_id": "baseline-reference-30x8640-v1",
+  "created_on": "2026-11-25",
+  "status": "planned_not_executed",
+  "purpose": "Frozen full-horizon reference baseline run for P2.2; this manifest creation is P2.1 only.",
+  "provenance": {
+    "repository": "https://github.com/smart-buildings-2026/starter-kit.git",
+    "branch": "codex/local-dev",
+    "starter_kit_commit": "1fb75606d12e016463fbc63de704967c5b2bf9d5",
+    "starter_kit_working_tree_clean": true,
+    "source_sha256": {
+      "smart_buildings/training_set.yaml": "2af1656ef29b062c52698e60afbd3baada1f26541840466153f32f8d706d8188",
+      "pyproject.toml": "450294266ca159cc1b95d2f40ebf2fce81eabcee96795c01256c7bbffe557f67",
+      "uv.lock": "890e43495d82b0b6cc3495f8b96f54473c1dc9a2e3940b9a458f7259f2733b07",
+      "smart_buildings/evaluate.py": "a2f396b4531fee7e842a403344401f698e2e3cc6ec775d6c6d2194efd71a1c85",
+      "score_leaderboard.py": "2a0a0f03d5e39de44c8bc644f9bed29357c1b7a11c804bb45a0188a0010404fb",
+      "baseline_returns.json": "2c5b597bc4844850ccdec2a312117d85a434dc16581f694f440e3418e65fb8ca"
+    },
+    "inventory_source": "reports/eda/data_inventory.json",
+    "inventory_source_sha256": "4d0a671ff854316f7acd78430017f18451b87943c2f6e11fbc15e6a8056491e0"
+  },
+  "environment": {
+    "os": "Windows-11-10.0.26200-SP0",
+    "python_version": "3.12.13",
+    "python_requirement": ">=3.12",
+    "python_version_selection": "3.12.13 (exact patch selected and available on this workspace)",
+    "uv_version": "uv 0.11.0 (1f31f0e9f 2026-03-23 x86_64-pc-windows-msvc)",
+    "environment_directory": "%TEMP%\\smart-buildings-baseline-ref-v1-env",
+    "environment_synced_at_manifest_creation": false,
+    "dependency_install_mode": "project default dependencies only; optional learned/dev extras excluded",
+    "direct_dependency_pins": [
+      "numpy==2.0.2",
+      "numba==0.60.0",
+      "pandas==2.3.3",
+      "matplotlib==3.10.0",
+      "gymnasium==1.2.0",
+      "gin-config==0.5.0",
+      "opencv-python==4.13.0.92",
+      "protobuf==5.29.5",
+      "pillow==11.3.0",
+      "pytz==2025.2",
+      "holidays==0.95",
+      "plotly==5.24.1",
+      "seaborn==0.13.2",
+      "scipy==1.16.3",
+      "scikit-learn==1.6.1",
+      "pyyaml==6.0.3",
+      "google-genai==1.68.0",
+      "google-auth==2.47.0",
+      "absl-py==1.4.0",
+      "importlib_resources==7.1.0",
+      "imageio==2.37.3",
+      "tqdm==4.67.3"
+    ],
+    "lock_file": "starter-kit/uv.lock",
+    "lock_file_sha256": "890e43495d82b0b6cc3495f8b96f54473c1dc9a2e3940b9a458f7259f2733b07",
+    "lock_package_records": 79
+  },
+  "dataset": {
+    "manifest": "starter-kit/smart_buildings/training_set.yaml",
+    "scenario_count": 30,
+    "scenario_keys": [
+      "building_train_1/atlanta_2",
+      "building_train_1/denver_7",
+      "building_train_1/fairbanks_1",
+      "building_train_1/phoenix_5",
+      "building_train_1/singapore_8",
+      "building_train_2/atlanta_3",
+      "building_train_2/denver_8",
+      "building_train_2/fairbanks_2",
+      "building_train_2/phoenix_6",
+      "building_train_2/singapore_1",
+      "building_train_4/atlanta_5",
+      "building_train_4/denver_2",
+      "building_train_4/fairbanks_4",
+      "building_train_4/phoenix_8",
+      "building_train_4/singapore_3",
+      "building_train_5/atlanta_6",
+      "building_train_5/denver_3",
+      "building_train_5/fairbanks_5",
+      "building_train_5/phoenix_1",
+      "building_train_5/singapore_4",
+      "building_train_7/atlanta_8",
+      "building_train_7/denver_5",
+      "building_train_7/fairbanks_7",
+      "building_train_7/phoenix_3",
+      "building_train_7/singapore_6",
+      "building_train_8/atlanta_1",
+      "building_train_8/denver_6",
+      "building_train_8/fairbanks_8",
+      "building_train_8/phoenix_4",
+      "building_train_8/singapore_7"
+    ],
+    "buildings": [
+      "building_train_1",
+      "building_train_2",
+      "building_train_4",
+      "building_train_5",
+      "building_train_7",
+      "building_train_8"
+    ],
+    "weather_strips": [
+      "atlanta_1",
+      "atlanta_2",
+      "atlanta_3",
+      "atlanta_5",
+      "atlanta_6",
+      "atlanta_8",
+      "denver_2",
+      "denver_3",
+      "denver_5",
+      "denver_6",
+      "denver_7",
+      "denver_8",
+      "fairbanks_1",
+      "fairbanks_2",
+      "fairbanks_4",
+      "fairbanks_5",
+      "fairbanks_7",
+      "fairbanks_8",
+      "phoenix_1",
+      "phoenix_3",
+      "phoenix_4",
+      "phoenix_5",
+      "phoenix_6",
+      "phoenix_8",
+      "singapore_1",
+      "singapore_3",
+      "singapore_4",
+      "singapore_6",
+      "singapore_7",
+      "singapore_8"
+    ],
+    "split": "full shipped training manifest; no validation split for this reference run",
+    "hidden_test_data_used": false,
+    "scenario_filter_strategy": "Evaluator filters discovered pinned scenario directories by the recorded building and weather sets; P2.2 must assert exactly the recorded 30 scenario keys before scoring."
+  },
+  "simulation": {
+    "episode_days": 30,
+    "control_timestep_seconds": 300,
+    "steps_per_scenario": 8640,
+    "warmup_steps": 0,
+    "expected_scenario_count": 30
+  },
+  "policies": {
+    "reference_baselines": [
+      "bang_bang",
+      "fixed_setpoint",
+      "pid",
+      "pid_water"
+    ],
+    "additional_comparator": "transfer",
+    "run_together": [
+      "bang_bang",
+      "fixed_setpoint",
+      "pid",
+      "pid_water",
+      "transfer"
+    ],
+    "diagnostic_only_not_in_this_run": [
+      "all_off"
+    ]
+  },
+  "scoring": {
+    "scorer": "starter-kit/score_leaderboard.py",
+    "scorer_sha256": "2a0a0f03d5e39de44c8bc644f9bed29357c1b7a11c804bb45a0188a0010404fb",
+    "reference_returns_file": "starter-kit/baseline_returns.json",
+    "reference_returns_sha256": "2c5b597bc4844850ccdec2a312117d85a434dc16581f694f440e3418e65fb8ca",
+    "reference_return_scenario_count": 30,
+    "metric": "equal-weight mean over scenarios of abs(total_reward / 8640)",
+    "lower_is_better": true,
+    "reference_returns_are_comparator_only": true,
+    "pre_score_validation": "Require exactly the manifest scenario keys and total_steps == 8640 for every policy before scoring; --expect 30 is retained as a second scorer guard."
+  },
+  "outputs": {
+    "results_dir": "experiments/baselines/baseline-reference-30x8640-v1",
+    "expected_summary_count": 150,
+    "summary_path_pattern": "building_<id>/<weather>/<policy>/summary.json",
+    "required_summary_field": "total_steps == 8640",
+    "diagnostics_written_when_available": [
+      "timeseries.csv",
+      "reward_components.csv",
+      "ahu_log.csv",
+      "charts"
+    ],
+    "no_evaluation_outputs_exist_yet": true
+  },
+  "commands": {
+    "sync_environment_powershell": "$env:UV_PROJECT_ENVIRONMENT = Join-Path $env:TEMP 'smart-buildings-baseline-ref-v1-env'\nuv sync --project starter-kit --python 3.12.13 --frozen --no-install-project",
+    "evaluate_full_horizon_powershell_not_run": "$env:UV_PROJECT_ENVIRONMENT = Join-Path $env:TEMP 'smart-buildings-baseline-ref-v1-env'\n$buildings = @('building_train_1', 'building_train_2', 'building_train_4', 'building_train_5', 'building_train_7', 'building_train_8')\n$weathers = @('atlanta_1', 'atlanta_2', 'atlanta_3', 'atlanta_5', 'atlanta_6', 'atlanta_8', 'denver_2', 'denver_3', 'denver_5', 'denver_6', 'denver_7', 'denver_8', 'fairbanks_1', 'fairbanks_2', 'fairbanks_4', 'fairbanks_5', 'fairbanks_7', 'fairbanks_8', 'phoenix_1', 'phoenix_3', 'phoenix_4', 'phoenix_5', 'phoenix_6', 'phoenix_8', 'singapore_1', 'singapore_3', 'singapore_4', 'singapore_6', 'singapore_7', 'singapore_8')\nPush-Location starter-kit\ntry {\n  $runRoot = '..\\experiments\\baselines\\baseline-reference-30x8640-v1'\n  $existing = @(Get-ChildItem -LiteralPath $runRoot -Directory -Filter 'building_*' -ErrorAction SilentlyContinue)\n  if ($existing.Count -gt 0) { throw 'This run already contains scenario outputs; use a new run_id.' }\n  uv run --project . --python 3.12.13 --frozen --no-sync python -m smart_buildings.evaluate --policies bang_bang fixed_setpoint pid pid_water transfer --scenarios-dir smart_buildings/training_scenarios --buildings $buildings --weathers $weathers --results-dir $runRoot --steps 8640\n} finally { Pop-Location }",
+    "score_each_policy_powershell_not_run": "$env:UV_PROJECT_ENVIRONMENT = Join-Path $env:TEMP 'smart-buildings-baseline-ref-v1-env'\nPush-Location starter-kit\ntry {\n  $runRoot = '..\\experiments\\baselines\\baseline-reference-30x8640-v1'\n  $manifest = Get-Content -LiteralPath (Join-Path $runRoot 'manifest.json') -Raw | ConvertFrom-Json\n  $expectedKeys = @($manifest.dataset.scenario_keys | Sort-Object)\n  foreach ($policy in 'bang_bang', 'fixed_setpoint', 'pid', 'pid_water', 'transfer') {\n    $summaries = @(Get-ChildItem -LiteralPath $runRoot -Recurse -File -Filter 'summary.json' | Where-Object { $_.Directory.Name -eq $policy })\n    if ($summaries.Count -ne 30) { throw \"Expected 30 summaries for $policy; found $($summaries.Count).\" }\n    $actualKeys = @($summaries | ForEach-Object { \"$($_.Directory.Parent.Parent.Name)/$($_.Directory.Parent.Name)\" } | Sort-Object)\n    if (Compare-Object -ReferenceObject $expectedKeys -DifferenceObject $actualKeys) { throw \"Scenario keys mismatch for $policy.\" }\n    foreach ($file in $summaries) {\n      $summary = Get-Content -LiteralPath $file.FullName -Raw | ConvertFrom-Json\n      if ($summary.total_steps -ne 8640) { throw \"Wrong total_steps in $($file.FullName).\" }\n    }\n    uv run --project . --python 3.12.13 --frozen --no-sync python score_leaderboard.py $runRoot --policy $policy --expect 30\n    if ($LASTEXITCODE -ne 0) { throw \"Scoring failed for $policy\" }\n  }\n} finally { Pop-Location }",
+    "optional_all_off_diagnostic_powershell_not_run": "$env:UV_PROJECT_ENVIRONMENT = Join-Path $env:TEMP 'smart-buildings-baseline-ref-v1-env'\nPush-Location starter-kit\ntry { uv run --project . --python 3.12.13 --frozen --no-sync python -m smart_buildings.evaluate --policies all_off --results-dir '..\\experiments\\baselines\\baseline-reference-30x8640-v1_all_off' --steps 8640 } finally { Pop-Location }"
+  },
+  "execution": {
+    "benchmark_executed": false,
+    "training_executed": false,
+    "scores_recorded": false
+  }
+}

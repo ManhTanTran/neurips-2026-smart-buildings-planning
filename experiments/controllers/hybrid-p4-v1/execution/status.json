@@ -1,0 +1,201 @@
+{
+  "run_id": "hybrid-p4-v1",
+  "started_at_utc": "2026-11-29T13:49:00+00:00",
+  "finished_at_utc": "2026-11-29T15:12:03+00:00",
+  "status": "completed",
+  "workers": 1,
+  "source_integrity_before_run": {
+    "head": "1fb75606d12e016463fbc63de704967c5b2bf9d5",
+    "branch": "codex/local-dev",
+    "working_tree_porcelain": "?? smart_buildings/baselines/hybrid_policy.py\n?? smart_buildings/baselines/hybrid_policy_test.py\n?? smart_buildings/baselines/policy_features.py\n?? smart_buildings/baselines/policy_features_test.py",
+    "source_hashes_passed": true
+  },
+  "source_integrity_after_run": {
+    "head": "1fb75606d12e016463fbc63de704967c5b2bf9d5",
+    "branch": "codex/local-dev",
+    "working_tree_porcelain": "?? smart_buildings/baselines/hybrid_policy.py\n?? smart_buildings/baselines/hybrid_policy_test.py\n?? smart_buildings/baselines/policy_features.py\n?? smart_buildings/baselines/policy_features_test.py",
+    "source_hashes_passed": true
+  },
+  "infrastructure_error": null,
+  "scenario_results": [
+    {
+      "scenario": "building_train_1/atlanta_2",
+      "status": "skipped_valid",
+      "wall_seconds": 0
+    },
+    {
+      "scenario": "building_train_1/denver_7",
+      "status": "skipped_valid",
+      "wall_seconds": 0
+    },
+    {
+      "scenario": "building_train_1/fairbanks_1",
+      "status": "skipped_valid",
+      "wall_seconds": 0
+    },
+    {
+      "scenario": "building_train_1/phoenix_5",
+      "status": "skipped_valid",
+      "wall_seconds": 0
+    },
+    {
+      "scenario": "building_train_1/singapore_8",
+      "status": "skipped_valid",
+      "wall_seconds": 0
+    },
+    {
+      "scenario": "building_train_2/atlanta_3",
+      "status": "skipped_valid",
+      "wall_seconds": 0
+    },
+    {
+      "scenario": "building_train_2/denver_8",
+      "status": "skipped_valid",
+      "wall_seconds": 0
+    },
+    {
+      "scenario": "building_train_2/fairbanks_2",
+      "status": "skipped_valid",
+      "wall_seconds": 0
+    },
+    {
+      "scenario": "building_train_2/phoenix_6",
+      "status": "skipped_valid",
+      "wall_seconds": 0
+    },
+    {
+      "scenario": "building_train_2/singapore_1",
+      "status": "skipped_valid",
+      "wall_seconds": 0
+    },
+    {
+      "scenario": "building_train_4/atlanta_5",
+      "status": "skipped_valid",
+      "wall_seconds": 0
+    },
+    {
+      "scenario": "building_train_4/denver_2",
+      "status": "skipped_valid",
+      "wall_seconds": 0
+    },
+    {
+      "scenario": "building_train_4/fairbanks_4",
+      "status": "skipped_valid",
+      "wall_seconds": 0
+    },
+    {
+      "scenario": "building_train_4/phoenix_8",
+      "status": "skipped_valid",
+      "wall_seconds": 0
+    },
+    {
+      "scenario": "building_train_4/singapore_3",
+      "status": "skipped_valid",
+      "wall_seconds": 0
+    },
+    {
+      "scenario": "building_train_5/atlanta_6",
+      "status": "skipped_valid",
+      "wall_seconds": 0
+    },
+    {
+      "scenario": "building_train_5/denver_3",
+      "status": "skipped_valid",
+      "wall_seconds": 0
+    },
+    {
+      "scenario": "building_train_5/fairbanks_5",
+      "status": "skipped_valid",
+      "wall_seconds": 0
+    },
+    {
+      "scenario": "building_train_5/phoenix_1",
+      "status": "skipped_valid",
+      "wall_seconds": 0
+    },
+    {
+      "scenario": "building_train_5/singapore_4",
+      "status": "completed",
+      "wall_seconds": 1008.234,
+      "log": "D:\\Work\\Machine learning\\experiments\\controllers\\hybrid-p4-v1\\execution\\logs\\building_train_5__singapore_4__20261129T204917-5e34a4ea.log"
+    },
+    {
+      "scenario": "building_train_7/atlanta_8",
+      "status": "completed",
+      "wall_seconds": 436.454,
+      "log": "D:\\Work\\Machine learning\\experiments\\controllers\\hybrid-p4-v1\\execution\\logs\\building_train_7__atlanta_8__20261129T210605-0bf1dec0.log"
+    },
+    {
+      "scenario": "building_train_7/denver_5",
+      "status": "completed",
+      "wall_seconds": 406.027,
+      "log": "D:\\Work\\Machine learning\\experiments\\controllers\\hybrid-p4-v1\\execution\\logs\\building_train_7__denver_5__20261129T211322-894330ab.log"
+    },
+    {
+      "scenario": "building_train_7/fairbanks_7",
+      "status": "completed",
+      "wall_seconds": 420.227,
+      "log": "D:\\Work\\Machine learning\\experiments\\controllers\\hybrid-p4-v1\\execution\\logs\\building_train_7__fairbanks_7__20261129T212008-fa2a9fd0.log"
+    },
+    {
+      "scenario": "building_train_7/phoenix_3",
+      "status": "completed",
+      "wall_seconds": 442.17,
+      "log": "D:\\Work\\Machine learning\\experiments\\controllers\\hybrid-p4-v1\\execution\\logs\\building_train_7__phoenix_3__20261129T212709-5a39bdc8.log"
+    },
+    {
+      "scenario": "building_train_7/singapore_6",
+      "status": "completed",
+      "wall_seconds": 444.536,
+      "log": "D:\\Work\\Machine learning\\experiments\\controllers\\hybrid-p4-v1\\execution\\logs\\building_train_7__singapore_6__20261129T213431-bc1a9ea1.log"
+    },
+    {
+      "scenario": "building_train_8/atlanta_1",
+      "status": "completed",
+      "wall_seconds": 376.372,
+      "log": "D:\\Work\\Machine learning\\experiments\\controllers\\hybrid-p4-v1\\execution\\logs\\building_train_8__atlanta_1__20261129T214156-42564576.log"
+    },
+    {
+      "scenario": "building_train_8/denver_6",
+      "status": "completed",
+      "wall_seconds": 346.856,
+      "log": "D:\\Work\\Machine learning\\experiments\\controllers\\hybrid-p4-v1\\execution\\logs\\building_train_8__denver_6__20261129T214813-a91ac6a7.log"
+    },
+    {
+      "scenario": "building_train_8/fairbanks_8",
+      "status": "completed",
+      "wall_seconds": 346.711,
+      "log": "D:\\Work\\Machine learning\\experiments\\controllers\\hybrid-p4-v1\\execution\\logs\\building_train_8__fairbanks_8__20261129T215400-cf09e7ab.log"
+    },
+    {
+      "scenario": "building_train_8/phoenix_4",
+      "status": "completed",
+      "wall_seconds": 356.077,
+      "log": "D:\\Work\\Machine learning\\experiments\\controllers\\hybrid-p4-v1\\execution\\logs\\building_train_8__phoenix_4__20261129T215947-cea14a96.log"
+    },
+    {
+      "scenario": "building_train_8/singapore_7",
+      "status": "completed",
+      "wall_seconds": 357.615,
+      "log": "D:\\Work\\Machine learning\\experiments\\controllers\\hybrid-p4-v1\\execution\\logs\\building_train_8__singapore_7__20261129T220543-7a3eda6f.log"
+    }
+  ],
+  "scorer": {
+    "command": "C:\\Users\\Admin\\AppData\\Local\\Temp\\smart-buildings-baseline-ref-v1-env\\Scripts\\python.exe \"D:\\Work\\Machine learning\\starter-kit\\score_leaderboard.py\" \"D:\\Work\\Machine learning\\experiments\\controllers\\hybrid-p4-v1\" --policy hybrid --expect 30 --baselines \"D:\\Work\\Machine learning\\experiments\\controllers\\hybrid-p4-v1\\execution\\measured_baseline_returns.json\"",
+    "score": 0.04653,
+    "scenario_count": 30,
+    "stdout_path": "experiments\\controllers\\hybrid-p4-v1\\execution\\scorer_output.txt"
+  },
+  "validation": {
+    "run_id": "hybrid-p4-v1",
+    "manifest_sha256": "451c1c9cbedf0f987c4bfa1c5a942349a2a59d8ae39de765ca77ab32b79ae9ed",
+    "expected_steps_per_episode": 8640,
+    "expected_episode_count": 30,
+    "actual_summary_count": 30,
+    "completed_episode_count": 30,
+    "missing_episode_count": 0,
+    "output_bytes": 386347562,
+    "passed": true,
+    "errors": []
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "run_id": "baseline-reference-30x8640-v1",
+  "results_dir": "D:\\Work\\Machine learning\\experiments\\baselines\\baseline-reference-30x8640-v1",
+  "manifest_sha256": "4259282cc0d4a3d658769f41a2a48c87c5b97e006463b35b13be79bb84019cfd",
+  "expected_steps_per_episode": 8640,
+  "expected_episode_count": 150,
+  "actual_summary_count": 150,
+  "completed_episode_count": 150,
+  "missing_episode_count": 0,
+  "output_bytes": 1930303159,
+  "source_integrity": {
+    "checked": true,
+    "head": "1fb75606d12e016463fbc63de704967c5b2bf9d5",
+    "working_tree_clean": true,
+    "errors": []
+  },
+  "passed": true,
+  "errors": []
+}

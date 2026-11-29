@@ -1,0 +1,6 @@
+policy,official_scorer_score,raw_formula_score_full_precision,scenarios,steps_per_episode
+bang_bang,0.2415,0.24149546134721692,30,8640
+fixed_setpoint,0.06708,0.06707962713479995,30,8640
+pid,0.07068,0.0706803146511501,30,8640
+pid_water,0.05787,0.05787152374975019,30,8640
+transfer,1.10618,1.1061838396767678,30,8640

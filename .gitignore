@@ -1,0 +1,39 @@
+# Local Python artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.env
+
+# The official starter kit is a separate pinned checkout; project-owned
+# experimental policy files are versioned under research/controllers/starter-kit-overlay/.
+/starter-kit/
+
+# Raw simulation output is local and large. Keep only compact frozen manifests
+# and validation/scoring provenance in the project repository.
+/experiments/*
+!/experiments/baselines/
+!/experiments/controllers/
+
+/experiments/baselines/*
+!/experiments/baselines/baseline-reference-30x8640-v1/
+/experiments/baselines/baseline-reference-30x8640-v1/*
+!/experiments/baselines/baseline-reference-30x8640-v1/manifest.json
+!/experiments/baselines/baseline-reference-30x8640-v1/execution/
+/experiments/baselines/baseline-reference-30x8640-v1/execution/*
+!/experiments/baselines/baseline-reference-30x8640-v1/execution/status.json
+!/experiments/baselines/baseline-reference-30x8640-v1/execution/validation.json
+
+/experiments/controllers/*
+!/experiments/controllers/hybrid-p4-v1/
+/experiments/controllers/hybrid-p4-v1/*
+!/experiments/controllers/hybrid-p4-v1/manifest.json
+!/experiments/controllers/hybrid-p4-v1/manifest.sha256
+!/experiments/controllers/hybrid-p4-v1/execution/
+/experiments/controllers/hybrid-p4-v1/execution/*
+!/experiments/controllers/hybrid-p4-v1/execution/events.jsonl
+!/experiments/controllers/hybrid-p4-v1/execution/measured_baseline_returns.json
+!/experiments/controllers/hybrid-p4-v1/execution/scorer_output.txt
+!/experiments/controllers/hybrid-p4-v1/execution/status.json
+!/experiments/controllers/hybrid-p4-v1/execution/validation.json

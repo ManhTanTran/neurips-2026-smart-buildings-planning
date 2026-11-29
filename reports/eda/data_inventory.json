@@ -1,0 +1,5505 @@
+{
+  "buildings": [
+    {
+      "ahu_zone_assignments": {
+        "ahu_1": [
+          "room_1",
+          "room_2",
+          "room_3",
+          "room_4",
+          "room_5",
+          "room_6",
+          "room_7",
+          "room_8",
+          "room_9",
+          "room_10"
+        ],
+        "ahu_2": [
+          "room_11",
+          "room_12",
+          "room_13",
+          "room_14",
+          "room_15",
+          "room_16",
+          "room_17",
+          "room_18",
+          "room_19",
+          "room_20"
+        ],
+        "ahu_3": [
+          "room_21",
+          "room_22",
+          "room_23",
+          "room_24",
+          "room_25",
+          "room_26",
+          "room_27",
+          "room_28",
+          "room_29"
+        ],
+        "ahu_4": [
+          "room_30",
+          "room_31",
+          "room_32",
+          "room_33",
+          "room_34",
+          "room_35",
+          "room_36",
+          "room_37",
+          "room_38",
+          "room_39"
+        ]
+      },
+      "definition_available": true,
+      "duplicate_zone_ids": [],
+      "in_training_manifest": true,
+      "mapping_consistent_across_scenarios": true,
+      "mapping_scenario_count": 5,
+      "metadata": {
+        "ahu": {
+          "max_zones_per_ahu": 10,
+          "num_ahus": 4
+        },
+        "floor_plan": {
+          "building_shape": "composite",
+          "composite_coverage": 0.7309868274900828,
+          "composite_style": "architectural",
+          "height": 188,
+          "max_room_size": 48,
+          "min_room_size": 33,
+          "num_floors": 3,
+          "shape_ratio": 0.34135296656423303,
+          "width": 373
+        },
+        "materials": {
+          "exterior_cv_conductivity": 0.2119,
+          "exterior_cv_density": 1967.2446,
+          "exterior_cv_heat_capacity": 951.3387,
+          "interior_mass_cv_density": 32.2919,
+          "interior_wall_cv_conductivity": 0.5362,
+          "interior_wall_cv_density": 414.9743
+        },
+        "name": "building_train_1",
+        "seed": 0,
+        "simulation": {
+          "num_days_in_episode": 30,
+          "occupants_per_zone": 2,
+          "start_timestamp": "2023-07-10 06:00"
+        }
+      },
+      "name": "building_train_1",
+      "num_ahus_declared": 4,
+      "num_ahus_in_room_mapping": 4,
+      "num_floors": 3,
+      "num_zones_in_room_mapping": 39,
+      "source_file": "smart_buildings/buildings/building_train_1.yaml",
+      "training_scenario_count": 5
+    },
+    {
+      "ahu_zone_assignments": {
+        "ahu_1": [
+          "room_1",
+          "room_2",
+          "room_3",
+          "room_4",
+          "room_5",
+          "room_6"
+        ],
+        "ahu_2": [
+          "room_7",
+          "room_8",
+          "room_9",
+          "room_10",
+          "room_11",
+          "room_12",
+          "room_13",
+          "room_14",
+          "room_15"
+        ],
+        "ahu_3": [
+          "room_16",
+          "room_17",
+          "room_18",
+          "room_19",
+          "room_20",
+          "room_21",
+          "room_22",
+          "room_23",
+          "room_24",
+          "room_25"
+        ],
+        "ahu_4": [
+          "room_26",
+          "room_27",
+          "room_28",
+          "room_29",
+          "room_30",
+          "room_31",
+          "room_32",
+          "room_33",
+          "room_34",
+          "room_35"
+        ],
+        "ahu_5": [
+          "room_36",
+          "room_37",
+          "room_38",
+          "room_39",
+          "room_40",
+          "room_41",
+          "room_42",
+          "room_43",
+          "room_44",
+          "room_45"
+        ],
+        "ahu_6": [
+          "room_46",
+          "room_47",
+          "room_48",
+          "room_49",
+          "room_50",
+          "room_51",
+          "room_52",
+          "room_53",
+          "room_54",
+          "room_55"
+        ],
+        "ahu_7": [
+          "room_56",
+          "room_57",
+          "room_58",
+          "room_59",
+          "room_60",
+          "room_61",
+          "room_62",
+          "room_63",
+          "room_64",
+          "room_65"
+        ],
+        "ahu_8": [
+          "room_66",
+          "room_67",
+          "room_68",
+          "room_69",
+          "room_70",
+          "room_71",
+          "room_72",
+          "room_73",
+          "room_74",
+          "room_75"
+        ],
+        "ahu_9": [
+          "room_76",
+          "room_77",
+          "room_78",
+          "room_79",
+          "room_80",
+          "room_81",
+          "room_82",
+          "room_83",
+          "room_84",
+          "room_85"
+        ]
+      },
+      "definition_available": true,
+      "duplicate_zone_ids": [],
+      "in_training_manifest": true,
+      "mapping_consistent_across_scenarios": true,
+      "mapping_scenario_count": 5,
+      "metadata": {
+        "ahu": {
+          "max_zones_per_ahu": 10,
+          "num_ahus": 9
+        },
+        "floor_plan": {
+          "building_shape": "composite",
+          "composite_coverage": 0.8021924889825152,
+          "composite_style": "architectural",
+          "height": 301,
+          "max_room_size": 39,
+          "min_room_size": 27,
+          "num_floors": 2,
+          "shape_ratio": 0.29415024444052734,
+          "width": 420
+        },
+        "materials": {
+          "exterior_cv_conductivity": 0.3385,
+          "exterior_cv_density": 577.6431,
+          "exterior_cv_heat_capacity": 905.5571,
+          "interior_mass_cv_density": 14.3595,
+          "interior_wall_cv_conductivity": 0.5149,
+          "interior_wall_cv_density": 179.5965
+        },
+        "name": "building_train_2",
+        "seed": 1,
+        "simulation": {
+          "num_days_in_episode": 30,
+          "occupants_per_zone": 2,
+          "start_timestamp": "2023-07-10 06:00"
+        }
+      },
+      "name": "building_train_2",
+      "num_ahus_declared": 9,
+      "num_ahus_in_room_mapping": 9,
+      "num_floors": 2,
+      "num_zones_in_room_mapping": 85,
+      "source_file": "smart_buildings/buildings/building_train_2.yaml",
+      "training_scenario_count": 5
+    },
+    {
+      "ahu_zone_assignments": {
+        "ahu_1": [
+          "room_1",
+          "room_2",
+          "room_3",
+          "room_4",
+          "room_5",
+          "room_6"
+        ],
+        "ahu_2": [
+          "room_7",
+          "room_8",
+          "room_9",
+          "room_10",
+          "room_11",
+          "room_12",
+          "room_13",
+          "room_14",
+          "room_15",
+          "room_16"
+        ],
+        "ahu_3": [
+          "room_17",
+          "room_18",
+          "room_19",
+          "room_20",
+          "room_21",
+          "room_22",
+          "room_23",
+          "room_24",
+          "room_25"
+        ],
+        "ahu_4": [
+          "room_26",
+          "room_27",
+          "room_28",
+          "room_29",
+          "room_30",
+          "room_31",
+          "room_32",
+          "room_33",
+          "room_34"
+        ],
+        "ahu_5": [
+          "room_35",
+          "room_36",
+          "room_37",
+          "room_38",
+          "room_39",
+          "room_40",
+          "room_41",
+          "room_42",
+          "room_43",
+          "room_44"
+        ],
+        "ahu_6": [
+          "room_45",
+          "room_46",
+          "room_47",
+          "room_48",
+          "room_49",
+          "room_50",
+          "room_51",
+          "room_52",
+          "room_53",
+          "room_54"
+        ]
+      },
+      "definition_available": true,
+      "duplicate_zone_ids": [],
+      "in_training_manifest": true,
+      "mapping_consistent_across_scenarios": true,
+      "mapping_scenario_count": 5,
+      "metadata": {
+        "ahu": {
+          "max_zones_per_ahu": 10,
+          "num_ahus": 6
+        },
+        "floor_plan": {
+          "building_shape": "composite",
+          "composite_coverage": 0.7751440608216108,
+          "composite_style": "architectural",
+          "height": 211,
+          "max_room_size": 51,
+          "min_room_size": 35,
+          "num_floors": 3,
+          "shape_ratio": 0.35247040463154333,
+          "width": 430
+        },
+        "materials": {
+          "exterior_cv_conductivity": 0.182,
+          "exterior_cv_density": 474.8436,
+          "exterior_cv_heat_capacity": 896.9743,
+          "interior_mass_cv_density": 23.3826,
+          "interior_wall_cv_conductivity": 0.4635,
+          "interior_wall_cv_density": 484.1102
+        },
+        "name": "building_train_4",
+        "seed": 3001,
+        "simulation": {
+          "num_days_in_episode": 30,
+          "occupants_per_zone": 1,
+          "start_timestamp": "2023-07-10 06:00"
+        }
+      },
+      "name": "building_train_4",
+      "num_ahus_declared": 6,
+      "num_ahus_in_room_mapping": 6,
+      "num_floors": 3,
+      "num_zones_in_room_mapping": 54,
+      "source_file": "smart_buildings/buildings/building_train_4.yaml",
+      "training_scenario_count": 5
+    },
+    {
+      "ahu_zone_assignments": {
+        "ahu_1": [
+          "room_1",
+          "room_2",
+          "room_3",
+          "room_4",
+          "room_5",
+          "room_6",
+          "room_7",
+          "room_8",
+          "room_9"
+        ],
+        "ahu_2": [
+          "room_10",
+          "room_11",
+          "room_12",
+          "room_13",
+          "room_14",
+          "room_15",
+          "room_16",
+          "room_17",
+          "room_18",
+          "room_19"
+        ],
+        "ahu_3": [
+          "room_20",
+          "room_21",
+          "room_22",
+          "room_23",
+          "room_24",
+          "room_25",
+          "room_26",
+          "room_27",
+          "room_28",
+          "room_29"
+        ],
+        "ahu_4": [
+          "room_30",
+          "room_31",
+          "room_32",
+          "room_33",
+          "room_34",
+          "room_35",
+          "room_36",
+          "room_37",
+          "room_38",
+          "room_39"
+        ],
+        "ahu_5": [
+          "room_40",
+          "room_41",
+          "room_42",
+          "room_43",
+          "room_44",
+          "room_45",
+          "room_46",
+          "room_47",
+          "room_48",
+          "room_49"
+        ],
+        "ahu_6": [
+          "room_50",
+          "room_51",
+          "room_52",
+          "room_53",
+          "room_54",
+          "room_55",
+          "room_56",
+          "room_57",
+          "room_58",
+          "room_59"
+        ],
+        "ahu_7": [
+          "room_60",
+          "room_61",
+          "room_62",
+          "room_63",
+          "room_64",
+          "room_65",
+          "room_66",
+          "room_67",
+          "room_68",
+          "room_69"
+        ],
+        "ahu_8": [
+          "room_70",
+          "room_71",
+          "room_72",
+          "room_73",
+          "room_74",
+          "room_75",
+          "room_76",
+          "room_77",
+          "room_78",
+          "room_79"
+        ]
+      },
+      "definition_available": true,
+      "duplicate_zone_ids": [],
+      "in_training_manifest": true,
+      "mapping_consistent_across_scenarios": true,
+      "mapping_scenario_count": 5,
+      "metadata": {
+        "ahu": {
+          "max_zones_per_ahu": 10,
+          "num_ahus": 8
+        },
+        "floor_plan": {
+          "building_shape": "composite",
+          "composite_coverage": 0.6680200488366411,
+          "composite_style": "architectural",
+          "height": 199,
+          "max_room_size": 36,
+          "min_room_size": 25,
+          "num_floors": 4,
+          "shape_ratio": 0.3374654073908677,
+          "width": 340
+        },
+        "materials": {
+          "exterior_cv_conductivity": 0.3041,
+          "exterior_cv_density": 1187.2131,
+          "exterior_cv_heat_capacity": 866.0221,
+          "interior_mass_cv_density": 28.0107,
+          "interior_wall_cv_conductivity": 0.4974,
+          "interior_wall_cv_density": 643.0546
+        },
+        "name": "building_train_5",
+        "seed": 4007,
+        "simulation": {
+          "num_days_in_episode": 30,
+          "occupants_per_zone": 2,
+          "start_timestamp": "2023-07-10 06:00"
+        }
+      },
+      "name": "building_train_5",
+      "num_ahus_declared": 8,
+      "num_ahus_in_room_mapping": 8,
+      "num_floors": 4,
+      "num_zones_in_room_mapping": 79,
+      "source_file": "smart_buildings/buildings/building_train_5.yaml",
+      "training_scenario_count": 5
+    },
+    {
+      "ahu_zone_assignments": {
+        "ahu_1": [
+          "room_1",
+          "room_2",
+          "room_3",
+          "room_4",
+          "room_5",
+          "room_6",
+          "room_7"
+        ],
+        "ahu_2": [
+          "room_8",
+          "room_9",
+          "room_10",
+          "room_11",
+          "room_12",
+          "room_13",
+          "room_14",
+          "room_15",
+          "room_16",
+          "room_17"
+        ],
+        "ahu_3": [
+          "room_18",
+          "room_19",
+          "room_20",
+          "room_21",
+          "room_22",
+          "room_23",
+          "room_24",
+          "room_25",
+          "room_26",
+          "room_27"
+        ],
+        "ahu_4": [
+          "room_28",
+          "room_29",
+          "room_30",
+          "room_31",
+          "room_32",
+          "room_33",
+          "room_34",
+          "room_35",
+          "room_36"
+        ]
+      },
+      "definition_available": true,
+      "duplicate_zone_ids": [],
+      "in_training_manifest": true,
+      "mapping_consistent_across_scenarios": true,
+      "mapping_scenario_count": 5,
+      "metadata": {
+        "ahu": {
+          "max_zones_per_ahu": 10,
+          "num_ahus": 4
+        },
+        "floor_plan": {
+          "building_shape": "composite",
+          "composite_coverage": 0.6670370536101505,
+          "composite_style": "architectural",
+          "height": 218,
+          "max_room_size": 36,
+          "min_room_size": 25,
+          "num_floors": 2,
+          "shape_ratio": 0.36457803074459294,
+          "width": 325
+        },
+        "materials": {
+          "exterior_cv_conductivity": 0.5479,
+          "exterior_cv_density": 414.816,
+          "exterior_cv_heat_capacity": 972.1497,
+          "interior_mass_cv_density": 35.6803,
+          "interior_wall_cv_conductivity": 0.4775,
+          "interior_wall_cv_density": 155.0786
+        },
+        "name": "building_train_7",
+        "seed": 8,
+        "simulation": {
+          "num_days_in_episode": 30,
+          "occupants_per_zone": 1,
+          "start_timestamp": "2023-07-10 06:00"
+        }
+      },
+      "name": "building_train_7",
+      "num_ahus_declared": 4,
+      "num_ahus_in_room_mapping": 4,
+      "num_floors": 2,
+      "num_zones_in_room_mapping": 36,
+      "source_file": "smart_buildings/buildings/building_train_7.yaml",
+      "training_scenario_count": 5
+    },
+    {
+      "ahu_zone_assignments": {
+        "ahu_1": [
+          "room_1",
+          "room_2",
+          "room_3",
+          "room_4",
+          "room_5",
+          "room_6",
+          "room_7",
+          "room_8",
+          "room_9",
+          "room_10"
+        ],
+        "ahu_2": [
+          "room_11",
+          "room_12",
+          "room_13",
+          "room_14",
+          "room_15",
+          "room_16",
+          "room_17",
+          "room_18",
+          "room_19",
+          "room_20"
+        ],
+        "ahu_3": [
+          "room_21",
+          "room_22",
+          "room_23",
+          "room_24",
+          "room_25",
+          "room_26",
+          "room_27",
+          "room_28",
+          "room_29",
+          "room_30"
+        ]
+      },
+      "definition_available": true,
+      "duplicate_zone_ids": [],
+      "in_training_manifest": true,
+      "mapping_consistent_across_scenarios": true,
+      "mapping_scenario_count": 5,
+      "metadata": {
+        "ahu": {
+          "max_zones_per_ahu": 10,
+          "num_ahus": 3
+        },
+        "floor_plan": {
+          "building_shape": "composite",
+          "composite_coverage": 0.6512870108162246,
+          "composite_style": "architectural",
+          "height": 198,
+          "max_room_size": 39,
+          "min_room_size": 27,
+          "num_floors": 2,
+          "shape_ratio": 0.383987421998361,
+          "width": 318
+        },
+        "materials": {
+          "exterior_cv_conductivity": 0.2703,
+          "exterior_cv_density": 1138.8883,
+          "exterior_cv_heat_capacity": 842.5389,
+          "interior_mass_cv_density": 11.4679,
+          "interior_wall_cv_conductivity": 0.5807,
+          "interior_wall_cv_density": 336.4363
+        },
+        "name": "building_train_8",
+        "seed": 9008,
+        "simulation": {
+          "num_days_in_episode": 30,
+          "occupants_per_zone": 2,
+          "start_timestamp": "2023-07-10 06:00"
+        }
+      },
+      "name": "building_train_8",
+      "num_ahus_declared": 3,
+      "num_ahus_in_room_mapping": 3,
+      "num_floors": 2,
+      "num_zones_in_room_mapping": 30,
+      "source_file": "smart_buildings/buildings/building_train_8.yaml",
+      "training_scenario_count": 5
+    }
+  ],
+  "counts": {
+    "available_building_definitions": 6,
+    "available_weather_csv_files": 6,
+    "available_weather_strips": 48,
+    "complete_training_scenario_entries": 30,
+    "materialized_scenario_directories": 30,
+    "training_buildings": 6,
+    "training_scenario_entries": 30,
+    "training_weather_csv_inputs": 5,
+    "training_weather_strips": 30,
+    "unique_training_scenarios": 30
+  },
+  "data_gaps": {
+    "building_yaml_missing_fields": [],
+    "missing_building_definitions": [],
+    "missing_scenario_artifacts": [],
+    "missing_weather_csv_files": [],
+    "missing_weather_presets": [],
+    "weather_csv_data_gaps": [],
+    "weather_yaml_missing_fields": []
+  },
+  "inventory_schema_version": 1,
+  "issues": {
+    "ahu_count_mismatches": [],
+    "building_mapping_inconsistencies": [],
+    "building_yaml_missing_fields": [],
+    "duplicate_building_definition_names": [],
+    "duplicate_manifest_pairs": [],
+    "duplicate_weather_preset_names": [],
+    "duplicate_zone_assignments": [],
+    "extra_materialized_scenarios": [],
+    "invalid_building_yaml_documents": [],
+    "invalid_manifest_entries": [],
+    "invalid_room_assignments": [],
+    "invalid_scenario_configs": [],
+    "invalid_weather_yaml_documents": [],
+    "missing_building_definitions": [],
+    "missing_scenario_artifacts": [],
+    "missing_weather_csv_files": [],
+    "missing_weather_presets": [],
+    "reused_weather_strips": [],
+    "unsafe_weather_csv_paths": [],
+    "weather_csv_data_gaps": [],
+    "weather_yaml_missing_fields": []
+  },
+  "not_extracted": [
+    {
+      "item": "runtime observation fields and action_spec",
+      "reason": "requires environment/runtime inspection; reserved for P1.2"
+    },
+    {
+      "item": "floor_plan.npy and zone_map.npy array values",
+      "reason": "P1.1 checks these artifacts exist; zone count and AHU mapping come from config.gin room assignments"
+    },
+    {
+      "item": "exact conditioned floor area and per-floor zone geometry",
+      "reason": "building YAML contains generator parameters; binary maps were not decoded"
+    }
+  ],
+  "scenarios": [
+    {
+      "artifact_files": {
+        "config.gin": true,
+        "config.yaml": true,
+        "floor_plan.npy": true,
+        "zone_map.npy": true
+      },
+      "building": "building_train_1",
+      "complete": true,
+      "manifest_index": 0,
+      "metadata": {
+        "ahu_zone_assignments": {
+          "ahu_1": [
+            "room_1",
+            "room_2",
+            "room_3",
+            "room_4",
+            "room_5",
+            "room_6",
+            "room_7",
+            "room_8",
+            "room_9",
+            "room_10"
+          ],
+          "ahu_2": [
+            "room_11",
+            "room_12",
+            "room_13",
+            "room_14",
+            "room_15",
+            "room_16",
+            "room_17",
+            "room_18",
+            "room_19",
+            "room_20"
+          ],
+          "ahu_3": [
+            "room_21",
+            "room_22",
+            "room_23",
+            "room_24",
+            "room_25",
+            "room_26",
+            "room_27",
+            "room_28",
+            "room_29"
+          ],
+          "ahu_4": [
+            "room_30",
+            "room_31",
+            "room_32",
+            "room_33",
+            "room_34",
+            "room_35",
+            "room_36",
+            "room_37",
+            "room_38",
+            "room_39"
+          ]
+        },
+        "duplicate_zone_ids": [],
+        "num_ahus_declared": 4,
+        "num_ahus_in_room_mapping": 4,
+        "num_ahus_source": "building YAML",
+        "num_floors": 3,
+        "num_floors_source": "building YAML",
+        "num_zones_in_room_mapping": 39,
+        "weather_csv": "smart_buildings/weather/csv/atlanta.csv"
+      },
+      "scenario_config_name": "building_train_1/atlanta_2",
+      "scenario_directory": "smart_buildings/training_scenarios/building_train_1/atlanta_2",
+      "weather": "atlanta_2"
+    },
+    {
+      "artifact_files": {
+        "config.gin": true,
+        "config.yaml": true,
+        "floor_plan.npy": true,
+        "zone_map.npy": true
+      },
+      "building": "building_train_1",
+      "complete": true,
+      "manifest_index": 1,
+      "metadata": {
+        "ahu_zone_assignments": {
+          "ahu_1": [
+            "room_1",
+            "room_2",
+            "room_3",
+            "room_4",
+            "room_5",
+            "room_6",
+            "room_7",
+            "room_8",
+            "room_9",
+            "room_10"
+          ],
+          "ahu_2": [
+            "room_11",
+            "room_12",
+            "room_13",
+            "room_14",
+            "room_15",
+            "room_16",
+            "room_17",
+            "room_18",
+            "room_19",
+            "room_20"
+          ],
+          "ahu_3": [
+            "room_21",
+            "room_22",
+            "room_23",
+            "room_24",
+            "room_25",
+            "room_26",
+            "room_27",
+            "room_28",
+            "room_29"
+          ],
+          "ahu_4": [
+            "room_30",
+            "room_31",
+            "room_32",
+            "room_33",
+            "room_34",
+            "room_35",
+            "room_36",
+            "room_37",
+            "room_38",
+            "room_39"
+          ]
+        },
+        "duplicate_zone_ids": [],
+        "num_ahus_declared": 4,
+        "num_ahus_in_room_mapping": 4,
+        "num_ahus_source": "building YAML",
+        "num_floors": 3,
+        "num_floors_source": "building YAML",
+        "num_zones_in_room_mapping": 39,
+        "weather_csv": "smart_buildings/weather/csv/denver.csv"
+      },
+      "scenario_config_name": "building_train_1/denver_7",
+      "scenario_directory": "smart_buildings/training_scenarios/building_train_1/denver_7",
+      "weather": "denver_7"
+    },
+    {
+      "artifact_files": {
+        "config.gin": true,
+        "config.yaml": true,
+        "floor_plan.npy": true,
+        "zone_map.npy": true
+      },
+      "building": "building_train_1",
+      "complete": true,
+      "manifest_index": 2,
+      "metadata": {
+        "ahu_zone_assignments": {
+          "ahu_1": [
+            "room_1",
+            "room_2",
+            "room_3",
+            "room_4",
+            "room_5",
+            "room_6",
+            "room_7",
+            "room_8",
+            "room_9",
+            "room_10"
+          ],
+          "ahu_2": [
+            "room_11",
+            "room_12",
+            "room_13",
+            "room_14",
+            "room_15",
+            "room_16",
+            "room_17",
+            "room_18",
+            "room_19",
+            "room_20"
+          ],
+          "ahu_3": [
+            "room_21",
+            "room_22",
+            "room_23",
+            "room_24",
+            "room_25",
+            "room_26",
+            "room_27",
+            "room_28",
+            "room_29"
+          ],
+          "ahu_4": [
+            "room_30",
+            "room_31",
+            "room_32",
+            "room_33",
+            "room_34",
+            "room_35",
+            "room_36",
+            "room_37",
+            "room_38",
+            "room_39"
+          ]
+        },
+        "duplicate_zone_ids": [],
+        "num_ahus_declared": 4,
+        "num_ahus_in_room_mapping": 4,
+        "num_ahus_source": "building YAML",
+        "num_floors": 3,
+        "num_floors_source": "building YAML",
+        "num_zones_in_room_mapping": 39,
+        "weather_csv": "smart_buildings/weather/csv/fairbanks.csv"
+      },
+      "scenario_config_name": "building_train_1/fairbanks_1",
+      "scenario_directory": "smart_buildings/training_scenarios/building_train_1/fairbanks_1",
+      "weather": "fairbanks_1"
+    },
+    {
+      "artifact_files": {
+        "config.gin": true,
+        "config.yaml": true,
+        "floor_plan.npy": true,
+        "zone_map.npy": true
+      },
+      "building": "building_train_1",
+      "complete": true,
+      "manifest_index": 3,
+      "metadata": {
+        "ahu_zone_assignments": {
+          "ahu_1": [
+            "room_1",
+            "room_2",
+            "room_3",
+            "room_4",
+            "room_5",
+            "room_6",
+            "room_7",
+            "room_8",
+            "room_9",
+            "room_10"
+          ],
+          "ahu_2": [
+            "room_11",
+            "room_12",
+            "room_13",
+            "room_14",
+            "room_15",
+            "room_16",
+            "room_17",
+            "room_18",
+            "room_19",
+            "room_20"
+          ],
+          "ahu_3": [
+            "room_21",
+            "room_22",
+            "room_23",
+            "room_24",
+            "room_25",
+            "room_26",
+            "room_27",
+            "room_28",
+            "room_29"
+          ],
+          "ahu_4": [
+            "room_30",
+            "room_31",
+            "room_32",
+            "room_33",
+            "room_34",
+            "room_35",
+            "room_36",
+            "room_37",
+            "room_38",
+            "room_39"
+          ]
+        },
+        "duplicate_zone_ids": [],
+        "num_ahus_declared": 4,
+        "num_ahus_in_room_mapping": 4,
+        "num_ahus_source": "building YAML",
+        "num_floors": 3,
+        "num_floors_source": "building YAML",
+        "num_zones_in_room_mapping": 39,
+        "weather_csv": "smart_buildings/weather/csv/phoenix.csv"
+      },
+      "scenario_config_name": "building_train_1/phoenix_5",
+      "scenario_directory": "smart_buildings/training_scenarios/building_train_1/phoenix_5",
+      "weather": "phoenix_5"
+    },
+    {
+      "artifact_files": {
+        "config.gin": true,
+        "config.yaml": true,
+        "floor_plan.npy": true,
+        "zone_map.npy": true
+      },
+      "building": "building_train_1",
+      "complete": true,
+      "manifest_index": 4,
+      "metadata": {
+        "ahu_zone_assignments": {
+          "ahu_1": [
+            "room_1",
+            "room_2",
+            "room_3",
+            "room_4",
+            "room_5",
+            "room_6",
+            "room_7",
+            "room_8",
+            "room_9",
+            "room_10"
+          ],
+          "ahu_2": [
+            "room_11",
+            "room_12",
+            "room_13",
+            "room_14",
+            "room_15",
+            "room_16",
+            "room_17",
+            "room_18",
+            "room_19",
+            "room_20"
+          ],
+          "ahu_3": [
+            "room_21",
+            "room_22",
+            "room_23",
+            "room_24",
+            "room_25",
+            "room_26",
+            "room_27",
+            "room_28",
+            "room_29"
+          ],
+          "ahu_4": [
+            "room_30",
+            "room_31",
+            "room_32",
+            "room_33",
+            "room_34",
+            "room_35",
+            "room_36",
+            "room_37",
+            "room_38",
+            "room_39"
+          ]
+        },
+        "duplicate_zone_ids": [],
+        "num_ahus_declared": 4,
+        "num_ahus_in_room_mapping": 4,
+        "num_ahus_source": "building YAML",
+        "num_floors": 3,
+        "num_floors_source": "building YAML",
+        "num_zones_in_room_mapping": 39,
+        "weather_csv": "smart_buildings/weather/csv/singapore.csv"
+      },
+      "scenario_config_name": "building_train_1/singapore_8",
+      "scenario_directory": "smart_buildings/training_scenarios/building_train_1/singapore_8",
+      "weather": "singapore_8"
+    },
+    {
+      "artifact_files": {
+        "config.gin": true,
+        "config.yaml": true,
+        "floor_plan.npy": true,
+        "zone_map.npy": true
+      },
+      "building": "building_train_2",
+      "complete": true,
+      "manifest_index": 5,
+      "metadata": {
+        "ahu_zone_assignments": {
+          "ahu_1": [
+            "room_1",
+            "room_2",
+            "room_3",
+            "room_4",
+            "room_5",
+            "room_6"
+          ],
+          "ahu_2": [
+            "room_7",
+            "room_8",
+            "room_9",
+            "room_10",
+            "room_11",
+            "room_12",
+            "room_13",
+            "room_14",
+            "room_15"
+          ],
+          "ahu_3": [
+            "room_16",
+            "room_17",
+            "room_18",
+            "room_19",
+            "room_20",
+            "room_21",
+            "room_22",
+            "room_23",
+            "room_24",
+            "room_25"
+          ],
+          "ahu_4": [
+            "room_26",
+            "room_27",
+            "room_28",
+            "room_29",
+            "room_30",
+            "room_31",
+            "room_32",
+            "room_33",
+            "room_34",
+            "room_35"
+          ],
+          "ahu_5": [
+            "room_36",
+            "room_37",
+            "room_38",
+            "room_39",
+            "room_40",
+            "room_41",
+            "room_42",
+            "room_43",
+            "room_44",
+            "room_45"
+          ],
+          "ahu_6": [
+            "room_46",
+            "room_47",
+            "room_48",
+            "room_49",
+            "room_50",
+            "room_51",
+            "room_52",
+            "room_53",
+            "room_54",
+            "room_55"
+          ],
+          "ahu_7": [
+            "room_56",
+            "room_57",
+            "room_58",
+            "room_59",
+            "room_60",
+            "room_61",
+            "room_62",
+            "room_63",
+            "room_64",
+            "room_65"
+          ],
+          "ahu_8": [
+            "room_66",
+            "room_67",
+            "room_68",
+            "room_69",
+            "room_70",
+            "room_71",
+            "room_72",
+            "room_73",
+            "room_74",
+            "room_75"
+          ],
+          "ahu_9": [
+            "room_76",
+            "room_77",
+            "room_78",
+            "room_79",
+            "room_80",
+            "room_81",
+            "room_82",
+            "room_83",
+            "room_84",
+            "room_85"
+          ]
+        },
+        "duplicate_zone_ids": [],
+        "num_ahus_declared": 9,
+        "num_ahus_in_room_mapping": 9,
+        "num_ahus_source": "building YAML",
+        "num_floors": 2,
+        "num_floors_source": "building YAML",
+        "num_zones_in_room_mapping": 85,
+        "weather_csv": "smart_buildings/weather/csv/atlanta.csv"
+      },
+      "scenario_config_name": "building_train_2/atlanta_3",
+      "scenario_directory": "smart_buildings/training_scenarios/building_train_2/atlanta_3",
+      "weather": "atlanta_3"
+    },
+    {
+      "artifact_files": {
+        "config.gin": true,
+        "config.yaml": true,
+        "floor_plan.npy": true,
+        "zone_map.npy": true
+      },
+      "building": "building_train_2",
+      "complete": true,
+      "manifest_index": 6,
+      "metadata": {
+        "ahu_zone_assignments": {
+          "ahu_1": [
+            "room_1",
+            "room_2",
+            "room_3",
+            "room_4",
+            "room_5",
+            "room_6"
+          ],
+          "ahu_2": [
+            "room_7",
+            "room_8",
+            "room_9",
+            "room_10",
+            "room_11",
+            "room_12",
+            "room_13",
+            "room_14",
+            "room_15"
+          ],
+          "ahu_3": [
+            "room_16",
+            "room_17",
+            "room_18",
+            "room_19",
+            "room_20",
+            "room_21",
+            "room_22",
+            "room_23",
+            "room_24",
+            "room_25"
+          ],
+          "ahu_4": [
+            "room_26",
+            "room_27",
+            "room_28",
+            "room_29",
+            "room_30",
+            "room_31",
+            "room_32",
+            "room_33",
+            "room_34",
+            "room_35"
+          ],
+          "ahu_5": [
+            "room_36",
+            "room_37",
+            "room_38",
+            "room_39",
+            "room_40",
+            "room_41",
+            "room_42",
+            "room_43",
+            "room_44",
+            "room_45"
+          ],
+          "ahu_6": [
+            "room_46",
+            "room_47",
+            "room_48",
+            "room_49",
+            "room_50",
+            "room_51",
+            "room_52",
+            "room_53",
+            "room_54",
+            "room_55"
+          ],
+          "ahu_7": [
+            "room_56",
+            "room_57",
+            "room_58",
+            "room_59",
+            "room_60",
+            "room_61",
+            "room_62",
+            "room_63",
+            "room_64",
+            "room_65"
+          ],
+          "ahu_8": [
+            "room_66",
+            "room_67",
+            "room_68",
+            "room_69",
+            "room_70",
+            "room_71",
+            "room_72",
+            "room_73",
+            "room_74",
+            "room_75"
+          ],
+          "ahu_9": [
+            "room_76",
+            "room_77",
+            "room_78",
+            "room_79",
+            "room_80",
+            "room_81",
+            "room_82",
+            "room_83",
+            "room_84",
+            "room_85"
+          ]
+        },
+        "duplicate_zone_ids": [],
+        "num_ahus_declared": 9,
+        "num_ahus_in_room_mapping": 9,
+        "num_ahus_source": "building YAML",
+        "num_floors": 2,
+        "num_floors_source": "building YAML",
+        "num_zones_in_room_mapping": 85,
+        "weather_csv": "smart_buildings/weather/csv/denver.csv"
+      },
+      "scenario_config_name": "building_train_2/denver_8",
+      "scenario_directory": "smart_buildings/training_scenarios/building_train_2/denver_8",
+      "weather": "denver_8"
+    },
+    {
+      "artifact_files": {
+        "config.gin": true,
+        "config.yaml": true,
+        "floor_plan.npy": true,
+        "zone_map.npy": true
+      },
+      "building": "building_train_2",
+      "complete": true,
+      "manifest_index": 7,
+      "metadata": {
+        "ahu_zone_assignments": {
+          "ahu_1": [
+            "room_1",
+            "room_2",
+            "room_3",
+            "room_4",
+            "room_5",
+            "room_6"
+          ],
+          "ahu_2": [
+            "room_7",
+            "room_8",
+            "room_9",
+            "room_10",
+            "room_11",
+            "room_12",
+            "room_13",
+            "room_14",
+            "room_15"
+          ],
+          "ahu_3": [
+            "room_16",
+            "room_17",
+            "room_18",
+            "room_19",
+            "room_20",
+            "room_21",
+            "room_22",
+            "room_23",
+            "room_24",
+            "room_25"
+          ],
+          "ahu_4": [
+            "room_26",
+            "room_27",
+            "room_28",
+            "room_29",
+            "room_30",
+            "room_31",
+            "room_32",
+            "room_33",
+            "room_34",
+            "room_35"
+          ],
+          "ahu_5": [
+            "room_36",
+            "room_37",
+            "room_38",
+            "room_39",
+            "room_40",
+            "room_41",
+            "room_42",
+            "room_43",
+            "room_44",
+            "room_45"
+          ],
+          "ahu_6": [
+            "room_46",
+            "room_47",
+            "room_48",
+            "room_49",
+            "room_50",
+            "room_51",
+            "room_52",
+            "room_53",
+            "room_54",
+            "room_55"
+          ],
+          "ahu_7": [
+            "room_56",
+            "room_57",
+            "room_58",
+            "room_59",
+            "room_60",
+            "room_61",
+            "room_62",
+            "room_63",
+            "room_64",
+            "room_65"
+          ],
+          "ahu_8": [
+            "room_66",
+            "room_67",
+            "room_68",
+            "room_69",
+            "room_70",
+            "room_71",
+            "room_72",
+            "room_73",
+            "room_74",
+            "room_75"
+          ],
+          "ahu_9": [
+            "room_76",
+            "room_77",
+            "room_78",
+            "room_79",
+            "room_80",
+            "room_81",
+            "room_82",
+            "room_83",
+            "room_84",
+            "room_85"
+          ]
+        },
+        "duplicate_zone_ids": [],
+        "num_ahus_declared": 9,
+        "num_ahus_in_room_mapping": 9,
+        "num_ahus_source": "building YAML",
+        "num_floors": 2,
+        "num_floors_source": "building YAML",
+        "num_zones_in_room_mapping": 85,
+        "weather_csv": "smart_buildings/weather/csv/fairbanks.csv"
+      },
+      "scenario_config_name": "building_train_2/fairbanks_2",
+      "scenario_directory": "smart_buildings/training_scenarios/building_train_2/fairbanks_2",
+      "weather": "fairbanks_2"
+    },
+    {
+      "artifact_files": {
+        "config.gin": true,
+        "config.yaml": true,
+        "floor_plan.npy": true,
+        "zone_map.npy": true
+      },
+      "building": "building_train_2",
+      "complete": true,
+      "manifest_index": 8,
+      "metadata": {
+        "ahu_zone_assignments": {
+          "ahu_1": [
+            "room_1",
+            "room_2",
+            "room_3",
+            "room_4",
+            "room_5",
+            "room_6"
+          ],
+          "ahu_2": [
+            "room_7",
+            "room_8",
+            "room_9",
+            "room_10",
+            "room_11",
+            "room_12",
+            "room_13",
+            "room_14",
+            "room_15"
+          ],
+          "ahu_3": [
+            "room_16",
+            "room_17",
+            "room_18",
+            "room_19",
+            "room_20",
+            "room_21",
+            "room_22",
+            "room_23",
+            "room_24",
+            "room_25"
+          ],
+          "ahu_4": [
+            "room_26",
+            "room_27",
+            "room_28",
+            "room_29",
+            "room_30",
+            "room_31",
+            "room_32",
+            "room_33",
+            "room_34",
+            "room_35"
+          ],
+          "ahu_5": [
+            "room_36",
+            "room_37",
+            "room_38",
+            "room_39",
+            "room_40",
+            "room_41",
+            "room_42",
+            "room_43",
+            "room_44",
+            "room_45"
+          ],
+          "ahu_6": [
+            "room_46",
+            "room_47",
+            "room_48",
+            "room_49",
+            "room_50",
+            "room_51",
+            "room_52",
+            "room_53",
+            "room_54",
+            "room_55"
+          ],
+          "ahu_7": [
+            "room_56",
+            "room_57",
+            "room_58",
+            "room_59",
+            "room_60",
+            "room_61",
+            "room_62",
+            "room_63",
+            "room_64",
+            "room_65"
+          ],
+          "ahu_8": [
+            "room_66",
+            "room_67",
+            "room_68",
+            "room_69",
+            "room_70",
+            "room_71",
+            "room_72",
+            "room_73",
+            "room_74",
+            "room_75"
+          ],
+          "ahu_9": [
+            "room_76",
+            "room_77",
+            "room_78",
+            "room_79",
+            "room_80",
+            "room_81",
+            "room_82",
+            "room_83",
+            "room_84",
+            "room_85"
+          ]
+        },
+        "duplicate_zone_ids": [],
+        "num_ahus_declared": 9,
+        "num_ahus_in_room_mapping": 9,
+        "num_ahus_source": "building YAML",
+        "num_floors": 2,
+        "num_floors_source": "building YAML",
+        "num_zones_in_room_mapping": 85,
+        "weather_csv": "smart_buildings/weather/csv/phoenix.csv"
+      },
+      "scenario_config_name": "building_train_2/phoenix_6",
+      "scenario_directory": "smart_buildings/training_scenarios/building_train_2/phoenix_6",
+      "weather": "phoenix_6"
+    },
+    {
+      "artifact_files": {
+        "config.gin": true,
+        "config.yaml": true,
+        "floor_plan.npy": true,
+        "zone_map.npy": true
+      },
+      "building": "building_train_2",
+      "complete": true,
+      "manifest_index": 9,
+      "metadata": {
+        "ahu_zone_assignments": {
+          "ahu_1": [
+            "room_1",
+            "room_2",
+            "room_3",
+            "room_4",
+            "room_5",
+            "room_6"
+          ],
+          "ahu_2": [
+            "room_7",
+            "room_8",
+            "room_9",
+            "room_10",
+            "room_11",
+            "room_12",
+            "room_13",
+            "room_14",
+            "room_15"
+          ],
+          "ahu_3": [
+            "room_16",
+            "room_17",
+            "room_18",
+            "room_19",
+            "room_20",
+            "room_21",
+            "room_22",
+            "room_23",
+            "room_24",
+            "room_25"
+          ],
+          "ahu_4": [
+            "room_26",
+            "room_27",
+            "room_28",
+            "room_29",
+            "room_30",
+            "room_31",
+            "room_32",
+            "room_33",
+            "room_34",
+            "room_35"
+          ],
+          "ahu_5": [
+            "room_36",
+            "room_37",
+            "room_38",
+            "room_39",
+            "room_40",
+            "room_41",
+            "room_42",
+            "room_43",
+            "room_44",
+            "room_45"
+          ],
+          "ahu_6": [
+            "room_46",
+            "room_47",
+            "room_48",
+            "room_49",
+            "room_50",
+            "room_51",
+            "room_52",
+            "room_53",
+            "room_54",
+            "room_55"
+          ],
+          "ahu_7": [
+            "room_56",
+            "room_57",
+            "room_58",
+            "room_59",
+            "room_60",
+            "room_61",
+            "room_62",
+            "room_63",
+            "room_64",
+            "room_65"
+          ],
+          "ahu_8": [
+            "room_66",
+            "room_67",
+            "room_68",
+            "room_69",
+            "room_70",
+            "room_71",
+            "room_72",
+            "room_73",
+            "room_74",
+            "room_75"
+          ],
+          "ahu_9": [
+            "room_76",
+            "room_77",
+            "room_78",
+            "room_79",
+            "room_80",
+            "room_81",
+            "room_82",
+            "room_83",
+            "room_84",
+            "room_85"
+          ]
+        },
+        "duplicate_zone_ids": [],
+        "num_ahus_declared": 9,
+        "num_ahus_in_room_mapping": 9,
+        "num_ahus_source": "building YAML",
+        "num_floors": 2,
+        "num_floors_source": "building YAML",
+        "num_zones_in_room_mapping": 85,
+        "weather_csv": "smart_buildings/weather/csv/singapore.csv"
+      },
+      "scenario_config_name": "building_train_2/singapore_1",
+      "scenario_directory": "smart_buildings/training_scenarios/building_train_2/singapore_1",
+      "weather": "singapore_1"
+    },
+    {
+      "artifact_files": {
+        "config.gin": true,
+        "config.yaml": true,
+        "floor_plan.npy": true,
+        "zone_map.npy": true
+      },
+      "building": "building_train_4",
+      "complete": true,
+      "manifest_index": 10,
+      "metadata": {
+        "ahu_zone_assignments": {
+          "ahu_1": [
+            "room_1",
+            "room_2",
+            "room_3",
+            "room_4",
+            "room_5",
+            "room_6"
+          ],
+          "ahu_2": [
+            "room_7",
+            "room_8",
+            "room_9",
+            "room_10",
+            "room_11",
+            "room_12",
+            "room_13",
+            "room_14",
+            "room_15",
+            "room_16"
+          ],
+          "ahu_3": [
+            "room_17",
+            "room_18",
+            "room_19",
+            "room_20",
+            "room_21",
+            "room_22",
+            "room_23",
+            "room_24",
+            "room_25"
+          ],
+          "ahu_4": [
+            "room_26",
+            "room_27",
+            "room_28",
+            "room_29",
+            "room_30",
+            "room_31",
+            "room_32",
+            "room_33",
+            "room_34"
+          ],
+          "ahu_5": [
+            "room_35",
+            "room_36",
+            "room_37",
+            "room_38",
+            "room_39",
+            "room_40",
+            "room_41",
+            "room_42",
+            "room_43",
+            "room_44"
+          ],
+          "ahu_6": [
+            "room_45",
+            "room_46",
+            "room_47",
+            "room_48",
+            "room_49",
+            "room_50",
+            "room_51",
+            "room_52",
+            "room_53",
+            "room_54"
+          ]
+        },
+        "duplicate_zone_ids": [],
+        "num_ahus_declared": 6,
+        "num_ahus_in_room_mapping": 6,
+        "num_ahus_source": "building YAML",
+        "num_floors": 3,
+        "num_floors_source": "building YAML",
+        "num_zones_in_room_mapping": 54,
+        "weather_csv": "smart_buildings/weather/csv/atlanta.csv"
+      },
+      "scenario_config_name": "building_train_4/atlanta_5",
+      "scenario_directory": "smart_buildings/training_scenarios/building_train_4/atlanta_5",
+      "weather": "atlanta_5"
+    },
+    {
+      "artifact_files": {
+        "config.gin": true,
+        "config.yaml": true,
+        "floor_plan.npy": true,
+        "zone_map.npy": true
+      },
+      "building": "building_train_4",
+      "complete": true,
+      "manifest_index": 11,
+      "metadata": {
+        "ahu_zone_assignments": {
+          "ahu_1": [
+            "room_1",
+            "room_2",
+            "room_3",
+            "room_4",
+            "room_5",
+            "room_6"
+          ],
+          "ahu_2": [
+            "room_7",
+            "room_8",
+            "room_9",
+            "room_10",
+            "room_11",
+            "room_12",
+            "room_13",
+            "room_14",
+            "room_15",
+            "room_16"
+          ],
+          "ahu_3": [
+            "room_17",
+            "room_18",
+            "room_19",
+            "room_20",
+            "room_21",
+            "room_22",
+            "room_23",
+            "room_24",
+            "room_25"
+          ],
+          "ahu_4": [
+            "room_26",
+            "room_27",
+            "room_28",
+            "room_29",
+            "room_30",
+            "room_31",
+            "room_32",
+            "room_33",
+            "room_34"
+          ],
+          "ahu_5": [
+            "room_35",
+            "room_36",
+            "room_37",
+            "room_38",
+            "room_39",
+            "room_40",
+            "room_41",
+            "room_42",
+            "room_43",
+            "room_44"
+          ],
+          "ahu_6": [
+            "room_45",
+            "room_46",
+            "room_47",
+            "room_48",
+            "room_49",
+            "room_50",
+            "room_51",
+            "room_52",
+            "room_53",
+            "room_54"
+          ]
+        },
+        "duplicate_zone_ids": [],
+        "num_ahus_declared": 6,
+        "num_ahus_in_room_mapping": 6,
+        "num_ahus_source": "building YAML",
+        "num_floors": 3,
+        "num_floors_source": "building YAML",
+        "num_zones_in_room_mapping": 54,
+        "weather_csv": "smart_buildings/weather/csv/denver.csv"
+      },
+      "scenario_config_name": "building_train_4/denver_2",
+      "scenario_directory": "smart_buildings/training_scenarios/building_train_4/denver_2",
+      "weather": "denver_2"
+    },
+    {
+      "artifact_files": {
+        "config.gin": true,
+        "config.yaml": true,
+        "floor_plan.npy": true,
+        "zone_map.npy": true
+      },
+      "building": "building_train_4",
+      "complete": true,
+      "manifest_index": 12,
+      "metadata": {
+        "ahu_zone_assignments": {
+          "ahu_1": [
+            "room_1",
+            "room_2",
+            "room_3",
+            "room_4",
+            "room_5",
+            "room_6"
+          ],
+          "ahu_2": [
+            "room_7",
+            "room_8",
+            "room_9",
+            "room_10",
+            "room_11",
+            "room_12",
+            "room_13",
+            "room_14",
+            "room_15",
+            "room_16"
+          ],
+          "ahu_3": [
+            "room_17",
+            "room_18",
+            "room_19",
+            "room_20",
+            "room_21",
+            "room_22",
+            "room_23",
+            "room_24",
+            "room_25"
+          ],
+          "ahu_4": [
+            "room_26",
+            "room_27",
+            "room_28",
+            "room_29",
+            "room_30",
+            "room_31",
+            "room_32",
+            "room_33",
+            "room_34"
+          ],
+          "ahu_5": [
+            "room_35",
+            "room_36",
+            "room_37",
+            "room_38",
+            "room_39",
+            "room_40",
+            "room_41",
+            "room_42",
+            "room_43",
+            "room_44"
+          ],
+          "ahu_6": [
+            "room_45",
+            "room_46",
+            "room_47",
+            "room_48",
+            "room_49",
+            "room_50",
+            "room_51",
+            "room_52",
+            "room_53",
+            "room_54"
+          ]
+        },
+        "duplicate_zone_ids": [],
+        "num_ahus_declared": 6,
+        "num_ahus_in_room_mapping": 6,
+        "num_ahus_source": "building YAML",
+        "num_floors": 3,
+        "num_floors_source": "building YAML",
+        "num_zones_in_room_mapping": 54,
+        "weather_csv": "smart_buildings/weather/csv/fairbanks.csv"
+      },
+      "scenario_config_name": "building_train_4/fairbanks_4",
+      "scenario_directory": "smart_buildings/training_scenarios/building_train_4/fairbanks_4",
+      "weather": "fairbanks_4"
+    },
+    {
+      "artifact_files": {
+        "config.gin": true,
+        "config.yaml": true,
+        "floor_plan.npy": true,
+        "zone_map.npy": true
+      },
+      "building": "building_train_4",
+      "complete": true,
+      "manifest_index": 13,
+      "metadata": {
+        "ahu_zone_assignments": {
+          "ahu_1": [
+            "room_1",
+            "room_2",
+            "room_3",
+            "room_4",
+            "room_5",
+            "room_6"
+          ],
+          "ahu_2": [
+            "room_7",
+            "room_8",
+            "room_9",
+            "room_10",
+            "room_11",
+            "room_12",
+            "room_13",
+            "room_14",
+            "room_15",
+            "room_16"
+          ],
+          "ahu_3": [
+            "room_17",
+            "room_18",
+            "room_19",
+            "room_20",
+            "room_21",
+            "room_22",
+            "room_23",
+            "room_24",
+            "room_25"
+          ],
+          "ahu_4": [
+            "room_26",
+            "room_27",
+            "room_28",
+            "room_29",
+            "room_30",
+            "room_31",
+            "room_32",
+            "room_33",
+            "room_34"
+          ],
+          "ahu_5": [
+            "room_35",
+            "room_36",
+            "room_37",
+            "room_38",
+            "room_39",
+            "room_40",
+            "room_41",
+            "room_42",
+            "room_43",
+            "room_44"
+          ],
+          "ahu_6": [
+            "room_45",
+            "room_46",
+            "room_47",
+            "room_48",
+            "room_49",
+            "room_50",
+            "room_51",
+            "room_52",
+            "room_53",
+            "room_54"
+          ]
+        },
+        "duplicate_zone_ids": [],
+        "num_ahus_declared": 6,
+        "num_ahus_in_room_mapping": 6,
+        "num_ahus_source": "building YAML",
+        "num_floors": 3,
+        "num_floors_source": "building YAML",
+        "num_zones_in_room_mapping": 54,
+        "weather_csv": "smart_buildings/weather/csv/phoenix.csv"
+      },
+      "scenario_config_name": "building_train_4/phoenix_8",
+      "scenario_directory": "smart_buildings/training_scenarios/building_train_4/phoenix_8",
+      "weather": "phoenix_8"
+    },
+    {
+      "artifact_files": {
+        "config.gin": true,
+        "config.yaml": true,
+        "floor_plan.npy": true,
+        "zone_map.npy": true
+      },
+      "building": "building_train_4",
+      "complete": true,
+      "manifest_index": 14,
+      "metadata": {
+        "ahu_zone_assignments": {
+          "ahu_1": [
+            "room_1",
+            "room_2",
+            "room_3",
+            "room_4",
+            "room_5",
+            "room_6"
+          ],
+          "ahu_2": [
+            "room_7",
+            "room_8",
+            "room_9",
+            "room_10",
+            "room_11",
+            "room_12",
+            "room_13",
+            "room_14",
+            "room_15",
+            "room_16"
+          ],
+          "ahu_3": [
+            "room_17",
+            "room_18",
+            "room_19",
+            "room_20",
+            "room_21",
+            "room_22",
+            "room_23",
+            "room_24",
+            "room_25"
+          ],
+          "ahu_4": [
+            "room_26",
+            "room_27",
+            "room_28",
+            "room_29",
+            "room_30",
+            "room_31",
+            "room_32",
+            "room_33",
+            "room_34"
+          ],
+          "ahu_5": [
+            "room_35",
+            "room_36",
+            "room_37",
+            "room_38",
+            "room_39",
+            "room_40",
+            "room_41",
+            "room_42",
+            "room_43",
+            "room_44"
+          ],
+          "ahu_6": [
+            "room_45",
+            "room_46",
+            "room_47",
+            "room_48",
+            "room_49",
+            "room_50",
+            "room_51",
+            "room_52",
+            "room_53",
+            "room_54"
+          ]
+        },
+        "duplicate_zone_ids": [],
+        "num_ahus_declared": 6,
+        "num_ahus_in_room_mapping": 6,
+        "num_ahus_source": "building YAML",
+        "num_floors": 3,
+        "num_floors_source": "building YAML",
+        "num_zones_in_room_mapping": 54,
+        "weather_csv": "smart_buildings/weather/csv/singapore.csv"
+      },
+      "scenario_config_name": "building_train_4/singapore_3",
+      "scenario_directory": "smart_buildings/training_scenarios/building_train_4/singapore_3",
+      "weather": "singapore_3"
+    },
+    {
+      "artifact_files": {
+        "config.gin": true,
+        "config.yaml": true,
+        "floor_plan.npy": true,
+        "zone_map.npy": true
+      },
+      "building": "building_train_5",
+      "complete": true,
+      "manifest_index": 15,
+      "metadata": {
+        "ahu_zone_assignments": {
+          "ahu_1": [
+            "room_1",
+            "room_2",
+            "room_3",
+            "room_4",
+            "room_5",
+            "room_6",
+            "room_7",
+            "room_8",
+            "room_9"
+          ],
+          "ahu_2": [
+            "room_10",
+            "room_11",
+            "room_12",
+            "room_13",
+            "room_14",
+            "room_15",
+            "room_16",
+            "room_17",
+            "room_18",
+            "room_19"
+          ],
+          "ahu_3": [
+            "room_20",
+            "room_21",
+            "room_22",
+            "room_23",
+            "room_24",
+            "room_25",
+            "room_26",
+            "room_27",
+            "room_28",
+            "room_29"
+          ],
+          "ahu_4": [
+            "room_30",
+            "room_31",
+            "room_32",
+            "room_33",
+            "room_34",
+            "room_35",
+            "room_36",
+            "room_37",
+            "room_38",
+            "room_39"
+          ],
+          "ahu_5": [
+            "room_40",
+            "room_41",
+            "room_42",
+            "room_43",
+            "room_44",
+            "room_45",
+            "room_46",
+            "room_47",
+            "room_48",
+            "room_49"
+          ],
+          "ahu_6": [
+            "room_50",
+            "room_51",
+            "room_52",
+            "room_53",
+            "room_54",
+            "room_55",
+            "room_56",
+            "room_57",
+            "room_58",
+            "room_59"
+          ],
+          "ahu_7": [
+            "room_60",
+            "room_61",
+            "room_62",
+            "room_63",
+            "room_64",
+            "room_65",
+            "room_66",
+            "room_67",
+            "room_68",
+            "room_69"
+          ],
+          "ahu_8": [
+            "room_70",
+            "room_71",
+            "room_72",
+            "room_73",
+            "room_74",
+            "room_75",
+            "room_76",
+            "room_77",
+            "room_78",
+            "room_79"
+          ]
+        },
+        "duplicate_zone_ids": [],
+        "num_ahus_declared": 8,
+        "num_ahus_in_room_mapping": 8,
+        "num_ahus_source": "building YAML",
+        "num_floors": 4,
+        "num_floors_source": "building YAML",
+        "num_zones_in_room_mapping": 79,
+        "weather_csv": "smart_buildings/weather/csv/atlanta.csv"
+      },
+      "scenario_config_name": "building_train_5/atlanta_6",
+      "scenario_directory": "smart_buildings/training_scenarios/building_train_5/atlanta_6",
+      "weather": "atlanta_6"
+    },
+    {
+      "artifact_files": {
+        "config.gin": true,
+        "config.yaml": true,
+        "floor_plan.npy": true,
+        "zone_map.npy": true
+      },
+      "building": "building_train_5",
+      "complete": true,
+      "manifest_index": 16,
+      "metadata": {
+        "ahu_zone_assignments": {
+          "ahu_1": [
+            "room_1",
+            "room_2",
+            "room_3",
+            "room_4",
+            "room_5",
+            "room_6",
+            "room_7",
+            "room_8",
+            "room_9"
+          ],
+          "ahu_2": [
+            "room_10",
+            "room_11",
+            "room_12",
+            "room_13",
+            "room_14",
+            "room_15",
+            "room_16",
+            "room_17",
+            "room_18",
+            "room_19"
+          ],
+          "ahu_3": [
+            "room_20",
+            "room_21",
+            "room_22",
+            "room_23",
+            "room_24",
+            "room_25",
+            "room_26",
+            "room_27",
+            "room_28",
+            "room_29"
+          ],
+          "ahu_4": [
+            "room_30",
+            "room_31",
+            "room_32",
+            "room_33",
+            "room_34",
+            "room_35",
+            "room_36",
+            "room_37",
+            "room_38",
+            "room_39"
+          ],
+          "ahu_5": [
+            "room_40",
+            "room_41",
+            "room_42",
+            "room_43",
+            "room_44",
+            "room_45",
+            "room_46",
+            "room_47",
+            "room_48",
+            "room_49"
+          ],
+          "ahu_6": [
+            "room_50",
+            "room_51",
+            "room_52",
+            "room_53",
+            "room_54",
+            "room_55",
+            "room_56",
+            "room_57",
+            "room_58",
+            "room_59"
+          ],
+          "ahu_7": [
+            "room_60",
+            "room_61",
+            "room_62",
+            "room_63",
+            "room_64",
+            "room_65",
+            "room_66",
+            "room_67",
+            "room_68",
+            "room_69"
+          ],
+          "ahu_8": [
+            "room_70",
+            "room_71",
+            "room_72",
+            "room_73",
+            "room_74",
+            "room_75",
+            "room_76",
+            "room_77",
+            "room_78",
+            "room_79"
+          ]
+        },
+        "duplicate_zone_ids": [],
+        "num_ahus_declared": 8,
+        "num_ahus_in_room_mapping": 8,
+        "num_ahus_source": "building YAML",
+        "num_floors": 4,
+        "num_floors_source": "building YAML",
+        "num_zones_in_room_mapping": 79,
+        "weather_csv": "smart_buildings/weather/csv/denver.csv"
+      },
+      "scenario_config_name": "building_train_5/denver_3",
+      "scenario_directory": "smart_buildings/training_scenarios/building_train_5/denver_3",
+      "weather": "denver_3"
+    },
+    {
+      "artifact_files": {
+        "config.gin": true,
+        "config.yaml": true,
+        "floor_plan.npy": true,
+        "zone_map.npy": true
+      },
+      "building": "building_train_5",
+      "complete": true,
+      "manifest_index": 17,
+      "metadata": {
+        "ahu_zone_assignments": {
+          "ahu_1": [
+            "room_1",
+            "room_2",
+            "room_3",
+            "room_4",
+            "room_5",
+            "room_6",
+            "room_7",
+            "room_8",
+            "room_9"
+          ],
+          "ahu_2": [
+            "room_10",
+            "room_11",
+            "room_12",
+            "room_13",
+            "room_14",
+            "room_15",
+            "room_16",
+            "room_17",
+            "room_18",
+            "room_19"
+          ],
+          "ahu_3": [
+            "room_20",
+            "room_21",
+            "room_22",
+            "room_23",
+            "room_24",
+            "room_25",
+            "room_26",
+            "room_27",
+            "room_28",
+            "room_29"
+          ],
+          "ahu_4": [
+            "room_30",
+            "room_31",
+            "room_32",
+            "room_33",
+            "room_34",
+            "room_35",
+            "room_36",
+            "room_37",
+            "room_38",
+            "room_39"
+          ],
+          "ahu_5": [
+            "room_40",
+            "room_41",
+            "room_42",
+            "room_43",
+            "room_44",
+            "room_45",
+            "room_46",
+            "room_47",
+            "room_48",
+            "room_49"
+          ],
+          "ahu_6": [
+            "room_50",
+            "room_51",
+            "room_52",
+            "room_53",
+            "room_54",
+            "room_55",
+            "room_56",
+            "room_57",
+            "room_58",
+            "room_59"
+          ],
+          "ahu_7": [
+            "room_60",
+            "room_61",
+            "room_62",
+            "room_63",
+            "room_64",
+            "room_65",
+            "room_66",
+            "room_67",
+            "room_68",
+            "room_69"
+          ],
+          "ahu_8": [
+            "room_70",
+            "room_71",
+            "room_72",
+            "room_73",
+            "room_74",
+            "room_75",
+            "room_76",
+            "room_77",
+            "room_78",
+            "room_79"
+          ]
+        },
+        "duplicate_zone_ids": [],
+        "num_ahus_declared": 8,
+        "num_ahus_in_room_mapping": 8,
+        "num_ahus_source": "building YAML",
+        "num_floors": 4,
+        "num_floors_source": "building YAML",
+        "num_zones_in_room_mapping": 79,
+        "weather_csv": "smart_buildings/weather/csv/fairbanks.csv"
+      },
+      "scenario_config_name": "building_train_5/fairbanks_5",
+      "scenario_directory": "smart_buildings/training_scenarios/building_train_5/fairbanks_5",
+      "weather": "fairbanks_5"
+    },
+    {
+      "artifact_files": {
+        "config.gin": true,
+        "config.yaml": true,
+        "floor_plan.npy": true,
+        "zone_map.npy": true
+      },
+      "building": "building_train_5",
+      "complete": true,
+      "manifest_index": 18,
+      "metadata": {
+        "ahu_zone_assignments": {
+          "ahu_1": [
+            "room_1",
+            "room_2",
+            "room_3",
+            "room_4",
+            "room_5",
+            "room_6",
+            "room_7",
+            "room_8",
+            "room_9"
+          ],
+          "ahu_2": [
+            "room_10",
+            "room_11",
+            "room_12",
+            "room_13",
+            "room_14",
+            "room_15",
+            "room_16",
+            "room_17",
+            "room_18",
+            "room_19"
+          ],
+          "ahu_3": [
+            "room_20",
+            "room_21",
+            "room_22",
+            "room_23",
+            "room_24",
+            "room_25",
+            "room_26",
+            "room_27",
+            "room_28",
+            "room_29"
+          ],
+          "ahu_4": [
+            "room_30",
+            "room_31",
+            "room_32",
+            "room_33",
+            "room_34",
+            "room_35",
+            "room_36",
+            "room_37",
+            "room_38",
+            "room_39"
+          ],
+          "ahu_5": [
+            "room_40",
+            "room_41",
+            "room_42",
+            "room_43",
+            "room_44",
+            "room_45",
+            "room_46",
+            "room_47",
+            "room_48",
+            "room_49"
+          ],
+          "ahu_6": [
+            "room_50",
+            "room_51",
+            "room_52",
+            "room_53",
+            "room_54",
+            "room_55",
+            "room_56",
+            "room_57",
+            "room_58",
+            "room_59"
+          ],
+          "ahu_7": [
+            "room_60",
+            "room_61",
+            "room_62",
+            "room_63",
+            "room_64",
+            "room_65",
+            "room_66",
+            "room_67",
+            "room_68",
+            "room_69"
+          ],
+          "ahu_8": [
+            "room_70",
+            "room_71",
+            "room_72",
+            "room_73",
+            "room_74",
+            "room_75",
+            "room_76",
+            "room_77",
+            "room_78",
+            "room_79"
+          ]
+        },
+        "duplicate_zone_ids": [],
+        "num_ahus_declared": 8,
+        "num_ahus_in_room_mapping": 8,
+        "num_ahus_source": "building YAML",
+        "num_floors": 4,
+        "num_floors_source": "building YAML",
+        "num_zones_in_room_mapping": 79,
+        "weather_csv": "smart_buildings/weather/csv/phoenix.csv"
+      },
+      "scenario_config_name": "building_train_5/phoenix_1",
+      "scenario_directory": "smart_buildings/training_scenarios/building_train_5/phoenix_1",
+      "weather": "phoenix_1"
+    },
+    {
+      "artifact_files": {
+        "config.gin": true,
+        "config.yaml": true,
+        "floor_plan.npy": true,
+        "zone_map.npy": true
+      },
+      "building": "building_train_5",
+      "complete": true,
+      "manifest_index": 19,
+      "metadata": {
+        "ahu_zone_assignments": {
+          "ahu_1": [
+            "room_1",
+            "room_2",
+            "room_3",
+            "room_4",
+            "room_5",
+            "room_6",
+            "room_7",
+            "room_8",
+            "room_9"
+          ],
+          "ahu_2": [
+            "room_10",
+            "room_11",
+            "room_12",
+            "room_13",
+            "room_14",
+            "room_15",
+            "room_16",
+            "room_17",
+            "room_18",
+            "room_19"
+          ],
+          "ahu_3": [
+            "room_20",
+            "room_21",
+            "room_22",
+            "room_23",
+            "room_24",
+            "room_25",
+            "room_26",
+            "room_27",
+            "room_28",
+            "room_29"
+          ],
+          "ahu_4": [
+            "room_30",
+            "room_31",
+            "room_32",
+            "room_33",
+            "room_34",
+            "room_35",
+            "room_36",
+            "room_37",
+            "room_38",
+            "room_39"
+          ],
+          "ahu_5": [
+            "room_40",
+            "room_41",
+            "room_42",
+            "room_43",
+            "room_44",
+            "room_45",
+            "room_46",
+            "room_47",
+            "room_48",
+            "room_49"
+          ],
+          "ahu_6": [
+            "room_50",
+            "room_51",
+            "room_52",
+            "room_53",
+            "room_54",
+            "room_55",
+            "room_56",
+            "room_57",
+            "room_58",
+            "room_59"
+          ],
+          "ahu_7": [
+            "room_60",
+            "room_61",
+            "room_62",
+            "room_63",
+            "room_64",
+            "room_65",
+            "room_66",
+            "room_67",
+            "room_68",
+            "room_69"
+          ],
+          "ahu_8": [
+            "room_70",
+            "room_71",
+            "room_72",
+            "room_73",
+            "room_74",
+            "room_75",
+            "room_76",
+            "room_77",
+            "room_78",
+            "room_79"
+          ]
+        },
+        "duplicate_zone_ids": [],
+        "num_ahus_declared": 8,
+        "num_ahus_in_room_mapping": 8,
+        "num_ahus_source": "building YAML",
+        "num_floors": 4,
+        "num_floors_source": "building YAML",
+        "num_zones_in_room_mapping": 79,
+        "weather_csv": "smart_buildings/weather/csv/singapore.csv"
+      },
+      "scenario_config_name": "building_train_5/singapore_4",
+      "scenario_directory": "smart_buildings/training_scenarios/building_train_5/singapore_4",
+      "weather": "singapore_4"
+    },
+    {
+      "artifact_files": {
+        "config.gin": true,
+        "config.yaml": true,
+        "floor_plan.npy": true,
+        "zone_map.npy": true
+      },
+      "building": "building_train_7",
+      "complete": true,
+      "manifest_index": 20,
+      "metadata": {
+        "ahu_zone_assignments": {
+          "ahu_1": [
+            "room_1",
+            "room_2",
+            "room_3",
+            "room_4",
+            "room_5",
+            "room_6",
+            "room_7"
+          ],
+          "ahu_2": [
+            "room_8",
+            "room_9",
+            "room_10",
+            "room_11",
+            "room_12",
+            "room_13",
+            "room_14",
+            "room_15",
+            "room_16",
+            "room_17"
+          ],
+          "ahu_3": [
+            "room_18",
+            "room_19",
+            "room_20",
+            "room_21",
+            "room_22",
+            "room_23",
+            "room_24",
+            "room_25",
+            "room_26",
+            "room_27"
+          ],
+          "ahu_4": [
+            "room_28",
+            "room_29",
+            "room_30",
+            "room_31",
+            "room_32",
+            "room_33",
+            "room_34",
+            "room_35",
+            "room_36"
+          ]
+        },
+        "duplicate_zone_ids": [],
+        "num_ahus_declared": 4,
+        "num_ahus_in_room_mapping": 4,
+        "num_ahus_source": "building YAML",
+        "num_floors": 2,
+        "num_floors_source": "building YAML",
+        "num_zones_in_room_mapping": 36,
+        "weather_csv": "smart_buildings/weather/csv/atlanta.csv"
+      },
+      "scenario_config_name": "building_train_7/atlanta_8",
+      "scenario_directory": "smart_buildings/training_scenarios/building_train_7/atlanta_8",
+      "weather": "atlanta_8"
+    },
+    {
+      "artifact_files": {
+        "config.gin": true,
+        "config.yaml": true,
+        "floor_plan.npy": true,
+        "zone_map.npy": true
+      },
+      "building": "building_train_7",
+      "complete": true,
+      "manifest_index": 21,
+      "metadata": {
+        "ahu_zone_assignments": {
+          "ahu_1": [
+            "room_1",
+            "room_2",
+            "room_3",
+            "room_4",
+            "room_5",
+            "room_6",
+            "room_7"
+          ],
+          "ahu_2": [
+            "room_8",
+            "room_9",
+            "room_10",
+            "room_11",
+            "room_12",
+            "room_13",
+            "room_14",
+            "room_15",
+            "room_16",
+            "room_17"
+          ],
+          "ahu_3": [
+            "room_18",
+            "room_19",
+            "room_20",
+            "room_21",
+            "room_22",
+            "room_23",
+            "room_24",
+            "room_25",
+            "room_26",
+            "room_27"
+          ],
+          "ahu_4": [
+            "room_28",
+            "room_29",
+            "room_30",
+            "room_31",
+            "room_32",
+            "room_33",
+            "room_34",
+            "room_35",
+            "room_36"
+          ]
+        },
+        "duplicate_zone_ids": [],
+        "num_ahus_declared": 4,
+        "num_ahus_in_room_mapping": 4,
+        "num_ahus_source": "building YAML",
+        "num_floors": 2,
+        "num_floors_source": "building YAML",
+        "num_zones_in_room_mapping": 36,
+        "weather_csv": "smart_buildings/weather/csv/denver.csv"
+      },
+      "scenario_config_name": "building_train_7/denver_5",
+      "scenario_directory": "smart_buildings/training_scenarios/building_train_7/denver_5",
+      "weather": "denver_5"
+    },
+    {
+      "artifact_files": {
+        "config.gin": true,
+        "config.yaml": true,
+        "floor_plan.npy": true,
+        "zone_map.npy": true
+      },
+      "building": "building_train_7",
+      "complete": true,
+      "manifest_index": 22,
+      "metadata": {
+        "ahu_zone_assignments": {
+          "ahu_1": [
+            "room_1",
+            "room_2",
+            "room_3",
+            "room_4",
+            "room_5",
+            "room_6",
+            "room_7"
+          ],
+          "ahu_2": [
+            "room_8",
+            "room_9",
+            "room_10",
+            "room_11",
+            "room_12",
+            "room_13",
+            "room_14",
+            "room_15",
+            "room_16",
+            "room_17"
+          ],
+          "ahu_3": [
+            "room_18",
+            "room_19",
+            "room_20",
+            "room_21",
+            "room_22",
+            "room_23",
+            "room_24",
+            "room_25",
+            "room_26",
+            "room_27"
+          ],
+          "ahu_4": [
+            "room_28",
+            "room_29",
+            "room_30",
+            "room_31",
+            "room_32",
+            "room_33",
+            "room_34",
+            "room_35",
+            "room_36"
+          ]
+        },
+        "duplicate_zone_ids": [],
+        "num_ahus_declared": 4,
+        "num_ahus_in_room_mapping": 4,
+        "num_ahus_source": "building YAML",
+        "num_floors": 2,
+        "num_floors_source": "building YAML",
+        "num_zones_in_room_mapping": 36,
+        "weather_csv": "smart_buildings/weather/csv/fairbanks.csv"
+      },
+      "scenario_config_name": "building_train_7/fairbanks_7",
+      "scenario_directory": "smart_buildings/training_scenarios/building_train_7/fairbanks_7",
+      "weather": "fairbanks_7"
+    },
+    {
+      "artifact_files": {
+        "config.gin": true,
+        "config.yaml": true,
+        "floor_plan.npy": true,
+        "zone_map.npy": true
+      },
+      "building": "building_train_7",
+      "complete": true,
+      "manifest_index": 23,
+      "metadata": {
+        "ahu_zone_assignments": {
+          "ahu_1": [
+            "room_1",
+            "room_2",
+            "room_3",
+            "room_4",
+            "room_5",
+            "room_6",
+            "room_7"
+          ],
+          "ahu_2": [
+            "room_8",
+            "room_9",
+            "room_10",
+            "room_11",
+            "room_12",
+            "room_13",
+            "room_14",
+            "room_15",
+            "room_16",
+            "room_17"
+          ],
+          "ahu_3": [
+            "room_18",
+            "room_19",
+            "room_20",
+            "room_21",
+            "room_22",
+            "room_23",
+            "room_24",
+            "room_25",
+            "room_26",
+            "room_27"
+          ],
+          "ahu_4": [
+            "room_28",
+            "room_29",
+            "room_30",
+            "room_31",
+            "room_32",
+            "room_33",
+            "room_34",
+            "room_35",
+            "room_36"
+          ]
+        },
+        "duplicate_zone_ids": [],
+        "num_ahus_declared": 4,
+        "num_ahus_in_room_mapping": 4,
+        "num_ahus_source": "building YAML",
+        "num_floors": 2,
+        "num_floors_source": "building YAML",
+        "num_zones_in_room_mapping": 36,
+        "weather_csv": "smart_buildings/weather/csv/phoenix.csv"
+      },
+      "scenario_config_name": "building_train_7/phoenix_3",
+      "scenario_directory": "smart_buildings/training_scenarios/building_train_7/phoenix_3",
+      "weather": "phoenix_3"
+    },
+    {
+      "artifact_files": {
+        "config.gin": true,
+        "config.yaml": true,
+        "floor_plan.npy": true,
+        "zone_map.npy": true
+      },
+      "building": "building_train_7",
+      "complete": true,
+      "manifest_index": 24,
+      "metadata": {
+        "ahu_zone_assignments": {
+          "ahu_1": [
+            "room_1",
+            "room_2",
+            "room_3",
+            "room_4",
+            "room_5",
+            "room_6",
+            "room_7"
+          ],
+          "ahu_2": [
+            "room_8",
+            "room_9",
+            "room_10",
+            "room_11",
+            "room_12",
+            "room_13",
+            "room_14",
+            "room_15",
+            "room_16",
+            "room_17"
+          ],
+          "ahu_3": [
+            "room_18",
+            "room_19",
+            "room_20",
+            "room_21",
+            "room_22",
+            "room_23",
+            "room_24",
+            "room_25",
+            "room_26",
+            "room_27"
+          ],
+          "ahu_4": [
+            "room_28",
+            "room_29",
+            "room_30",
+            "room_31",
+            "room_32",
+            "room_33",
+            "room_34",
+            "room_35",
+            "room_36"
+          ]
+        },
+        "duplicate_zone_ids": [],
+        "num_ahus_declared": 4,
+        "num_ahus_in_room_mapping": 4,
+        "num_ahus_source": "building YAML",
+        "num_floors": 2,
+        "num_floors_source": "building YAML",
+        "num_zones_in_room_mapping": 36,
+        "weather_csv": "smart_buildings/weather/csv/singapore.csv"
+      },
+      "scenario_config_name": "building_train_7/singapore_6",
+      "scenario_directory": "smart_buildings/training_scenarios/building_train_7/singapore_6",
+      "weather": "singapore_6"
+    },
+    {
+      "artifact_files": {
+        "config.gin": true,
+        "config.yaml": true,
+        "floor_plan.npy": true,
+        "zone_map.npy": true
+      },
+      "building": "building_train_8",
+      "complete": true,
+      "manifest_index": 25,
+      "metadata": {
+        "ahu_zone_assignments": {
+          "ahu_1": [
+            "room_1",
+            "room_2",
+            "room_3",
+            "room_4",
+            "room_5",
+            "room_6",
+            "room_7",
+            "room_8",
+            "room_9",
+            "room_10"
+          ],
+          "ahu_2": [
+            "room_11",
+            "room_12",
+            "room_13",
+            "room_14",
+            "room_15",
+            "room_16",
+            "room_17",
+            "room_18",
+            "room_19",
+            "room_20"
+          ],
+          "ahu_3": [
+            "room_21",
+            "room_22",
+            "room_23",
+            "room_24",
+            "room_25",
+            "room_26",
+            "room_27",
+            "room_28",
+            "room_29",
+            "room_30"
+          ]
+        },
+        "duplicate_zone_ids": [],
+        "num_ahus_declared": 3,
+        "num_ahus_in_room_mapping": 3,
+        "num_ahus_source": "building YAML",
+        "num_floors": 2,
+        "num_floors_source": "building YAML",
+        "num_zones_in_room_mapping": 30,
+        "weather_csv": "smart_buildings/weather/csv/atlanta.csv"
+      },
+      "scenario_config_name": "building_train_8/atlanta_1",
+      "scenario_directory": "smart_buildings/training_scenarios/building_train_8/atlanta_1",
+      "weather": "atlanta_1"
+    },
+    {
+      "artifact_files": {
+        "config.gin": true,
+        "config.yaml": true,
+        "floor_plan.npy": true,
+        "zone_map.npy": true
+      },
+      "building": "building_train_8",
+      "complete": true,
+      "manifest_index": 26,
+      "metadata": {
+        "ahu_zone_assignments": {
+          "ahu_1": [
+            "room_1",
+            "room_2",
+            "room_3",
+            "room_4",
+            "room_5",
+            "room_6",
+            "room_7",
+            "room_8",
+            "room_9",
+            "room_10"
+          ],
+          "ahu_2": [
+            "room_11",
+            "room_12",
+            "room_13",
+            "room_14",
+            "room_15",
+            "room_16",
+            "room_17",
+            "room_18",
+            "room_19",
+            "room_20"
+          ],
+          "ahu_3": [
+            "room_21",
+            "room_22",
+            "room_23",
+            "room_24",
+            "room_25",
+            "room_26",
+            "room_27",
+            "room_28",
+            "room_29",
+            "room_30"
+          ]
+        },
+        "duplicate_zone_ids": [],
+        "num_ahus_declared": 3,
+        "num_ahus_in_room_mapping": 3,
+        "num_ahus_source": "building YAML",
+        "num_floors": 2,
+        "num_floors_source": "building YAML",
+        "num_zones_in_room_mapping": 30,
+        "weather_csv": "smart_buildings/weather/csv/denver.csv"
+      },
+      "scenario_config_name": "building_train_8/denver_6",
+      "scenario_directory": "smart_buildings/training_scenarios/building_train_8/denver_6",
+      "weather": "denver_6"
+    },
+    {
+      "artifact_files": {
+        "config.gin": true,
+        "config.yaml": true,
+        "floor_plan.npy": true,
+        "zone_map.npy": true
+      },
+      "building": "building_train_8",
+      "complete": true,
+      "manifest_index": 27,
+      "metadata": {
+        "ahu_zone_assignments": {
+          "ahu_1": [
+            "room_1",
+            "room_2",
+            "room_3",
+            "room_4",
+            "room_5",
+            "room_6",
+            "room_7",
+            "room_8",
+            "room_9",
+            "room_10"
+          ],
+          "ahu_2": [
+            "room_11",
+            "room_12",
+            "room_13",
+            "room_14",
+            "room_15",
+            "room_16",
+            "room_17",
+            "room_18",
+            "room_19",
+            "room_20"
+          ],
+          "ahu_3": [
+            "room_21",
+            "room_22",
+            "room_23",
+            "room_24",
+            "room_25",
+            "room_26",
+            "room_27",
+            "room_28",
+            "room_29",
+            "room_30"
+          ]
+        },
+        "duplicate_zone_ids": [],
+        "num_ahus_declared": 3,
+        "num_ahus_in_room_mapping": 3,
+        "num_ahus_source": "building YAML",
+        "num_floors": 2,
+        "num_floors_source": "building YAML",
+        "num_zones_in_room_mapping": 30,
+        "weather_csv": "smart_buildings/weather/csv/fairbanks.csv"
+      },
+      "scenario_config_name": "building_train_8/fairbanks_8",
+      "scenario_directory": "smart_buildings/training_scenarios/building_train_8/fairbanks_8",
+      "weather": "fairbanks_8"
+    },
+    {
+      "artifact_files": {
+        "config.gin": true,
+        "config.yaml": true,
+        "floor_plan.npy": true,
+        "zone_map.npy": true
+      },
+      "building": "building_train_8",
+      "complete": true,
+      "manifest_index": 28,
+      "metadata": {
+        "ahu_zone_assignments": {
+          "ahu_1": [
+            "room_1",
+            "room_2",
+            "room_3",
+            "room_4",
+            "room_5",
+            "room_6",
+            "room_7",
+            "room_8",
+            "room_9",
+            "room_10"
+          ],
+          "ahu_2": [
+            "room_11",
+            "room_12",
+            "room_13",
+            "room_14",
+            "room_15",
+            "room_16",
+            "room_17",
+            "room_18",
+            "room_19",
+            "room_20"
+          ],
+          "ahu_3": [
+            "room_21",
+            "room_22",
+            "room_23",
+            "room_24",
+            "room_25",
+            "room_26",
+            "room_27",
+            "room_28",
+            "room_29",
+            "room_30"
+          ]
+        },
+        "duplicate_zone_ids": [],
+        "num_ahus_declared": 3,
+        "num_ahus_in_room_mapping": 3,
+        "num_ahus_source": "building YAML",
+        "num_floors": 2,
+        "num_floors_source": "building YAML",
+        "num_zones_in_room_mapping": 30,
+        "weather_csv": "smart_buildings/weather/csv/phoenix.csv"
+      },
+      "scenario_config_name": "building_train_8/phoenix_4",
+      "scenario_directory": "smart_buildings/training_scenarios/building_train_8/phoenix_4",
+      "weather": "phoenix_4"
+    },
+    {
+      "artifact_files": {
+        "config.gin": true,
+        "config.yaml": true,
+        "floor_plan.npy": true,
+        "zone_map.npy": true
+      },
+      "building": "building_train_8",
+      "complete": true,
+      "manifest_index": 29,
+      "metadata": {
+        "ahu_zone_assignments": {
+          "ahu_1": [
+            "room_1",
+            "room_2",
+            "room_3",
+            "room_4",
+            "room_5",
+            "room_6",
+            "room_7",
+            "room_8",
+            "room_9",
+            "room_10"
+          ],
+          "ahu_2": [
+            "room_11",
+            "room_12",
+            "room_13",
+            "room_14",
+            "room_15",
+            "room_16",
+            "room_17",
+            "room_18",
+            "room_19",
+            "room_20"
+          ],
+          "ahu_3": [
+            "room_21",
+            "room_22",
+            "room_23",
+            "room_24",
+            "room_25",
+            "room_26",
+            "room_27",
+            "room_28",
+            "room_29",
+            "room_30"
+          ]
+        },
+        "duplicate_zone_ids": [],
+        "num_ahus_declared": 3,
+        "num_ahus_in_room_mapping": 3,
+        "num_ahus_source": "building YAML",
+        "num_floors": 2,
+        "num_floors_source": "building YAML",
+        "num_zones_in_room_mapping": 30,
+        "weather_csv": "smart_buildings/weather/csv/singapore.csv"
+      },
+      "scenario_config_name": "building_train_8/singapore_7",
+      "scenario_directory": "smart_buildings/training_scenarios/building_train_8/singapore_7",
+      "weather": "singapore_7"
+    }
+  ],
+  "schema": {
+    "building_yaml_fields": [
+      "ahu.max_zones_per_ahu",
+      "ahu.num_ahus",
+      "floor_plan.building_shape",
+      "floor_plan.composite_coverage",
+      "floor_plan.composite_style",
+      "floor_plan.height",
+      "floor_plan.max_room_size",
+      "floor_plan.min_room_size",
+      "floor_plan.num_floors",
+      "floor_plan.shape_ratio",
+      "floor_plan.width",
+      "materials.exterior_cv_conductivity",
+      "materials.exterior_cv_density",
+      "materials.exterior_cv_heat_capacity",
+      "materials.interior_mass_cv_density",
+      "materials.interior_wall_cv_conductivity",
+      "materials.interior_wall_cv_density",
+      "name",
+      "seed",
+      "simulation.num_days_in_episode",
+      "simulation.occupants_per_zone",
+      "simulation.start_timestamp"
+    ],
+    "scenario_config_yaml_fields": [
+      "ahu.fan_efficiency",
+      "ahu.fan_static_pressure",
+      "ahu.max_air_flow_rate",
+      "ahu.max_zones_per_ahu",
+      "ahu.num_ahus",
+      "ahu.recirculation_ratio",
+      "ahu.supply_air_temperature_setpoint",
+      "construction",
+      "floor_plan.building_shape",
+      "floor_plan.composite_coverage",
+      "floor_plan.composite_style",
+      "floor_plan.door_width",
+      "floor_plan.height",
+      "floor_plan.max_room_size",
+      "floor_plan.min_room_size",
+      "floor_plan.num_floors",
+      "floor_plan.shape_ratio",
+      "floor_plan.split_variance",
+      "floor_plan.wall_thickness",
+      "floor_plan.width",
+      "hot_water_system.boiler_cooling_rate",
+      "hot_water_system.boiler_heating_rate",
+      "hot_water_system.pump_differential_head",
+      "hot_water_system.pump_efficiency",
+      "hot_water_system.supply_water_temperature_setpoint",
+      "materials.exterior_cv_conductivity",
+      "materials.exterior_cv_density",
+      "materials.exterior_cv_heat_capacity",
+      "materials.interior_cv_conductivity",
+      "materials.interior_cv_density",
+      "materials.interior_cv_heat_capacity",
+      "materials.interior_mass_cv_conductivity",
+      "materials.interior_mass_cv_density",
+      "materials.interior_mass_cv_heat_capacity",
+      "materials.interior_wall_cv_conductivity",
+      "materials.interior_wall_cv_density",
+      "materials.interior_wall_cv_heat_capacity",
+      "name",
+      "output_base_dir",
+      "reward.c_electricity_per_ahu",
+      "reward.c_natural_gas_per_ahu",
+      "reward.carbon_emission_weight",
+      "reward.energy_cost_weight",
+      "reward.max_productivity_personhour_usd",
+      "reward.min_productivity_personhour_usd",
+      "reward.productivity_deviation_ref",
+      "reward.productivity_weight",
+      "seed",
+      "setpoint_schedule.cooling_setpoint_day",
+      "setpoint_schedule.cooling_setpoint_night",
+      "setpoint_schedule.evening_start_hour",
+      "setpoint_schedule.heating_setpoint_day",
+      "setpoint_schedule.heating_setpoint_night",
+      "setpoint_schedule.morning_start_hour",
+      "setpoint_schedule.time_zone",
+      "simulation.discount_factor",
+      "simulation.internal_gain_standby_fraction",
+      "simulation.internal_gain_w_per_m2",
+      "simulation.num_days_in_episode",
+      "simulation.occupants_per_zone",
+      "simulation.start_timestamp",
+      "simulation.time_step_sec",
+      "weather.convection_coefficient",
+      "weather.high_temp",
+      "weather.low_temp",
+      "weather.start_timestamp",
+      "weather.weather_csv",
+      "write_metrics_dir"
+    ],
+    "weather_preset_yaml_fields": [
+      "convection_coefficient",
+      "name",
+      "start_timestamp",
+      "weather_csv"
+    ]
+  },
+  "source": {
+    "git": {
+      "branch": "codex/local-dev",
+      "commit": "1fb75606d12e016463fbc63de704967c5b2bf9d5",
+      "origin": "https://github.com/smart-buildings-2026/starter-kit.git"
+    },
+    "read_only_scope": {
+      "binary_map_payloads_loaded": false,
+      "simulator_instantiated": false,
+      "source_files_written": false
+    },
+    "starter_kit_path": "starter-kit",
+    "training_manifest": "smart_buildings/training_set.yaml"
+  },
+  "training_set": {
+    "distinct_buildings": [
+      "building_train_1",
+      "building_train_2",
+      "building_train_4",
+      "building_train_5",
+      "building_train_7",
+      "building_train_8"
+    ],
+    "distinct_weather_strips": [
+      "atlanta_2",
+      "denver_7",
+      "fairbanks_1",
+      "phoenix_5",
+      "singapore_8",
+      "atlanta_3",
+      "denver_8",
+      "fairbanks_2",
+      "phoenix_6",
+      "singapore_1",
+      "atlanta_5",
+      "denver_2",
+      "fairbanks_4",
+      "phoenix_8",
+      "singapore_3",
+      "atlanta_6",
+      "denver_3",
+      "fairbanks_5",
+      "phoenix_1",
+      "singapore_4",
+      "atlanta_8",
+      "denver_5",
+      "fairbanks_7",
+      "phoenix_3",
+      "singapore_6",
+      "atlanta_1",
+      "denver_6",
+      "fairbanks_8",
+      "phoenix_4",
+      "singapore_7"
+    ],
+    "manifest_entry_count": 30,
+    "pairs": [
+      {
+        "building": "building_train_1",
+        "manifest_index": 0,
+        "weather": "atlanta_2"
+      },
+      {
+        "building": "building_train_1",
+        "manifest_index": 1,
+        "weather": "denver_7"
+      },
+      {
+        "building": "building_train_1",
+        "manifest_index": 2,
+        "weather": "fairbanks_1"
+      },
+      {
+        "building": "building_train_1",
+        "manifest_index": 3,
+        "weather": "phoenix_5"
+      },
+      {
+        "building": "building_train_1",
+        "manifest_index": 4,
+        "weather": "singapore_8"
+      },
+      {
+        "building": "building_train_2",
+        "manifest_index": 5,
+        "weather": "atlanta_3"
+      },
+      {
+        "building": "building_train_2",
+        "manifest_index": 6,
+        "weather": "denver_8"
+      },
+      {
+        "building": "building_train_2",
+        "manifest_index": 7,
+        "weather": "fairbanks_2"
+      },
+      {
+        "building": "building_train_2",
+        "manifest_index": 8,
+        "weather": "phoenix_6"
+      },
+      {
+        "building": "building_train_2",
+        "manifest_index": 9,
+        "weather": "singapore_1"
+      },
+      {
+        "building": "building_train_4",
+        "manifest_index": 10,
+        "weather": "atlanta_5"
+      },
+      {
+        "building": "building_train_4",
+        "manifest_index": 11,
+        "weather": "denver_2"
+      },
+      {
+        "building": "building_train_4",
+        "manifest_index": 12,
+        "weather": "fairbanks_4"
+      },
+      {
+        "building": "building_train_4",
+        "manifest_index": 13,
+        "weather": "phoenix_8"
+      },
+      {
+        "building": "building_train_4",
+        "manifest_index": 14,
+        "weather": "singapore_3"
+      },
+      {
+        "building": "building_train_5",
+        "manifest_index": 15,
+        "weather": "atlanta_6"
+      },
+      {
+        "building": "building_train_5",
+        "manifest_index": 16,
+        "weather": "denver_3"
+      },
+      {
+        "building": "building_train_5",
+        "manifest_index": 17,
+        "weather": "fairbanks_5"
+      },
+      {
+        "building": "building_train_5",
+        "manifest_index": 18,
+        "weather": "phoenix_1"
+      },
+      {
+        "building": "building_train_5",
+        "manifest_index": 19,
+        "weather": "singapore_4"
+      },
+      {
+        "building": "building_train_7",
+        "manifest_index": 20,
+        "weather": "atlanta_8"
+      },
+      {
+        "building": "building_train_7",
+        "manifest_index": 21,
+        "weather": "denver_5"
+      },
+      {
+        "building": "building_train_7",
+        "manifest_index": 22,
+        "weather": "fairbanks_7"
+      },
+      {
+        "building": "building_train_7",
+        "manifest_index": 23,
+        "weather": "phoenix_3"
+      },
+      {
+        "building": "building_train_7",
+        "manifest_index": 24,
+        "weather": "singapore_6"
+      },
+      {
+        "building": "building_train_8",
+        "manifest_index": 25,
+        "weather": "atlanta_1"
+      },
+      {
+        "building": "building_train_8",
+        "manifest_index": 26,
+        "weather": "denver_6"
+      },
+      {
+        "building": "building_train_8",
+        "manifest_index": 27,
+        "weather": "fairbanks_8"
+      },
+      {
+        "building": "building_train_8",
+        "manifest_index": 28,
+        "weather": "phoenix_4"
+      },
+      {
+        "building": "building_train_8",
+        "manifest_index": 29,
+        "weather": "singapore_7"
+      }
+    ],
+    "valid_entry_count": 30
+  },
+  "weather_csvs": [
+    {
+      "columns": [
+        {
+          "display_name": "<unnamed_1>",
+          "index": 0,
+          "missing_values": 0,
+          "name": "",
+          "nonempty_values": 8760,
+          "nonnumeric_values": 0,
+          "numeric_max": 8759.0,
+          "numeric_min": 0.0,
+          "numeric_values": 8760,
+          "sample_values": [
+            "0",
+            "1",
+            "2"
+          ],
+          "unique_value_count": 8760
+        },
+        {
+          "display_name": "Time",
+          "index": 1,
+          "missing_values": 0,
+          "name": "Time",
+          "nonempty_values": 8760,
+          "nonnumeric_values": 8760,
+          "numeric_max": null,
+          "numeric_min": null,
+          "numeric_values": 0,
+          "sample_values": [
+            "20230101-0000",
+            "20230101-0100",
+            "20230101-0200"
+          ],
+          "unique_value_count": 8760
+        },
+        {
+          "display_name": "StationName",
+          "index": 2,
+          "missing_values": 0,
+          "name": "StationName",
+          "nonempty_values": 8760,
+          "nonnumeric_values": 8760,
+          "numeric_max": null,
+          "numeric_min": null,
+          "numeric_values": 0,
+          "sample_values": [
+            "Atlanta-Hartsfield-Jackson.Intl.AP"
+          ],
+          "unique_value_count": 1
+        },
+        {
+          "display_name": "Location",
+          "index": 3,
+          "missing_values": 0,
+          "name": "Location",
+          "nonempty_values": 8760,
+          "nonnumeric_values": 8760,
+          "numeric_max": null,
+          "numeric_min": null,
+          "numeric_values": 0,
+          "sample_values": [
+            "Atlanta-Hartsfield-Jackson.Intl.AP, USA"
+          ],
+          "unique_value_count": 1
+        },
+        {
+          "display_name": "TempC",
+          "index": 4,
+          "missing_values": 0,
+          "name": "TempC",
+          "nonempty_values": 8760,
+          "nonnumeric_values": 0,
+          "numeric_max": 35.0,
+          "numeric_min": -10.0,
+          "numeric_values": 8760,
+          "sample_values": [
+            "4.8",
+            "5.6",
+            "4.0"
+          ],
+          "unique_value_count": 271
+        },
+        {
+          "display_name": "DewPointC",
+          "index": 5,
+          "missing_values": 0,
+          "name": "DewPointC",
+          "nonempty_values": 8760,
+          "nonnumeric_values": 0,
+          "numeric_max": 28.8,
+          "numeric_min": -15.6,
+          "numeric_values": 8760,
+          "sample_values": [
+            "0.0",
+            "0.6",
+            "-0.6"
+          ],
+          "unique_value_count": 362
+        },
+        {
+          "display_name": "WindspeedKmph",
+          "index": 6,
+          "missing_values": 0,
+          "name": "WindspeedKmph",
+          "nonempty_values": 8760,
+          "nonnumeric_values": 0,
+          "numeric_max": 51.84,
+          "numeric_min": 0.0,
+          "numeric_values": 8760,
+          "sample_values": [
+            "9.360000000000001",
+            "11.16",
+            "7.5600000000000005"
+          ],
+          "unique_value_count": 72
+        },
+        {
+          "display_name": "Humidity",
+          "index": 7,
+          "missing_values": 0,
+          "name": "Humidity",
+          "nonempty_values": 8760,
+          "nonnumeric_values": 0,
+          "numeric_max": 100.0,
+          "numeric_min": 14.0,
+          "numeric_values": 8760,
+          "sample_values": [
+            "65.0",
+            "67.0",
+            "70.0"
+          ],
+          "unique_value_count": 84
+        },
+        {
+          "display_name": "TempF",
+          "index": 8,
+          "missing_values": 0,
+          "name": "TempF",
+          "nonempty_values": 8760,
+          "nonnumeric_values": 0,
+          "numeric_max": 95.0,
+          "numeric_min": 14.0,
+          "numeric_values": 8760,
+          "sample_values": [
+            "40.64",
+            "42.08",
+            "39.2"
+          ],
+          "unique_value_count": 271
+        }
+      ],
+      "duplicate_headers": [],
+      "empty_file": false,
+      "extra_value_count": 0,
+      "malformed_row_count": 0,
+      "path": "smart_buildings/weather/csv/atlanta.csv",
+      "referenced_by": [
+        "weather preset atlanta_1",
+        "weather preset atlanta_2",
+        "weather preset atlanta_3",
+        "weather preset atlanta_4",
+        "weather preset atlanta_5",
+        "weather preset atlanta_6",
+        "weather preset atlanta_7",
+        "weather preset atlanta_8",
+        "weather/csv discovery"
+      ],
+      "row_count": 8760,
+      "unnamed_header_indices": [
+        0
+      ]
+    },
+    {
+      "columns": [
+        {
+          "display_name": "<unnamed_1>",
+          "index": 0,
+          "missing_values": 0,
+          "name": "",
+          "nonempty_values": 8760,
+          "nonnumeric_values": 0,
+          "numeric_max": 8759.0,
+          "numeric_min": 0.0,
+          "numeric_values": 8760,
+          "sample_values": [
+            "0",
+            "1",
+            "2"
+          ],
+          "unique_value_count": 8760
+        },
+        {
+          "display_name": "Time",
+          "index": 1,
+          "missing_values": 0,
+          "name": "Time",
+          "nonempty_values": 8760,
+          "nonnumeric_values": 8760,
+          "numeric_max": null,
+          "numeric_min": null,
+          "numeric_values": 0,
+          "sample_values": [
+            "20230101-0000",
+            "20230101-0100",
+            "20230101-0200"
+          ],
+          "unique_value_count": 8760
+        },
+        {
+          "display_name": "StationName",
+          "index": 2,
+          "missing_values": 0,
+          "name": "StationName",
+          "nonempty_values": 8760,
+          "nonnumeric_values": 8760,
+          "numeric_max": null,
+          "numeric_min": null,
+          "numeric_values": 0,
+          "sample_values": [
+            "Denver.Intl.AP"
+          ],
+          "unique_value_count": 1
+        },
+        {
+          "display_name": "Location",
+          "index": 3,
+          "missing_values": 0,
+          "name": "Location",
+          "nonempty_values": 8760,
+          "nonnumeric_values": 8760,
+          "numeric_max": null,
+          "numeric_min": null,
+          "numeric_values": 0,
+          "sample_values": [
+            "Denver.Intl.AP, USA"
+          ],
+          "unique_value_count": 1
+        },
+        {
+          "display_name": "TempC",
+          "index": 4,
+          "missing_values": 0,
+          "name": "TempC",
+          "nonempty_values": 8760,
+          "nonnumeric_values": 0,
+          "numeric_max": 37.2,
+          "numeric_min": -21.1,
+          "numeric_values": 8760,
+          "sample_values": [
+            "-18.9",
+            "-18.3",
+            "-17.2"
+          ],
+          "unique_value_count": 311
+        },
+        {
+          "display_name": "DewPointC",
+          "index": 5,
+          "missing_values": 0,
+          "name": "DewPointC",
+          "nonempty_values": 8760,
+          "nonnumeric_values": 0,
+          "numeric_max": 21.4,
+          "numeric_min": -23.9,
+          "numeric_values": 8760,
+          "sample_values": [
+            "-20.0",
+            "-20.6",
+            "-19.4"
+          ],
+          "unique_value_count": 377
+        },
+        {
+          "display_name": "WindspeedKmph",
+          "index": 6,
+          "missing_values": 0,
+          "name": "WindspeedKmph",
+          "nonempty_values": 8760,
+          "nonnumeric_values": 0,
+          "numeric_max": 88.92,
+          "numeric_min": 0.0,
+          "numeric_values": 8760,
+          "sample_values": [
+            "11.16",
+            "9.360000000000001",
+            "12.96"
+          ],
+          "unique_value_count": 77
+        },
+        {
+          "display_name": "Humidity",
+          "index": 7,
+          "missing_values": 0,
+          "name": "Humidity",
+          "nonempty_values": 8760,
+          "nonnumeric_values": 0,
+          "numeric_max": 100.0,
+          "numeric_min": 10.0,
+          "numeric_values": 8760,
+          "sample_values": [
+            "90.0",
+            "85.0",
+            "80.0"
+          ],
+          "unique_value_count": 89
+        },
+        {
+          "display_name": "TempF",
+          "index": 8,
+          "missing_values": 0,
+          "name": "TempF",
+          "nonempty_values": 8760,
+          "nonnumeric_values": 0,
+          "numeric_max": 98.96000000000001,
+          "numeric_min": -5.980000000000004,
+          "numeric_values": 8760,
+          "sample_values": [
+            "-2.019999999999996",
+            "-0.9400000000000048",
+            "1.0400000000000027"
+          ],
+          "unique_value_count": 311
+        }
+      ],
+      "duplicate_headers": [],
+      "empty_file": false,
+      "extra_value_count": 0,
+      "malformed_row_count": 0,
+      "path": "smart_buildings/weather/csv/denver.csv",
+      "referenced_by": [
+        "weather preset denver_1",
+        "weather preset denver_2",
+        "weather preset denver_3",
+        "weather preset denver_4",
+        "weather preset denver_5",
+        "weather preset denver_6",
+        "weather preset denver_7",
+        "weather preset denver_8",
+        "weather/csv discovery"
+      ],
+      "row_count": 8760,
+      "unnamed_header_indices": [
+        0
+      ]
+    },
+    {
+      "columns": [
+        {
+          "display_name": "<unnamed_1>",
+          "index": 0,
+          "missing_values": 0,
+          "name": "",
+          "nonempty_values": 8760,
+          "nonnumeric_values": 0,
+          "numeric_max": 8759.0,
+          "numeric_min": 0.0,
+          "numeric_values": 8760,
+          "sample_values": [
+            "0",
+            "1",
+            "2"
+          ],
+          "unique_value_count": 8760
+        },
+        {
+          "display_name": "Time",
+          "index": 1,
+          "missing_values": 0,
+          "name": "Time",
+          "nonempty_values": 8760,
+          "nonnumeric_values": 8760,
+          "numeric_max": null,
+          "numeric_min": null,
+          "numeric_values": 0,
+          "sample_values": [
+            "20230101-0000",
+            "20230101-0100",
+            "20230101-0200"
+          ],
+          "unique_value_count": 8760
+        },
+        {
+          "display_name": "StationName",
+          "index": 2,
+          "missing_values": 0,
+          "name": "StationName",
+          "nonempty_values": 8760,
+          "nonnumeric_values": 8760,
+          "numeric_max": null,
+          "numeric_min": null,
+          "numeric_values": 0,
+          "sample_values": [
+            "Fairbanks.Intl.AP"
+          ],
+          "unique_value_count": 1
+        },
+        {
+          "display_name": "Location",
+          "index": 3,
+          "missing_values": 0,
+          "name": "Location",
+          "nonempty_values": 8760,
+          "nonnumeric_values": 8760,
+          "numeric_max": null,
+          "numeric_min": null,
+          "numeric_values": 0,
+          "sample_values": [
+            "Fairbanks.Intl.AP, USA"
+          ],
+          "unique_value_count": 1
+        },
+        {
+          "display_name": "TempC",
+          "index": 4,
+          "missing_values": 0,
+          "name": "TempC",
+          "nonempty_values": 8760,
+          "nonnumeric_values": 0,
+          "numeric_max": 28.9,
+          "numeric_min": -42.0,
+          "numeric_values": 8760,
+          "sample_values": [
+            "-10.0",
+            "-5.6",
+            "-3.3"
+          ],
+          "unique_value_count": 313
+        },
+        {
+          "display_name": "DewPointC",
+          "index": 5,
+          "missing_values": 0,
+          "name": "DewPointC",
+          "nonempty_values": 8760,
+          "nonnumeric_values": 0,
+          "numeric_max": 16.3,
+          "numeric_min": -45.7,
+          "numeric_values": 8760,
+          "sample_values": [
+            "-12.8",
+            "-8.3",
+            "-7.8"
+          ],
+          "unique_value_count": 442
+        },
+        {
+          "display_name": "WindspeedKmph",
+          "index": 6,
+          "missing_values": 0,
+          "name": "WindspeedKmph",
+          "nonempty_values": 8760,
+          "nonnumeric_values": 0,
+          "numeric_max": 36.72,
+          "numeric_min": 0.0,
+          "numeric_values": 8760,
+          "sample_values": [
+            "9.360000000000001",
+            "14.76",
+            "12.96"
+          ],
+          "unique_value_count": 46
+        },
+        {
+          "display_name": "Humidity",
+          "index": 7,
+          "missing_values": 0,
+          "name": "Humidity",
+          "nonempty_values": 8760,
+          "nonnumeric_values": 0,
+          "numeric_max": 100.0,
+          "numeric_min": 17.0,
+          "numeric_values": 8760,
+          "sample_values": [
+            "78.0",
+            "79.0",
+            "68.0"
+          ],
+          "unique_value_count": 82
+        },
+        {
+          "display_name": "TempF",
+          "index": 8,
+          "missing_values": 0,
+          "name": "TempF",
+          "nonempty_values": 8760,
+          "nonnumeric_values": 0,
+          "numeric_max": 84.02,
+          "numeric_min": -43.599999999999994,
+          "numeric_values": 8760,
+          "sample_values": [
+            "14.0",
+            "21.92",
+            "26.060000000000002"
+          ],
+          "unique_value_count": 313
+        }
+      ],
+      "duplicate_headers": [],
+      "empty_file": false,
+      "extra_value_count": 0,
+      "malformed_row_count": 0,
+      "path": "smart_buildings/weather/csv/fairbanks.csv",
+      "referenced_by": [
+        "weather preset fairbanks_1",
+        "weather preset fairbanks_2",
+        "weather preset fairbanks_3",
+        "weather preset fairbanks_4",
+        "weather preset fairbanks_5",
+        "weather preset fairbanks_6",
+        "weather preset fairbanks_7",
+        "weather preset fairbanks_8",
+        "weather/csv discovery"
+      ],
+      "row_count": 8760,
+      "unnamed_header_indices": [
+        0
+      ]
+    },
+    {
+      "columns": [
+        {
+          "display_name": "<unnamed_1>",
+          "index": 0,
+          "missing_values": 0,
+          "name": "",
+          "nonempty_values": 8760,
+          "nonnumeric_values": 0,
+          "numeric_max": 8759.0,
+          "numeric_min": 0.0,
+          "numeric_values": 8760,
+          "sample_values": [
+            "0",
+            "1",
+            "2"
+          ],
+          "unique_value_count": 8760
+        },
+        {
+          "display_name": "Time",
+          "index": 1,
+          "missing_values": 0,
+          "name": "Time",
+          "nonempty_values": 8760,
+          "nonnumeric_values": 8760,
+          "numeric_max": null,
+          "numeric_min": null,
+          "numeric_values": 0,
+          "sample_values": [
+            "20230101-0000",
+            "20230101-0100",
+            "20230101-0200"
+          ],
+          "unique_value_count": 8760
+        },
+        {
+          "display_name": "StationName",
+          "index": 2,
+          "missing_values": 0,
+          "name": "StationName",
+          "nonempty_values": 8760,
+          "nonnumeric_values": 8760,
+          "numeric_max": null,
+          "numeric_min": null,
+          "numeric_values": 0,
+          "sample_values": [
+            "Minneapolis-St.Paul.Intl.AP"
+          ],
+          "unique_value_count": 1
+        },
+        {
+          "display_name": "Location",
+          "index": 3,
+          "missing_values": 0,
+          "name": "Location",
+          "nonempty_values": 8760,
+          "nonnumeric_values": 8760,
+          "numeric_max": null,
+          "numeric_min": null,
+          "numeric_values": 0,
+          "sample_values": [
+            "Minneapolis-St.Paul.Intl.AP, USA"
+          ],
+          "unique_value_count": 1
+        },
+        {
+          "display_name": "TempC",
+          "index": 4,
+          "missing_values": 0,
+          "name": "TempC",
+          "nonempty_values": 8760,
+          "nonnumeric_values": 0,
+          "numeric_max": 35.0,
+          "numeric_min": -24.4,
+          "numeric_values": 8760,
+          "sample_values": [
+            "-16.7",
+            "-18.9",
+            "-18.3"
+          ],
+          "unique_value_count": 280
+        },
+        {
+          "display_name": "DewPointC",
+          "index": 5,
+          "missing_values": 0,
+          "name": "DewPointC",
+          "nonempty_values": 8760,
+          "nonnumeric_values": 0,
+          "numeric_max": 27.6,
+          "numeric_min": -30.0,
+          "numeric_values": 8760,
+          "sample_values": [
+            "-20.0",
+            "-21.1",
+            "-21.7"
+          ],
+          "unique_value_count": 422
+        },
+        {
+          "display_name": "WindspeedKmph",
+          "index": 6,
+          "missing_values": 0,
+          "name": "WindspeedKmph",
+          "nonempty_values": 8760,
+          "nonnumeric_values": 0,
+          "numeric_max": 55.440000000000005,
+          "numeric_min": 0.0,
+          "numeric_values": 8760,
+          "sample_values": [
+            "5.4",
+            "0.0",
+            "9.360000000000001"
+          ],
+          "unique_value_count": 78
+        },
+        {
+          "display_name": "Humidity",
+          "index": 7,
+          "missing_values": 0,
+          "name": "Humidity",
+          "nonempty_values": 8760,
+          "nonnumeric_values": 0,
+          "numeric_max": 100.0,
+          "numeric_min": 18.0,
+          "numeric_values": 8760,
+          "sample_values": [
+            "73.0",
+            "81.0",
+            "76.0"
+          ],
+          "unique_value_count": 82
+        },
+        {
+          "display_name": "TempF",
+          "index": 8,
+          "missing_values": 0,
+          "name": "TempF",
+          "nonempty_values": 8760,
+          "nonnumeric_values": 0,
+          "numeric_max": 95.0,
+          "numeric_min": -11.920000000000002,
+          "numeric_values": 8760,
+          "sample_values": [
+            "1.9400000000000048",
+            "-2.019999999999996",
+            "-0.9400000000000048"
+          ],
+          "unique_value_count": 280
+        }
+      ],
+      "duplicate_headers": [],
+      "empty_file": false,
+      "extra_value_count": 0,
+      "malformed_row_count": 0,
+      "path": "smart_buildings/weather/csv/minneapolis.csv",
+      "referenced_by": [
+        "weather preset minneapolis_1",
+        "weather preset minneapolis_2",
+        "weather preset minneapolis_3",
+        "weather preset minneapolis_4",
+        "weather preset minneapolis_5",
+        "weather preset minneapolis_6",
+        "weather preset minneapolis_7",
+        "weather preset minneapolis_8",
+        "weather/csv discovery"
+      ],
+      "row_count": 8760,
+      "unnamed_header_indices": [
+        0
+      ]
+    },
+    {
+      "columns": [
+        {
+          "display_name": "<unnamed_1>",
+          "index": 0,
+          "missing_values": 0,
+          "name": "",
+          "nonempty_values": 8760,
+          "nonnumeric_values": 0,
+          "numeric_max": 8759.0,
+          "numeric_min": 0.0,
+          "numeric_values": 8760,
+          "sample_values": [
+            "0",
+            "1",
+            "2"
+          ],
+          "unique_value_count": 8760
+        },
+        {
+          "display_name": "Time",
+          "index": 1,
+          "missing_values": 0,
+          "name": "Time",
+          "nonempty_values": 8760,
+          "nonnumeric_values": 8760,
+          "numeric_max": null,
+          "numeric_min": null,
+          "numeric_values": 0,
+          "sample_values": [
+            "20230101-0000",
+            "20230101-0100",
+            "20230101-0200"
+          ],
+          "unique_value_count": 8760
+        },
+        {
+          "display_name": "StationName",
+          "index": 2,
+          "missing_values": 0,
+          "name": "StationName",
+          "nonempty_values": 8760,
+          "nonnumeric_values": 8760,
+          "numeric_max": null,
+          "numeric_min": null,
+          "numeric_values": 0,
+          "sample_values": [
+            "Phoenix-Sky.Harbor.Intl.AP"
+          ],
+          "unique_value_count": 1
+        },
+        {
+          "display_name": "Location",
+          "index": 3,
+          "missing_values": 0,
+          "name": "Location",
+          "nonempty_values": 8760,
+          "nonnumeric_values": 8760,
+          "numeric_max": null,
+          "numeric_min": null,
+          "numeric_values": 0,
+          "sample_values": [
+            "Phoenix-Sky.Harbor.Intl.AP, USA"
+          ],
+          "unique_value_count": 1
+        },
+        {
+          "display_name": "TempC",
+          "index": 4,
+          "missing_values": 0,
+          "name": "TempC",
+          "nonempty_values": 8760,
+          "nonnumeric_values": 0,
+          "numeric_max": 46.1,
+          "numeric_min": 0.4,
+          "numeric_values": 8760,
+          "sample_values": [
+            "7.8",
+            "7.2",
+            "5.3"
+          ],
+          "unique_value_count": 288
+        },
+        {
+          "display_name": "DewPointC",
+          "index": 5,
+          "missing_values": 0,
+          "name": "DewPointC",
+          "nonempty_values": 8760,
+          "nonnumeric_values": 0,
+          "numeric_max": 30.8,
+          "numeric_min": -19.3,
+          "numeric_values": 8760,
+          "sample_values": [
+            "1.2",
+            "1.1",
+            "-1.8"
+          ],
+          "unique_value_count": 412
+        },
+        {
+          "display_name": "WindspeedKmph",
+          "index": 6,
+          "missing_values": 0,
+          "name": "WindspeedKmph",
+          "nonempty_values": 8760,
+          "nonnumeric_values": 0,
+          "numeric_max": 53.64,
+          "numeric_min": 0.0,
+          "numeric_values": 8760,
+          "sample_values": [
+            "0.0",
+            "5.4",
+            "11.16"
+          ],
+          "unique_value_count": 64
+        },
+        {
+          "display_name": "Humidity",
+          "index": 7,
+          "missing_values": 0,
+          "name": "Humidity",
+          "nonempty_values": 8760,
+          "nonnumeric_values": 0,
+          "numeric_max": 100.0,
+          "numeric_min": 10.0,
+          "numeric_values": 8760,
+          "sample_values": [
+            "63.0",
+            "65.0",
+            "60.0"
+          ],
+          "unique_value_count": 89
+        },
+        {
+          "display_name": "TempF",
+          "index": 8,
+          "missing_values": 0,
+          "name": "TempF",
+          "nonempty_values": 8760,
+          "nonnumeric_values": 0,
+          "numeric_max": 114.98,
+          "numeric_min": 32.72,
+          "numeric_values": 8760,
+          "sample_values": [
+            "46.04",
+            "44.96",
+            "41.54"
+          ],
+          "unique_value_count": 288
+        }
+      ],
+      "duplicate_headers": [],
+      "empty_file": false,
+      "extra_value_count": 0,
+      "malformed_row_count": 0,
+      "path": "smart_buildings/weather/csv/phoenix.csv",
+      "referenced_by": [
+        "weather preset phoenix_1",
+        "weather preset phoenix_2",
+        "weather preset phoenix_3",
+        "weather preset phoenix_4",
+        "weather preset phoenix_5",
+        "weather preset phoenix_6",
+        "weather preset phoenix_7",
+        "weather preset phoenix_8",
+        "weather/csv discovery"
+      ],
+      "row_count": 8760,
+      "unnamed_header_indices": [
+        0
+      ]
+    },
+    {
+      "columns": [
+        {
+          "display_name": "<unnamed_1>",
+          "index": 0,
+          "missing_values": 0,
+          "name": "",
+          "nonempty_values": 8760,
+          "nonnumeric_values": 0,
+          "numeric_max": 8759.0,
+          "numeric_min": 0.0,
+          "numeric_values": 8760,
+          "sample_values": [
+            "0",
+            "1",
+            "2"
+          ],
+          "unique_value_count": 8760
+        },
+        {
+          "display_name": "Time",
+          "index": 1,
+          "missing_values": 0,
+          "name": "Time",
+          "nonempty_values": 8760,
+          "nonnumeric_values": 8760,
+          "numeric_max": null,
+          "numeric_min": null,
+          "numeric_values": 0,
+          "sample_values": [
+            "20230101-0000",
+            "20230101-0100",
+            "20230101-0200"
+          ],
+          "unique_value_count": 8760
+        },
+        {
+          "display_name": "StationName",
+          "index": 2,
+          "missing_values": 0,
+          "name": "StationName",
+          "nonempty_values": 8760,
+          "nonnumeric_values": 8760,
+          "numeric_max": null,
+          "numeric_min": null,
+          "numeric_values": 0,
+          "sample_values": [
+            "Singapore-Changi.Intl.AP"
+          ],
+          "unique_value_count": 1
+        },
+        {
+          "display_name": "Location",
+          "index": 3,
+          "missing_values": 0,
+          "name": "Location",
+          "nonempty_values": 8760,
+          "nonnumeric_values": 8760,
+          "numeric_max": null,
+          "numeric_min": null,
+          "numeric_values": 0,
+          "sample_values": [
+            "Singapore-Changi.Intl.AP, SGP"
+          ],
+          "unique_value_count": 1
+        },
+        {
+          "display_name": "TempC",
+          "index": 4,
+          "missing_values": 0,
+          "name": "TempC",
+          "nonempty_values": 8760,
+          "nonnumeric_values": 0,
+          "numeric_max": 34.0,
+          "numeric_min": 22.9,
+          "numeric_values": 8760,
+          "sample_values": [
+            "25.0",
+            "25.2",
+            "26.0"
+          ],
+          "unique_value_count": 109
+        },
+        {
+          "display_name": "DewPointC",
+          "index": 5,
+          "missing_values": 0,
+          "name": "DewPointC",
+          "nonempty_values": 8760,
+          "nonnumeric_values": 0,
+          "numeric_max": 29.9,
+          "numeric_min": 18.6,
+          "numeric_values": 8760,
+          "sample_values": [
+            "24.0",
+            "23.6",
+            "23.8"
+          ],
+          "unique_value_count": 99
+        },
+        {
+          "display_name": "WindspeedKmph",
+          "index": 6,
+          "missing_values": 0,
+          "name": "WindspeedKmph",
+          "nonempty_values": 8760,
+          "nonnumeric_values": 0,
+          "numeric_max": 37.080000000000005,
+          "numeric_min": 0.0,
+          "numeric_values": 8760,
+          "sample_values": [
+            "11.16",
+            "9.360000000000001",
+            "7.5600000000000005"
+          ],
+          "unique_value_count": 49
+        },
+        {
+          "display_name": "Humidity",
+          "index": 7,
+          "missing_values": 0,
+          "name": "Humidity",
+          "nonempty_values": 8760,
+          "nonnumeric_values": 0,
+          "numeric_max": 100.0,
+          "numeric_min": 50.0,
+          "numeric_values": 8760,
+          "sample_values": [
+            "94.0",
+            "92.0",
+            "93.0"
+          ],
+          "unique_value_count": 51
+        },
+        {
+          "display_name": "TempF",
+          "index": 8,
+          "missing_values": 0,
+          "name": "TempF",
+          "nonempty_values": 8760,
+          "nonnumeric_values": 0,
+          "numeric_max": 93.2,
+          "numeric_min": 73.22,
+          "numeric_values": 8760,
+          "sample_values": [
+            "77.0",
+            "77.36",
+            "78.8"
+          ],
+          "unique_value_count": 109
+        }
+      ],
+      "duplicate_headers": [],
+      "empty_file": false,
+      "extra_value_count": 0,
+      "malformed_row_count": 0,
+      "path": "smart_buildings/weather/csv/singapore.csv",
+      "referenced_by": [
+        "weather preset singapore_1",
+        "weather preset singapore_2",
+        "weather preset singapore_3",
+        "weather preset singapore_4",
+        "weather preset singapore_5",
+        "weather preset singapore_6",
+        "weather preset singapore_7",
+        "weather preset singapore_8",
+        "weather/csv discovery"
+      ],
+      "row_count": 8760,
+      "unnamed_header_indices": [
+        0
+      ]
+    }
+  ],
+  "weather_strips": [
+    {
+      "in_training_manifest": true,
+      "metadata": {
+        "convection_coefficient": 19.1,
+        "name": "atlanta_1",
+        "start_timestamp": "2023-01-22 06:00",
+        "weather_csv": "csv/atlanta.csv"
+      },
+      "name": "atlanta_1",
+      "preset_available": true,
+      "source_file": "smart_buildings/weather/atlanta_1.yaml",
+      "weather_csv": "smart_buildings/weather/csv/atlanta.csv",
+      "weather_csv_available": true
+    },
+    {
+      "in_training_manifest": true,
+      "metadata": {
+        "convection_coefficient": 19.1,
+        "name": "atlanta_2",
+        "start_timestamp": "2023-03-05 06:00",
+        "weather_csv": "csv/atlanta.csv"
+      },
+      "name": "atlanta_2",
+      "preset_available": true,
+      "source_file": "smart_buildings/weather/atlanta_2.yaml",
+      "weather_csv": "smart_buildings/weather/csv/atlanta.csv",
+      "weather_csv_available": true
+    },
+    {
+      "in_training_manifest": true,
+      "metadata": {
+        "convection_coefficient": 19.1,
+        "name": "atlanta_3",
+        "start_timestamp": "2023-04-16 06:00",
+        "weather_csv": "csv/atlanta.csv"
+      },
+      "name": "atlanta_3",
+      "preset_available": true,
+      "source_file": "smart_buildings/weather/atlanta_3.yaml",
+      "weather_csv": "smart_buildings/weather/csv/atlanta.csv",
+      "weather_csv_available": true
+    },
+    {
+      "in_training_manifest": false,
+      "metadata": {
+        "convection_coefficient": 19.1,
+        "name": "atlanta_4",
+        "start_timestamp": "2023-05-28 06:00",
+        "weather_csv": "csv/atlanta.csv"
+      },
+      "name": "atlanta_4",
+      "preset_available": true,
+      "source_file": "smart_buildings/weather/atlanta_4.yaml",
+      "weather_csv": "smart_buildings/weather/csv/atlanta.csv",
+      "weather_csv_available": true
+    },
+    {
+      "in_training_manifest": true,
+      "metadata": {
+        "convection_coefficient": 19.1,
+        "name": "atlanta_5",
+        "start_timestamp": "2023-07-09 06:00",
+        "weather_csv": "csv/atlanta.csv"
+      },
+      "name": "atlanta_5",
+      "preset_available": true,
+      "source_file": "smart_buildings/weather/atlanta_5.yaml",
+      "weather_csv": "smart_buildings/weather/csv/atlanta.csv",
+      "weather_csv_available": true
+    },
+    {
+      "in_training_manifest": true,
+      "metadata": {
+        "convection_coefficient": 19.1,
+        "name": "atlanta_6",
+        "start_timestamp": "2023-08-20 06:00",
+        "weather_csv": "csv/atlanta.csv"
+      },
+      "name": "atlanta_6",
+      "preset_available": true,
+      "source_file": "smart_buildings/weather/atlanta_6.yaml",
+      "weather_csv": "smart_buildings/weather/csv/atlanta.csv",
+      "weather_csv_available": true
+    },
+    {
+      "in_training_manifest": false,
+      "metadata": {
+        "convection_coefficient": 19.1,
+        "name": "atlanta_7",
+        "start_timestamp": "2023-10-01 06:00",
+        "weather_csv": "csv/atlanta.csv"
+      },
+      "name": "atlanta_7",
+      "preset_available": true,
+      "source_file": "smart_buildings/weather/atlanta_7.yaml",
+      "weather_csv": "smart_buildings/weather/csv/atlanta.csv",
+      "weather_csv_available": true
+    },
+    {
+      "in_training_manifest": true,
+      "metadata": {
+        "convection_coefficient": 19.1,
+        "name": "atlanta_8",
+        "start_timestamp": "2023-11-12 06:00",
+        "weather_csv": "csv/atlanta.csv"
+      },
+      "name": "atlanta_8",
+      "preset_available": true,
+      "source_file": "smart_buildings/weather/atlanta_8.yaml",
+      "weather_csv": "smart_buildings/weather/csv/atlanta.csv",
+      "weather_csv_available": true
+    },
+    {
+      "in_training_manifest": false,
+      "metadata": {
+        "convection_coefficient": 26.7,
+        "name": "denver_1",
+        "start_timestamp": "2023-01-15 06:00",
+        "weather_csv": "csv/denver.csv"
+      },
+      "name": "denver_1",
+      "preset_available": true,
+      "source_file": "smart_buildings/weather/denver_1.yaml",
+      "weather_csv": "smart_buildings/weather/csv/denver.csv",
+      "weather_csv_available": true
+    },
+    {
+      "in_training_manifest": true,
+      "metadata": {
+        "convection_coefficient": 26.7,
+        "name": "denver_2",
+        "start_timestamp": "2023-02-26 06:00",
+        "weather_csv": "csv/denver.csv"
+      },
+      "name": "denver_2",
+      "preset_available": true,
+      "source_file": "smart_buildings/weather/denver_2.yaml",
+      "weather_csv": "smart_buildings/weather/csv/denver.csv",
+      "weather_csv_available": true
+    },
+    {
+      "in_training_manifest": true,
+      "metadata": {
+        "convection_coefficient": 26.7,
+        "name": "denver_3",
+        "start_timestamp": "2023-04-09 06:00",
+        "weather_csv": "csv/denver.csv"
+      },
+      "name": "denver_3",
+      "preset_available": true,
+      "source_file": "smart_buildings/weather/denver_3.yaml",
+      "weather_csv": "smart_buildings/weather/csv/denver.csv",
+      "weather_csv_available": true
+    },
+    {
+      "in_training_manifest": false,
+      "metadata": {
+        "convection_coefficient": 26.7,
+        "name": "denver_4",
+        "start_timestamp": "2023-05-21 06:00",
+        "weather_csv": "csv/denver.csv"
+      },
+      "name": "denver_4",
+      "preset_available": true,
+      "source_file": "smart_buildings/weather/denver_4.yaml",
+      "weather_csv": "smart_buildings/weather/csv/denver.csv",
+      "weather_csv_available": true
+    },
+    {
+      "in_training_manifest": true,
+      "metadata": {
+        "convection_coefficient": 26.7,
+        "name": "denver_5",
+        "start_timestamp": "2023-07-02 06:00",
+        "weather_csv": "csv/denver.csv"
+      },
+      "name": "denver_5",
+      "preset_available": true,
+      "source_file": "smart_buildings/weather/denver_5.yaml",
+      "weather_csv": "smart_buildings/weather/csv/denver.csv",
+      "weather_csv_available": true
+    },
+    {
+      "in_training_manifest": true,
+      "metadata": {
+        "convection_coefficient": 26.7,
+        "name": "denver_6",
+        "start_timestamp": "2023-08-13 06:00",
+        "weather_csv": "csv/denver.csv"
+      },
+      "name": "denver_6",
+      "preset_available": true,
+      "source_file": "smart_buildings/weather/denver_6.yaml",
+      "weather_csv": "smart_buildings/weather/csv/denver.csv",
+      "weather_csv_available": true
+    },
+    {
+      "in_training_manifest": true,
+      "metadata": {
+        "convection_coefficient": 26.7,
+        "name": "denver_7",
+        "start_timestamp": "2023-09-24 06:00",
+        "weather_csv": "csv/denver.csv"
+      },
+      "name": "denver_7",
+      "preset_available": true,
+      "source_file": "smart_buildings/weather/denver_7.yaml",
+      "weather_csv": "smart_buildings/weather/csv/denver.csv",
+      "weather_csv_available": true
+    },
+    {
+      "in_training_manifest": true,
+      "metadata": {
+        "convection_coefficient": 26.7,
+        "name": "denver_8",
+        "start_timestamp": "2023-11-05 06:00",
+        "weather_csv": "csv/denver.csv"
+      },
+      "name": "denver_8",
+      "preset_available": true,
+      "source_file": "smart_buildings/weather/denver_8.yaml",
+      "weather_csv": "smart_buildings/weather/csv/denver.csv",
+      "weather_csv_available": true
+    },
+    {
+      "in_training_manifest": true,
+      "metadata": {
+        "convection_coefficient": 8.8,
+        "name": "fairbanks_1",
+        "start_timestamp": "2023-01-01 06:00",
+        "weather_csv": "csv/fairbanks.csv"
+      },
+      "name": "fairbanks_1",
+      "preset_available": true,
+      "source_file": "smart_buildings/weather/fairbanks_1.yaml",
+      "weather_csv": "smart_buildings/weather/csv/fairbanks.csv",
+      "weather_csv_available": true
+    },
+    {
+      "in_training_manifest": true,
+      "metadata": {
+        "convection_coefficient": 8.8,
+        "name": "fairbanks_2",
+        "start_timestamp": "2023-02-12 06:00",
+        "weather_csv": "csv/fairbanks.csv"
+      },
+      "name": "fairbanks_2",
+      "preset_available": true,
+      "source_file": "smart_buildings/weather/fairbanks_2.yaml",
+      "weather_csv": "smart_buildings/weather/csv/fairbanks.csv",
+      "weather_csv_available": true
+    },
+    {
+      "in_training_manifest": false,
+      "metadata": {
+        "convection_coefficient": 8.8,
+        "name": "fairbanks_3",
+        "start_timestamp": "2023-03-26 06:00",
+        "weather_csv": "csv/fairbanks.csv"
+      },
+      "name": "fairbanks_3",
+      "preset_available": true,
+      "source_file": "smart_buildings/weather/fairbanks_3.yaml",
+      "weather_csv": "smart_buildings/weather/csv/fairbanks.csv",
+      "weather_csv_available": true
+    },
+    {
+      "in_training_manifest": true,
+      "metadata": {
+        "convection_coefficient": 8.8,
+        "name": "fairbanks_4",
+        "start_timestamp": "2023-05-07 06:00",
+        "weather_csv": "csv/fairbanks.csv"
+      },
+      "name": "fairbanks_4",
+      "preset_available": true,
+      "source_file": "smart_buildings/weather/fairbanks_4.yaml",
+      "weather_csv": "smart_buildings/weather/csv/fairbanks.csv",
+      "weather_csv_available": true
+    },
+    {
+      "in_training_manifest": true,
+      "metadata": {
+        "convection_coefficient": 8.8,
+        "name": "fairbanks_5",
+        "start_timestamp": "2023-06-18 06:00",
+        "weather_csv": "csv/fairbanks.csv"
+      },
+      "name": "fairbanks_5",
+      "preset_available": true,
+      "source_file": "smart_buildings/weather/fairbanks_5.yaml",
+      "weather_csv": "smart_buildings/weather/csv/fairbanks.csv",
+      "weather_csv_available": true
+    },
+    {
+      "in_training_manifest": false,
+      "metadata": {
+        "convection_coefficient": 8.8,
+        "name": "fairbanks_6",
+        "start_timestamp": "2023-07-30 06:00",
+        "weather_csv": "csv/fairbanks.csv"
+      },
+      "name": "fairbanks_6",
+      "preset_available": true,
+      "source_file": "smart_buildings/weather/fairbanks_6.yaml",
+      "weather_csv": "smart_buildings/weather/csv/fairbanks.csv",
+      "weather_csv_available": true
+    },
+    {
+      "in_training_manifest": true,
+      "metadata": {
+        "convection_coefficient": 8.8,
+        "name": "fairbanks_7",
+        "start_timestamp": "2023-09-10 06:00",
+        "weather_csv": "csv/fairbanks.csv"
+      },
+      "name": "fairbanks_7",
+      "preset_available": true,
+      "source_file": "smart_buildings/weather/fairbanks_7.yaml",
+      "weather_csv": "smart_buildings/weather/csv/fairbanks.csv",
+      "weather_csv_available": true
+    },
+    {
+      "in_training_manifest": true,
+      "metadata": {
+        "convection_coefficient": 8.8,
+        "name": "fairbanks_8",
+        "start_timestamp": "2023-10-22 06:00",
+        "weather_csv": "csv/fairbanks.csv"
+      },
+      "name": "fairbanks_8",
+      "preset_available": true,
+      "source_file": "smart_buildings/weather/fairbanks_8.yaml",
+      "weather_csv": "smart_buildings/weather/csv/fairbanks.csv",
+      "weather_csv_available": true
+    },
+    {
+      "in_training_manifest": false,
+      "metadata": {
+        "convection_coefficient": 21.5,
+        "name": "minneapolis_1",
+        "start_timestamp": "2023-01-08 06:00",
+        "weather_csv": "csv/minneapolis.csv"
+      },
+      "name": "minneapolis_1",
+      "preset_available": true,
+      "source_file": "smart_buildings/weather/minneapolis_1.yaml",
+      "weather_csv": "smart_buildings/weather/csv/minneapolis.csv",
+      "weather_csv_available": true
+    },
+    {
+      "in_training_manifest": false,
+      "metadata": {
+        "convection_coefficient": 21.5,
+        "name": "minneapolis_2",
+        "start_timestamp": "2023-02-19 06:00",
+        "weather_csv": "csv/minneapolis.csv"
+      },
+      "name": "minneapolis_2",
+      "preset_available": true,
+      "source_file": "smart_buildings/weather/minneapolis_2.yaml",
+      "weather_csv": "smart_buildings/weather/csv/minneapolis.csv",
+      "weather_csv_available": true
+    },
+    {
+      "in_training_manifest": false,
+      "metadata": {
+        "convection_coefficient": 21.5,
+        "name": "minneapolis_3",
+        "start_timestamp": "2023-04-02 06:00",
+        "weather_csv": "csv/minneapolis.csv"
+      },
+      "name": "minneapolis_3",
+      "preset_available": true,
+      "source_file": "smart_buildings/weather/minneapolis_3.yaml",
+      "weather_csv": "smart_buildings/weather/csv/minneapolis.csv",
+      "weather_csv_available": true
+    },
+    {
+      "in_training_manifest": false,
+      "metadata": {
+        "convection_coefficient": 21.5,
+        "name": "minneapolis_4",
+        "start_timestamp": "2023-05-14 06:00",
+        "weather_csv": "csv/minneapolis.csv"
+      },
+      "name": "minneapolis_4",
+      "preset_available": true,
+      "source_file": "smart_buildings/weather/minneapolis_4.yaml",
+      "weather_csv": "smart_buildings/weather/csv/minneapolis.csv",
+      "weather_csv_available": true
+    },
+    {
+      "in_training_manifest": false,
+      "metadata": {
+        "convection_coefficient": 21.5,
+        "name": "minneapolis_5",
+        "start_timestamp": "2023-06-25 06:00",
+        "weather_csv": "csv/minneapolis.csv"
+      },
+      "name": "minneapolis_5",
+      "preset_available": true,
+      "source_file": "smart_buildings/weather/minneapolis_5.yaml",
+      "weather_csv": "smart_buildings/weather/csv/minneapolis.csv",
+      "weather_csv_available": true
+    },
+    {
+      "in_training_manifest": false,
+      "metadata": {
+        "convection_coefficient": 21.5,
+        "name": "minneapolis_6",
+        "start_timestamp": "2023-08-06 06:00",
+        "weather_csv": "csv/minneapolis.csv"
+      },
+      "name": "minneapolis_6",
+      "preset_available": true,
+      "source_file": "smart_buildings/weather/minneapolis_6.yaml",
+      "weather_csv": "smart_buildings/weather/csv/minneapolis.csv",
+      "weather_csv_available": true
+    },
+    {
+      "in_training_manifest": false,
+      "metadata": {
+        "convection_coefficient": 21.5,
+        "name": "minneapolis_7",
+        "start_timestamp": "2023-09-17 06:00",
+        "weather_csv": "csv/minneapolis.csv"
+      },
+      "name": "minneapolis_7",
+      "preset_available": true,
+      "source_file": "smart_buildings/weather/minneapolis_7.yaml",
+      "weather_csv": "smart_buildings/weather/csv/minneapolis.csv",
+      "weather_csv_available": true
+    },
+    {
+      "in_training_manifest": false,
+      "metadata": {
+        "convection_coefficient": 21.5,
+        "name": "minneapolis_8",
+        "start_timestamp": "2023-10-29 06:00",
+        "weather_csv": "csv/minneapolis.csv"
+      },
+      "name": "minneapolis_8",
+      "preset_available": true,
+      "source_file": "smart_buildings/weather/minneapolis_8.yaml",
+      "weather_csv": "smart_buildings/weather/csv/minneapolis.csv",
+      "weather_csv_available": true
+    },
+    {
+      "in_training_manifest": true,
+      "metadata": {
+        "convection_coefficient": 19.5,
+        "name": "phoenix_1",
+        "start_timestamp": "2023-01-29 06:00",
+        "weather_csv": "csv/phoenix.csv"
+      },
+      "name": "phoenix_1",
+      "preset_available": true,
+      "source_file": "smart_buildings/weather/phoenix_1.yaml",
+      "weather_csv": "smart_buildings/weather/csv/phoenix.csv",
+      "weather_csv_available": true
+    },
+    {
+      "in_training_manifest": false,
+      "metadata": {
+        "convection_coefficient": 19.5,
+        "name": "phoenix_2",
+        "start_timestamp": "2023-03-12 06:00",
+        "weather_csv": "csv/phoenix.csv"
+      },
+      "name": "phoenix_2",
+      "preset_available": true,
+      "source_file": "smart_buildings/weather/phoenix_2.yaml",
+      "weather_csv": "smart_buildings/weather/csv/phoenix.csv",
+      "weather_csv_available": true
+    },
+    {
+      "in_training_manifest": true,
+      "metadata": {
+        "convection_coefficient": 19.5,
+        "name": "phoenix_3",
+        "start_timestamp": "2023-04-23 06:00",
+        "weather_csv": "csv/phoenix.csv"
+      },
+      "name": "phoenix_3",
+      "preset_available": true,
+      "source_file": "smart_buildings/weather/phoenix_3.yaml",
+      "weather_csv": "smart_buildings/weather/csv/phoenix.csv",
+      "weather_csv_available": true
+    },
+    {
+      "in_training_manifest": true,
+      "metadata": {
+        "convection_coefficient": 19.5,
+        "name": "phoenix_4",
+        "start_timestamp": "2023-06-04 06:00",
+        "weather_csv": "csv/phoenix.csv"
+      },
+      "name": "phoenix_4",
+      "preset_available": true,
+      "source_file": "smart_buildings/weather/phoenix_4.yaml",
+      "weather_csv": "smart_buildings/weather/csv/phoenix.csv",
+      "weather_csv_available": true
+    },
+    {
+      "in_training_manifest": true,
+      "metadata": {
+        "convection_coefficient": 19.5,
+        "name": "phoenix_5",
+        "start_timestamp": "2023-07-16 06:00",
+        "weather_csv": "csv/phoenix.csv"
+      },
+      "name": "phoenix_5",
+      "preset_available": true,
+      "source_file": "smart_buildings/weather/phoenix_5.yaml",
+      "weather_csv": "smart_buildings/weather/csv/phoenix.csv",
+      "weather_csv_available": true
+    },
+    {
+      "in_training_manifest": true,
+      "metadata": {
+        "convection_coefficient": 19.5,
+        "name": "phoenix_6",
+        "start_timestamp": "2023-08-27 06:00",
+        "weather_csv": "csv/phoenix.csv"
+      },
+      "name": "phoenix_6",
+      "preset_available": true,
+      "source_file": "smart_buildings/weather/phoenix_6.yaml",
+      "weather_csv": "smart_buildings/weather/csv/phoenix.csv",
+      "weather_csv_available": true
+    },
+    {
+      "in_training_manifest": false,
+      "metadata": {
+        "convection_coefficient": 19.5,
+        "name": "phoenix_7",
+        "start_timestamp": "2023-10-08 06:00",
+        "weather_csv": "csv/phoenix.csv"
+      },
+      "name": "phoenix_7",
+      "preset_available": true,
+      "source_file": "smart_buildings/weather/phoenix_7.yaml",
+      "weather_csv": "smart_buildings/weather/csv/phoenix.csv",
+      "weather_csv_available": true
+    },
+    {
+      "in_training_manifest": true,
+      "metadata": {
+        "convection_coefficient": 19.5,
+        "name": "phoenix_8",
+        "start_timestamp": "2023-11-19 06:00",
+        "weather_csv": "csv/phoenix.csv"
+      },
+      "name": "phoenix_8",
+      "preset_available": true,
+      "source_file": "smart_buildings/weather/phoenix_8.yaml",
+      "weather_csv": "smart_buildings/weather/csv/phoenix.csv",
+      "weather_csv_available": true
+    },
+    {
+      "in_training_manifest": true,
+      "metadata": {
+        "convection_coefficient": 17.6,
+        "name": "singapore_1",
+        "start_timestamp": "2023-02-05 06:00",
+        "weather_csv": "csv/singapore.csv"
+      },
+      "name": "singapore_1",
+      "preset_available": true,
+      "source_file": "smart_buildings/weather/singapore_1.yaml",
+      "weather_csv": "smart_buildings/weather/csv/singapore.csv",
+      "weather_csv_available": true
+    },
+    {
+      "in_training_manifest": false,
+      "metadata": {
+        "convection_coefficient": 17.6,
+        "name": "singapore_2",
+        "start_timestamp": "2023-03-19 06:00",
+        "weather_csv": "csv/singapore.csv"
+      },
+      "name": "singapore_2",
+      "preset_available": true,
+      "source_file": "smart_buildings/weather/singapore_2.yaml",
+      "weather_csv": "smart_buildings/weather/csv/singapore.csv",
+      "weather_csv_available": true
+    },
+    {
+      "in_training_manifest": true,
+      "metadata": {
+        "convection_coefficient": 17.6,
+        "name": "singapore_3",
+        "start_timestamp": "2023-04-30 06:00",
+        "weather_csv": "csv/singapore.csv"
+      },
+      "name": "singapore_3",
+      "preset_available": true,
+      "source_file": "smart_buildings/weather/singapore_3.yaml",
+      "weather_csv": "smart_buildings/weather/csv/singapore.csv",
+      "weather_csv_available": true
+    },
+    {
+      "in_training_manifest": true,
+      "metadata": {
+        "convection_coefficient": 17.6,
+        "name": "singapore_4",
+        "start_timestamp": "2023-06-11 06:00",
+        "weather_csv": "csv/singapore.csv"
+      },
+      "name": "singapore_4",
+      "preset_available": true,
+      "source_file": "smart_buildings/weather/singapore_4.yaml",
+      "weather_csv": "smart_buildings/weather/csv/singapore.csv",
+      "weather_csv_available": true
+    },
+    {
+      "in_training_manifest": false,
+      "metadata": {
+        "convection_coefficient": 17.6,
+        "name": "singapore_5",
+        "start_timestamp": "2023-07-23 06:00",
+        "weather_csv": "csv/singapore.csv"
+      },
+      "name": "singapore_5",
+      "preset_available": true,
+      "source_file": "smart_buildings/weather/singapore_5.yaml",
+      "weather_csv": "smart_buildings/weather/csv/singapore.csv",
+      "weather_csv_available": true
+    },
+    {
+      "in_training_manifest": true,
+      "metadata": {
+        "convection_coefficient": 17.6,
+        "name": "singapore_6",
+        "start_timestamp": "2023-09-03 06:00",
+        "weather_csv": "csv/singapore.csv"
+      },
+      "name": "singapore_6",
+      "preset_available": true,
+      "source_file": "smart_buildings/weather/singapore_6.yaml",
+      "weather_csv": "smart_buildings/weather/csv/singapore.csv",
+      "weather_csv_available": true
+    },
+    {
+      "in_training_manifest": true,
+      "metadata": {
+        "convection_coefficient": 17.6,
+        "name": "singapore_7",
+        "start_timestamp": "2023-10-15 06:00",
+        "weather_csv": "csv/singapore.csv"
+      },
+      "name": "singapore_7",
+      "preset_available": true,
+      "source_file": "smart_buildings/weather/singapore_7.yaml",
+      "weather_csv": "smart_buildings/weather/csv/singapore.csv",
+      "weather_csv_available": true
+    },
+    {
+      "in_training_manifest": true,
+      "metadata": {
+        "convection_coefficient": 17.6,
+        "name": "singapore_8",
+        "start_timestamp": "2023-11-26 06:00",
+        "weather_csv": "csv/singapore.csv"
+      },
+      "name": "singapore_8",
+      "preset_available": true,
+      "source_file": "smart_buildings/weather/singapore_8.yaml",
+      "weather_csv": "smart_buildings/weather/csv/singapore.csv",
+      "weather_csv_available": true
+    }
+  ]
+}
