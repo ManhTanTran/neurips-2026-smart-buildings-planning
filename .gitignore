@@ -5,6 +5,8 @@ __pycache__/
 .venv/
 venv/
 .env
+/.env.kaggle
+/kaggle_api.txt
 
 # The official starter kit is a separate pinned checkout; project-owned
 # experimental policy files are versioned under research/controllers/starter-kit-overlay/.
@@ -37,3 +39,42 @@ venv/
 !/experiments/controllers/hybrid-p4-v1/execution/scorer_output.txt
 !/experiments/controllers/hybrid-p4-v1/execution/status.json
 !/experiments/controllers/hybrid-p4-v1/execution/validation.json
+
+# Phase 5 keeps compact trial provenance and tables; full rollout trees stay local.
+!/experiments/tuning/
+!/experiments/tuning/hybrid-p5-v1/
+experiments/tuning/hybrid-p5-v1/runs/
+# M4 stores frozen summaries; large scenario assets and rollout trees stay local.
+!/experiments/controllers/hybrid-m4-grouped-holdout-v1/
+experiments/controllers/hybrid-m4-grouped-holdout-v1/buildings/
+experiments/controllers/hybrid-m4-grouped-holdout-v1/scenarios/
+experiments/controllers/hybrid-m4-grouped-holdout-v1/runs/
+
+# P6 keeps compact manifests and scored metrics; raw transition matrices/models/logs stay local.
+!/experiments/model/
+!/experiments/model/dynamics-p6-v1/
+experiments/model/dynamics-p6-v1/*
+!/experiments/model/dynamics-p6-v1/manifest.json
+!/experiments/model/dynamics-p6-v1/manifest.sha256
+!/experiments/model/dynamics-p6-v1/one_step_metrics.csv
+!/experiments/model/dynamics-p6-v1/per_zone_metrics.csv
+!/experiments/model/dynamics-p6-v1/rollout_metrics.csv
+!/experiments/model/dynamics-p6-v1/validation_metrics.json
+!/experiments/model/dynamics-p6-v1/execution/
+experiments/model/dynamics-p6-v1/execution/*
+!/experiments/model/dynamics-p6-v1/execution/status.json
+!/experiments/model/dynamics-p6-v1/execution/events.jsonl
+
+# Local tooling, external references and credentials.
+/.agents/
+/Tham_khao/
+.env*
+/kaggle_api.txt
+
+# Historical notebooks retained only in the research workspace.
+/kaggle_submission/machine-learning.ipynb
+/kaggle_submission/neurips_2026_smart_buildings_hybrid_p5.ipynb
+/kaggle_submission/energy-hbd-p6.ipynb
+/kaggle_submission/smart_buildings_kaggle_cpu_benchmark.ipynb
+/kaggle_submission/iteration2_pid_water/neurips_2026_smart_buildings_pid_water.ipynb
+/kaggle_submission/smooth-two-hour-v1.ipynb
