@@ -2,6 +2,12 @@
 
 This repository tracks the research code, reproducibility metadata, reports, and implementation plan for a controller for the NeurIPS 2026 Smart Buildings competition. The official simulator is kept as a separate checkout and is not modified or vendored here.
 
+<!-- hvac-versions:start -->
+## Các phiên bản HVAC từ HBD
+
+Bản tốt nhất hiện tại · `v0` đạt **0.00953** trên Kaggle. [Lịch sử phiên bản](docs/VERSIONS.md)
+<!-- hvac-versions:end -->
+
 ## Current status
 
 - **Phase 1 — Data inventory and EDA:** complete. Inventory, runtime interface, weather/building analysis, and figures are in `reports/eda/`.
