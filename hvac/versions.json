@@ -438,12 +438,12 @@
         "missing_hourly": true
       },
       "kaggle": {
-        "public": null,
-        "submitted": null,
+        "public": 0.00944,
+        "submitted": "2026-12-09",
         "notebook": "kaggle_submission/energy-hbd-cma.ipynb",
         "sha256": "46c55036e8ac88abaf085abbc98c53232c4f4e192bd76c95bfb0d5ad2422130b"
       },
-      "decision": "chờ Kaggle",
+      "decision": "giữ",
       "report": "reports/versions/v3.md",
       "packaged": {
         "building": "building_0850",
@@ -718,7 +718,7 @@
       "change": "E2b · Làm ấm từ từ đêm lạnh",
       "result": "Fairbanks +10.70% trên 1 cặp thử nhanh.",
       "public": null,
-      "source": "experiments/energy/kaggle_phases.json"
+      "source": "docs/score_improvement_plan.md"
     },
     {
       "id": "e3",

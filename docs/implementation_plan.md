@@ -1,6 +1,6 @@
 # Lộ trình triển khai — Smart Buildings HVAC Policy
 
-**Trạng thái:** Phase 1/M1, P2.1–P2.4, Phase 3/P3.1–P3.5 và toàn bộ deliverables P4.1–P4.5 đã hoàn tất. P4.5 chạy đủ 30 public scenario ngày 2026-11-29, score `0.04653`; acceptance gate generalization trên grouped holdout chưa được xác minh nên M4 chưa đóng hoàn toàn.
+**Trạng thái:** toàn bộ Phase 1–8 đã được triển khai/đóng. P5 chọn `reheat_mode=binary`, score local `0.04311` trên 30 public pairs; M4 gate PASS. P6 dynamics gate FAIL ở six-step rollout nên P7 đóng bằng STOP, giữ P5 và không thêm MPC/GNN/residual RL. Phase 8 local validation PASS; notebook P5 người dùng nộp có source khớp bản đã khóa, Kaggle hiển thị `Succeeded` với score `0.05893`. Báo cáo tổng hợp: [full implementation report](../reports/full_implementation_report.md).
 **Nguyên tắc làm việc:** thực hiện đúng một task tại một thời điểm. Sau mỗi task sẽ báo thay đổi, lệnh/test đã chạy, kết quả và cập nhật checklist; dừng trước task kế tiếp để chờ chỉ dẫn. Chỉ commit/push hoặc cài dependency lớn khi được yêu cầu cụ thể; không sửa file ngoài phạm vi task hiện tại.
 
 ## Repository Setup (2026-11-21)
@@ -43,8 +43,8 @@ P6 có thể chạy song song về mặt nghiên cứu sau P3, nhưng không nê
 - **M1 — Interface and EDA frozen:** report dữ liệu, mapping observation/action, figures tái tạo được. ✅
 - **M2 — Baseline benchmark:** reference policies chạy đủ horizon và lưu artifacts có provenance. ✅
 - **M3 — Dynamic feature layer:** feature extractor tổng quát, unit tests qua building nhỏ/lớn. ✅
-- **M4 — Hybrid policy:** deliverables P4.1–P4.5 và full public comparison hoàn tất; score `0.04653` tốt hơn reference `pid_water` `0.05787`. Grouped holdout chưa đánh giá nên gate generalization còn mở. 🟡
-- **M5 — Parameter selection:** cấu hình tốt nhất được chọn bằng split cố định, có ablation.
+- **M4 — Hybrid policy và grouped-holdout gate:** P4 default tốt hơn `pid_water` `18.93%` trên leave-building cohort và `10.64%` trên leave-weather cohort; P5 selected cũng thấp hơn P4 trên cả hai. 54/54 episode đủ 8.640 bước; gate PASS. ✅
+- **M5 — Parameter selection:** seeded search, trial ledger, full-horizon finalist và transfer proxy hoàn tất; chọn `reheat_mode=binary` với score `0.04311` trên 30 public pairs. Group scores là diagnostic sau lựa chọn, không phải holdout độc lập. ✅
 - **M6 — Dynamics decision:** có quyết định dựa trên held-out metrics về model/MPC; có thể dừng ở rule-based nếu không cải thiện.
 - **M7 — Submission ready:** notebook đáp ứng interface và runtime Kaggle, tái tạo local score.
 
@@ -64,8 +64,8 @@ P6 có thể chạy song song về mặt nghiên cứu sau P3, nhưng không nê
 - [x] P2 — Baseline Benchmarking.
 - [x] P3 — Feature Engineering.
 - [x] P4.1–P4.5 — Hybrid controller, ablations và full public-set benchmark.
-- [ ] M4 acceptance gate — xác minh grouped building/weather holdout trước khi tuyên bố generalization.
-- [ ] P5 — Parameter Optimization.
+- [x] M4 acceptance gate — P4 và P5 đã chạy trên 6 leave-building pairs và 12 leave-weather pairs độc lập; 54/54 episode đủ horizon, P4 thắng `pid_water` ở cả hai cohort. Xem `reports/controllers/hybrid-m4-grouped-holdout-v1.md`.
+- [x] P5 — Parameter Optimization (seeded search, full-horizon finalists, frozen config, transfer proxy; xem `reports/tuning/hybrid-p5-v1.md`).
 - [ ] P6 — ML Dynamics Modeling.
 - [ ] P7 — MPC & Generalization.
 - [ ] P8 — Kaggle Submission.
@@ -397,9 +397,9 @@ Không khởi tạo simulator, không chạy benchmark/huấn luyện và không
 - [x] Reproducibility/source checks: starter-kit HEAD `1fb75606d12e016463fbc63de704967c5b2bf9d5`, branch `codex/local-dev`; frozen manifest và measured P2 baseline returns hash khớp; source hashes trước/sau run pass, simulator không bị sửa.
 - [x] Test: từ `starter-kit/`, `python -m pytest smart_buildings/baselines/hybrid_policy_test.py smart_buildings/baselines/policy_features_test.py -q` → 42 passed. Từ project root, `python -m pytest research/controllers/test_analyze_hybrid_full_run.py -q` → 5 passed. `py_compile` cho runner/evaluator/report/test pass với official Python 3.12.13.
 - [x] Runtime/output: cumulative successful episode runtime `24,237.7s` (`6.73h`); 30 episode có median `813.7s`; lần resume cuối kéo dài `83.0 phút`. Hai attempt trước kết thúc trước summary (exit codes `1073807364`, `3221226091`), không được promote; runner resume và kết thúc với đủ 30/30.
-- [ ] **M4 acceptance gate còn mở:** kết quả trên public training scenarios không phải grouped holdout. Score theo một số nhóm building/weather kém hơn reference tốt nhất của nhóm; cần freeze fold theo `docs/experiment_strategy.md` rồi đánh giá trước khi tuyên bố transfer/generalization. Không sửa/tune policy dựa trên holdout trước khi định nghĩa split.
-- **Rủi ro/giới hạn:** score tổng thể không đồng nghĩa thắng ở mọi building/climate; worst case là `building_train_1/fairbanks_1` (`0.31845`, so với `pid` `0.15775`). Ablation hai scenario không đủ để chọn tham số. Chưa chạy generated-building/Minneapolis proxy.
-- **Task kế tiếp được đề xuất:** P5.1 — tách tunable parameters và chốt grouped validation protocol; chưa triển khai trong task này.
+- [x] **M4 acceptance gate đã đóng — PASS:** run `hybrid-m4-grouped-holdout-v1` dùng protocol đóng băng trước khi chạy. P4/P5/reference chạy đủ 54/54 episode × 8.640 bước. P4 mean `0.05663933` vs PID `0.06986153` trên 6 leave-building pairs (cải thiện `18.93%`), và `0.05655744` vs `0.06329480` trên 12 leave-weather pairs (cải thiện `10.64%`). P5 mean lần lượt `0.05326507` và `0.04844235`, thấp hơn P4 ở cả hai cohort. Chi tiết/hash/artifacts: `reports/controllers/hybrid-m4-grouped-holdout-v1.md`.
+- **Rủi ro/giới hạn:** score tổng thể không đồng nghĩa thắng ở mọi building/climate; finalist binary vẫn có score `0.26866` ở `building_train_1/fairbanks_1`. Screening hai scenario chỉ dùng xếp hạng; quyết định cuối dựa trên 30 full-horizon scenario pairs. Transfer proxy không đủ để ước lượng generalization rộng.
+- **Kết quả P5 và M4:** P5 giữ config `reheat_mode=binary` đã khóa; M4 cho thấy P4 vẫn đạt comparator gate trên cả hai nhóm holdout, còn P5 tốt hơn P4 về cohort mean. Không dùng kết quả M4 để retune.
 
 ## Phase 5 — Parameter Optimization
 
@@ -409,17 +409,17 @@ Không khởi tạo simulator, không chạy benchmark/huấn luyện và không
 
    | ID | Công việc | Output / kiểm tra độc lập | Phụ thuộc |
    |---|---|---|---|
-   | P5.1 | Tách tunable parameters khỏi logic policy; định nghĩa khoảng tìm kiếm có ý nghĩa vật lý và cấu hình mặc định. | `configs/controllers/*.yaml` hoặc dataclass; schema validation. | P4 |
-   | P5.2 | Viết search runner seeded (grid/random/coordinate search) với screening nhẹ và finalist full-episode. | `research/tune_controller.py`; JSONL/CSV trials. | P5.1 |
-   | P5.3 | Ghi mỗi trial: config, code commit, folds, steps, command, runtime, score và kết quả từng scenario. | `experiments/tuning/<run_id>/manifest.json`, results tree, trial table. | P5.2 |
-   | P5.4 | Chọn tham số theo primary equal-weight metric; khóa tham số rồi xác nhận trên holdout building/weather. | `reports/tuning/<run_id>.md`, frozen config. | P5.2–P5.3 |
+   | P5.1 | Tách tunable parameters khỏi policy và đóng băng baseline, search ranges, folds, seed, metric. | `configs/controllers/hybrid-p5-v1.yaml`; `configs/validation_folds_v1.yaml` và hash sidecar. | P4 |
+   | P5.2 | Chạy seeded one-factor search; screening đủ horizon rồi chạy finalists trên toàn bộ public pairs. | `research/controllers/tune_controller.py`; `trials.jsonl`, `trials.csv`, screen/finalist results. | P5.1 |
+   | P5.3 | Ghi config, hashes, folds, steps, commands, runtime, score và per-scenario status. | `experiments/tuning/hybrid-p5-v1/manifest.json`, event log, run artifacts. | P5.2 |
+   | P5.4 | Chọn theo official equal-weight metric, khóa config và chạy một generated-building/weather proxy độc lập. | `configs/controllers/hybrid-p5-v1-selected.yaml`; `reports/tuning/hybrid-p5-v1.md`; transfer result. | P5.2–P5.3 |
 
 4. **Files cần đọc:** scorer, experiment manifest, policy parameters, split plan trong `experiment_strategy.md`.
-5. **Files tạo/sửa:** controller config; `research/tune_controller.py`; `research/experiment_io.py`; tests cho deterministic search/manifest; reports/experiment outputs.
-6. **Lệnh dự kiến:** `python research/tune_controller.py --config configs/controllers/hybrid.yaml --search random --seed 123 --folds configs/validation_folds.yaml`; evaluate finalist với `--steps 8640` và scorer.
-7. **Output:** trial ledger, frozen config, holdout result và sensitivity plots.
-8. **Test plan:** cùng seed sinh cùng trial set; loader/schema từ chối parameter lạ; split asserts; scorer xử lý đúng training/holdout keys; finalist run lại tái tạo score trong tolerance.
-9. **Definition of Done:** config và search log đi cùng policy; selection theo metric chính; validation chưa dùng trong train; không chọn bằng smoke horizon hoặc hidden leaderboard.
+5. **Files tạo/sửa:** `configs/controllers/hybrid-p5-v1.yaml`; `configs/controllers/hybrid-p5-v1-selected.yaml`; `configs/validation_folds_v1.yaml`; `research/controllers/prepare_validation_folds.py`; `research/controllers/tune_controller.py`; `research/controllers/test_tune_controller.py`; `experiments/tuning/hybrid-p5-v1/`; `reports/tuning/hybrid-p5-v1.md`; `.gitignore` giữ raw rollout trees ở local.
+6. **Thực thi:** runner dùng seed `123`, 9 one-factor trials, 2 full-horizon screening pairs, tối đa 2 finalists trên toàn bộ 30 public pairs; official scorer và transfer stage lưu command/status/provenance cùng run artifacts.
+7. **Output:** P5 chọn `trial-01-reheat_mode-binary`; official score `0.04311` trên 30 pairs so với P4 `0.04653414`; generated proxy `building_0500/minneapolis_1` đạt score `0.15956192` ở 8.640 bước.
+8. **Kiểm tra đã chạy:** 4 test P5 mới; 42 test hybrid policy/features của starter kit; `py_compile` cho runner. Sau các thay đổi orchestration và chuẩn hóa path trên Windows, final workflow hoàn tất với 79/79 episode `validated`, mỗi episode 8.640 bước.
+9. **Definition of Done P5:** search có seed và ledger; finalist so sánh trên đủ horizon với official scorer; cấu hình được khóa và có provenance; transfer proxy chạy sau khi khóa. Group score trên 30 public pairs chỉ là diagnostic, và một proxy không đóng M4 grouped-holdout gate.
 10. **Dependencies:** P4 policy; P2 benchmark; split trong `experiment_strategy.md` đã freeze.
 11. **Risks/common mistakes:** search quá rộng tiêu tốn CPU; tối ưu quá khớp một climate; so return giữa horizon khác; thay nhiều ý tưởng cùng lúc nên không biết nguyên nhân; dùng lại heldout quá nhiều.
 12. **Effort:** High.
@@ -432,10 +432,10 @@ Không khởi tạo simulator, không chạy benchmark/huấn luyện và không
 
    | ID | Công việc | Output / kiểm tra độc lập | Phụ thuộc |
    |---|---|---|---|
-   | P6.1 | Tạo transition collector: `(obs_t, action_t, metadata features) → (zone_temp_{t+1} - zone_temp_t)`; lưu scenario/building keys. | `research/model/collect_transitions.py`, versioned dataset manifest. | P3–P4 |
-   | P6.2 | Thu dữ liệu bằng policy mixture có kiểm soát (baseline + hybrid; exploration an toàn chỉ trong bounds), cân bằng điều kiện. | Dataset có coverage report và policy provenance. | P6.1 |
-   | P6.3 | So sánh persistence, Ridge/linear, và một nonlinear sklearn model; chuẩn hóa chỉ fit trên fold train. | `research/model/train_dynamics.py`, model cards/metrics. | P6.2 |
-   | P6.4 | Đánh giá one-step và short free-rollout prediction theo held-out building/weather groups. | `reports/model/dynamics_validation.md`; MAE/RMSE theo horizon, zone, climate. | P6.3 |
+   | P6.1 | **Hoàn tất.** Collector lưu transition, action, reward, schema và provenance; runner hỗ trợ resume/validate. | `research/model/collect_transitions.py`; manifest P6. | P3–P4 |
+   | P6.2 | **Hoàn tất.** Thu 30/30 episode đủ 8.640 bước, gồm 15 P5 và 15 `pid_water`; không lỗi, action bounds được kiểm tra mỗi bước. | 259.200 transition; 13.953.600 zone-transition targets; coverage 6 building groups × 5 weather stations. | P6.1 |
+   | P6.3 | **Hoàn tất.** So sánh persistence, Ridge và HistGradientBoosting; scaler/model chỉ fit trên fold train. | `research/model/train_dynamics.py`; `experiments/model/dynamics-p6-v1/validation_metrics.json`. | P6.2 |
+   | P6.4 | **Hoàn tất; gate FAIL.** HGB thắng one-step nhưng không thắng persistence ở six-step rollout trên cả hai holdout folds. | `reports/model/dynamics_validation.md`; gate chi tiết trong `validation_metrics.json`. | P6.3 |
 
 4. **Files cần đọc:** simulator state/action path, evaluator, feature extractor, `pyproject.toml` dependencies, validation split manifest.
 5. **Files tạo/sửa:** `research/model/*`, `data/transitions/*` (nếu artifact policy cho phép), model registry tách khỏi submission code; không thêm Torch mặc định.
@@ -447,6 +447,8 @@ Không khởi tạo simulator, không chạy benchmark/huấn luyện và không
 11. **Risks/common mistakes:** train/validation cùng trajectory; model học ID/normalization đặc thù building; offline action coverage kém; one-step RMSE thấp nhưng rollout drift lớn; dataset mất cân bằng; thêm deep learning không vì lợi ích.
 12. **Effort:** High.
 
+**Kết quả thực hiện:** P6 kết thúc với gate định trước không đạt. Free-rollout dùng future actions/weather/schedule đã quan sát và chỉ dự đoán đệ quy zone temperatures; vì vậy đây là gate thận trọng cho model, không phải phép đo MPC closed-loop. Không đưa learned dynamics vào controller.
+
 ## Phase 7 — MPC & Generalization
 
 1. **Mục tiêu:** thử MPC trên mô hình chỉ khi P6 đạt gate; đánh giá chuyển giao đồng thời sang building mới và weather proxy chưa dùng.
@@ -455,10 +457,10 @@ Không khởi tạo simulator, không chạy benchmark/huấn luyện và không
 
    | ID | Công việc | Output / kiểm tra độc lập | Phụ thuộc |
    |---|---|---|---|
-   | P7.1 | Chọn horizon ngắn và action parameterization gọn; benchmark inference/optimization time per step. | MPC prototype trong `research/mpc/`; runtime profile. | P6.4 đạt gate |
-   | P7.2 | So sánh policy rule/hybrid/MPC trên leave-building-out, leave-weather-station-out và generated building/weather holdouts. | Bảng metric equal-weight cùng diagnostics; frozen splits. | P5, P7.1 |
-   | P7.3 | Đánh giá robustness theo per-scenario tails, variable K/V, bounds, reset behavior, OAT extremes. | `reports/generalization.md`; stress matrix. | P7.2 |
-   | P7.4 | Chỉ làm spike GNN/residual RL nếu dữ liệu chứng minh shared graph structure hoặc residual learning cần thiết. Ghi continue/stop decision. | Short decision memo; không bắt buộc code/model nếu gate fail. | P7.2–P7.3 |
+   | P7.1 | **Dừng theo gate.** MPC prototype/optimizer benchmark chỉ được chạy nếu P6 gate PASS. | Không tạo MPC candidate; ghi lý do và chỉ số trong `reports/generalization.md`. | P6.4 đạt gate |
+   | P7.2 | **Dừng theo gate.** Không so sánh MPC khi model chưa đạt rollout gate; giữ nguyên grouped policy evidence M4/P5. | M4 full score cohorts và P6 failure table trong `reports/generalization.md`. | P5, P7.1 |
+   | P7.3 | **Hoàn tất phân tích robustness hiện có.** Ghi scenario tails, generated holdout, topology/action shapes, và giới hạn P6 rollout. | `reports/generalization.md`. | P7.2 |
+   | P7.4 | **STOP.** Không có bằng chứng để thêm GNN hoặc residual RL sau khi P6 gate fail. | Decision memo trong `reports/generalization.md`. | P7.2–P7.3 |
 
 4. **Files cần đọc:** dynamics model, simulator constraints, benchmark, generated scenario assets, Kaggle runtime constraints.
 5. **Files tạo/sửa:** `research/mpc/*`, generalization reports, generated scenarios tách khỏi official scenarios; chỉ policy submission được chọn mới được chép sang package submission.
@@ -470,6 +472,8 @@ Không khởi tạo simulator, không chạy benchmark/huấn luyện và không
 11. **Risks/common mistakes:** chi phí action search tăng mạnh khi V lớn; model exploitation; đánh giá trên Minneapolis nhưng gọi nó là hidden test đại diện; tune quá nhiều trên heldout; tạo building vượt compute budget.
 12. **Effort:** High.
 
+**Kết quả thực hiện:** P7 đóng bằng quyết định STOP có căn cứ: P5 vẫn là controller duy nhất được chọn. Không có MPC/GNN/residual-RL code được thêm vì điều kiện tiên quyết không đạt.
+
 ## Phase 8 — Kaggle Submission
 
 1. **Mục tiêu:** đóng gói policy đã chốt vào Kaggle Notebook đúng code competition protocol, không phụ thuộc network và tái lập local evaluation.
@@ -478,10 +482,10 @@ Không khởi tạo simulator, không chạy benchmark/huấn luyện và không
 
    | ID | Công việc | Output / kiểm tra độc lập | Phụ thuộc |
    |---|---|---|---|
-   | P8.1 | Trước khi đóng gói, kiểm tra tab Rules/Code và notebook template mới nhất; ghi chính xác required inputs/outputs và allowed files. | `reports/submission/interface.md`; không suy đoán I/O từ evaluator local. | Rule page truy cập được |
-   | P8.2 | Tạo notebook self-contained hoặc package kèm policy/config; đảm bảo chỉ dùng public data và không cần internet runtime. | `kaggle_submission/*.ipynb` và source dependency tối thiểu. | P8.1, P7 |
-   | P8.3 | Kiểm tra policy constructor/action arrays, bounds, mọi building size, cold/hot extremes; chạy notebook theo protocol không Internet. | Validation log và assertion report. | P8.2 |
-   | P8.4 | Chạy full 8.640-step local evaluation và scorer; profile end-to-end notebook dưới 9h; ghi limitations. | Final results manifest và `reports/submission/final.md`. | P8.3 |
+   | P8.1 | **Hoàn tất.** Xác minh competition nhận notebook policy, đọc action spec động và dùng inference server; không yêu cầu prediction CSV. | `reports/submission/interface.md`. | Rule page truy cập được |
+   | P8.2 | **Hoàn tất.** Notebook tự chứa policy source đã khóa và chạy offline, không cài package hoặc gọi network. | `kaggle_submission/neurips_2026_smart_buildings_hybrid_p5.ipynb`. | P8.1, P7 |
+   | P8.3 | **Hoàn tất local.** Compile 3 code cells; adapter pass 8 simulator cases với shape/bounds/finite checks. Kaggle inference server/hidden data chưa sẵn có local. | `reports/submission/notebook_validation.json`. | P8.2 |
+   | P8.4 | **Hoàn tất.** Controller pass local scorer 30 × 8.640 bước, score 0.04311; tổng evaluator time local 6.09h. Người dùng nộp notebook P5 có source khớp locked policy; Kaggle ghi `Succeeded`, score 0.05893. | `reports/submission/kaggle_result.json`; `reports/submission/final_results.json`; `reports/submission/final.md`. | P8.3 |
 
 4. **Files cần đọc:** Kaggle Rules/Code/Overview, starter-kit README, final policy, `evaluate.py`, scorer, environment lockfiles.
 5. **Files tạo/sửa:** `kaggle_submission/` notebook và minimal policy package; `reports/submission/*`; không cần nhúng research datasets/output lớn nếu notebook không yêu cầu.
@@ -493,6 +497,8 @@ Không khởi tạo simulator, không chạy benchmark/huấn luyện và không
 11. **Risks/common mistakes:** README local không phải notebook template; package import path khác Kaggle; runtime 9h bị vượt do full episodes/plots/video; vô tình cần Internet; nộp notebook sai output contract; dùng hidden leaderboard để tune.
 12. **Effort:** Medium–High.
 
+**Kết quả thực hiện:** local validation hoàn tất; submission người dùng nộp đã chạy thành công theo screenshot Kaggle, score hiển thị 0.05893. File notebook được cung cấp khớp chính xác hai source hash của policy P5. Không có Kaggle API logs hoặc per-scenario hidden-evaluation output để phân tích độc lập score.
+
 ## Task tiếp theo được đề xuất
 
-**Task kế tiếp được đề xuất: P5.1 — Tách tunable parameters và freeze grouped validation protocol.** Deliverables P4.1–P4.5 đã hoàn tất; M4 acceptance gate về grouped holdout/generalization vẫn mở. Chưa triển khai Phase 5.
+**Không còn phase triển khai trong plan này:** Phases 1–8 đã đóng; P7 đóng bằng STOP theo gate và P8 có successful Kaggle result. Báo cáo tổng kết nằm ở `reports/full_implementation_report.md`. So sánh với PID trên cùng Kaggle evaluation sẽ là một experiment iteration mới, không phải phase còn thiếu trong plan hiện tại.

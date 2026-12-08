@@ -33,7 +33,7 @@ Các thay đổi cuối ca đi qua cùng đường cập nhật bộ quan sát. 
 
 ## Tái lập
 
-Các lệnh dưới đây chạy từ gốc workspace nghiên cứu với Python của môi trường R2. Bộ công cụ, dữ liệu thử nghiệm và báo cáo nguồn nằm trong workspace đó. Các notebook đã đóng gói chạy riêng trên Kaggle.
+Chạy từ gốc repo với Python của môi trường R2.
 
 ```powershell
 ..\.venv-r2\Scripts\python.exe -X utf8 -B -m pytest -q tests/hvac
@@ -48,6 +48,8 @@ Các lệnh dưới đây chạy từ gốc workspace nghiên cứu với Python
 ```
 
 Kiểm tra khớp lệnh và chấm theo cặp cần starter kit cùng bộ dữ liệu nghiên cứu cục bộ. Dữ liệu P2, kịch bản dev đã sinh, trace và snapshot CMA-ES nằm trong `experiments/`. Sáu notebook trong `kaggle_submission/` đã nhúng toàn bộ mã điều khiển.
+
+Kiểm tra khớp lệnh và chấm mô phỏng cần ba đầu vào cục bộ ngoài Git. Dùng starter kit tại commit đã ghim, bộ dữ liệu nghiệm chứng trong `experiments/` và bản tham chiếu Hot Loop có SHA-256 được khóa trong `research/occupancy/base_policy.py`. Hai notebook Hybrid P5 lưu tại máy được ghi riêng trong manifest phát hành. Các notebook HBD đã đóng gói dùng trực tiếp trên Kaggle sau khi gắn dữ liệu cuộc thi.
 
 Công cụ đóng gói xếp các file Python theo phụ thuộc, nhúng vào từng ô cùng giấy phép Apache-2.0 và so lệnh đã qua `action_spec` trước khi ghi notebook. Bộ kiểm tra khớp lệnh v1–v3 dùng hai tòa P2. Kiểm tra notebook dùng tòa 43 phòng từng dùng với HBD gốc.
 
