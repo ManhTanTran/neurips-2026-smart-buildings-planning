@@ -1,0 +1,745 @@
+{
+  "versions": [
+    {
+      "id": "v0",
+      "folder": "v0_baseline",
+      "parent": null,
+      "change": "HBD nguyên bản",
+      "description": "Bản gốc dùng bộ cân bằng nhiệt từng phòng, lưới điểm vận hành AHU và nhận biết phòng trống. Giữ làm chuẩn kiểm tra khớp lệnh và điểm Kaggle.",
+      "parity": {
+        "against": "`energy-hbd.ipynb` qua notebook v0 mới. Tệp gốc HBD và tệp v0 có SHA-256 giống hệt",
+        "steps": 2016,
+        "rooms": 43,
+        "ok": true,
+        "cases": [
+          {
+            "building": "building_0850",
+            "weather": "denver_5",
+            "rooms": 43,
+            "seed": 52169,
+            "steps": 2016
+          }
+        ],
+        "source_sha256": "be0321d19cf59ede293941363cb878ea6401e5da60cdacd89e903604aaf93f98"
+      },
+      "screen": {
+        "cases": 5,
+        "steps": 1440,
+        "seed": 72001,
+        "mean": 0.007651818105151406,
+        "delta_vs_parent_pct": -1.8488543894493281,
+        "bootstrap_pct": [
+          -2.9478414417902,
+          -0.8126361233815937
+        ],
+        "against": "ColdTank",
+        "mean_parent": 0.007795953941803896,
+        "per_climate_pct": {
+          "Atlanta": -2.7939221357144106,
+          "Denver": -2.4185188895865406,
+          "Fairbanks": -0.45001395728295757,
+          "Phoenix": -3.047889035668072,
+          "Singapore": -2.5478725550362125
+        },
+        "climate_counts": {
+          "Atlanta": 1,
+          "Denver": 1,
+          "Fairbanks": 1,
+          "Phoenix": 1,
+          "Singapore": 1
+        },
+        "source": "reports/energy/e1.md",
+        "passed": true,
+        "comfort_gate": true,
+        "component_delta": {
+          "comfort": -0.0001359779022776095,
+          "energy": -3.714100930260621e-05,
+          "carbon": 2.8983074691094025e-05
+        }
+      },
+      "dev": {
+        "pairs": 14,
+        "steps": 8640,
+        "seed": 71004,
+        "mean": 0.009392619599764321,
+        "delta_vs_parent_pct": 0.2751550646501233,
+        "bootstrap_pct": [
+          -0.5775740043943082,
+          1.461046754677507
+        ],
+        "per_climate_pct": {
+          "Atlanta": -0.5552888680055212,
+          "Denver": -0.17286772525837435,
+          "Fairbanks": 1.5704217097387563,
+          "Minneapolis": -0.7570836064908382,
+          "Phoenix": 3.7704036265493013,
+          "Singapore": 1.3282690051100943
+        },
+        "against": "ColdTank",
+        "mean_parent": 0.009366846247915192,
+        "climate_counts": {
+          "Atlanta": 4,
+          "Minneapolis": 4,
+          "Phoenix": 2,
+          "Denver": 1,
+          "Fairbanks": 2,
+          "Singapore": 1
+        },
+        "source": "reports/energy/e1-dev.md",
+        "passed": false,
+        "comfort_gate": false,
+        "component_delta": {
+          "comfort": 8.07290212343196e-05,
+          "energy": -7.120001638384836e-05,
+          "carbon": 1.624434430287431e-05
+        }
+      },
+      "kaggle": {
+        "public": 0.00953,
+        "submitted": null,
+        "notebook": "kaggle_submission/energy-hbd.ipynb",
+        "sha256": "a0e8d8941abf9238e124f0c6c8004cbfe54f37d11ddd5a74c30098cdad14c35b"
+      },
+      "decision": "giữ",
+      "report": "reports/versions/v0.md",
+      "packaged": {
+        "building": "building_0850",
+        "weather": "denver_5",
+        "rooms": 43,
+        "seed": 52169,
+        "steps": 2016,
+        "notebook": "kaggle_submission/v0_baseline.ipynb",
+        "sha256": "523d6f56958056e4ee35908d6820ff74b5808c13e841a01a81130f040de0ff37",
+        "ok": true,
+        "against": [
+          "policy Python v0",
+          "energy-hbd.ipynb"
+        ]
+      },
+      "results_from": {
+        "screen": {
+          "arm": "hbd"
+        },
+        "dev": {
+          "arm": "hbd"
+        }
+      },
+      "decision_reason": "Bản nền đã được chọn theo điểm Kaggle."
+    },
+    {
+      "id": "v1",
+      "folder": "v1_modular",
+      "parent": "v0",
+      "change": "Tách HBD thành các module",
+      "description": "Tách bộ quan sát nhiệt, lịch, AHU, nước nóng và nhận biết phòng trống thành các module. Mục tiêu là thay đổi từng phần và đối chiếu được tác động lên lệnh điều khiển.",
+      "parity": {
+        "against": "v0 qua interface action spec của simulator",
+        "steps": 2016,
+        "rooms": 43,
+        "ok": true,
+        "cases": [
+          {
+            "building": "building_0810",
+            "weather": "atlanta_6",
+            "rooms": 94,
+            "seed": 52016,
+            "steps": 2016
+          },
+          {
+            "building": "building_0850",
+            "weather": "denver_5",
+            "rooms": 43,
+            "seed": 52169,
+            "steps": 2016
+          }
+        ],
+        "source_sha256": "cba163ae4174684a0c581f00fcbfb2ef4bad3a2c257ac60b724627c52aa1b68c"
+      },
+      "screen": {
+        "cases": 5,
+        "steps": 1440,
+        "seed": 72001,
+        "mean": 0.007651818105151406,
+        "delta_vs_parent_pct": 0.0,
+        "bootstrap_pct": [
+          0.0,
+          0.0
+        ],
+        "against": "v0",
+        "mean_parent": 0.007651818105151406,
+        "per_climate_pct": {
+          "Atlanta": 0.0,
+          "Denver": 0.0,
+          "Fairbanks": 0.0,
+          "Phoenix": 0.0,
+          "Singapore": 0.0
+        },
+        "climate_counts": {
+          "Atlanta": 1,
+          "Denver": 1,
+          "Fairbanks": 1,
+          "Phoenix": 1,
+          "Singapore": 1
+        },
+        "source": "reports/energy/e1.md",
+        "passed": null,
+        "comfort_gate": true,
+        "component_delta": {
+          "comfort": 0.0,
+          "energy": 0.0,
+          "carbon": 0.0
+        }
+      },
+      "dev": {
+        "pairs": 14,
+        "steps": 8640,
+        "seed": 71004,
+        "mean": 0.009392619599764321,
+        "delta_vs_parent_pct": 0.0,
+        "bootstrap_pct": [
+          0.0,
+          0.0
+        ],
+        "per_climate_pct": {
+          "Atlanta": 0.0,
+          "Denver": 0.0,
+          "Fairbanks": 0.0,
+          "Minneapolis": 0.0,
+          "Phoenix": 0.0,
+          "Singapore": 0.0
+        },
+        "against": "v0",
+        "mean_parent": 0.009392619599764321,
+        "climate_counts": {
+          "Atlanta": 4,
+          "Minneapolis": 4,
+          "Phoenix": 2,
+          "Denver": 1,
+          "Fairbanks": 2,
+          "Singapore": 1
+        },
+        "source": "reports/energy/e1-dev.md",
+        "passed": null,
+        "comfort_gate": true,
+        "component_delta": {
+          "comfort": 0.0,
+          "energy": 0.0,
+          "carbon": 0.0
+        }
+      },
+      "kaggle": {
+        "public": 0.00953,
+        "submitted": null,
+        "notebook": "kaggle_submission/energy-hbd.ipynb",
+        "sha256": "a0e8d8941abf9238e124f0c6c8004cbfe54f37d11ddd5a74c30098cdad14c35b",
+        "inherited_from": "v0"
+      },
+      "decision": "giữ",
+      "report": "reports/versions/v1.md",
+      "results_from": {
+        "screen": {
+          "arm": "hbd"
+        },
+        "dev": {
+          "arm": "hbd"
+        }
+      },
+      "decision_reason": "Giữ bản tách module vì lệnh khớp bản gốc trên cả hai tòa P2. Điểm Kaggle kế thừa từ v0.",
+      "packaged": {
+        "building": "building_0850",
+        "weather": "denver_5",
+        "rooms": 43,
+        "seed": 52169,
+        "steps": 2016,
+        "notebook": "kaggle_submission/v1_modular.ipynb",
+        "sha256": "267db9bafd13aaace7a150707426cf83b104732393813cd6dd5bb476ac8cadb6",
+        "ok": true,
+        "against": [
+          "policy Python v1"
+        ]
+      }
+    },
+    {
+      "id": "v2",
+      "folder": "v2_hot_guard",
+      "parent": "v1",
+      "change": "Chốt áp suất làm mát khi trời nóng",
+      "description": "Chốt áp suất khi phòng quá nóng kéo dài, damper đã bão hòa ở nhiệt độ cấp thấp nhất và ngoài trời đủ nóng. Bản cũ giảm phạt tiện nghi trong ca Phoenix.",
+      "parity": {
+        "against": "nhánh cũ `hbd-hotguard` qua interface action spec của simulator",
+        "steps": 2016,
+        "rooms": 43,
+        "ok": true,
+        "cases": [
+          {
+            "building": "building_0810",
+            "weather": "atlanta_6",
+            "rooms": 94,
+            "seed": 52016,
+            "steps": 2016
+          },
+          {
+            "building": "building_0850",
+            "weather": "denver_5",
+            "rooms": 43,
+            "seed": 52169,
+            "steps": 2016
+          }
+        ],
+        "source_sha256": "e7a62a04cfea9a900b40edbd5ca48a1e0edf00c99420dfecd6903937a4317d3e"
+      },
+      "screen": {
+        "cases": 5,
+        "steps": 1440,
+        "seed": 72001,
+        "mean": null,
+        "delta_vs_parent_pct": null,
+        "bootstrap_pct": null,
+        "status": "Chưa có sàng lọc đủ 5 cặp của chốt Phoenix cuối."
+      },
+      "dev": {
+        "pairs": 14,
+        "steps": 8640,
+        "seed": 71004,
+        "mean": 0.00937525992919844,
+        "delta_vs_parent_pct": -0.18482245960771415,
+        "bootstrap_pct": [
+          -0.48197848934022297,
+          -0.017662995380480277
+        ],
+        "per_climate_pct": {
+          "Atlanta": -0.0700574170465651,
+          "Denver": 0.0,
+          "Fairbanks": 0.0,
+          "Minneapolis": 0.0,
+          "Phoenix": -1.1515699399310408,
+          "Singapore": -0.21920087132657473
+        },
+        "against": "v1",
+        "mean_parent": 0.009392619599764321,
+        "climate_counts": {
+          "Atlanta": 4,
+          "Minneapolis": 4,
+          "Phoenix": 2,
+          "Denver": 1,
+          "Fairbanks": 2,
+          "Singapore": 1
+        },
+        "source": "reports/energy/phoenix-guard-dev.md",
+        "passed": true,
+        "comfort_gate": true,
+        "component_delta": {
+          "comfort": -2.6674704980844503e-05,
+          "energy": 7.5825268626858825e-06,
+          "carbon": 1.732507965724631e-06
+        }
+      },
+      "kaggle": {
+        "public": null,
+        "submitted": null,
+        "notebook": null,
+        "sha256": null
+      },
+      "decision": "giữ",
+      "report": "reports/versions/v2.md",
+      "results_from": {
+        "dev": {
+          "arm": "hbd-hotguard"
+        }
+      },
+      "decision_reason": "Đạt điều kiện phát triển trên 14 cặp.",
+      "packaged": {
+        "building": "building_0850",
+        "weather": "denver_5",
+        "rooms": 43,
+        "seed": 52169,
+        "steps": 2016,
+        "notebook": "kaggle_submission/v2_hot_guard.ipynb",
+        "sha256": "f199d2da439f591036fefa1362a4c866d7724dfd92db6c9d9b74bb1215d9edd2",
+        "ok": true,
+        "against": [
+          "policy Python v2"
+        ]
+      }
+    },
+    {
+      "id": "v3",
+      "folder": "v3_cma",
+      "parent": "v2",
+      "change": "Bộ tham số CMA-ES g04-06 (15 tham số)",
+      "description": "Áp dụng 15 tham số CMA-ES đã khóa ở g04-06 trên v2. Bộ tham số này giảm chủ yếu phạt tiện nghi trên tập phát triển.",
+      "parity": {
+        "against": "policy CMA-ES g04-06 do tune_hbd.tuned_policy tạo",
+        "steps": 2016,
+        "rooms": 43,
+        "ok": true,
+        "cases": [
+          {
+            "building": "building_0810",
+            "weather": "atlanta_6",
+            "rooms": 94,
+            "seed": 52016,
+            "steps": 2016
+          },
+          {
+            "building": "building_0850",
+            "weather": "denver_5",
+            "rooms": 43,
+            "seed": 52169,
+            "steps": 2016
+          }
+        ],
+        "source_sha256": "89b59b87fe85bc9c41578b9ac55c79bf7abc0c32c456947b6fea4667a19bf308"
+      },
+      "screen": {
+        "cases": 5,
+        "steps": 1440,
+        "seed": 72001,
+        "mean": 0.007595515986370932,
+        "delta_vs_parent_pct": null,
+        "bootstrap_pct": null
+      },
+      "dev": {
+        "pairs": 14,
+        "steps": 8640,
+        "seed": 71004,
+        "mean": 0.009225803464705949,
+        "delta_vs_parent_pct": -1.5941580886416062,
+        "bootstrap_pct": [
+          -2.727515555937076,
+          -0.6918495965152621
+        ],
+        "per_climate_pct": {
+          "Atlanta": -0.8410448697136585,
+          "Denver": -4.873289864767627,
+          "Fairbanks": -0.5398641131228232,
+          "Minneapolis": -0.6411668675281645,
+          "Phoenix": -3.0080472174233264,
+          "Singapore": -0.6427662522366817
+        },
+        "against": "v2",
+        "mean_parent": 0.00937525992919844,
+        "climate_counts": {
+          "Atlanta": 4,
+          "Minneapolis": 4,
+          "Phoenix": 2,
+          "Denver": 1,
+          "Fairbanks": 2,
+          "Singapore": 1
+        },
+        "source": "reports/energy/cma_hbd.md",
+        "passed": true,
+        "comfort_gate": true,
+        "component_delta": {
+          "comfort": -0.00018234957784240524,
+          "energy": 1.7811221266474872e-05,
+          "carbon": 1.5081894469687695e-05
+        },
+        "missing_hourly": true
+      },
+      "kaggle": {
+        "public": null,
+        "submitted": null,
+        "notebook": "kaggle_submission/energy-hbd-cma.ipynb",
+        "sha256": "46c55036e8ac88abaf085abbc98c53232c4f4e192bd76c95bfb0d5ad2422130b"
+      },
+      "decision": "chờ Kaggle",
+      "report": "reports/versions/v3.md",
+      "packaged": {
+        "building": "building_0850",
+        "weather": "denver_5",
+        "rooms": 43,
+        "seed": 52169,
+        "steps": 2016,
+        "notebook": "kaggle_submission/v3_cma.ipynb",
+        "sha256": "d47804bfae9d7968d64a085108f5c2c14751985cdd74fb4918587baf084fd722",
+        "ok": true,
+        "against": [
+          "policy Python v3",
+          "energy-hbd-cma.ipynb"
+        ]
+      },
+      "results_from": {
+        "dev": {
+          "json_folder": "experiments/energy/cma/c5c7e7bd90e5/dev/g04-06"
+        }
+      },
+      "decision_reason": "Đạt điều kiện phát triển trên 14 cặp.",
+      "archive_check": {
+        "case": "building_0610/denver_1",
+        "steps": 8640,
+        "seed": 71004,
+        "actual": {
+          "initial_sha": "e08cc7102873799d714c5791bd6f064293ec025680aee576be7276441aad7344",
+          "occupancy_sha": "af9b4f0773cfe4d219acc80cfb72b5532dd29060a1dd5069831c279bc377b938",
+          "action_sha": "e7a8446f6d7b44c270b8709696e20e927d476198835efe9c3d835c85b2d5f3fd",
+          "score": 0.01837800901668229
+        },
+        "archived": {
+          "initial_sha": "e08cc7102873799d714c5791bd6f064293ec025680aee576be7276441aad7344",
+          "occupancy_sha": "af9b4f0773cfe4d219acc80cfb72b5532dd29060a1dd5069831c279bc377b938",
+          "action_sha": "e7a8446f6d7b44c270b8709696e20e927d476198835efe9c3d835c85b2d5f3fd",
+          "score": 0.01837800901668229
+        },
+        "fingerprint": "b29168c9ca5e2dc5401518b9f3c357b184e9cd7e940fe6fca57d75cf10877d67",
+        "ok": true
+      }
+    },
+    {
+      "id": "v4",
+      "folder": "v4_last_step",
+      "parent": "v3",
+      "change": "Tắt AHU ở bước cuối ca tiện nghi",
+      "description": "Ở cuối ca thông thường, lệnh hiện tại tác động lên nhiệt độ ở bước sau đã ra ngoài giờ tiện nghi. Tắt AHU, đóng van sưởi và đặt nước nóng ở mức chờ của v3 khi dự báo thả trôi vẫn trên sàn 273,15 K.",
+      "parity": null,
+      "screen": {
+        "cases": 5,
+        "steps": 1440,
+        "seed": 72001,
+        "mean": 0.007579265887577802,
+        "delta_vs_parent_pct": -0.21394331632358377,
+        "bootstrap_pct": [
+          -0.27550968797416253,
+          -0.15949428234015572
+        ],
+        "against": "v3",
+        "mean_parent": 0.007595515986370932,
+        "per_climate_pct": {
+          "Atlanta": -0.03907162176349788,
+          "Denver": -0.33204241659272604,
+          "Fairbanks": -0.18475593979313532,
+          "Phoenix": -0.26739961352343355,
+          "Singapore": -0.1982296131786132
+        },
+        "climate_counts": {
+          "Atlanta": 1,
+          "Denver": 1,
+          "Fairbanks": 1,
+          "Phoenix": 1,
+          "Singapore": 1
+        },
+        "passed": true,
+        "comfort_gate": true,
+        "component_delta": {
+          "comfort": 3.4883864749701615e-08,
+          "energy": -1.0228399304956998e-05,
+          "carbon": -6.056586738038849e-06
+        },
+        "failed_climates": [],
+        "missing_hourly": false,
+        "pairs_data": [
+          {
+            "case": "building_train_8/atlanta_1",
+            "parent": 0.0026689020466215477,
+            "candidate": 0.0026678592633086534,
+            "delta_pct": -0.03907162176349788
+          },
+          {
+            "case": "building_train_8/denver_6",
+            "parent": 0.004181872767912864,
+            "candidate": 0.004167987176515453,
+            "delta_pct": -0.33204241659272604
+          },
+          {
+            "case": "building_train_8/fairbanks_8",
+            "parent": 0.015220100189667896,
+            "candidate": 0.015191980150525019,
+            "delta_pct": -0.18475593979313532
+          },
+          {
+            "case": "building_train_8/phoenix_4",
+            "parent": 0.009643314199315177,
+            "candidate": 0.009617528014415358,
+            "delta_pct": -0.26739961352343355
+          },
+          {
+            "case": "building_train_8/singapore_7",
+            "parent": 0.0062633907283371724,
+            "candidate": 0.0062509748331245245,
+            "delta_pct": -0.1982296131786132
+          }
+        ]
+      },
+      "dev": {
+        "pairs": 14,
+        "steps": 8640,
+        "seed": 71004,
+        "mean": null,
+        "delta_vs_parent_pct": null,
+        "bootstrap_pct": null,
+        "per_climate_pct": null,
+        "status": "Đang chấm đủ 14 cặp sau khi kiểm tra chéo v3 đã khớp."
+      },
+      "kaggle": {
+        "public": null,
+        "submitted": null,
+        "notebook": null,
+        "sha256": null
+      },
+      "decision": null,
+      "report": "reports/versions/v4.md",
+      "decision_reason": "Cần hoàn tất 14 cặp phát triển để áp dụng điều kiện qua.",
+      "results_from": {},
+      "packaged": {
+        "building": "building_0850",
+        "weather": "denver_5",
+        "rooms": 43,
+        "seed": 52169,
+        "steps": 2016,
+        "notebook": "kaggle_submission/v4_last_step.ipynb",
+        "sha256": "c08267b472e9d635892d5720ca526073a497f9f732c1bbf8948c67d639df0bca",
+        "ok": true,
+        "against": [
+          "policy Python v4"
+        ]
+      }
+    },
+    {
+      "id": "v5",
+      "folder": "v5_tank_drain",
+      "parent": "v4",
+      "change": "Hạ điểm đặt nước nóng trong giờ cuối khi van còn dư",
+      "description": "Trong 1 giờ trước khi hết ca, đặt nước nóng ở 310 K khi mọi van sưởi mở dưới 95%. Bồn tiếp tục cấp nhiệt còn lại cho coil trong khi lệnh bơm và van vẫn do controller cha chọn.",
+      "parity": null,
+      "screen": {
+        "cases": 5,
+        "steps": 1440,
+        "seed": 72001,
+        "mean": 0.007579265887577802,
+        "delta_vs_parent_pct": 0.0,
+        "bootstrap_pct": [
+          0.0,
+          0.0
+        ],
+        "against": "v4",
+        "mean_parent": 0.007579265887577802,
+        "per_climate_pct": {
+          "Atlanta": 0.0,
+          "Denver": 0.0,
+          "Fairbanks": 0.0,
+          "Phoenix": 0.0,
+          "Singapore": 0.0
+        },
+        "climate_counts": {
+          "Atlanta": 1,
+          "Denver": 1,
+          "Fairbanks": 1,
+          "Phoenix": 1,
+          "Singapore": 1
+        },
+        "passed": false,
+        "comfort_gate": true,
+        "component_delta": {
+          "comfort": 0.0,
+          "energy": 0.0,
+          "carbon": 0.0
+        },
+        "failed_climates": [],
+        "missing_hourly": false,
+        "pairs_data": [
+          {
+            "case": "building_train_8/atlanta_1",
+            "parent": 0.0026678592633086534,
+            "candidate": 0.0026678592633086534,
+            "delta_pct": 0.0
+          },
+          {
+            "case": "building_train_8/denver_6",
+            "parent": 0.004167987176515453,
+            "candidate": 0.004167987176515453,
+            "delta_pct": 0.0
+          },
+          {
+            "case": "building_train_8/fairbanks_8",
+            "parent": 0.015191980150525019,
+            "candidate": 0.015191980150525019,
+            "delta_pct": 0.0
+          },
+          {
+            "case": "building_train_8/phoenix_4",
+            "parent": 0.009617528014415358,
+            "candidate": 0.009617528014415358,
+            "delta_pct": 0.0
+          },
+          {
+            "case": "building_train_8/singapore_7",
+            "parent": 0.0062509748331245245,
+            "candidate": 0.0062509748331245245,
+            "delta_pct": 0.0
+          }
+        ],
+        "observation": "Lệnh nước nóng thay đổi trên cả 5 kịch bản. Cơ chế kích hoạt 4–48 bước mỗi lượt và điểm của từng thành phần khớp với v4."
+      },
+      "dev": {
+        "pairs": 14,
+        "steps": 8640,
+        "seed": 71004,
+        "mean": null,
+        "delta_vs_parent_pct": null,
+        "bootstrap_pct": null,
+        "per_climate_pct": null,
+        "status": "Đã xếp lượt chấm dev sau khi có đủ 14 cặp đối chứng v4."
+      },
+      "kaggle": {
+        "public": null,
+        "submitted": null,
+        "notebook": null,
+        "sha256": null
+      },
+      "decision": null,
+      "report": "reports/versions/v5.md",
+      "decision_reason": "Cần hoàn tất 14 cặp phát triển để áp dụng điều kiện qua.",
+      "results_from": {},
+      "packaged": {
+        "building": "building_0850",
+        "weather": "denver_5",
+        "rooms": 43,
+        "seed": 52169,
+        "steps": 2016,
+        "notebook": "kaggle_submission/v5_tank_drain.ipynb",
+        "sha256": "cd57dfb134b6fbe3f84692dca5f0ce02e14f973cfd87aa432d4777c378c85a5b",
+        "ok": true,
+        "against": [
+          "policy Python v5"
+        ]
+      }
+    }
+  ],
+  "rejected": [
+    {
+      "id": "e2",
+      "change": "E2 · Khởi động muộn",
+      "result": "ColdTank +9.545% trên 5 cặp screen. Biến thể HBD +9.53% ở Fairbanks và +3.24% ở Phoenix trên 2 cặp thử nhanh.",
+      "public": null,
+      "source": "reports/energy/e2.md"
+    },
+    {
+      "id": "e2b",
+      "change": "E2b · Làm ấm từ từ đêm lạnh",
+      "result": "Fairbanks +10.70% trên 1 cặp thử nhanh.",
+      "public": null,
+      "source": "experiments/energy/kaggle_phases.json"
+    },
+    {
+      "id": "e3",
+      "change": "E3 · Làm mát đêm",
+      "result": "Không kích hoạt trên 2 cặp thử nhanh.",
+      "public": null,
+      "source": "docs/score_improvement_plan.md"
+    },
+    {
+      "id": "e4",
+      "change": "E4 · Biên tiện nghi thích nghi",
+      "result": "Nộp thử trên Kaggle.",
+      "public": 0.00955,
+      "source": "docs/score_improvement_plan.md"
+    },
+    {
+      "id": "p6",
+      "change": "P6 · Nhận biết phòng trống",
+      "result": "Nộp thử trên Kaggle.",
+      "public": 0.00954,
+      "source": "docs/score_improvement_plan.md"
+    }
+  ]
+}
