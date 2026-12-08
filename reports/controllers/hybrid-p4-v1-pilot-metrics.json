@@ -1,0 +1,15 @@
+{
+  "pilot_run_id": "hybrid-p4-v1-pilot",
+  "pilot_scenario_wall_seconds": {
+    "building_train_8/fairbanks_8": 547.562,
+    "building_train_2/phoenix_6": 1498.264
+  },
+  "pilot_elapsed_wall_seconds": 1501.0,
+  "pilot_output_bytes": 27636159,
+  "observed_max_evaluator_working_set_gb": 0.678,
+  "sampled_min_free_ram_gb": 0.598,
+  "p2_pid_water_30_episode_estimate_hours": 7.266684641043345,
+  "hybrid_to_pid_water_runtime_ratio_on_two_pilot_cases": 1.1163863759394346,
+  "estimated_full_run_hours_at_one_worker": 8.11242773150913,
+  "estimate_note": "Projected from P2 measured per-episode runtimes scaled by hybrid/pid_water ratio on two full-horizon representative scenarios; not a measured 30-scenario runtime."
+}

@@ -1,0 +1,182 @@
+{
+  "building_train_1/atlanta_2": {
+    "bang_bang": -1752.181249959831,
+    "fixed_setpoint": -221.30867799503642,
+    "pid": -226.63118015795635,
+    "pid_water": -212.35393881262098
+  },
+  "building_train_1/denver_7": {
+    "bang_bang": -1236.9972434043884,
+    "fixed_setpoint": -263.72644488584774,
+    "pid": -268.5368712639938,
+    "pid_water": -267.40222201812185
+  },
+  "building_train_1/fairbanks_1": {
+    "bang_bang": -2479.084863357246,
+    "fixed_setpoint": -1381.6506538856192,
+    "pid": -1362.922295336146,
+    "pid_water": -2607.412790940667
+  },
+  "building_train_1/phoenix_5": {
+    "bang_bang": -2324.182931084186,
+    "fixed_setpoint": -1045.6507202389766,
+    "pid": -1353.1905913776136,
+    "pid_water": -1092.9281093103928
+  },
+  "building_train_1/singapore_8": {
+    "bang_bang": -2193.3824936077,
+    "fixed_setpoint": -229.96448013597728,
+    "pid": -271.4522640828918,
+    "pid_water": -254.54678070123373
+  },
+  "building_train_2/atlanta_3": {
+    "bang_bang": -2302.669234406203,
+    "fixed_setpoint": -170.5123784199959,
+    "pid": -226.6490910523853,
+    "pid_water": -172.54575062795357
+  },
+  "building_train_2/denver_8": {
+    "bang_bang": -1842.7678742958233,
+    "fixed_setpoint": -806.0743693427066,
+    "pid": -635.9645699174762,
+    "pid_water": -356.90162469645884
+  },
+  "building_train_2/fairbanks_2": {
+    "bang_bang": -1611.1985424049199,
+    "fixed_setpoint": -822.334421489446,
+    "pid": -766.1190551234176,
+    "pid_water": -780.8016948326258
+  },
+  "building_train_2/phoenix_6": {
+    "bang_bang": -2610.1905790362507,
+    "fixed_setpoint": -1836.8447046164365,
+    "pid": -880.0550822302903,
+    "pid_water": -587.3861661062983
+  },
+  "building_train_2/singapore_1": {
+    "bang_bang": -2484.0750798126683,
+    "fixed_setpoint": -495.41723088602885,
+    "pid": -376.7631526217301,
+    "pid_water": -230.78114724021452
+  },
+  "building_train_4/atlanta_5": {
+    "bang_bang": -2187.5198801755905,
+    "fixed_setpoint": -239.98593443927803,
+    "pid": -259.1600531098811,
+    "pid_water": -255.7861526644656
+  },
+  "building_train_4/denver_2": {
+    "bang_bang": -1654.9746680520475,
+    "fixed_setpoint": -489.19933584940736,
+    "pid": -514.1620551087999,
+    "pid_water": -465.595816733241
+  },
+  "building_train_4/fairbanks_4": {
+    "bang_bang": -1529.9131872225553,
+    "fixed_setpoint": -270.8306811543589,
+    "pid": -285.52274319223216,
+    "pid_water": -284.49474074133286
+  },
+  "building_train_4/phoenix_8": {
+    "bang_bang": -1509.2704714860301,
+    "fixed_setpoint": -252.65010807430372,
+    "pid": -262.78716546094984,
+    "pid_water": -261.27811607439526
+  },
+  "building_train_4/singapore_3": {
+    "bang_bang": -2150.5154649484903,
+    "fixed_setpoint": -244.8988789321943,
+    "pid": -409.7199626073125,
+    "pid_water": -301.80486138522065
+  },
+  "building_train_5/atlanta_6": {
+    "bang_bang": -2578.6361455963925,
+    "fixed_setpoint": -176.89466127137484,
+    "pid": -356.9404274924309,
+    "pid_water": -262.2360456123488
+  },
+  "building_train_5/denver_3": {
+    "bang_bang": -2003.2378037888557,
+    "fixed_setpoint": -840.2676553554484,
+    "pid": -781.6547327288863,
+    "pid_water": -370.39603887695193
+  },
+  "building_train_5/fairbanks_5": {
+    "bang_bang": -1862.7901803412533,
+    "fixed_setpoint": -144.572747616794,
+    "pid": -146.9180474693767,
+    "pid_water": -145.83887074096128
+  },
+  "building_train_5/phoenix_1": {
+    "bang_bang": -1484.3085269075818,
+    "fixed_setpoint": -310.0390482253215,
+    "pid": -462.8995650645993,
+    "pid_water": -285.1734631226673
+  },
+  "building_train_5/singapore_4": {
+    "bang_bang": -2656.7100504469126,
+    "fixed_setpoint": -206.00165134486815,
+    "pid": -1620.9628686279757,
+    "pid_water": -700.8749707397947
+  },
+  "building_train_7/atlanta_8": {
+    "bang_bang": -2004.6365033821203,
+    "fixed_setpoint": -511.5873719631927,
+    "pid": -785.4580569947138,
+    "pid_water": -407.9966310478194
+  },
+  "building_train_7/denver_5": {
+    "bang_bang": -2195.9537011589855,
+    "fixed_setpoint": -1160.0924399427167,
+    "pid": -381.3668701609713,
+    "pid_water": -310.19220740712217
+  },
+  "building_train_7/fairbanks_7": {
+    "bang_bang": -1823.6618935763836,
+    "fixed_setpoint": -709.2366016054584,
+    "pid": -762.9028779845394,
+    "pid_water": -461.0947645457927
+  },
+  "building_train_7/phoenix_3": {
+    "bang_bang": -2433.777564542601,
+    "fixed_setpoint": -1343.2472605929652,
+    "pid": -431.6669893679209,
+    "pid_water": -372.8784124472759
+  },
+  "building_train_7/singapore_6": {
+    "bang_bang": -2403.871831798926,
+    "fixed_setpoint": -226.93047759297406,
+    "pid": -382.6116795651469,
+    "pid_water": -300.67988972858984
+  },
+  "building_train_8/atlanta_1": {
+    "bang_bang": -1970.5049864372704,
+    "fixed_setpoint": -295.0096480038919,
+    "pid": -769.158202924009,
+    "pid_water": -258.3904070891076
+  },
+  "building_train_8/denver_6": {
+    "bang_bang": -2212.0496703763492,
+    "fixed_setpoint": -176.3662529919202,
+    "pid": -177.32801028202903,
+    "pid_water": -176.6540649983226
+  },
+  "building_train_8/fairbanks_8": {
+    "bang_bang": -1651.8422030811198,
+    "fixed_setpoint": -672.737980776059,
+    "pid": -638.794661434833,
+    "pid_water": -962.6514144052053
+  },
+  "building_train_8/phoenix_4": {
+    "bang_bang": -2831.9504990279675,
+    "fixed_setpoint": -1634.3735082987114,
+    "pid": -1571.1332475989475,
+    "pid_water": -1317.9031763071835
+  },
+  "building_train_8/singapore_7": {
+    "bang_bang": -2612.7682574819773,
+    "fixed_setpoint": -208.63302741283678,
+    "pid": -950.9051872386481,
+    "pid_water": -535.3186859808629
+  }
+}

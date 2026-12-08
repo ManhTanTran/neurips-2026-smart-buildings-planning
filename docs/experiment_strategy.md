@@ -32,13 +32,13 @@ Không ghi số benchmark cho đến khi evaluator chạy thực tế. File base
 - Tạo một final transfer check bằng building seeds độc lập (`building_0500` trở đi) kết hợp weather inputs không xuất hiện trong training manifest. Starter kit cho phép sinh building từ seed; có thể dùng Minneapolis public weather input làm trạm proxy vì không có trong manifest. Đây là proxy OOD duy nhất được ship, không phải đảm bảo đại diện cho Kaggle hidden stations.
 - Các strip IDs chưa dùng trong manifest có thể dành làm validation cùng station; hiện danh sách còn lại là:
 
-  | Station | Strips không có trong `training_set.yaml` |
-  |---|---|
-  | Atlanta | `atlanta_4`, `atlanta_7` |
-  | Denver | `denver_1`, `denver_4` |
-  | Fairbanks | `fairbanks_3`, `fairbanks_6` |
-  | Phoenix | `phoenix_2`, `phoenix_7` |
-  | Singapore | `singapore_2`, `singapore_5` |
+  | Station   | Strips không có trong `training_set.yaml` |
+  | --------- | --------------------------------------------- |
+  | Atlanta   | `atlanta_4`, `atlanta_7`                  |
+  | Denver    | `denver_1`, `denver_4`                    |
+  | Fairbanks | `fairbanks_3`, `fairbanks_6`              |
+  | Phoenix   | `phoenix_2`, `phoenix_7`                  |
+  | Singapore | `singapore_2`, `singapore_5`              |
 
   Dùng một tập con được chốt trước để giới hạn chi phí; không nhân tất cả building seeds × 48 weather strips nếu không có lý do và ngân sách.
 
@@ -62,18 +62,18 @@ Không ghi số benchmark cho đến khi evaluator chạy thực tế. File base
 
 Thay từng thành phần trên cùng split và cùng horizon; sau ablation đơn mới thử interaction có giả thuyết rõ.
 
-| Nhóm | So sánh | Câu hỏi |
-|---|---|---|
-| Comparator | `bang_bang`, `fixed_setpoint`, `pid`, `pid_water`, candidate | Candidate cải thiện primary metric trên scenario nào? |
-| Zone actuation | Damper per-zone vs AHU-level; reheat binary vs proportional | Điều khiển zone có giảm overshoot/comfort regret mà không tăng energy quá mức? |
-| AHU aggregation | Mean vs max/quantile/occupancy-flow weighted demand | Average có bỏ sót zone outlier? |
-| Fan | Static pressure fixed vs effort/demand reset | Fan energy giảm mà recovery time/comfort có xấu đi không? |
-| Air-side cooling | Supply-air temperature reset; recirculation/economizer policy | Khi nào outdoor air tiết kiệm chiller hơn fan energy? |
-| Water loop | Fixed hot-water temperature vs demand reset; pump on/off/pressure | Có giữ capacity khi trời lạnh mà tránh loop quá nóng ở shoulder/mild conditions? |
-| Switching | Không hysteresis vs hysteresis/deadband dwell | Có giảm actuator chatter và energy spike? |
-| Temporal | Comfort schedule only vs comfort-now/soon/trend features | Dự báo lịch có giúp transition mà không cần nhãn calendar cụ thể? |
-| Predictive | Rule-based vs short thermal trend vs model-based MPC | Prediction value có vượt model error và compute cost? |
-| Dynamics learner | Persistence vs Ridge/linear vs nonlinear sklearn | Mô hình nonlinear có generalize qua group holdout không? |
+| Nhóm            | So sánh                                                             | Câu hỏi                                                                                 |
+| ---------------- | -------------------------------------------------------------------- | ----------------------------------------------------------------------------------------- |
+| Comparator       | `bang_bang`, `fixed_setpoint`, `pid`, `pid_water`, candidate | Candidate cải thiện primary metric trên scenario nào?                                 |
+| Zone actuation   | Damper per-zone vs AHU-level; reheat binary vs proportional          | Điều khiển zone có giảm overshoot/comfort regret mà không tăng energy quá mức?  |
+| AHU aggregation  | Mean vs max/quantile/occupancy-flow weighted demand                  | Average có bỏ sót zone outlier?                                                        |
+| Fan              | Static pressure fixed vs effort/demand reset                         | Fan energy giảm mà recovery time/comfort có xấu đi không?                           |
+| Air-side cooling | Supply-air temperature reset; recirculation/economizer policy        | Khi nào outdoor air tiết kiệm chiller hơn fan energy?                                 |
+| Water loop       | Fixed hot-water temperature vs demand reset; pump on/off/pressure    | Có giữ capacity khi trời lạnh mà tránh loop quá nóng ở shoulder/mild conditions? |
+| Switching        | Không hysteresis vs hysteresis/deadband dwell                       | Có giảm actuator chatter và energy spike?                                              |
+| Temporal         | Comfort schedule only vs comfort-now/soon/trend features             | Dự báo lịch có giúp transition mà không cần nhãn calendar cụ thể?              |
+| Predictive       | Rule-based vs short thermal trend vs model-based MPC                 | Prediction value có vượt model error và compute cost?                                 |
+| Dynamics learner | Persistence vs Ridge/linear vs nonlinear sklearn                     | Mô hình nonlinear có generalize qua group holdout không?                              |
 
 Với mỗi ablation: ghi hypothesis, thay đổi duy nhất, scenario/fold, metric chính, diagnostics, runtime và quyết định giữ/bỏ. Không ghi trước kết quả.
 

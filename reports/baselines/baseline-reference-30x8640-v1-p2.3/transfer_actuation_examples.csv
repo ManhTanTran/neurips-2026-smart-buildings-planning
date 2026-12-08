@@ -1,0 +1,3 @@
+stress_selection,scenario_key,weather_station,window_oat_mean_c,window_oat_min_c,window_oat_max_c,scenario_score,avg_zone_temp_k,ahu_active_command_steps,nonzero_airflow_steps,steps,ahu_log_path
+coldest_mean_oat_station,building_train_1/fairbanks_1,fairbanks,-21.4075,-42.0,1.1,5.071620657153434,266.38049924063057,0,0,8640,experiments/baselines/baseline-reference-30x8640-v1/building_train_1/fairbanks_1/transfer/ahu_log.csv
+highest_oat_extreme_station,building_train_2/phoenix_6,phoenix,33.14958333333333,23.9,42.8,5.046155590241203,322.8631351330234,0,0,8640,experiments/baselines/baseline-reference-30x8640-v1/building_train_2/phoenix_6/transfer/ahu_log.csv

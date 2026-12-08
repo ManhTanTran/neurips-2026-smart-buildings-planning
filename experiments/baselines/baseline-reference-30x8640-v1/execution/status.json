@@ -1,0 +1,231 @@
+{
+  "run_id": "baseline-reference-30x8640-v1",
+  "started_at_utc": "2026-11-25T15:22:53+00:00",
+  "finished_at_utc": "2026-11-26T04:04:22+00:00",
+  "status": "completed",
+  "workers": 3,
+  "pilot_runtime_estimate": {
+    "source": "D:\\Work\\Machine learning\\experiments\\baselines\\baseline-reference-30x8640-v1-pilot\\execution\\pilot_execution.json",
+    "pilot_episode_count": 2,
+    "pilot_mean_wall_seconds_per_episode": 840.21,
+    "expected_episode_count": 150,
+    "estimated_serial_seconds": 126031.5,
+    "workers": 3,
+    "ideal_parallel_seconds": 42010.5,
+    "assumption": "ideal worker scaling; excludes queue, plotting variance, and interruption overhead"
+  },
+  "source_integrity_before_run": {
+    "head": "1fb75606d12e016463fbc63de704967c5b2bf9d5",
+    "working_tree_clean": true,
+    "source_sha256": {
+      "smart_buildings/training_set.yaml": "2af1656ef29b062c52698e60afbd3baada1f26541840466153f32f8d706d8188",
+      "pyproject.toml": "450294266ca159cc1b95d2f40ebf2fce81eabcee96795c01256c7bbffe557f67",
+      "uv.lock": "890e43495d82b0b6cc3495f8b96f54473c1dc9a2e3940b9a458f7259f2733b07",
+      "smart_buildings/evaluate.py": "a2f396b4531fee7e842a403344401f698e2e3cc6ec775d6c6d2194efd71a1c85",
+      "score_leaderboard.py": "2a0a0f03d5e39de44c8bc644f9bed29357c1b7a11c804bb45a0188a0010404fb",
+      "baseline_returns.json": "2c5b597bc4844850ccdec2a312117d85a434dc16581f694f440e3418e65fb8ca"
+    }
+  },
+  "infrastructure_error": null,
+  "scenario_group_results": [
+    {
+      "scenario": "building_train_1/denver_7",
+      "status": "completed",
+      "wall_seconds": 3921.160734,
+      "log": "D:\\Work\\Machine learning\\experiments\\baselines\\baseline-reference-30x8640-v1\\execution\\logs\\building_train_1__denver_7__20261125T222253-6a0a5a78.log"
+    },
+    {
+      "scenario": "building_train_1/atlanta_2",
+      "status": "completed",
+      "wall_seconds": 3951.307287,
+      "log": "D:\\Work\\Machine learning\\experiments\\baselines\\baseline-reference-30x8640-v1\\execution\\logs\\building_train_1__atlanta_2__20261125T222253-4c5e56fc.log"
+    },
+    {
+      "scenario": "building_train_1/fairbanks_1",
+      "status": "completed",
+      "wall_seconds": 3970.442385,
+      "log": "D:\\Work\\Machine learning\\experiments\\baselines\\baseline-reference-30x8640-v1\\execution\\logs\\building_train_1__fairbanks_1__20261125T222253-e2cc80bd.log"
+    },
+    {
+      "scenario": "building_train_1/phoenix_5",
+      "status": "completed",
+      "wall_seconds": 4052.051866,
+      "log": "D:\\Work\\Machine learning\\experiments\\baselines\\baseline-reference-30x8640-v1\\execution\\logs\\building_train_1__phoenix_5__20261125T232816-14d4ed0d.log"
+    },
+    {
+      "scenario": "building_train_1/singapore_8",
+      "status": "completed",
+      "wall_seconds": 4059.927626,
+      "log": "D:\\Work\\Machine learning\\experiments\\baselines\\baseline-reference-30x8640-v1\\execution\\logs\\building_train_1__singapore_8__20261125T232846-70ef7294.log"
+    },
+    {
+      "scenario": "building_train_2/atlanta_3",
+      "status": "completed",
+      "wall_seconds": 7294.79565,
+      "log": "D:\\Work\\Machine learning\\experiments\\baselines\\baseline-reference-30x8640-v1\\execution\\logs\\building_train_2__atlanta_3__20261125T232905-0c01bb84.log"
+    },
+    {
+      "scenario": "building_train_2/denver_8",
+      "status": "completed",
+      "wall_seconds": 7175.089467,
+      "log": "D:\\Work\\Machine learning\\experiments\\baselines\\baseline-reference-30x8640-v1\\execution\\logs\\building_train_2__denver_8__20261126T003549-f8388b31.log"
+    },
+    {
+      "scenario": "building_train_2/fairbanks_2",
+      "status": "completed",
+      "wall_seconds": 7140.225607,
+      "log": "D:\\Work\\Machine learning\\experiments\\baselines\\baseline-reference-30x8640-v1\\execution\\logs\\building_train_2__fairbanks_2__20261126T003627-2853ad33.log"
+    },
+    {
+      "scenario": "building_train_2/phoenix_6",
+      "status": "completed",
+      "wall_seconds": 7248.058046,
+      "log": "D:\\Work\\Machine learning\\experiments\\baselines\\baseline-reference-30x8640-v1\\execution\\logs\\building_train_2__phoenix_6__20261126T013043-f0e410be.log"
+    },
+    {
+      "scenario": "building_train_4/atlanta_5",
+      "status": "completed",
+      "wall_seconds": 5204.636716,
+      "log": "D:\\Work\\Machine learning\\experiments\\baselines\\baseline-reference-30x8640-v1\\execution\\logs\\building_train_4__atlanta_5__20261126T023532-b796fa5b.log"
+    },
+    {
+      "scenario": "building_train_2/singapore_1",
+      "status": "completed",
+      "wall_seconds": 7229.390728,
+      "log": "D:\\Work\\Machine learning\\experiments\\baselines\\baseline-reference-30x8640-v1\\execution\\logs\\building_train_2__singapore_1__20261126T023527-2abebc8e.log"
+    },
+    {
+      "scenario": "building_train_4/denver_2",
+      "status": "completed",
+      "wall_seconds": 5165.851174,
+      "log": "D:\\Work\\Machine learning\\experiments\\baselines\\baseline-reference-30x8640-v1\\execution\\logs\\building_train_4__denver_2__20261126T033133-dc7ab8a9.log"
+    },
+    {
+      "scenario": "building_train_4/fairbanks_4",
+      "status": "completed",
+      "wall_seconds": 5186.343261,
+      "log": "D:\\Work\\Machine learning\\experiments\\baselines\\baseline-reference-30x8640-v1\\execution\\logs\\building_train_4__fairbanks_4__20261126T040219-09c67383.log"
+    },
+    {
+      "scenario": "building_train_4/phoenix_8",
+      "status": "completed",
+      "wall_seconds": 5168.789855,
+      "log": "D:\\Work\\Machine learning\\experiments\\baselines\\baseline-reference-30x8640-v1\\execution\\logs\\building_train_4__phoenix_8__20261126T043558-fd3856b1.log"
+    },
+    {
+      "scenario": "building_train_4/singapore_3",
+      "status": "completed",
+      "wall_seconds": 5176.013405,
+      "log": "D:\\Work\\Machine learning\\experiments\\baselines\\baseline-reference-30x8640-v1\\execution\\logs\\building_train_4__singapore_3__20261126T045740-8b56e097.log"
+    },
+    {
+      "scenario": "building_train_5/atlanta_6",
+      "status": "completed",
+      "wall_seconds": 5565.07928,
+      "log": "D:\\Work\\Machine learning\\experiments\\baselines\\baseline-reference-30x8640-v1\\execution\\logs\\building_train_5__atlanta_6__20261126T052847-6897ae08.log"
+    },
+    {
+      "scenario": "building_train_5/denver_3",
+      "status": "completed",
+      "wall_seconds": 5587.529945,
+      "log": "D:\\Work\\Machine learning\\experiments\\baselines\\baseline-reference-30x8640-v1\\execution\\logs\\building_train_5__denver_3__20261126T060209-bdb67605.log"
+    },
+    {
+      "scenario": "building_train_5/fairbanks_5",
+      "status": "completed",
+      "wall_seconds": 5618.991999,
+      "log": "D:\\Work\\Machine learning\\experiments\\baselines\\baseline-reference-30x8640-v1\\execution\\logs\\building_train_5__fairbanks_5__20261126T062358-3b3b4db2.log"
+    },
+    {
+      "scenario": "building_train_5/phoenix_1",
+      "status": "completed",
+      "wall_seconds": 5518.884778,
+      "log": "D:\\Work\\Machine learning\\experiments\\baselines\\baseline-reference-30x8640-v1\\execution\\logs\\building_train_5__phoenix_1__20261126T070134-33eabb0e.log"
+    },
+    {
+      "scenario": "building_train_7/atlanta_8",
+      "status": "completed",
+      "wall_seconds": 2464.584234,
+      "log": "D:\\Work\\Machine learning\\experiments\\baselines\\baseline-reference-30x8640-v1\\execution\\logs\\building_train_7__atlanta_8__20261126T075739-7d4644f4.log"
+    },
+    {
+      "scenario": "building_train_5/singapore_4",
+      "status": "completed",
+      "wall_seconds": 5671.162177,
+      "log": "D:\\Work\\Machine learning\\experiments\\baselines\\baseline-reference-30x8640-v1\\execution\\logs\\building_train_5__singapore_4__20261126T073518-ec41f31a.log"
+    },
+    {
+      "scenario": "building_train_7/denver_5",
+      "status": "completed",
+      "wall_seconds": 2585.171584,
+      "log": "D:\\Work\\Machine learning\\experiments\\baselines\\baseline-reference-30x8640-v1\\execution\\logs\\building_train_7__denver_5__20261126T083335-e2af3eb7.log"
+    },
+    {
+      "scenario": "building_train_7/fairbanks_7",
+      "status": "completed",
+      "wall_seconds": 2567.153762,
+      "log": "D:\\Work\\Machine learning\\experiments\\baselines\\baseline-reference-30x8640-v1\\execution\\logs\\building_train_7__fairbanks_7__20261126T083845-3709997d.log"
+    },
+    {
+      "scenario": "building_train_7/phoenix_3",
+      "status": "completed",
+      "wall_seconds": 2494.922131,
+      "log": "D:\\Work\\Machine learning\\experiments\\baselines\\baseline-reference-30x8640-v1\\execution\\logs\\building_train_7__phoenix_3__20261126T090952-bc8c2876.log"
+    },
+    {
+      "scenario": "building_train_7/singapore_6",
+      "status": "completed",
+      "wall_seconds": 2473.111833,
+      "log": "D:\\Work\\Machine learning\\experiments\\baselines\\baseline-reference-30x8640-v1\\execution\\logs\\building_train_7__singapore_6__20261126T091641-6ead6224.log"
+    },
+    {
+      "scenario": "building_train_8/atlanta_1",
+      "status": "completed",
+      "wall_seconds": 2207.223129,
+      "log": "D:\\Work\\Machine learning\\experiments\\baselines\\baseline-reference-30x8640-v1\\execution\\logs\\building_train_8__atlanta_1__20261126T092133-797ccb0f.log"
+    },
+    {
+      "scenario": "building_train_8/denver_6",
+      "status": "completed",
+      "wall_seconds": 2358.301219,
+      "log": "D:\\Work\\Machine learning\\experiments\\baselines\\baseline-reference-30x8640-v1\\execution\\logs\\building_train_8__denver_6__20261126T095128-64457395.log"
+    },
+    {
+      "scenario": "building_train_8/fairbanks_8",
+      "status": "completed",
+      "wall_seconds": 2336.208265,
+      "log": "D:\\Work\\Machine learning\\experiments\\baselines\\baseline-reference-30x8640-v1\\execution\\logs\\building_train_8__fairbanks_8__20261126T095756-35ee4c15.log"
+    },
+    {
+      "scenario": "building_train_8/phoenix_4",
+      "status": "completed",
+      "wall_seconds": 2363.152716,
+      "log": "D:\\Work\\Machine learning\\experiments\\baselines\\baseline-reference-30x8640-v1\\execution\\logs\\building_train_8__phoenix_4__20261126T095823-9c9ac6c5.log"
+    },
+    {
+      "scenario": "building_train_8/singapore_7",
+      "status": "completed",
+      "wall_seconds": 1975.922099,
+      "log": "D:\\Work\\Machine learning\\experiments\\baselines\\baseline-reference-30x8640-v1\\execution\\logs\\building_train_8__singapore_7__20261126T103047-7a14b34b.log"
+    }
+  ],
+  "validation": {
+    "run_id": "baseline-reference-30x8640-v1",
+    "results_dir": "D:\\Work\\Machine learning\\experiments\\baselines\\baseline-reference-30x8640-v1",
+    "manifest_sha256": "4259282cc0d4a3d658769f41a2a48c87c5b97e006463b35b13be79bb84019cfd",
+    "expected_steps_per_episode": 8640,
+    "expected_episode_count": 150,
+    "actual_summary_count": 150,
+    "completed_episode_count": 150,
+    "missing_episode_count": 0,
+    "output_bytes": 1930303159,
+    "source_integrity": {
+      "checked": true,
+      "head": "1fb75606d12e016463fbc63de704967c5b2bf9d5",
+      "working_tree_clean": true,
+      "errors": []
+    },
+    "passed": true,
+    "errors": []
+  }
+}

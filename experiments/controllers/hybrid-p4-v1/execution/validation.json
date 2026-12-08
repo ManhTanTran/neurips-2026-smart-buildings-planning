@@ -1,0 +1,27 @@
+{
+  "validated_at_utc": "2026-11-29T15:12:03+00:00",
+  "source_integrity_before_run": {
+    "head": "1fb75606d12e016463fbc63de704967c5b2bf9d5",
+    "branch": "codex/local-dev",
+    "working_tree_porcelain": "?? smart_buildings/baselines/hybrid_policy.py\n?? smart_buildings/baselines/hybrid_policy_test.py\n?? smart_buildings/baselines/policy_features.py\n?? smart_buildings/baselines/policy_features_test.py",
+    "source_hashes_passed": true
+  },
+  "source_integrity_after_run": {
+    "head": "1fb75606d12e016463fbc63de704967c5b2bf9d5",
+    "branch": "codex/local-dev",
+    "working_tree_porcelain": "?? smart_buildings/baselines/hybrid_policy.py\n?? smart_buildings/baselines/hybrid_policy_test.py\n?? smart_buildings/baselines/policy_features.py\n?? smart_buildings/baselines/policy_features_test.py",
+    "source_hashes_passed": true
+  },
+  "validation": {
+    "run_id": "hybrid-p4-v1",
+    "manifest_sha256": "451c1c9cbedf0f987c4bfa1c5a942349a2a59d8ae39de765ca77ab32b79ae9ed",
+    "expected_steps_per_episode": 8640,
+    "expected_episode_count": 30,
+    "actual_summary_count": 30,
+    "completed_episode_count": 30,
+    "missing_episode_count": 0,
+    "output_bytes": 386347562,
+    "passed": true,
+    "errors": []
+  }
+}

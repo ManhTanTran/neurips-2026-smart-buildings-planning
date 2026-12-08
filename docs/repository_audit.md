@@ -8,7 +8,7 @@
 
 `D:\Work\Machine learning` ban đầu trống và không phải Git checkout; tìm kiếm trong `D:\Work` cũng không thấy bản starter kit khác. Vì vậy, các phát hiện dưới đây đến từ bản clone chỉ đọc tại `D:\Temp\smart-buildings-starter-kit-audit-20261120`, không phải một bản source có sẵn trong workspace. Ba tài liệu kế hoạch được lưu tại `D:\Work\Machine learning\docs\`. Không có source code nào bị sửa.
 
-Các link mã nguồn bên dưới trỏ đến repository chính thức. Trước khi làm việc triển khai, cần đưa đúng starter kit vào workspace hoặc xác nhận workspace dự kiến; không nên mặc định rằng commit `main` mới nhất sau ngày kiểm toán vẫn giống commit đã đọc.
+Các link mã nguồn bên dưới trỏ đến repository chính thức. Repository Setup đã hoàn tất ngày 2026-11-21; checkout local được ghim vào đúng commit đã kiểm toán, thay vì giả định `main` mới nhất vẫn giữ nguyên.
 
 ## 1. Cấu trúc thực tế
 
@@ -99,7 +99,7 @@ Các weather strip có tên `<station>_<n>`. Không được dùng strip/station
 
 ## 3. Observation và normalization
 
-Observation là `float32` một chiều và thay đổi chiều theo scenario. `transfer_policy.py` ghi rõ độ dài 352 cho `building_train_1` và 271 cho `building_train_8`; không hardcode hai con số này cho các policy khác.
+Observation là `float32` một chiều và thay đổi chiều theo scenario. Docstring trong `transfer_policy.py` ghi 352 cho `building_train_1` và 271 cho `building_train_8`; lượt runtime P1.2 tại commit đã pin đo được 283 trường cho `building_train_8 / atlanta_1`. Vì vậy giá trị 271 trong docstring không khớp runtime hiện tại; `building_train_1` chưa được chạy lại trong P1.2. Dùng `observation_field_names` runtime làm nguồn sự thật và không hardcode chiều observation.
 
 Các nhóm trường trong `environment.py` và metadata:
 
@@ -195,15 +195,24 @@ Competition overview mô tả evaluation trên các building/weather scenario ch
 | Field names và normalization path | Đã đọc source environment/normalizer/config | Feature map cụ thể nên được sinh từ metadata runtime |
 | Reward/scorer | Đã đọc implementation và `score_leaderboard.py` | Chưa chạy score hoặc baseline |
 | Kaggle notebook limits và metric | Đã đọc competition overview | Rules tab và notebook I/O template chưa đọc được |
-| Local working repository | Không có | Workspace ban đầu trống; source audit dùng clone tạm ở `D:\Temp` |
+| Local working repository | Ban đầu chưa có checkout | Audit ngày 2026-11-20 dùng clone tạm ở `D:\Temp`; checkout workspace được thiết lập riêng ngày 2026-11-21 như ghi bên dưới |
 | Dữ liệu hidden evaluation | Không truy cập và không dùng | Không có kết quả Kaggle hidden set nào trong tài liệu này |
 
 ### Bất định cần quản lý
 
 1. Kaggle overview hiện mô tả unseen weather stations, trong khi bộ generator local có sáu trạm nguồn (một trạm Minneapolis chưa được dùng trong training manifest) và README nói weather strips held out. Phân phối chính xác giữa “trạm chưa thấy” và “strip mới từ trạm” cần xác nhận trong tab Rules/Code; kế hoạch dùng Minneapolis như một public proxy, không gọi đó là bản sao hoàn hảo hidden test.
 2. Các shape action đã suy ra bằng cấu hình; chưa chạy `run_environment.py` để đối chiếu action spec/runtime metadata của cả sáu tòa nhà.
-3. Không có local starter-kit checkout trong workspace; mọi triển khai tiếp theo cần workspace đúng hoặc clone rõ ràng.
+3. Tại thời điểm kiểm toán chưa có local starter-kit checkout trong workspace. Việc này đã được xử lý trong Repository Setup ngày 2026-11-21; xem trạng thái checkout bên dưới.
 4. Các giới hạn Notebook có thể thay đổi theo rule update; xác minh lại trước khi nộp.
+
+## Repository Setup đã hoàn tất (2026-11-21)
+
+- Checkout: `D:\Work\Machine learning\starter-kit`.
+- Remote `origin`: `https://github.com/smart-buildings-2026/starter-kit.git`.
+- Branch: `codex/local-dev`.
+- HEAD: `1fb75606d12e016463fbc63de704967c5b2bf9d5`; working tree của checkout sạch.
+- Đã xác nhận các file: `README.md`, `smart_buildings/training_set.yaml`, `smart_buildings/run_environment.py`, `smart_buildings/evaluate.py`, `smart_buildings/baselines/transfer_policy.py`, `score_leaderboard.py`, `baseline_returns.json`; các thư mục `smart_buildings/buildings/`, `smart_buildings/weather/`, `smart_buildings/training_scenarios/` cũng tồn tại.
+- Checkout vẫn là repo riêng lồng trong workspace. Script dùng đường dẫn tương đối tới thư mục con `starter-kit/`; không có simulator source nào bị sửa và không có push nào lên upstream.
 
 ## Nguồn
 
