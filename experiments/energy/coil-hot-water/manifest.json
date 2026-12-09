@@ -1,0 +1,47 @@
+{
+  "ngay_khoa": "2026-12-10",
+  "base_commit": "c99ec4ab0fbcab41c2077017dad69dce5a10839c",
+  "phase4_commit": "b2598ab1393a0c5d476dbaf250dd0c52c183cce0",
+  "starter_commit": "1fb75606d12e016463fbc63de704967c5b2bf9d5",
+  "baseline": {
+    "notebook": "kaggle_submission/energy-hbd-cma.ipynb",
+    "sha256": "46c55036e8ac88abaf085abbc98c53232c4f4e192bd76c95bfb0d5ad2422130b",
+    "kaggle": 0.00944
+  },
+  "seed": 72001,
+  "global_seed": 1701,
+  "step_seconds": 300,
+  "treatment_steps": 864,
+  "recovery_steps": 576,
+  "cases": [
+    {
+      "name": "building_train_8/atlanta_1",
+      "start": "2023-01-22 06:00",
+      "role": "Tác động",
+      "selection": "Cửa sổ mùa đông, nhiệt độ ngoài trời trong dữ liệu từ -1,7 đến 22,2 °C. Có ngày làm việc và tải sưởi dự kiến khi cổng 4C mở."
+    },
+    {
+      "name": "building_train_8/phoenix_4",
+      "start": "2023-06-04 06:00",
+      "role": "Đối chứng hồi quy",
+      "selection": "Cửa sổ mùa hè, từ 25,0 đến 41,7 °C trong dữ liệu thời tiết. Chọn để kiểm tra nhánh làm mát và chốt áp suất Phoenix."
+    }
+  ],
+  "thresholds": {
+    "pump_w": 0.001,
+    "min_paired_pumping_physical_steps": 2,
+    "measured_water_difference_k": 0.10,
+    "gas_kwh": 0.000001,
+    "comfort_abs_mean": 1e-9,
+    "score_abs_mean": 1e-9,
+    "tank_significant_k": 0.10
+  },
+  "gate": [
+    "Hai nhánh khởi tạo cùng trạng thái và seed theo ca. V3 đối chứng chạy 1.440 bước. Nhánh 4C chạy 864 bước rồi quay về v3 trong 576 bước hồi phục, giữ nguyên trạng thái policy và simulator.",
+    "Chọn ca từ cấu hình và thời tiết train trước khi chạy các nhánh. Atlanta phải có tối thiểu hai bước mà 4C mở cổng, đổi lệnh nước, mô hình có tải trên 1 W tại ít nhất một coil, bơm thực chạy ở cả hai nhánh và nhiệt nước thực lệch ít nhất 0,10 K tại đầu bước. Nếu thiếu kích hoạt, pilot trượt.",
+    "Gas đo và gas có hiệu chỉnh nhiệt bồn của Atlanta đều phải giảm hơn 0,000001 kWh. Nếu ứng viên kết thúc với bồn lạnh hơn, cộng toàn bộ nhiệt lượng thiếu theo nhiệt dung simulator vào gas ứng viên, với hệ số quy đổi gas của simulator. Không ghi có khi bồn ứng viên nóng hơn. Áp dụng cả dưới 0,10 K để bảo thủ; báo cáo riêng mức chênh có đáng kể hay không.",
+    "Định giá phần năng lượng và carbon của khoản gas bù bằng hàm điểm của simulator tại bước cuối rồi chia cho 1.440 bước. Trung bình điểm ghép cặp của hai ca phải giảm hơn 1e-9 ở cả điểm đo và điểm đã bù nhiệt bồn. Điểm ca Phoenix không được tăng hơn 1e-9 ở cả hai cách tính.",
+    "Phạt tiện nghi bình quân từng ca, đã nhân trọng số 0,6, không được tăng hơn 1e-9 điểm/bước. Chấm toàn bộ 1.440 bước của từng ca và báo cáo cả giai đoạn hồi phục.",
+    "Xác minh lệnh v3 Python và 4C tắt khớp từng byte với notebook v3 trên cùng cả hai trace; reset tái lập trace. Trên cùng quan sát, 4C bật chỉ được đổi điểm đặt nước và mọi lệnh phải hợp lệ theo action spec, với nước 310–350 K và áp suất bơm 0–20 bar. Không chấp nhận bước rơi vào chốt ngoại lệ."
+  ]
+}

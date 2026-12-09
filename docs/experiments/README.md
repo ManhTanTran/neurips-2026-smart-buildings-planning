@@ -7,6 +7,7 @@ Mỗi hướng có một phiếu ghi giả thuyết, đối chứng, kết quả
 | [Nhận biết phòng trống buổi chiều](occupancy-3k.md) · Dừng ở pilot | v3 CMA | Sau hồi phục, điểm giảm 1,921% trên hai ca. Phạt tiện nghi bằng 42,60% phần tiết kiệm, vượt trần 25%. |
 | [Trung bình động phần dư nhiệt](moving-average-v4.md) | v4 | Dự báo chính xác hơn có giảm điểm trên 14 cặp dev? |
 | [Làm mát trước giờ bằng gió ngoài](preflush.md) | v3 CMA | Quy tắc B có vượt v3 và mô hình C có giúp thêm so với B? |
+| [Nước nóng theo tải coil](coil-hot-water.md) · Đang chạy pilot | v3 CMA | Hạ điểm đặt theo tải có giảm gas sau hồi phục mà giữ tiện nghi? |
 
 ### Khi có kết quả
 
@@ -16,5 +17,4 @@ Mỗi hướng có một phiếu ghi giả thuyết, đối chứng, kết quả
 
 ### Ý tưởng chờ triển khai
 
-- **V3 + nước nóng theo tải coil.** Kiểm tra tác động lên nước thực, gas và tiện nghi khi bơm chạy.
 - **V3 + trung bình động.** Thử riêng khả năng đổi lệnh trên v3 khi đã có kết quả dev của phiếu dùng v4.
