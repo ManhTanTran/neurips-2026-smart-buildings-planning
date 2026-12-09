@@ -1,0 +1,49 @@
+{
+  "ngay_khoa": "2026-12-10",
+  "base_commit": "d135cb2",
+  "starter_commit": "1fb75606d12e016463fbc63de704967c5b2bf9d5",
+  "baseline": {
+    "notebook": "kaggle_submission/energy-hbd-cma.ipynb",
+    "sha256": "46c55036e8ac88abaf085abbc98c53232c4f4e192bd76c95bfb0d5ad2422130b",
+    "kaggle": 0.00944
+  },
+  "cma": "g04-06",
+  "occupancy_seed": 72001,
+  "global_seed": 1701,
+  "step_seconds": 300,
+  "steps": 1512,
+  "cases": [
+    {
+      "name": "building_train_8/atlanta_1",
+      "start": "2023-01-22 06:00",
+      "role": "Cơ hội giảm điện quạt"
+    },
+    {
+      "name": "building_train_8/fairbanks_8",
+      "start": "2023-10-22 06:00",
+      "role": "Cơ hội giảm điện quạt"
+    },
+    {
+      "name": "building_train_8/phoenix_4",
+      "start": "2023-06-04 06:00",
+      "role": "Phòng nóng và damper bão hòa, kiểm tra chốt Phoenix"
+    }
+  ],
+  "protocol": [
+    "Mỗi nhánh chạy từ Chủ nhật 06:00 đến thứ Sáu 12:00 theo đồng hồ simulator, bao gồm bốn ngày làm việc trọn vẹn và buổi sáng phục hồi cuối cửa sổ. A và B dùng cùng cấu hình, seed và trạng thái đầu. B bật điểm giữa suốt cửa sổ, kể cả buổi sáng phục hồi.",
+    "Tính kWh từng thiết bị bằng tổng W nhân 300/3.600.000. Điểm là trung bình theo bước của âm reward; lưu tiện nghi, năng lượng và carbon theo trọng số simulator. Hiệu số B − A. Trung bình ba ca có trọng số ngang nhau.",
+    "Điểm giữa chỉ được thử khi điểm thắng ở lưới gốc chạy AHU và có một mức áp suất liền dưới. Giữ phương án tắt, ưu tiên điểm gốc khi hòa. Chốt Phoenix xử lý lệnh vừa chọn; lượt tìm áp suất cao hơn của chốt dùng lưới gốc."
+  ],
+  "thresholds": {
+    "pressure_abs_pa": 0.001,
+    "comfort_abs_mean": 1e-9,
+    "score_abs_mean": 1e-9,
+    "fan_kwh": 0.000001
+  },
+  "gate": [
+    "Có ít nhất một lệnh áp suất ở điểm giữa thực sự đổi sau chốt và đến thiết bị AHU, khớp trong 0,001 Pa.",
+    "Điện quạt giảm hơn 0,000001 kWh xét trung bình ba ca. Điểm tổng giảm hơn 1e-9 điểm/bước xét trung bình ba ca.",
+    "Phạt tiện nghi trung bình của từng ca tăng tối đa 1e-9 điểm/bước.",
+    "Lệnh hợp lệ theo action spec, không dùng chốt ngoại lệ, và tính năng tắt khớp từng byte với notebook A trên cùng các trace. Reset phải tái lập lệnh và trạng thái chốt. Kiểm tra chốt Phoenix trên trace thực; nếu thiếu tình huống đủ điều kiện, xác minh bổ sung bằng replay trạng thái nóng/bão hòa có kiểm soát, ngoài số liệu chấm."
+  ]
+}
