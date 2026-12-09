@@ -564,11 +564,125 @@
         "pairs": 14,
         "steps": 8640,
         "seed": 71004,
-        "mean": null,
-        "delta_vs_parent_pct": null,
-        "bootstrap_pct": null,
-        "per_climate_pct": null,
-        "status": "Đang chấm đủ 14 cặp sau khi kiểm tra chéo v3 đã khớp."
+        "mean": 0.009214023550142808,
+        "delta_vs_parent_pct": -0.12768442996000662,
+        "bootstrap_pct": [
+          -0.17073946764349368,
+          -0.08165029618571268
+        ],
+        "against": "v3",
+        "mean_parent": 0.009225803464705949,
+        "per_climate_pct": {
+          "Atlanta": -0.12114181722735484,
+          "Denver": -0.18952035955703828,
+          "Fairbanks": 0.03102808097663612,
+          "Minneapolis": -0.14550113264105713,
+          "Phoenix": -0.22064383097754048,
+          "Singapore": -0.028478954437816117
+        },
+        "climate_counts": {
+          "Atlanta": 4,
+          "Minneapolis": 4,
+          "Phoenix": 2,
+          "Denver": 1,
+          "Fairbanks": 2,
+          "Singapore": 1
+        },
+        "passed": true,
+        "comfort_gate": true,
+        "component_delta": {
+          "comfort": 3.9076399939756507e-07,
+          "energy": -8.796053535538597e-06,
+          "carbon": -3.374627663730106e-06
+        },
+        "failed_climates": [],
+        "missing_hourly": true,
+        "pairs_data": [
+          {
+            "case": "building_0700/atlanta_4",
+            "parent": 0.016261017452554972,
+            "candidate": 0.016227737427948027,
+            "delta_pct": -0.20466139160140173
+          },
+          {
+            "case": "building_0700/minneapolis_4",
+            "parent": 0.009677588598906873,
+            "candidate": 0.009663499602749181,
+            "delta_pct": -0.14558374758029125
+          },
+          {
+            "case": "building_0601/atlanta_4",
+            "parent": 0.01365073028565928,
+            "candidate": 0.013640679845487797,
+            "delta_pct": -0.07362565929561748
+          },
+          {
+            "case": "building_0601/minneapolis_4",
+            "parent": 0.008453576161431792,
+            "candidate": 0.008436506878293854,
+            "delta_pct": -0.2019178961894741
+          },
+          {
+            "case": "building_0701/atlanta_4",
+            "parent": 0.006536551012102357,
+            "candidate": 0.006532945432812883,
+            "delta_pct": -0.05516027156827752
+          },
+          {
+            "case": "building_0701/minneapolis_4",
+            "parent": 0.003937394068685881,
+            "candidate": 0.003932154316132628,
+            "delta_pct": -0.1330766609043521
+          },
+          {
+            "case": "building_0603/atlanta_4",
+            "parent": 0.0089475791664094,
+            "candidate": 0.008939521819022671,
+            "delta_pct": -0.09005058504514274
+          },
+          {
+            "case": "building_0603/minneapolis_4",
+            "parent": 0.005568874645237437,
+            "candidate": 0.0055650598983483495,
+            "delta_pct": -0.06850121671081455
+          },
+          {
+            "case": "building_0610/phoenix_7",
+            "parent": 0.009752710983498976,
+            "candidate": 0.009736969801502727,
+            "delta_pct": -0.16140314239684317
+          },
+          {
+            "case": "building_0611/phoenix_7",
+            "parent": 0.004461137389430573,
+            "candidate": 0.004445516591847451,
+            "delta_pct": -0.3501528022905376
+          },
+          {
+            "case": "building_0610/denver_1",
+            "parent": 0.01837800901668229,
+            "candidate": 0.01834317894791445,
+            "delta_pct": -0.18952035955703828
+          },
+          {
+            "case": "building_0630/fairbanks_6",
+            "parent": 0.0039021089229705737,
+            "candidate": 0.003903765661147805,
+            "delta_pct": 0.04245750720792696
+          },
+          {
+            "case": "building_0631/fairbanks_6",
+            "parent": 0.001445568129185791,
+            "candidate": 0.0014455706725746715,
+            "delta_pct": 0.00017594389563058144
+          },
+          {
+            "case": "building_0630/singapore_2",
+            "parent": 0.018188402673127064,
+            "candidate": 0.018183222806216818,
+            "delta_pct": -0.028478954437816117
+          }
+        ]
       },
       "kaggle": {
         "public": null,
@@ -576,9 +690,9 @@
         "notebook": null,
         "sha256": null
       },
-      "decision": null,
+      "decision": "giữ",
       "report": "reports/versions/v4.md",
-      "decision_reason": "Cần hoàn tất 14 cặp phát triển để áp dụng điều kiện qua.",
+      "decision_reason": "Qua cả ba điều kiện dev. Phạt tiện nghi tăng bằng 3.21% phần tiết kiệm năng lượng và carbon. Khí hậu tăng điểm nhiều nhất là Fairbanks (+0.031%). Đề xuất nộp thử v4 trên Kaggle.",
       "results_from": {},
       "packaged": {
         "building": "building_0850",
@@ -674,11 +788,125 @@
         "pairs": 14,
         "steps": 8640,
         "seed": 71004,
-        "mean": null,
-        "delta_vs_parent_pct": null,
-        "bootstrap_pct": null,
-        "per_climate_pct": null,
-        "status": "Đã xếp lượt chấm dev sau khi có đủ 14 cặp đối chứng v4."
+        "mean": 0.00921402487514573,
+        "delta_vs_parent_pct": 1.4380285806581128e-05,
+        "bootstrap_pct": [
+          2.065700678843818e-06,
+          2.5384259243477193e-05
+        ],
+        "against": "v4",
+        "mean_parent": 0.009214023550142808,
+        "per_climate_pct": {
+          "Atlanta": 2.610997700269735e-05,
+          "Denver": 0.0,
+          "Fairbanks": 3.6074176223976906e-05,
+          "Minneapolis": -2.3117515013382217e-06,
+          "Phoenix": 0.0,
+          "Singapore": 2.9806578116797766e-05
+        },
+        "climate_counts": {
+          "Atlanta": 4,
+          "Minneapolis": 4,
+          "Phoenix": 2,
+          "Denver": 1,
+          "Fairbanks": 2,
+          "Singapore": 1
+        },
+        "passed": false,
+        "comfort_gate": true,
+        "component_delta": {
+          "comfort": -3.875762920478002e-12,
+          "energy": 1.4091553586516215e-09,
+          "carbon": -7.981345918064688e-11
+        },
+        "failed_climates": [],
+        "missing_hourly": false,
+        "pairs_data": [
+          {
+            "case": "building_0700/atlanta_4",
+            "parent": 0.016227737427948027,
+            "candidate": 0.016227743119525656,
+            "delta_pct": 3.507314345618795e-05
+          },
+          {
+            "case": "building_0700/minneapolis_4",
+            "parent": 0.009663499602749181,
+            "candidate": 0.009663499602749181,
+            "delta_pct": 0.0
+          },
+          {
+            "case": "building_0601/atlanta_4",
+            "parent": 0.013640679845487797,
+            "candidate": 0.01364068340452836,
+            "delta_pct": 2.609137230713543e-05
+          },
+          {
+            "case": "building_0601/minneapolis_4",
+            "parent": 0.008436506878293854,
+            "candidate": 0.008436506878293854,
+            "delta_pct": 0.0
+          },
+          {
+            "case": "building_0701/atlanta_4",
+            "parent": 0.006532945432812883,
+            "candidate": 0.006532948020689212,
+            "delta_pct": 3.9612703872649035e-05
+          },
+          {
+            "case": "building_0701/minneapolis_4",
+            "parent": 0.003932154316132628,
+            "candidate": 0.0039321565339655645,
+            "delta_pct": 5.6402489789775245e-05
+          },
+          {
+            "case": "building_0603/atlanta_4",
+            "parent": 0.008939521819022671,
+            "candidate": 0.008939521819022671,
+            "delta_pct": 0.0
+          },
+          {
+            "case": "building_0603/minneapolis_4",
+            "parent": 0.0055650598983483495,
+            "candidate": 0.00556505704253625,
+            "delta_pct": -5.131682591086317e-05
+          },
+          {
+            "case": "building_0610/phoenix_7",
+            "parent": 0.009736969801502727,
+            "candidate": 0.009736969801502727,
+            "delta_pct": 0.0
+          },
+          {
+            "case": "building_0611/phoenix_7",
+            "parent": 0.004445516591847451,
+            "candidate": 0.004445516591847451,
+            "delta_pct": 0.0
+          },
+          {
+            "case": "building_0610/denver_1",
+            "parent": 0.01834317894791445,
+            "candidate": 0.01834317894791445,
+            "delta_pct": 0.0
+          },
+          {
+            "case": "building_0630/fairbanks_6",
+            "parent": 0.003903765661147805,
+            "candidate": 0.0039037676942156293,
+            "delta_pct": 5.207965847464635e-05
+          },
+          {
+            "case": "building_0631/fairbanks_6",
+            "parent": 0.0014455706725746715,
+            "candidate": 0.0014455705692358622,
+            "delta_pct": -7.148651481880819e-06
+          },
+          {
+            "case": "building_0630/singapore_2",
+            "parent": 0.018183222806216818,
+            "candidate": 0.01818322822601333,
+            "delta_pct": 2.9806578116797766e-05
+          }
+        ]
       },
       "kaggle": {
         "public": null,
@@ -686,9 +914,9 @@
         "notebook": null,
         "sha256": null
       },
-      "decision": null,
+      "decision": "loại",
       "report": "reports/versions/v5.md",
-      "decision_reason": "Cần hoàn tất 14 cặp phát triển để áp dụng điều kiện qua.",
+      "decision_reason": "Điểm dev tăng 0.000014% so với v4. Chênh lệch rất nhỏ và cả hai điểm làm tròn giống nhau ở tám chữ số thập phân.",
       "results_from": {},
       "packaged": {
         "building": "building_0850",

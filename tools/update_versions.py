@@ -26,7 +26,10 @@ def score(value):
 
 
 def percent(value):
-    return "—" if value is None else f"{value:+.3f}%"
+    if value is None:
+        return "—"
+    places = 6 if 0 < abs(value) < 0.0005 else 3
+    return f"{value:+.{places}f}%"
 
 
 def kaggle_score(row):

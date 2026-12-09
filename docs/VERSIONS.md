@@ -8,8 +8,8 @@
 | `v1` | Tách HBD thành các module | 0.00765182 | +0.000% | 0.00939262 | +0.000% | 0.00953 | giữ | [Chi tiết](../reports/versions/v1.md) |
 | `v2` | Chốt áp suất làm mát khi trời nóng | — | — | 0.00937526 | -0.185% | — | giữ | [Chi tiết](../reports/versions/v2.md) |
 | `v3` | Bộ tham số CMA-ES g04-06 (15 tham số) | 0.00759552 | — | 0.00922580 | -1.594% | 0.00944 | giữ | [Chi tiết](../reports/versions/v3.md) |
-| `v4` | Tắt AHU ở bước cuối ca tiện nghi | 0.00757927 | -0.214% | — | — | — | Chưa quyết định | [Chi tiết](../reports/versions/v4.md) |
-| `v5` | Hạ điểm đặt nước nóng trong giờ cuối khi van còn dư | 0.00757927 | +0.000% | — | — | — | Chưa quyết định | [Chi tiết](../reports/versions/v5.md) |
+| `v4` | Tắt AHU ở bước cuối ca tiện nghi | 0.00757927 | -0.214% | 0.00921402 | -0.128% | — | giữ | [Chi tiết](../reports/versions/v4.md) |
+| `v5` | Hạ điểm đặt nước nóng trong giờ cuối khi van còn dư | 0.00757927 | +0.000% | 0.00921402 | +0.000014% | — | loại | [Chi tiết](../reports/versions/v5.md) |
 
 Screen gồm 5 cặp, 1.440 bước mỗi lượt, seed 72001. Dev gồm 14 cặp, 8.640 bước mỗi lượt, seed 71004. Các thay đổi của v4 và v5 tính so với phiên bản cha. Điểm càng thấp càng tốt.
 
