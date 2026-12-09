@@ -26,9 +26,13 @@ Atlanta có 281 bước 4C đổi lệnh dưới tải trong khi cả hai bơm c
 
 Hai ca đều đạt ngưỡng phạt tiện nghi **+1e-9 điểm/bước**. Trung bình ghép cặp giảm từ **0,006156108** xuống **0,006148836 (−0,118%)**. Tổng điểm trên 2.880 bước ghép cặp giảm từ **17,729591** xuống **17,708646**. Ứng viên đạt cả năm nhóm tiêu chí đã khóa và đủ điều kiện nộp Kaggle.
 
+Lượt xác nhận sau khi sửa lỗi xuất JSON tái lập từng mảng của cả bốn trace và cho cùng quyết định. [Số đo, checksum và kết quả từng tiêu chí](../../experiments/energy/coil-hot-water/results.json)
+
 ## Đối chiếu khi tắt tính năng
 
 Trên bốn trace vòng kín của hai ca, v3 Python và 4C khi tắt khớp notebook đối chứng từng byte qua tổng cộng 5.760 bước. Khi bật 4C trên cùng quan sát, lệnh chỉ khác tại điểm đặt nước nóng.
+
+Chốt Phoenix có 0 bước kích hoạt trong pilot. Kiểm tra riêng ở điều kiện giả lập có tải làm mát, ngoài trời 301 K và damper mở hết xác nhận v3 và v8 cùng kích hoạt chốt ở bước bão hòa thứ sáu.
 
 ## Reset
 
