@@ -1,0 +1,20 @@
+# Sổ thử nghiệm HVAC
+
+Mỗi hướng có một phiếu ghi giả thuyết, đối chứng, kết quả và quyết định. Điểm Kaggle thấp hơn là tốt hơn. Các bản nền đã chấm gồm v3 CMA **0.00944** và v4 **0.00953**. [Lịch sử phiên bản](../VERSIONS.md)
+
+| Phiếu | Bản nền | Câu hỏi cần trả lời |
+|---|---|---|
+| [Nhận biết phòng trống buổi chiều](occupancy-3k.md) | v3 CMA | Nới 3 K còn tiết kiệm sau khi tính chi phí hồi phục sáng hôm sau? |
+| [Trung bình động phần dư nhiệt](moving-average-v4.md) | v4 | Dự báo chính xác hơn có giảm điểm trên 14 cặp dev? |
+| [Làm mát trước giờ bằng gió ngoài](preflush.md) | v3 CMA | Quy tắc B có vượt v3 và mô hình C có giúp thêm so với B? |
+
+### Khi có kết quả
+
+1. Mở đúng phiếu và thêm dòng có ngày vào nhật ký. Với kết quả local, ghi tên tập, số ca, đối chứng, chênh lệch và đường dẫn báo cáo hoặc commit khi có. Với Kaggle, ghi đúng ứng viên, phiên bản notebook, submission ID và điểm hiển thị.
+2. Ghi kết luận và việc tiếp theo trên cùng phiếu. Nếu phép thử dừng, giữ nguyên các dòng cũ để thấy lý do. Ghi riêng từng ứng viên nếu cùng một thí nghiệm có hai notebook.
+3. Khi kết quả thuộc một phiên bản đã đăng ký, cập nhật nguồn `hvac/versions.json` và chạy `python -m tools.update_versions` từ gốc repo để đồng bộ các bảng phiên bản. Thêm hướng mới bằng cách sao chép [mẫu phiếu](template.md) và thêm một dòng vào bảng trên.
+
+### Ý tưởng chờ triển khai
+
+- **V3 + nước nóng theo tải coil.** Kiểm tra tác động lên nước thực, gas và tiện nghi khi bơm chạy.
+- **V3 + trung bình động.** Thử riêng khả năng đổi lệnh trên v3 khi đã có kết quả dev của phiếu dùng v4.

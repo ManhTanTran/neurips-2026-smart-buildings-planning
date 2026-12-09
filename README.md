@@ -2,7 +2,7 @@
 
 Dự án xây bộ điều khiển HVAC để giữ tiện nghi trong khi giảm chi phí năng lượng và phát thải. Điểm mỗi bước kết hợp tiện nghi 60%, chi phí năng lượng 20% và carbon 20%. Điểm càng thấp càng tốt. Các điểm local, sàng lọc, dev và Kaggle được ghi kèm tập chấm để so sánh đúng điều kiện.
 
-[Tiến độ từng phase](#kết-quả-từng-phase) · [Lịch sử HVAC](docs/VERSIONS.md) · [Danh mục notebook](kaggle_submission/README.md) · [Kiến trúc](docs/ARCHITECTURE.md)
+[Sổ thử nghiệm đang theo dõi](docs/experiments/README.md) · [Tiến độ từng phase](#kết-quả-từng-phase) · [Lịch sử HVAC](docs/VERSIONS.md) · [Danh mục notebook](kaggle_submission/README.md) · [Kiến trúc](docs/ARCHITECTURE.md)
 
 <!-- hvac-versions:start -->
 ## Lịch sử phiên bản HVAC
@@ -15,7 +15,7 @@ Bản tốt nhất hiện tại · `v3` đạt **0.00944** trên Kaggle.
 | [`v1`](reports/versions/v1.md) | Tách HBD thành các module | 0.00939262 | 0.00953 | giữ |
 | [`v2`](reports/versions/v2.md) | Chốt áp suất làm mát khi trời nóng | 0.00937526 | — | giữ |
 | [`v3`](reports/versions/v3.md) | Bộ tham số CMA-ES g04-06 (15 tham số) | 0.00922580 | 0.00944 | giữ |
-| [`v4`](reports/versions/v4.md) | Tắt AHU ở bước cuối ca tiện nghi | 0.00921402 | — | giữ |
+| [`v4`](reports/versions/v4.md) | Tắt AHU ở bước cuối ca tiện nghi | 0.00921402 | 0.00953 | giữ |
 | [`v5`](reports/versions/v5.md) | Hạ điểm đặt nước nóng trong giờ cuối khi van còn dư | 0.00921402 | — | loại |
 
 Điểm v1 kế thừa v0 vì hai policy khớp lệnh từng byte trên hai tòa thử. Điểm Kaggle của v0 và v3 lấy từ các notebook đã nộp có lệnh tương đương.

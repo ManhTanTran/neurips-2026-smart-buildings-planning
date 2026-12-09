@@ -685,14 +685,14 @@
         ]
       },
       "kaggle": {
-        "public": null,
+        "public": 0.00953,
         "submitted": null,
-        "notebook": null,
-        "sha256": null
+        "notebook": "kaggle_submission/v4_last_step.ipynb",
+        "sha256": "c08267b472e9d635892d5720ca526073a497f9f732c1bbf8948c67d639df0bca"
       },
       "decision": "giữ",
       "report": "reports/versions/v4.md",
-      "decision_reason": "Qua cả ba điều kiện dev. Phạt tiện nghi tăng bằng 3.21% phần tiết kiệm năng lượng và carbon. Khí hậu tăng điểm nhiều nhất là Fairbanks (+0.031%). Đề xuất nộp thử v4 trên Kaggle.",
+      "decision_reason": "Qua cả ba điều kiện dev. Phạt tiện nghi tăng bằng 3.21% phần tiết kiệm năng lượng và carbon. Khí hậu tăng điểm nhiều nhất là Fairbanks (+0.031%). Kaggle Version 1 đạt 0.00953. V3 CMA giữ điểm tốt hơn ở 0.00944.",
       "results_from": {},
       "packaged": {
         "building": "building_0850",
