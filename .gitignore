@@ -1,0 +1,11 @@
+.venv/
+venv/
+starter-kit/
+experiments/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.npz
+*.joblib
+*.parquet
+kaggle_api.txt
