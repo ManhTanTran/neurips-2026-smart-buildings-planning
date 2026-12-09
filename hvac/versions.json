@@ -931,6 +931,66 @@
           "policy Python v5"
         ]
       }
+    },
+    {
+      "id": "v8",
+      "folder": "v8_coil_hot_water",
+      "parent": "v3",
+      "change": "Điểm đặt nước nóng 4C theo tải coil",
+      "description": "Áp dụng công thức 4C và cổng nhiệt ngoài trời trên v3 CMA với chốt Phoenix và 15 tham số g04-06. Pilot ghép cặp giảm 0,118% sau hồi phục. [Báo cáo pilot](../energy/coil_hot_water_pilot.md)",
+      "screen": {
+        "cases": 5,
+        "steps": 1440,
+        "seed": 72001,
+        "mean": null,
+        "delta_vs_parent_pct": null,
+        "status": "Đã đánh giá pilot riêng trên hai ca train."
+      },
+      "dev": {
+        "pairs": 14,
+        "steps": 8640,
+        "seed": 71004,
+        "mean": null,
+        "delta_vs_parent_pct": null,
+        "status": "Đã đánh giá pilot riêng trên hai ca train."
+      },
+      "pilot": {
+        "cases": 2,
+        "steps": 1440,
+        "seed": 72001,
+        "baseline_mean": 0.006156108122968364,
+        "mean": 0.0061488355001769295,
+        "delta_vs_parent_pct": -0.1181366968572295,
+        "passed": true,
+        "source": "reports/energy/coil_hot_water_pilot.md"
+      },
+      "kaggle": {
+        "public": null,
+        "submitted": null,
+        "notebook": "kaggle_submission/v8_coil_hot_water.ipynb",
+        "sha256": "40decacc6cb385d5162dccf4696797d9f8bf09b485ebde631c6ebae84e74f7a5",
+        "version": 1,
+        "submission_id": null,
+        "kernel_url": "https://www.kaggle.com/code/tantranmanh/smart-buildings-v8-coil-hot-water"
+      },
+      "decision": "chờ Kaggle",
+      "report": "reports/versions/v8.md",
+      "decision_reason": "Đạt toàn bộ tiêu chí pilot. Kaggle đã tạo notebook Version 1.",
+      "results_from": {},
+      "packaged": {
+        "building": "building_train_8",
+        "weather": "atlanta_1",
+        "rooms": 30,
+        "seed": 72001,
+        "steps": 1440,
+        "steps_changed_under_load": 332,
+        "notebook": "kaggle_submission/v8_coil_hot_water.ipynb",
+        "sha256": "40decacc6cb385d5162dccf4696797d9f8bf09b485ebde631c6ebae84e74f7a5",
+        "ok": true,
+        "against": [
+          "policy Python v8"
+        ]
+      }
     }
   ],
   "rejected": [

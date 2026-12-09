@@ -239,7 +239,7 @@ def render(history):
     notebook_index = ROOT / "kaggle_submission/README.md"
     if notebook_index.is_file():
         write_managed_section(notebook_index, "hvac-notebooks", [
-            "## Notebook sinh từ controller v0–v5",
+            f"## Notebook sinh từ controller {rows[0]['id']}–{rows[-1]['id']}",
             "",
             *version_overview(rows, "Notebook", notebook_link),
             "",
