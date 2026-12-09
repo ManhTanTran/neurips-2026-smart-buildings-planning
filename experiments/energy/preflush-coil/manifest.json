@@ -1,0 +1,138 @@
+{
+  "starter_commit": "1fb75606d12e016463fbc63de704967c5b2bf9d5",
+  "seed": 72001,
+  "seed_numpy": 1701,
+  "global_seed": 1701,
+  "step_seconds": 300,
+  "treatment_steps": 732,
+  "p_selection": {
+    "as_of": "2026-12-10T06:03:41+07:00",
+    "B": {
+      "submission": 59612289,
+      "version": 2,
+      "status": "PENDING",
+      "score": null
+    },
+    "C": {
+      "submission": 59612270,
+      "version": 2,
+      "status": "PENDING",
+      "score": null
+    },
+    "reason": "Hai điểm Kaggle chưa có. Chọn B vì quy tắc đơn giản và pilot Denver giảm 2,41% so A, so với 2,13% của C."
+  },
+  "artifacts": {
+    "A": {
+      "path": "kaggle_submission/energy-hbd-cma.ipynb",
+      "sha256": "46c55036e8ac88abaf085abbc98c53232c4f4e192bd76c95bfb0d5ad2422130b",
+      "score": 0.00944
+    },
+    "P": {
+      "path": "kaggle_submission/v6_rule.ipynb",
+      "sha256": "e363c0397bc3c79a691bb448d46334f045ab13b8088e081fedcbdccc3ec1ed9b",
+      "submission": 59612289,
+      "version": 2,
+      "script_version_id": 380435058
+    },
+    "W": {
+      "path": "kaggle_submission/v8_coil_hot_water.ipynb",
+      "sha256": "40decacc6cb385d5162dccf4696797d9f8bf09b485ebde631c6ebae84e74f7a5",
+      "submission": 59613608,
+      "version": 1,
+      "script_version_id": 380447600
+    }
+  },
+  "date": "2026-12-10",
+  "endpoints": [
+    1152,
+    1440,
+    1728,
+    2016
+  ],
+  "cases": [
+    {
+      "name": "building_train_4/phoenix_8",
+      "start": "2023-10-29 06:00",
+      "override_start": true,
+      "role": "Tác động",
+      "selection": "Dùng hình học và dữ liệu thời tiết của ca train Phoenix 8. Chỉ dời mốc bắt đầu trong bản cấu hình tạm đến Chủ nhật 29/10, trước cửa sổ preflush. Đêm trước thứ Ba 31/10, trung bình ngoài trời 24 giờ tính đến 03:00 là 19,3 °C, rồi sáng xuống 11,2 °C. Trên ca thứ Ba 06:00–19:00, trace P phát lệnh preflush 30 bước trước giờ mở và trace W đổi điểm đặt dưới tải 25 bước trong cùng chu kỳ 02:30–19:00. Ca thứ Hai, P có 0 bước và W có 42 bước dưới tải.",
+      "screening": {
+        "treatment_steps": 732,
+        "monday_p_plans": 0,
+        "monday_w_under_load": 42,
+        "tuesday_p_plans": 30,
+        "tuesday_w_under_load": 25
+      },
+      "inputs": {
+        "smart_buildings/training_scenarios/building_train_4/phoenix_8/config.gin": "52f2ce3b9f03ca66c806b78f3d2490c92214b15ff794891797d9d43ecc61f8f0",
+        "smart_buildings/training_scenarios/building_train_4/phoenix_8/floor_plan.npy": "be2f99a922c984593abdf502661c40216f6468f5fc6db81870a72b2355bc3b4d",
+        "smart_buildings/training_scenarios/building_train_4/phoenix_8/zone_map.npy": "04eab637a71db1241e199af4d567fcc544e753811e8118ba97eec3c1df6ed45c",
+        "smart_buildings/weather/csv/phoenix.csv": "49823d1b405ee604cb84a3f158f8ef1d9e5b1107a27d7e2426a17f960ce36f79"
+      },
+      "effective_config_sha256": "bf16744beed02fab09c806a5c8b49e91cdeed16d48d090485a21b561ecca6d37",
+      "treatment_end": "2023-10-31 19:00",
+      "default_recovery_end": "2023-11-02 06:00"
+    },
+    {
+      "name": "building_train_8/phoenix_4",
+      "start": "2023-06-04 06:00",
+      "override_start": false,
+      "role": "Đối chứng hồi quy",
+      "selection": "Giữ lịch nguyên gốc của ca train nóng Phoenix 4 với ngoài trời 25,0–41,7 °C trong cửa sổ pilot W đã báo cáo. Pilot P không phát lệnh làm mát trước giờ, W không đổi lệnh nước và bơm không chạy. Ca này kiểm tra khả năng giữ hành vi của nền làm mát.",
+      "inputs": {
+        "smart_buildings/training_scenarios/building_train_8/phoenix_4/config.gin": "d418483137e2646bd45b235474cdf98d7043540d729b1c40fead2d227efb71c3",
+        "smart_buildings/training_scenarios/building_train_8/phoenix_4/floor_plan.npy": "dc67ea5deaf95f66e1c3515f7b667df99924b2933cdfb155d0231c6357969112",
+        "smart_buildings/training_scenarios/building_train_8/phoenix_4/zone_map.npy": "72a544a1216d39998df79930446868636262f0eeb8385de1483dd772b4a7a265",
+        "smart_buildings/weather/csv/phoenix.csv": "49823d1b405ee604cb84a3f158f8ef1d9e5b1107a27d7e2426a17f960ce36f79"
+      },
+      "treatment_end": "2023-06-06 19:00",
+      "default_recovery_end": "2023-06-08 06:00"
+    }
+  ],
+  "thresholds": {
+    "score_mean": 1e-09,
+    "comfort_mean": 1e-09,
+    "relative_max": 0.01,
+    "tank_k": 0.1,
+    "coil_w": 1.0,
+    "pump_w": 0.001
+  },
+  "code_sha256": {
+    "research/energy/preflush_coil_policy.py": "1641abc7ad5076e790c21090f9618e4577c8f5bfb2b82bc3c124329f13648816",
+    "research/energy/preflush_coil_replay.py": "dc30328469c30a5f419a8eef9c1300e9fe65821d0d3317f4497685b3dcc01819",
+    "research/energy/preflush_coil_rollout.py": "002372f1d257c9793efe594193e4028a614243d8c0beaac5616517065679d8fb",
+    "hvac/policies/v8_coil_hot_water/policy.py": "e31c607b4bd6daf1a8d1066a13dd4dc4f2b29d4af4e428bdc1bee2da3e6de881",
+    "research/energy/run_preflush_coil_pilot.py": "30ae82e4cd79f2cb1ed9646df2eb6b6f55c9562e8a3d158e3a66a5af88bfee6b",
+    "research/energy/run_coil_hot_water_pilot.py": "cb26f10950606833bd849db1a02e9d317ad8a5263634434d679e04e53032957b"
+  },
+  "windows": {
+    "step_seconds": 300,
+    "schedule": "Giờ simulator 06:00–19:00 ngày làm việc. Trước giờ là tối đa 3,5 giờ ngay trước mỗi ca. Báo riêng các giờ ngoài ca khác và toàn bộ hồi phục.",
+    "treatment": "732 bước đầu, từ 06:00 đến 19:00 ngày thứ ba. Tắt công tắc ở tất cả nhánh từ ranh giới hồi phục, giữ nguyên trạng thái và lịch sử đã tích lũy.",
+    "recovery": "Điểm cuối mặc định sau 1.152 bước (06:00 ngày thứ năm); đi qua ít nhất một buổi sáng có giờ làm việc sau khi tắt. Nếu chênh max–min nhiệt bồn giữa bốn nhánh tại bất kỳ ca nào đạt 0,10 K, mở rộng cửa sổ chung cho tất cả ca và nhánh theo khối 288 bước. Giới hạn 2.016 bước. Nếu vẫn còn chênh từ 0,10 K ở giới hạn thì dừng.",
+    "tank_adjustment": "Tại điểm cuối, lấy bồn nóng nhất trong ca làm mốc chung. Nạp bù mọi thiếu hụt theo nhiệt dung được đọc từ simulator; định giá gas và carbon ở bước cuối bằng hàm điểm simulator. Báo cả điểm và gas đo, điểm và gas đã bù."
+  },
+  "scoring": {
+    "formula": "Chi phí là âm của reward chính thức ở từng bước, với tiện nghi 0,6, năng lượng 0,2 và carbon 0,2. Tính tổng và trung bình mỗi bước. Trung bình ghép cặp cho mọi ca trọng số bằng nhau.",
+    "activation": "PW phải có ít nhất một chu kỳ với lệnh AHU cuối đổi do P trước 06:00 và W đổi điểm đặt trong cửa sổ 02:30–19:00, có tải coil mô hình >1 W và điện bơm >0,001 W.",
+    "average": "Cả điểm đo và điểm bù nhiệt bồn của PW phải thấp hơn A, P và W trung bình ghép cặp hơn 1e-9 điểm/bước.",
+    "comfort": "Từng ca, phạt tiện nghi có trọng số trung bình trong giờ của PW không lớn hơn min(P, W) quá 1e-9 điểm/bước, tính cả trong giờ hồi phục.",
+    "worst_case": "Từng ca, cả điểm đo và điểm đã bù nhiệt của PW không cao hơn bản đơn có điểm tương ứng thấp nhất quá 1%.",
+    "interaction": "I = PW − P − W + A dùng chung cửa sổ. So coil trong ba giờ đầu ca theo P−A và PW−W, báo riêng tải ước tính của policy và nhiệt reheat thực."
+  },
+  "provenance": {
+    "submitted_cells": {
+      "P": {
+        "kernel_version": "tantranmanh/smart-buildings-v6-rule/2",
+        "source_equal": true,
+        "downloaded_sha256": "f6c7c7c74ba01387f602e3dbc62d9081b693165bd34c26c189291ee9ef0c3ab0"
+      },
+      "W": {
+        "kernel_version": "tantranmanh/smart-buildings-v8-coil-hot-water/1",
+        "source_equal": true,
+        "downloaded_sha256": "6f8eef3e6385c10bcb182172f6d5a7764c0f9031cc19b9edf4208e43f5173cf5"
+      }
+    },
+    "screening": "Chỉ chạy P và W để chọn ca theo cờ can thiệp, tải coil và thời tiết. Không dùng điểm PW. Tất cả nhánh của pilot khởi tạo lại, không dùng lại lượt sàng lọc."
+  }
+}
