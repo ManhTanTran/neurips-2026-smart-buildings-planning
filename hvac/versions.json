@@ -991,6 +991,92 @@
           "policy Python v8"
         ]
       }
+    },
+    {
+      "id": "v9",
+      "folder": "v9_fan_pressure",
+      "parent": "v3",
+      "change": "Áp suất quạt trung gian",
+      "description": "Thử một điểm giữa áp suất thắng và nấc liền dưới trên v3 CMA g04-06. Giữ chốt Phoenix và đạt pilot vòng kín ba ca. [Báo cáo pilot](../energy/fan_pressure_pilot.md)",
+      "screen": {
+        "cases": 5,
+        "steps": 1440,
+        "seed": 72001,
+        "mean": null,
+        "delta_vs_parent_pct": null,
+        "status": "Đã chấm pilot riêng trên ba ca train."
+      },
+      "dev": {
+        "pairs": 14,
+        "steps": 8640,
+        "seed": 71004,
+        "mean": null,
+        "delta_vs_parent_pct": null,
+        "status": "Đã chấm pilot riêng trên ba ca train."
+      },
+      "pilot": {
+        "cases": 3,
+        "steps": 1512,
+        "seed": 72001,
+        "baseline_mean": 0.009906423312870937,
+        "mean": 0.009902930176539239,
+        "delta_vs_parent_pct": -0.03526132713468355,
+        "passed": true,
+        "source": "reports/energy/fan_pressure_pilot.md"
+      },
+      "parity": {
+        "against": "policy Python v9 và lệnh simulator đã ghi. Reset notebook tái lập từng byte",
+        "cases": [
+          {
+            "building": "building_train_8",
+            "weather": "atlanta_1",
+            "rooms": 30,
+            "steps": 1512,
+            "seed": 72001
+          },
+          {
+            "building": "building_train_8",
+            "weather": "fairbanks_8",
+            "rooms": 30,
+            "steps": 1512,
+            "seed": 72001
+          },
+          {
+            "building": "building_train_8",
+            "weather": "phoenix_4",
+            "rooms": 30,
+            "steps": 1512,
+            "seed": 72001
+          }
+        ]
+      },
+      "packaged": {
+        "building": "building_train_8",
+        "weather": "fairbanks_8",
+        "rooms": 30,
+        "steps": 1512,
+        "steps_changed_under_load": 52,
+        "notebook": "kaggle_submission/v9_fan_pressure.ipynb",
+        "sha256": "098eedc841f399dd4123f4b9d3222099941b2809f86311628cc9283146cf53b6",
+        "ok": true,
+        "against": [
+          "policy Python v9"
+        ],
+        "source_sha256": "846f0db894a89488a7898713f16e08507c842e376599773ee95e4165b3873f68"
+      },
+      "kaggle": {
+        "public": null,
+        "submitted": null,
+        "notebook": "kaggle_submission/v9_fan_pressure.ipynb",
+        "sha256": "098eedc841f399dd4123f4b9d3222099941b2809f86311628cc9283146cf53b6",
+        "version": 1,
+        "submission_id": null,
+        "kernel_url": "https://www.kaggle.com/code/tantranmanh/smart-buildings-v9-fan-pressure"
+      },
+      "decision": "chờ lượt Kaggle",
+      "report": "reports/versions/v9.md",
+      "decision_reason": "Đạt pilot ba ca. Kaggle đang giới hạn lượt nộp trong ngày UTC. Mốc v3 CMA là 0.00944.",
+      "results_from": {}
     }
   ],
   "rejected": [

@@ -1,0 +1,438 @@
+{
+  "manifest_sha256": "00576b6aaead5f042ac9eaf9aab07d89863b890e3ba3900eecb7e9beee1a05ae",
+  "seed": 72001,
+  "steps": 1512,
+  "pairs": [
+    {
+      "case": "building_train_8/atlanta_1",
+      "a": {
+        "fan_kwh": 66.17207445780436,
+        "cooling_kwh": 3.2437525658234954,
+        "pump_kwh": 0.6262063526677772,
+        "gas_kwh": 735.3207310536702,
+        "comfort": 6.077051482731933e-07,
+        "energy": 0.0009182291720939458,
+        "carbon": 0.0016634355777886585,
+        "score": 0.0025822724462626163,
+        "initial_sha256": "ad656b623cd4f0d4118a9e8f7defcd05ee4fb270b97342641695313f45606f25",
+        "occupancy_sha256": "433d672ac359d2f747e384db6d1e87aafcd1dc1d53df2d88e71c96e52b3c1892",
+        "action_sha256": "ceeda68367be50f124626297303c63a688384bc96fed02f6c0045b1f1cda0189",
+        "start": "2023-01-22 06:00",
+        "end": "2023-01-27 12:00:00",
+        "midpoint_steps": 0,
+        "midpoint_ahu_steps": 0,
+        "max_pressure_error_pa": 0.0,
+        "pressure_examples": {},
+        "phoenix_guard_ahu_steps": 0,
+        "phoenix_trigger_ahu_steps": 0,
+        "phoenix_blocked_midpoints": 0,
+        "phoenix_guard_example": null,
+        "phoenix_controlled_trigger": null,
+        "hottest_room": {
+          "zone": "room_24",
+          "timestamp": "2023-01-25 19:00:00",
+          "temperature_k": 298.8758850097656,
+          "cooling_setpoint_k": 298.0,
+          "excess_k": 0.875885009765625
+        },
+        "hottest_occupied_room": {
+          "zone": "room_7",
+          "timestamp": "2023-01-26 11:05:00",
+          "temperature_k": 297.0202331542969,
+          "cooling_setpoint_k": 297.0,
+          "excess_k": 0.020233154296875
+        },
+        "max_occupied_upper_excess": {
+          "zone": "room_7",
+          "timestamp": "2023-01-26 11:05:00",
+          "temperature_k": 297.0202331542969,
+          "cooling_setpoint_k": 297.0,
+          "excess_k": 0.020233154296875
+        },
+        "elapsed_seconds": 50.65667670000039,
+        "action_ms_per_step": 0.9436581349147009,
+        "replay": {
+          "steps": 1512,
+          "disabled_byte_match": true,
+          "reset_match": false
+        }
+      },
+      "b": {
+        "fan_kwh": 66.13774359130859,
+        "cooling_kwh": 3.243753788155814,
+        "pump_kwh": 0.6262063539179958,
+        "gas_kwh": 735.3207571538289,
+        "comfort": 6.076869537775478e-07,
+        "energy": 0.000918075205747358,
+        "carbon": 0.0016633992220304948,
+        "score": 0.0025820821138329356,
+        "initial_sha256": "ad656b623cd4f0d4118a9e8f7defcd05ee4fb270b97342641695313f45606f25",
+        "occupancy_sha256": "433d672ac359d2f747e384db6d1e87aafcd1dc1d53df2d88e71c96e52b3c1892",
+        "action_sha256": "ce4423fa0eae0abbbc50bfc8c732d18d18a1c9c3e0f83937986f013a15f5ab2f",
+        "start": "2023-01-22 06:00",
+        "end": "2023-01-27 12:00:00",
+        "midpoint_steps": 3,
+        "midpoint_ahu_steps": 3,
+        "max_pressure_error_pa": 3.0517578125e-05,
+        "pressure_examples": {
+          "230.0": {
+            "step": 283,
+            "encoded_pa": 230.00001525878906,
+            "received_pa": 230.00001525878906,
+            "ahu": "ahu_2"
+          }
+        },
+        "phoenix_guard_ahu_steps": 0,
+        "phoenix_trigger_ahu_steps": 0,
+        "phoenix_blocked_midpoints": 0,
+        "phoenix_guard_example": null,
+        "phoenix_controlled_trigger": null,
+        "hottest_room": {
+          "zone": "room_24",
+          "timestamp": "2023-01-25 19:00:00",
+          "temperature_k": 298.8758850097656,
+          "cooling_setpoint_k": 298.0,
+          "excess_k": 0.875885009765625
+        },
+        "hottest_occupied_room": {
+          "zone": "room_7",
+          "timestamp": "2023-01-26 11:05:00",
+          "temperature_k": 297.0202331542969,
+          "cooling_setpoint_k": 297.0,
+          "excess_k": 0.020233154296875
+        },
+        "max_occupied_upper_excess": {
+          "zone": "room_7",
+          "timestamp": "2023-01-26 11:05:00",
+          "temperature_k": 297.0202331542969,
+          "cooling_setpoint_k": 297.0,
+          "excess_k": 0.020233154296875
+        },
+        "elapsed_seconds": 52.0668067000006,
+        "action_ms_per_step": 0.9802410714191335,
+        "replay": {
+          "steps": 1512,
+          "disabled_byte_match": true,
+          "reset_match": true
+        }
+      },
+      "delta": {
+        "fan_kwh": -0.03433086649576467,
+        "cooling_kwh": 1.2223323184734625e-06,
+        "pump_kwh": 1.25021859531671e-09,
+        "gas_kwh": 2.610015872051008e-05,
+        "comfort": -1.81944956454943e-11,
+        "energy": -1.5396634658773438e-07,
+        "carbon": -3.635575816372978e-08,
+        "score": -1.9033242968074376e-07
+      }
+    },
+    {
+      "case": "building_train_8/fairbanks_8",
+      "a": {
+        "fan_kwh": 81.43007754516601,
+        "cooling_kwh": 0.18200119908774892,
+        "pump_kwh": 9.169615969657897,
+        "gas_kwh": 5798.033360046386,
+        "comfort": 2.972262333810611e-06,
+        "energy": 0.004351142152849235,
+        "carbon": 0.012531799445396579,
+        "score": 0.01688591384947512,
+        "initial_sha256": "f5c8a40039bb9fc894b2b9d3f03fc54e6e77f17042d407cbb58350fb0c6bd0e4",
+        "occupancy_sha256": "433d672ac359d2f747e384db6d1e87aafcd1dc1d53df2d88e71c96e52b3c1892",
+        "action_sha256": "07d7f5d4fada0bbb2e7806fac18186816743100e1782dee9e95ed7588eab4e8d",
+        "start": "2023-10-22 06:00",
+        "end": "2023-10-27 12:00:00",
+        "midpoint_steps": 0,
+        "midpoint_ahu_steps": 0,
+        "max_pressure_error_pa": 0.0,
+        "pressure_examples": {},
+        "phoenix_guard_ahu_steps": 0,
+        "phoenix_trigger_ahu_steps": 0,
+        "phoenix_blocked_midpoints": 0,
+        "phoenix_guard_example": null,
+        "phoenix_controlled_trigger": null,
+        "hottest_room": {
+          "zone": "room_24",
+          "timestamp": "2023-10-25 17:10:00",
+          "temperature_k": 297.2216796875,
+          "cooling_setpoint_k": 297.0,
+          "excess_k": 0.2216796875
+        },
+        "hottest_occupied_room": {
+          "zone": "room_11",
+          "timestamp": "2023-10-25 14:10:00",
+          "temperature_k": 296.9571533203125,
+          "cooling_setpoint_k": 297.0,
+          "excess_k": 0.0
+        },
+        "max_occupied_upper_excess": {
+          "zone": "room_12",
+          "timestamp": "2023-10-23 06:00:00",
+          "temperature_k": 294.18231201171875,
+          "cooling_setpoint_k": 297.0,
+          "excess_k": 0.0
+        },
+        "elapsed_seconds": 49.620896500000526,
+        "action_ms_per_step": 0.9673409391474725,
+        "replay": {
+          "steps": 1512,
+          "disabled_byte_match": true,
+          "reset_match": false
+        }
+      },
+      "b": {
+        "fan_kwh": 80.05423958841959,
+        "cooling_kwh": 0.18179912058760722,
+        "pump_kwh": 9.168061955312888,
+        "gas_kwh": 5797.707043721517,
+        "comfort": 2.972789842998968e-06,
+        "energy": 0.0043442856279672665,
+        "carbon": 0.012529631815864596,
+        "score": 0.0168768902539625,
+        "initial_sha256": "f5c8a40039bb9fc894b2b9d3f03fc54e6e77f17042d407cbb58350fb0c6bd0e4",
+        "occupancy_sha256": "433d672ac359d2f747e384db6d1e87aafcd1dc1d53df2d88e71c96e52b3c1892",
+        "action_sha256": "72eb18a3df727d9571b9a15bbad52f9b1c21b2aacba4a19a0ad6791338dd533a",
+        "start": "2023-10-22 06:00",
+        "end": "2023-10-27 12:00:00",
+        "midpoint_steps": 52,
+        "midpoint_ahu_steps": 73,
+        "max_pressure_error_pa": 3.0517578125e-05,
+        "pressure_examples": {
+          "300.0": {
+            "step": 282,
+            "encoded_pa": 300.0,
+            "received_pa": 300.0,
+            "ahu": "ahu_2"
+          },
+          "230.0": {
+            "step": 285,
+            "encoded_pa": 230.00001525878906,
+            "received_pa": 230.00001525878906,
+            "ahu": "ahu_1"
+          },
+          "525.0": {
+            "step": 285,
+            "encoded_pa": 525.0,
+            "received_pa": 525.0,
+            "ahu": "ahu_2"
+          },
+          "395.0": {
+            "step": 286,
+            "encoded_pa": 394.9999694824219,
+            "received_pa": 394.9999694824219,
+            "ahu": "ahu_2"
+          },
+          "700.0": {
+            "step": 1437,
+            "encoded_pa": 700.0,
+            "received_pa": 700.0,
+            "ahu": "ahu_2"
+          }
+        },
+        "phoenix_guard_ahu_steps": 0,
+        "phoenix_trigger_ahu_steps": 0,
+        "phoenix_blocked_midpoints": 0,
+        "phoenix_guard_example": null,
+        "phoenix_controlled_trigger": null,
+        "hottest_room": {
+          "zone": "room_24",
+          "timestamp": "2023-10-25 17:10:00",
+          "temperature_k": 297.221923828125,
+          "cooling_setpoint_k": 297.0,
+          "excess_k": 0.221923828125
+        },
+        "hottest_occupied_room": {
+          "zone": "room_11",
+          "timestamp": "2023-10-25 14:10:00",
+          "temperature_k": 296.9571533203125,
+          "cooling_setpoint_k": 297.0,
+          "excess_k": 0.0
+        },
+        "max_occupied_upper_excess": {
+          "zone": "room_12",
+          "timestamp": "2023-10-23 06:00:00",
+          "temperature_k": 294.18231201171875,
+          "cooling_setpoint_k": 297.0,
+          "excess_k": 0.0
+        },
+        "elapsed_seconds": 51.3969464999991,
+        "action_ms_per_step": 0.9939887566387461,
+        "replay": {
+          "steps": 1512,
+          "disabled_byte_match": true,
+          "reset_match": true
+        }
+      },
+      "delta": {
+        "fan_kwh": -1.3758379567464232,
+        "cooling_kwh": -0.00020207850014170026,
+        "pump_kwh": -0.0015540143450092359,
+        "gas_kwh": -0.32631632486936724,
+        "comfort": 5.275091883572399e-10,
+        "energy": -6.856524881968147e-06,
+        "carbon": -2.167629531982934e-06,
+        "score": -9.023595512622218e-06
+      }
+    },
+    {
+      "case": "building_train_8/phoenix_4",
+      "a": {
+        "fan_kwh": 88.26047229512533,
+        "cooling_kwh": 1576.5731223958333,
+        "pump_kwh": 0.0,
+        "gas_kwh": 0.0,
+        "comfort": 1.2584751956640482e-06,
+        "energy": 0.008330240836810499,
+        "carbon": 0.0019195843002606167,
+        "score": 0.010251083642875075,
+        "initial_sha256": "535b4506ef526525087f8aa6208a472e069551355501076d0ce587460047486f",
+        "occupancy_sha256": "433d672ac359d2f747e384db6d1e87aafcd1dc1d53df2d88e71c96e52b3c1892",
+        "action_sha256": "bb80900610500d3d264c67cc0a499bcbf2bedd8aa73b71e16ca94870dc6cf1b7",
+        "start": "2023-06-04 06:00",
+        "end": "2023-06-09 12:00:00",
+        "midpoint_steps": 0,
+        "midpoint_ahu_steps": 0,
+        "max_pressure_error_pa": 0.0,
+        "pressure_examples": {},
+        "phoenix_guard_ahu_steps": 0,
+        "phoenix_trigger_ahu_steps": 0,
+        "phoenix_blocked_midpoints": 0,
+        "phoenix_guard_example": null,
+        "phoenix_controlled_trigger": null,
+        "hottest_room": {
+          "zone": "room_5",
+          "timestamp": "2023-06-05 00:50:00",
+          "temperature_k": 304.53680419921875,
+          "cooling_setpoint_k": 298.0,
+          "excess_k": 6.53680419921875
+        },
+        "hottest_occupied_room": {
+          "zone": "room_9",
+          "timestamp": "2023-06-07 12:30:00",
+          "temperature_k": 297.0266418457031,
+          "cooling_setpoint_k": 297.0,
+          "excess_k": 0.026641845703125
+        },
+        "max_occupied_upper_excess": {
+          "zone": "room_9",
+          "timestamp": "2023-06-07 12:30:00",
+          "temperature_k": 297.0266418457031,
+          "cooling_setpoint_k": 297.0,
+          "excess_k": 0.026641845703125
+        },
+        "elapsed_seconds": 50.964053100000456,
+        "action_ms_per_step": 0.9733005291362316,
+        "replay": {
+          "steps": 1512,
+          "disabled_byte_match": true,
+          "reset_match": false
+        }
+      },
+      "b": {
+        "fan_kwh": 88.04817760721842,
+        "cooling_kwh": 1576.5730995279948,
+        "pump_kwh": 0.0,
+        "gas_kwh": 0.0,
+        "comfort": 1.2580380042677351e-06,
+        "energy": 0.008329201708720237,
+        "carbon": 0.0019193584191189114,
+        "score": 0.010249818161822284,
+        "initial_sha256": "535b4506ef526525087f8aa6208a472e069551355501076d0ce587460047486f",
+        "occupancy_sha256": "433d672ac359d2f747e384db6d1e87aafcd1dc1d53df2d88e71c96e52b3c1892",
+        "action_sha256": "7c8fb5b1cd4394e8418fa1cd87a4e904b5e0ab2c6c8d2fb976e715893c478b43",
+        "start": "2023-06-04 06:00",
+        "end": "2023-06-09 12:00:00",
+        "midpoint_steps": 14,
+        "midpoint_ahu_steps": 14,
+        "max_pressure_error_pa": 3.0517578125e-05,
+        "pressure_examples": {
+          "230.0": {
+            "step": 283,
+            "encoded_pa": 230.00001525878906,
+            "received_pa": 230.00001525878906,
+            "ahu": "ahu_2"
+          },
+          "300.0": {
+            "step": 284,
+            "encoded_pa": 300.0,
+            "received_pa": 300.0,
+            "ahu": "ahu_2"
+          },
+          "395.0": {
+            "step": 285,
+            "encoded_pa": 394.9999694824219,
+            "received_pa": 394.9999694824219,
+            "ahu": "ahu_2"
+          }
+        },
+        "phoenix_guard_ahu_steps": 0,
+        "phoenix_trigger_ahu_steps": 0,
+        "phoenix_blocked_midpoints": 0,
+        "phoenix_guard_example": null,
+        "phoenix_controlled_trigger": {
+          "before_pa": 340.0,
+          "after_pa": 800.0,
+          "load_w": -700.0,
+          "streak": 6
+        },
+        "hottest_room": {
+          "zone": "room_5",
+          "timestamp": "2023-06-05 00:50:00",
+          "temperature_k": 304.53680419921875,
+          "cooling_setpoint_k": 298.0,
+          "excess_k": 6.53680419921875
+        },
+        "hottest_occupied_room": {
+          "zone": "room_9",
+          "timestamp": "2023-06-07 12:30:00",
+          "temperature_k": 297.0266418457031,
+          "cooling_setpoint_k": 297.0,
+          "excess_k": 0.026641845703125
+        },
+        "max_occupied_upper_excess": {
+          "zone": "room_9",
+          "timestamp": "2023-06-07 12:30:00",
+          "temperature_k": 297.0266418457031,
+          "cooling_setpoint_k": 297.0,
+          "excess_k": 0.026641845703125
+        },
+        "elapsed_seconds": 56.86895170000025,
+        "action_ms_per_step": 1.0251580026315952,
+        "replay": {
+          "steps": 1512,
+          "disabled_byte_match": true,
+          "reset_match": true
+        }
+      },
+      "delta": {
+        "fan_kwh": -0.21229468790690476,
+        "cooling_kwh": -2.2867838424645015e-05,
+        "pump_kwh": 0.0,
+        "gas_kwh": 0.0,
+        "comfort": -4.371913963131078e-10,
+        "energy": -1.0391280902619093e-06,
+        "carbon": -2.2588114170535474e-07,
+        "score": -1.265481052791645e-06
+      }
+    }
+  ],
+  "mean_delta": {
+    "fan_kwh": -0.5408211703830309,
+    "cooling_kwh": -7.45746687492906e-05,
+    "pump_kwh": -0.0005180043649302135,
+    "gas_kwh": -0.10876340823688224,
+    "comfort": 2.4041098799545923e-11,
+    "energy": -2.6832064396059303e-06,
+    "carbon": -8.099554772840063e-07,
+    "score": -3.4931363316982023e-06
+  },
+  "checks": {
+    "applied_midpoint": true,
+    "fan": true,
+    "score": true,
+    "comfort": true,
+    "phoenix_guard": true
+  },
+  "passed": true
+}

@@ -8,7 +8,7 @@ Mỗi hướng có một phiếu ghi giả thuyết, đối chứng, kết quả
 | [Trung bình động phần dư nhiệt](moving-average-v4.md) | v4 | Dự báo chính xác hơn có giảm điểm trên 14 cặp dev? |
 | [Làm mát trước giờ bằng gió ngoài](preflush.md) | v3 CMA | Quy tắc B có vượt v3 và mô hình C có giúp thêm so với B? |
 | [Nước nóng theo tải coil](coil-hot-water.md) · Chờ Kaggle | v3 CMA | Gas Atlanta giảm 1,134% sau hồi phục, tiện nghi đạt ngưỡng và điểm hai ca giảm 0,118%. Kaggle đã nhận bài #59613608. |
-| [Áp suất quạt trung gian](fan-pressure.md) · Đang chạy pilot | v3 CMA | Điểm giữa hai nấc áp suất có giảm điện quạt mà vẫn giữ tiện nghi trên ba ca ghép cặp? |
+| [Áp suất quạt trung gian](fan-pressure.md) · Chờ lượt Kaggle | v3 CMA | Đạt pilot ba ca. Điện quạt giảm 0,541 kWh/ca, điểm giảm 0,0353%, tiện nghi đạt dung sai. |
 | [Làm mát trước giờ + nước nóng theo tải coil](preflush-coil-hot-water.md) · Đang chạy pilot | v3 CMA | PW có thắng cả hai bản đơn sau hồi phục? |
 | [Nhiệt độ gió cấp trung gian](../../reports/energy/sat_and_cold_stop.md) · Dừng ở pilot | v3 CMA | Atlanta hòa, Denver tăng điểm 0,026%, Phoenix giảm 0,00015%. |
 | [Dừng preflush theo xu hướng phòng lạnh nhất](../../reports/energy/sat_and_cold_stop.md) · Dừng ở pilot | v6_rule (B) | Denver tăng điểm 0,491%, Phoenix hòa. |

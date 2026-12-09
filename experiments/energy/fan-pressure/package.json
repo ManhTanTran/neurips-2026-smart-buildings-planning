@@ -1,0 +1,38 @@
+{
+  "notebook": "kaggle_submission/v9_fan_pressure.ipynb",
+  "sha256": "098eedc841f399dd4123f4b9d3222099941b2809f86311628cc9283146cf53b6",
+  "action_spec": true,
+  "ok": true,
+  "cases": [
+    {
+      "case": "building_train_8/atlanta_1",
+      "steps": 1512,
+      "rooms": 30,
+      "reset_match": true,
+      "active_steps": 3,
+      "action_sha256": "ce4423fa0eae0abbbc50bfc8c732d18d18a1c9c3e0f83937986f013a15f5ab2f",
+      "notebook_ms_per_action": 0.8915961309791479,
+      "python_ms_per_action": 0.8872473214248284
+    },
+    {
+      "case": "building_train_8/fairbanks_8",
+      "steps": 1512,
+      "rooms": 30,
+      "reset_match": true,
+      "active_steps": 52,
+      "action_sha256": "72eb18a3df727d9571b9a15bbad52f9b1c21b2aacba4a19a0ad6791338dd533a",
+      "notebook_ms_per_action": 0.9678161375869042,
+      "python_ms_per_action": 0.9570068782986035
+    },
+    {
+      "case": "building_train_8/phoenix_4",
+      "steps": 1512,
+      "rooms": 30,
+      "reset_match": true,
+      "active_steps": 14,
+      "action_sha256": "7c8fb5b1cd4394e8418fa1cd87a4e904b5e0ab2c6c8d2fb976e715893c478b43",
+      "notebook_ms_per_action": 0.9926874999796647,
+      "python_ms_per_action": 0.9839242724754792
+    }
+  ]
+}
