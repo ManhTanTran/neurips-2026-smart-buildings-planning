@@ -9,6 +9,7 @@ Mỗi hướng có một phiếu ghi giả thuyết, đối chứng, kết quả
 | [Làm mát trước giờ bằng gió ngoài](preflush.md) | v3 CMA | Quy tắc B có vượt v3 và mô hình C có giúp thêm so với B? |
 | [Nước nóng theo tải coil](coil-hot-water.md) · Chờ Kaggle | v3 CMA | Gas Atlanta giảm 1,134% sau hồi phục, tiện nghi đạt ngưỡng và điểm hai ca giảm 0,118%. Kaggle đã nhận bài #59613608. |
 | [Áp suất quạt trung gian](fan-pressure.md) · Đang chạy pilot | v3 CMA | Điểm giữa hai nấc áp suất có giảm điện quạt mà vẫn giữ tiện nghi trên ba ca ghép cặp? |
+| [Làm mát trước giờ + nước nóng theo tải coil](preflush-coil-hot-water.md) · Đang chạy pilot | v3 CMA | PW có thắng cả hai bản đơn sau hồi phục? |
 
 ### Khi có kết quả
 
