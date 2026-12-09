@@ -46,6 +46,8 @@ Mọi lệnh qua action spec. Lệnh nước nằm trong 310–350 K, lệnh áp
 
 Notebook **v8**, Kaggle **Version 1**, chạy CPU ngoại tuyến. Notebook khớp từng byte với policy Python qua 1.440 quan sát Atlanta trên tòa 30 phòng, gồm 332 bước đổi lệnh 4C dưới tải. SHA-256 `40decacc6cb385d5162dccf4696797d9f8bf09b485ebde631c6ebae84e74f7a5`. [Notebook v8](../../kaggle_submission/v8_coil_hot_water.ipynb) · [Notebook trên Kaggle](https://www.kaggle.com/code/tantranmanh/smart-buildings-v8-coil-hot-water)
 
+Kaggle tiếp nhận đúng một bài nộp, **#59613608**, lúc 00:51 ngày 10/12/2026 (UTC+7). [Kaggle Version 1 đã nộp](https://www.kaggle.com/code/tantranmanh/smart-buildings-v8-coil-hot-water?scriptVersionId=380447600)
+
 ## Tái lập
 
 Chạy từ gốc repo với môi trường Python của starter-kit. Thư mục đích phải mới. Mỗi ca ghi hai tệp NPZ chứa chuỗi quan sát, lệnh, công suất và điểm theo bước. [Trình chạy](../../research/energy/run_coil_hot_water_pilot.py)

@@ -7,7 +7,7 @@ Mỗi hướng có một phiếu ghi giả thuyết, đối chứng, kết quả
 | [Nhận biết phòng trống buổi chiều](occupancy-3k.md) · Dừng ở pilot | v3 CMA | Sau hồi phục, điểm giảm 1,921% trên hai ca. Phạt tiện nghi bằng 42,60% phần tiết kiệm, vượt trần 25%. |
 | [Trung bình động phần dư nhiệt](moving-average-v4.md) | v4 | Dự báo chính xác hơn có giảm điểm trên 14 cặp dev? |
 | [Làm mát trước giờ bằng gió ngoài](preflush.md) | v3 CMA | Quy tắc B có vượt v3 và mô hình C có giúp thêm so với B? |
-| [Nước nóng theo tải coil](coil-hot-water.md) · Đạt pilot | v3 CMA | Gas Atlanta giảm 1,134% sau hồi phục, tiện nghi đạt ngưỡng và điểm hai ca giảm 0,118%. |
+| [Nước nóng theo tải coil](coil-hot-water.md) · Chờ Kaggle | v3 CMA | Gas Atlanta giảm 1,134% sau hồi phục, tiện nghi đạt ngưỡng và điểm hai ca giảm 0,118%. Kaggle đã nhận bài #59613608. |
 
 ### Khi có kết quả
 

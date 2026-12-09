@@ -966,16 +966,16 @@
       },
       "kaggle": {
         "public": null,
-        "submitted": null,
+        "submitted": "2026-12-10",
         "notebook": "kaggle_submission/v8_coil_hot_water.ipynb",
         "sha256": "40decacc6cb385d5162dccf4696797d9f8bf09b485ebde631c6ebae84e74f7a5",
         "version": 1,
-        "submission_id": null,
-        "kernel_url": "https://www.kaggle.com/code/tantranmanh/smart-buildings-v8-coil-hot-water"
+        "submission_id": 59613608,
+        "kernel_url": "https://www.kaggle.com/code/tantranmanh/smart-buildings-v8-coil-hot-water?scriptVersionId=380447600"
       },
       "decision": "chờ Kaggle",
       "report": "reports/versions/v8.md",
-      "decision_reason": "Đạt toàn bộ tiêu chí pilot. Kaggle đã tạo notebook Version 1.",
+      "decision_reason": "Đạt toàn bộ tiêu chí pilot. Kaggle đang chấm bài nộp #59613608, Version 1.",
       "results_from": {},
       "packaged": {
         "building": "building_train_8",
