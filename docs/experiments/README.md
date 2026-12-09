@@ -4,7 +4,7 @@ Mỗi hướng có một phiếu ghi giả thuyết, đối chứng, kết quả
 
 | Phiếu | Bản nền | Câu hỏi cần trả lời |
 |---|---|---|
-| [Nhận biết phòng trống buổi chiều](occupancy-3k.md) | v3 CMA | Nới 3 K còn tiết kiệm sau khi tính chi phí hồi phục sáng hôm sau? |
+| [Nhận biết phòng trống buổi chiều](occupancy-3k.md) · Dừng ở pilot | v3 CMA | Sau hồi phục, điểm giảm 1,921% trên hai ca. Phạt tiện nghi bằng 42,60% phần tiết kiệm, vượt trần 25%. |
 | [Trung bình động phần dư nhiệt](moving-average-v4.md) | v4 | Dự báo chính xác hơn có giảm điểm trên 14 cặp dev? |
 | [Làm mát trước giờ bằng gió ngoài](preflush.md) | v3 CMA | Quy tắc B có vượt v3 và mô hình C có giúp thêm so với B? |
 
