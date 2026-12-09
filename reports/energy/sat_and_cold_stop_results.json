@@ -1,0 +1,152 @@
+{
+  "sat-atlanta_1": [
+    {
+      "score": 0.00394339121324568,
+      "comfort": 2.6153286998780656e-07,
+      "energy": 0.0011916370205552894,
+      "carbon": 0.0027514926757821407,
+      "fan_w_kwh": 21.572369135538736,
+      "cooling_w_kwh": 0.03957962794601917,
+      "gas_w_kwh": 719.1518951441446,
+      "initial_sha": "a92c614437d9012d6639addae81b12034efdd54aa3101c0ba51826ca4f9ef40d",
+      "occupancy_sha": "ace7f3d3c129b7d32f9f21308060c97026b470d143db84de2d749c72f8696efd",
+      "action_sha": "715ca7b763957694e2b57b4353f8805521bd9c10ac27ec8a4f05b5cab333c722",
+      "seconds": 30.091129099999307,
+      "changed_plans": 0
+    },
+    {
+      "score": 0.00394339121324568,
+      "comfort": 2.6153286998780656e-07,
+      "energy": 0.0011916370205552894,
+      "carbon": 0.0027514926757821407,
+      "fan_w_kwh": 21.572369135538736,
+      "cooling_w_kwh": 0.03957962794601917,
+      "gas_w_kwh": 719.1518951441446,
+      "initial_sha": "a92c614437d9012d6639addae81b12034efdd54aa3101c0ba51826ca4f9ef40d",
+      "occupancy_sha": "ace7f3d3c129b7d32f9f21308060c97026b470d143db84de2d749c72f8696efd",
+      "action_sha": "715ca7b763957694e2b57b4353f8805521bd9c10ac27ec8a4f05b5cab333c722",
+      "seconds": 28.804123700001583,
+      "changed_plans": 0
+    }
+  ],
+  "sat-denver_6": [
+    {
+      "score": 0.003697513420943492,
+      "comfort": 2.2167845679000997e-06,
+      "energy": 0.002998280857907418,
+      "carbon": 0.0006970157704388301,
+      "fan_w_kwh": 28.839348843892417,
+      "cooling_w_kwh": 309.5575165895621,
+      "gas_w_kwh": 0.0,
+      "initial_sha": "22c4f00e2ac7204c568616e6ff9fe0fddc6e4ca399d0aa3bc830014e45c11b7f",
+      "occupancy_sha": "ace7f3d3c129b7d32f9f21308060c97026b470d143db84de2d749c72f8696efd",
+      "action_sha": "151c6f3a3cacc144e6d102c2f85ece2f437ae7e623d43bb29d64cde9b35687ec",
+      "seconds": 28.47241699999904,
+      "changed_plans": 0
+    },
+    {
+      "score": 0.003698477691007914,
+      "comfort": 2.3237266112295806e-06,
+      "energy": 0.0029989699551758045,
+      "carbon": 0.0006971840122450549,
+      "fan_w_kwh": 28.98687538401286,
+      "cooling_w_kwh": 309.48523672652243,
+      "gas_w_kwh": 0.0,
+      "initial_sha": "22c4f00e2ac7204c568616e6ff9fe0fddc6e4ca399d0aa3bc830014e45c11b7f",
+      "occupancy_sha": "ace7f3d3c129b7d32f9f21308060c97026b470d143db84de2d749c72f8696efd",
+      "action_sha": "fa9fb0f8f0f81291b57e0efa66445ad1aca3ed1c3c498b653d7fd153038f194c",
+      "seconds": 30.817584000000352,
+      "changed_plans": 233
+    }
+  ],
+  "sat-phoenix_4": [
+    {
+      "score": 0.008368132244666211,
+      "comfort": 8.218089965971053e-07,
+      "energy": 0.006802244124830597,
+      "carbon": 0.0015650663054893141,
+      "fan_w_kwh": 41.71785752868652,
+      "cooling_w_kwh": 735.1062925618489,
+      "gas_w_kwh": 0.0,
+      "initial_sha": "91d2d00fdf6c0ec8bd3d465a9e483a1f160eaf35bb1b75a1a0d85b2d45926d62",
+      "occupancy_sha": "ace7f3d3c129b7d32f9f21308060c97026b470d143db84de2d749c72f8696efd",
+      "action_sha": "1694457ab5e2375379eb55c70c46bfaa0c359f6be39578e0d788c24312b43359",
+      "seconds": 29.941395099998772,
+      "changed_plans": 0
+    },
+    {
+      "score": 0.008368119522519582,
+      "comfort": 8.210991388245423e-07,
+      "energy": 0.00680223301579072,
+      "carbon": 0.0015650654315120646,
+      "fan_w_kwh": 41.78392317708333,
+      "cooling_w_kwh": 735.0378162434896,
+      "gas_w_kwh": 0.0,
+      "initial_sha": "91d2d00fdf6c0ec8bd3d465a9e483a1f160eaf35bb1b75a1a0d85b2d45926d62",
+      "occupancy_sha": "ace7f3d3c129b7d32f9f21308060c97026b470d143db84de2d749c72f8696efd",
+      "action_sha": "b713a70daf88627b61f38f13262e131b80a7f19db6194a9ee49ef76174ce0cbf",
+      "seconds": 35.55583810000098,
+      "changed_plans": 11
+    }
+  ],
+  "stop-denver_6": [
+    {
+      "score": 0.003608223859895656,
+      "comfort": 1.9354217645033916e-06,
+      "energy": 0.002917015815196296,
+      "carbon": 0.0006892726209722848,
+      "fan_w_kwh": 40.70736929957072,
+      "cooling_w_kwh": 288.3922498188019,
+      "gas_w_kwh": 3.446095649719238,
+      "initial_sha": "22c4f00e2ac7204c568616e6ff9fe0fddc6e4ca399d0aa3bc830014e45c11b7f",
+      "occupancy_sha": "ace7f3d3c129b7d32f9f21308060c97026b470d143db84de2d749c72f8696efd",
+      "action_sha": "8b76ec66d38bde68cd4200bc77968516903721655451f0ea7e6d42674ca36bfc",
+      "seconds": 35.48354119999931,
+      "changed_plans": 0
+    },
+    {
+      "score": 0.003625943897178432,
+      "comfort": 1.0340714722032217e-06,
+      "energy": 0.0029320932451271263,
+      "carbon": 0.0006928165742734833,
+      "fan_w_kwh": 38.69153002929688,
+      "cooling_w_kwh": 292.0551557142337,
+      "gas_w_kwh": 3.405649508158366,
+      "initial_sha": "22c4f00e2ac7204c568616e6ff9fe0fddc6e4ca399d0aa3bc830014e45c11b7f",
+      "occupancy_sha": "ace7f3d3c129b7d32f9f21308060c97026b470d143db84de2d749c72f8696efd",
+      "action_sha": "ff6cdef49ea7e77f241fb508db9f816fc1a6f7a588a4b3a2351209a3cf098332",
+      "seconds": 35.682348599999386,
+      "changed_plans": 72
+    }
+  ],
+  "stop-phoenix_4": [
+    {
+      "score": 0.008368132244666211,
+      "comfort": 8.218089965971053e-07,
+      "energy": 0.006802244124830597,
+      "carbon": 0.0015650663054893141,
+      "fan_w_kwh": 41.71785752868652,
+      "cooling_w_kwh": 735.1062925618489,
+      "gas_w_kwh": 0.0,
+      "initial_sha": "91d2d00fdf6c0ec8bd3d465a9e483a1f160eaf35bb1b75a1a0d85b2d45926d62",
+      "occupancy_sha": "ace7f3d3c129b7d32f9f21308060c97026b470d143db84de2d749c72f8696efd",
+      "action_sha": "1694457ab5e2375379eb55c70c46bfaa0c359f6be39578e0d788c24312b43359",
+      "seconds": 33.80551679999917,
+      "changed_plans": 0
+    },
+    {
+      "score": 0.008368132244666211,
+      "comfort": 8.218089965971053e-07,
+      "energy": 0.006802244124830597,
+      "carbon": 0.0015650663054893141,
+      "fan_w_kwh": 41.71785752868652,
+      "cooling_w_kwh": 735.1062925618489,
+      "gas_w_kwh": 0.0,
+      "initial_sha": "91d2d00fdf6c0ec8bd3d465a9e483a1f160eaf35bb1b75a1a0d85b2d45926d62",
+      "occupancy_sha": "ace7f3d3c129b7d32f9f21308060c97026b470d143db84de2d749c72f8696efd",
+      "action_sha": "1694457ab5e2375379eb55c70c46bfaa0c359f6be39578e0d788c24312b43359",
+      "seconds": 42.52634729999954,
+      "changed_plans": 0
+    }
+  ]
+}
