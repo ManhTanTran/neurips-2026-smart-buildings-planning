@@ -41,11 +41,11 @@ Mỗi hướng có một phiếu ghi giả thuyết, đối chứng, kết quả
 | Thứ tự | Thử nghiệm | Đối chứng và điều kiện đi tiếp |
 |---|---|---|
 | 1 | [RLS và prior hình học theo phòng](v6-geometry-rls.md) | Đã chạy pilot. Cả hai ứng viên trượt ngưỡng tiện nghi ở Denver. |
-| 2 | Áp suất quạt trung gian sau preflush. | Chờ điểm v9 so với v3 (0.00944). Nếu có tín hiệu, so v6 Rule với v6 Rule + áp suất trung gian trên ca có tải quạt và một ca đối chứng. Tách điện quạt khỏi tổng điểm. |
+| 2 | Áp suất quạt trung gian sau preflush. | v9 đạt 0.00943 so với v3 ở 0.00944. Bước đề xuất là so v6 Rule với v6 Rule + áp suất trung gian trên ca có tải quạt và một ca đối chứng. Tách điện quạt khỏi tổng điểm. |
 | 3 | Nhiệt độ gió cấp trung gian sau preflush. | Ưu tiên thấp. Chỉ chạy nếu bản ghi cho thấy preflush đổi trạng thái nhiệt và tạo cơ hội chọn lệnh khác. Đối chiếu Denver có kích hoạt với ca ít kích hoạt. |
 | 4 | ML chọn buổi sáng nên preflush. | Chỉ mở khi có dữ liệu ghép cặp đủ cả những buổi bật có lợi và có hại. Tách tòa train/validation, so trực tiếp với quy tắc v6 vì v6 ML hiện hòa điểm Kaggle. |
 
-Theo dõi riêng **v10 PW** so với v6 Rule (0.00941). Đây đã là bài ghép preflush + coil. Khi có điểm, ghi kèm chênh nhiệt bồn cuối pilot 6,156 K. Các phase 2–4 đang chờ theo điều kiện trong bảng.
+**v10 PW và v6 Rule cùng đạt 0.00941** ở độ chính xác hiển thị. Giữ v6 Rule làm nền; bồn Phoenix 8 của PW lệch 6,156 K cuối pilot.
 
 **Các hướng đã dừng.** Ridge trên v4 trượt đánh giá ngoại tuyến; trung bình động trên v4 tăng điểm dev 0,107%. CMA-ES lượt 2 trên v4 giảm điểm dev 0,195% nhưng phạt tiện nghi tăng bằng 78,71% phần tiết kiệm (trần 25%). Xem các phiếu phía trên cho P4.5, nhiệt độ gió cấp trên v3 và dừng preflush sớm trên v6.
 
