@@ -47,3 +47,16 @@ Mỗi ID có `off.npz`, `on.npz` và `v6.npz` khi cần. Mở bằng `numpy.load
 | `oat_k` | Nhiệt độ ngoài trời từ cảm biến công khai tại thời điểm ra lệnh. |
 
 Đặc trưng cho quy tắc gồm các cột ở `decision.features`, chỉ lấy từ quan sát và bộ nhớ policy đã có lúc ra quyết định. Lịch người từng phòng, nhiệt trong simulator và mọi quan sát sau quyết định dùng để chấm hoặc kiểm tra ghép cặp. Nếu dùng trace cho world model, chia theo tòa ở manifest trước khi tạo cửa sổ đầu vào. Chỉ đọc đến mốc quyết định khi tạo đặc trưng cho bộ chọn bật/tắt.
+
+## Sàng lọc bổ sung sát cổng ấm
+
+Đợt chính giữ các buổi đã khóa, gồm cả buổi ưu tiên sát ngưỡng mà v6 thực tế muốn bật. Đợt bổ sung khóa bảy buổi bằng thời tiết đến 02:00, chạy chung tiền tố và chỉ giữ buổi đầu mỗi tòa có biên thiếu ấm trong (0; 0,5] K, lệnh đề xuất đổi thật và v6 chưa đổi lệnh. Chốt danh sách trước khi chạy ON/OFF riêng, tối đa bốn tòa. Chạy sau đợt chính để giữ một lượt simulator tại một thời điểm. [Manifest bổ sung](near-manifest.json)
+
+```powershell
+$near = 'experiments/energy/world-model-preflush/traces-near'
+& $python -X utf8 -u -m research.energy.world_model_preflush.near --starter starter-kit --output $near
+# Nếu screening.json có ca được chọn, chấm từ dấu vết khóa sàng lọc.
+& $python -X utf8 -m research.energy.world_model_preflush.analyze --traces $near --manifest experiments/energy/world-model-preflush/near-manifest.json --screening "$near/screening.json" --output "$near/analysis"
+```
+
+`screening.json` ghi cả buổi v6 bật trước và buổi chưa có đề xuất đổi lệnh. Đây là lượt phát lại tiền tố, nên chỉ các ID có hai nhánh đã chốt mới đóng góp nhãn ghép cặp. Đợt bổ sung được mô tả riêng. Quy tắc ngưỡng được chọn và kiểm định theo đợt chính.

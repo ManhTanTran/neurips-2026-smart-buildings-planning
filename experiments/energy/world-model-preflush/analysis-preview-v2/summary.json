@@ -1,0 +1,712 @@
+{
+  "manifest_sha256": "24764a5d325367c449a024386eca3d0aef78620ed8c8954803051c165ff6fd9d",
+  "missing": [
+    "p10",
+    "p11",
+    "p12"
+  ],
+  "stats": {
+    "all": {
+      "count": 9,
+      "building_count": 6,
+      "climate_counts": {
+        "denver": 2,
+        "atlanta": 3,
+        "phoenix": 3,
+        "fairbanks": 1
+      },
+      "usable": 7,
+      "usable_buildings": [
+        2,
+        4,
+        7,
+        8
+      ],
+      "usable_climates": {
+        "denver": 2,
+        "atlanta": 2,
+        "phoenix": 3
+      },
+      "usable_strata": {
+        "v6": 7
+      },
+      "changed": 9,
+      "no_action_change": 0,
+      "duplicates": 0,
+      "censored": [
+        "p04",
+        "p05"
+      ],
+      "recovered_changed_outcomes": {
+        "loi": 7
+      },
+      "outcomes_at_deadline": {
+        "loi": 8,
+        "hai": 1
+      },
+      "metrics": {
+        "delta": {
+          "mean": -0.05230423514149152,
+          "building_means": {
+            "2": -0.06491009714227403,
+            "4": -0.032700402109185234,
+            "7": -0.037120984656212386,
+            "8": -0.07448545665829442
+          },
+          "ci95": [
+            -0.06969777690028423,
+            -0.03491069338269881
+          ]
+        },
+        "delta_at_deadline": {
+          "mean": -0.05568111744651105,
+          "building_means": {
+            "1": 0.01655999250942841,
+            "2": -0.06549866425484652,
+            "4": -0.03676479888963513,
+            "5": -0.12702946917852387,
+            "7": -0.04710093710309593,
+            "8": -0.07425282776239328
+          },
+          "ci95": [
+            -0.090131490999435,
+            -0.020712558125524083
+          ]
+        },
+        "oracle_gain": {
+          "mean": 0.0,
+          "building_means": {
+            "2": 0.0,
+            "4": 0.0,
+            "7": 0.0,
+            "8": 0.0
+          },
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "oracle_gain_comfort": {
+          "mean": 0.0,
+          "building_means": {
+            "2": 0.0,
+            "4": 0.0,
+            "7": 0.0,
+            "8": 0.0
+          },
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "oracle_gain_at_deadline": {
+          "mean": 0.002759998751571402,
+          "building_means": {
+            "1": 0.01655999250942841,
+            "2": 0.0,
+            "4": 0.0,
+            "5": 0.0,
+            "7": 0.0,
+            "8": 0.0
+          },
+          "ci95": [
+            0.0,
+            0.008279996254714206
+          ]
+        },
+        "v6_score": {
+          "mean": 1.2738592760633765,
+          "building_means": {
+            "2": 1.4389742033890798,
+            "4": 0.5967313741857652,
+            "7": 1.6387548258644529,
+            "8": 1.420976700814208
+          },
+          "ci95": [
+            0.8072920814865938,
+            1.5843102946018917
+          ]
+        },
+        "v6_score_at_deadline": {
+          "mean": 1.9758070505013166,
+          "building_means": {
+            "1": 0.4049357328622136,
+            "2": 2.503333225111419,
+            "4": 0.8562561525322963,
+            "5": 1.841483598240302,
+            "7": 3.669749189808499,
+            "8": 2.5790844044531696
+          },
+          "ci95": [
+            1.0819385589687347,
+            2.824653558587064
+          ]
+        }
+      }
+    },
+    "train": {
+      "count": 6,
+      "building_count": 4,
+      "climate_counts": {
+        "denver": 2,
+        "phoenix": 3,
+        "atlanta": 1
+      },
+      "usable": 5,
+      "usable_buildings": [
+        4,
+        7,
+        8
+      ],
+      "usable_climates": {
+        "denver": 2,
+        "phoenix": 3
+      },
+      "usable_strata": {
+        "v6": 5
+      },
+      "changed": 6,
+      "no_action_change": 0,
+      "duplicates": 0,
+      "censored": [
+        "p05"
+      ],
+      "recovered_changed_outcomes": {
+        "loi": 5
+      },
+      "outcomes_at_deadline": {
+        "loi": 5,
+        "hai": 1
+      },
+      "metrics": {
+        "delta": {
+          "mean": -0.048102281141230684,
+          "building_means": {
+            "4": -0.032700402109185234,
+            "7": -0.037120984656212386,
+            "8": -0.07448545665829442
+          },
+          "ci95": [
+            -0.07448545665829442,
+            -0.032700402109185234
+          ]
+        },
+        "delta_at_deadline": {
+          "mean": -0.03538964281142398,
+          "building_means": {
+            "1": 0.01655999250942841,
+            "4": -0.03676479888963513,
+            "7": -0.04710093710309593,
+            "8": -0.07425282776239328
+          },
+          "ci95": [
+            -0.06488082054420374,
+            0.0006447601062973263
+          ]
+        },
+        "oracle_gain": {
+          "mean": 0.0,
+          "building_means": {
+            "4": 0.0,
+            "7": 0.0,
+            "8": 0.0
+          },
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "oracle_gain_comfort": {
+          "mean": 0.0,
+          "building_means": {
+            "4": 0.0,
+            "7": 0.0,
+            "8": 0.0
+          },
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "oracle_gain_at_deadline": {
+          "mean": 0.004139998127357103,
+          "building_means": {
+            "1": 0.01655999250942841,
+            "4": 0.0,
+            "7": 0.0,
+            "8": 0.0
+          },
+          "ci95": [
+            0.0,
+            0.012419994382071309
+          ]
+        },
+        "v6_score": {
+          "mean": 1.2188209669548087,
+          "building_means": {
+            "4": 0.5967313741857652,
+            "7": 1.6387548258644529,
+            "8": 1.420976700814208
+          },
+          "ci95": [
+            0.5967313741857652,
+            1.6387548258644529
+          ]
+        },
+        "v6_score_at_deadline": {
+          "mean": 1.8775063699140446,
+          "building_means": {
+            "1": 0.4049357328622136,
+            "4": 0.8562561525322963,
+            "7": 3.669749189808499,
+            "8": 2.5790844044531696
+          },
+          "ci95": [
+            0.6305959426972549,
+            3.1244167971308343
+          ]
+        }
+      }
+    },
+    "validation": {
+      "count": 3,
+      "building_count": 2,
+      "climate_counts": {
+        "atlanta": 2,
+        "fairbanks": 1
+      },
+      "usable": 2,
+      "usable_buildings": [
+        2
+      ],
+      "usable_climates": {
+        "atlanta": 2
+      },
+      "usable_strata": {
+        "v6": 2
+      },
+      "changed": 3,
+      "no_action_change": 0,
+      "duplicates": 0,
+      "censored": [
+        "p04"
+      ],
+      "recovered_changed_outcomes": {
+        "loi": 2
+      },
+      "outcomes_at_deadline": {
+        "loi": 3
+      },
+      "metrics": {
+        "delta": {
+          "mean": -0.06491009714227403,
+          "building_means": {
+            "2": -0.06491009714227403
+          },
+          "ci95": null
+        },
+        "delta_at_deadline": {
+          "mean": -0.09626406671668519,
+          "building_means": {
+            "2": -0.06549866425484652,
+            "5": -0.12702946917852387
+          },
+          "ci95": [
+            -0.12702946917852387,
+            -0.06549866425484652
+          ]
+        },
+        "oracle_gain": {
+          "mean": 0.0,
+          "building_means": {
+            "2": 0.0
+          },
+          "ci95": null
+        },
+        "oracle_gain_comfort": {
+          "mean": 0.0,
+          "building_means": {
+            "2": 0.0
+          },
+          "ci95": null
+        },
+        "oracle_gain_at_deadline": {
+          "mean": 0.0,
+          "building_means": {
+            "2": 0.0,
+            "5": 0.0
+          },
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "v6_score": {
+          "mean": 1.4389742033890798,
+          "building_means": {
+            "2": 1.4389742033890798
+          },
+          "ci95": null
+        },
+        "v6_score_at_deadline": {
+          "mean": 2.1724084116758604,
+          "building_means": {
+            "2": 2.503333225111419,
+            "5": 1.841483598240302
+          },
+          "ci95": [
+            1.841483598240302,
+            2.503333225111419
+          ]
+        }
+      }
+    }
+  },
+  "by_climate": {
+    "atlanta": {
+      "count": 3,
+      "building_count": 2,
+      "climate_counts": {
+        "atlanta": 3
+      },
+      "usable": 2,
+      "usable_buildings": [
+        2
+      ],
+      "usable_climates": {
+        "atlanta": 2
+      },
+      "usable_strata": {
+        "v6": 2
+      },
+      "changed": 3,
+      "no_action_change": 0,
+      "duplicates": 0,
+      "censored": [
+        "p05"
+      ],
+      "recovered_changed_outcomes": {
+        "loi": 2
+      },
+      "outcomes_at_deadline": {
+        "loi": 2,
+        "hai": 1
+      },
+      "metrics": {
+        "delta": {
+          "mean": -0.06491009714227403,
+          "building_means": {
+            "2": -0.06491009714227403
+          },
+          "ci95": null
+        },
+        "delta_at_deadline": {
+          "mean": -0.024469335872709053,
+          "building_means": {
+            "1": 0.01655999250942841,
+            "2": -0.06549866425484652
+          },
+          "ci95": [
+            -0.06549866425484652,
+            0.01655999250942841
+          ]
+        },
+        "oracle_gain": {
+          "mean": 0.0,
+          "building_means": {
+            "2": 0.0
+          },
+          "ci95": null
+        },
+        "oracle_gain_comfort": {
+          "mean": 0.0,
+          "building_means": {
+            "2": 0.0
+          },
+          "ci95": null
+        },
+        "oracle_gain_at_deadline": {
+          "mean": 0.008279996254714206,
+          "building_means": {
+            "1": 0.01655999250942841,
+            "2": 0.0
+          },
+          "ci95": [
+            0.0,
+            0.01655999250942841
+          ]
+        },
+        "v6_score": {
+          "mean": 1.4389742033890798,
+          "building_means": {
+            "2": 1.4389742033890798
+          },
+          "ci95": null
+        },
+        "v6_score_at_deadline": {
+          "mean": 1.4541344789868162,
+          "building_means": {
+            "1": 0.4049357328622136,
+            "2": 2.503333225111419
+          },
+          "ci95": [
+            0.4049357328622136,
+            2.503333225111419
+          ]
+        }
+      }
+    },
+    "denver": {
+      "count": 2,
+      "building_count": 1,
+      "climate_counts": {
+        "denver": 2
+      },
+      "usable": 2,
+      "usable_buildings": [
+        8
+      ],
+      "usable_climates": {
+        "denver": 2
+      },
+      "usable_strata": {
+        "v6": 2
+      },
+      "changed": 2,
+      "no_action_change": 0,
+      "duplicates": 0,
+      "censored": [],
+      "recovered_changed_outcomes": {
+        "loi": 2
+      },
+      "outcomes_at_deadline": {
+        "loi": 2
+      },
+      "metrics": {
+        "delta": {
+          "mean": -0.07448545665829442,
+          "building_means": {
+            "8": -0.07448545665829442
+          },
+          "ci95": null
+        },
+        "delta_at_deadline": {
+          "mean": -0.07425282776239328,
+          "building_means": {
+            "8": -0.07425282776239328
+          },
+          "ci95": null
+        },
+        "oracle_gain": {
+          "mean": 0.0,
+          "building_means": {
+            "8": 0.0
+          },
+          "ci95": null
+        },
+        "oracle_gain_comfort": {
+          "mean": 0.0,
+          "building_means": {
+            "8": 0.0
+          },
+          "ci95": null
+        },
+        "oracle_gain_at_deadline": {
+          "mean": 0.0,
+          "building_means": {
+            "8": 0.0
+          },
+          "ci95": null
+        },
+        "v6_score": {
+          "mean": 1.420976700814208,
+          "building_means": {
+            "8": 1.420976700814208
+          },
+          "ci95": null
+        },
+        "v6_score_at_deadline": {
+          "mean": 2.5790844044531696,
+          "building_means": {
+            "8": 2.5790844044531696
+          },
+          "ci95": null
+        }
+      }
+    },
+    "fairbanks": {
+      "count": 1,
+      "building_count": 1,
+      "climate_counts": {
+        "fairbanks": 1
+      },
+      "usable": 0,
+      "usable_buildings": [],
+      "usable_climates": {},
+      "usable_strata": {},
+      "changed": 1,
+      "no_action_change": 0,
+      "duplicates": 0,
+      "censored": [
+        "p04"
+      ],
+      "recovered_changed_outcomes": {},
+      "outcomes_at_deadline": {
+        "loi": 1
+      },
+      "metrics": {
+        "delta": {
+          "mean": null,
+          "building_means": {},
+          "ci95": null
+        },
+        "delta_at_deadline": {
+          "mean": -0.12702946917852387,
+          "building_means": {
+            "5": -0.12702946917852387
+          },
+          "ci95": null
+        },
+        "oracle_gain": {
+          "mean": null,
+          "building_means": {},
+          "ci95": null
+        },
+        "oracle_gain_comfort": {
+          "mean": null,
+          "building_means": {},
+          "ci95": null
+        },
+        "oracle_gain_at_deadline": {
+          "mean": 0.0,
+          "building_means": {
+            "5": 0.0
+          },
+          "ci95": null
+        },
+        "v6_score": {
+          "mean": null,
+          "building_means": {},
+          "ci95": null
+        },
+        "v6_score_at_deadline": {
+          "mean": 1.841483598240302,
+          "building_means": {
+            "5": 1.841483598240302
+          },
+          "ci95": null
+        }
+      }
+    },
+    "phoenix": {
+      "count": 3,
+      "building_count": 2,
+      "climate_counts": {
+        "phoenix": 3
+      },
+      "usable": 3,
+      "usable_buildings": [
+        4,
+        7
+      ],
+      "usable_climates": {
+        "phoenix": 3
+      },
+      "usable_strata": {
+        "v6": 3
+      },
+      "changed": 3,
+      "no_action_change": 0,
+      "duplicates": 0,
+      "censored": [],
+      "recovered_changed_outcomes": {
+        "loi": 3
+      },
+      "outcomes_at_deadline": {
+        "loi": 3
+      },
+      "metrics": {
+        "delta": {
+          "mean": -0.03491069338269881,
+          "building_means": {
+            "4": -0.032700402109185234,
+            "7": -0.037120984656212386
+          },
+          "ci95": [
+            -0.037120984656212386,
+            -0.032700402109185234
+          ]
+        },
+        "delta_at_deadline": {
+          "mean": -0.04193286799636553,
+          "building_means": {
+            "4": -0.03676479888963513,
+            "7": -0.04710093710309593
+          },
+          "ci95": [
+            -0.04710093710309593,
+            -0.03676479888963513
+          ]
+        },
+        "oracle_gain": {
+          "mean": 0.0,
+          "building_means": {
+            "4": 0.0,
+            "7": 0.0
+          },
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "oracle_gain_comfort": {
+          "mean": 0.0,
+          "building_means": {
+            "4": 0.0,
+            "7": 0.0
+          },
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "oracle_gain_at_deadline": {
+          "mean": 0.0,
+          "building_means": {
+            "4": 0.0,
+            "7": 0.0
+          },
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "v6_score": {
+          "mean": 1.117743100025109,
+          "building_means": {
+            "4": 0.5967313741857652,
+            "7": 1.6387548258644529
+          },
+          "ci95": [
+            0.5967313741857652,
+            1.6387548258644529
+          ]
+        },
+        "v6_score_at_deadline": {
+          "mean": 2.2630026711703977,
+          "building_means": {
+            "4": 0.8562561525322963,
+            "7": 3.669749189808499
+          },
+          "ci95": [
+            0.8562561525322963,
+            3.669749189808499
+          ]
+        }
+      }
+    }
+  },
+  "rule": {
+    "status": "Train chưa đủ cặp, tòa hoặc hai dấu lợi/hại để chọn ngưỡng."
+  }
+}
