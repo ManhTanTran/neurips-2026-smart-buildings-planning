@@ -124,7 +124,7 @@ def rollout(starter, case, protocol, policy_type, steps, *, disable_at=None, the
         active = np.zeros(policy.na, dtype=bool)
         active[list(issued_preflush(policy, action))] = True
         trace["preflush"].append(active)
-        trace["in_shift"].append(sim.hvac.schedule.is_comfort_mode(stamp))
+        trace["in_shift"].append(sim.hvac.schedule.is_comfort_mode(env.building.current_timestamp))
         captured = None
         obs, reward, terminal, truncated, _ = env.step(action)
         if captured is None or terminal or truncated or not np.isfinite(reward):
