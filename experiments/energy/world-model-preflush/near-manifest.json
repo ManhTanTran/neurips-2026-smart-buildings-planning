@@ -1,0 +1,246 @@
+{
+  "protocol_version": 2,
+  "date": "2026-12-10",
+  "source_main": "d957fa1e7793c076995e16310964935290c061b3",
+  "starter_commit": "1fb75606d12e016463fbc63de704967c5b2bf9d5",
+  "v6": {
+    "submission": 59612289,
+    "score": 0.00941,
+    "kaggle_version": 2,
+    "script_version_id": 380435058,
+    "published_cells_verified_by": "experiments/energy/preflush-coil/manifest.json",
+    "notebook": "kaggle_submission/v6_rule.ipynb",
+    "sha256": "e363c0397bc3c79a691bb448d46334f045ab13b8088e081fedcbdccc3ec1ed9b"
+  },
+  "scope": "Các strip đóng gói trong training_set.yaml. Không dùng D5 hoặc seed 17321. Mỗi tòa chỉ ở một tập.",
+  "split": {
+    "train": [
+      1,
+      4,
+      7,
+      8
+    ],
+    "validation": [
+      2,
+      5
+    ]
+  },
+  "seed": 72101,
+  "global_seed": 1729,
+  "seed_numpy": 1729,
+  "step_seconds": 300,
+  "selection": "Chọn ngày thứ Hai hoặc buổi có ngày trước mát, từ tập public train. Lọc theo 24 mốc giờ đến 02:00. OAT hiện tại từ 7 °C đến dưới ngưỡng cao −1,5 K, trung bình 24 giờ trong (ngưỡng thấp −2,2; ngưỡng thấp +1,0) K, cực đại 21,5–26,5 °C. Khóa danh sách trước sàng lọc vòng kín bằng cảm biến, ưu tiên đa tòa, tập và trạm.",
+  "windows": {
+    "warmup_start": "02:00 ngày trước",
+    "eligible": "02:30–06:00 ngày mục tiêu",
+    "shift": "06:00–19:00 ngày mục tiêu",
+    "recovery_earliest": "06:00 ngày kế tiếp",
+    "recovery_deadline": "19:00 ngày kế tiếp",
+    "stable_steps": 12
+  },
+  "treatment": {
+    "near_gap_k": 0.5,
+    "options": "OFF chặn đúng kế hoạch gió preflush trong buổi mục tiêu, vẫn cập nhật lịch sử OAT và các điều khiển nền. ON trên tầng v6 giữ đúng v6; tầng sát ngưỡng nới cổng ấm 0,5 K từ bước đã chọn đến 06:00. Mọi chốt vật lý, lịch và điều khiển khác giữ nguyên. Trước rẽ nhánh và từ 06:00, cả hai dùng nguyên v6.",
+    "decision": "Chọn tại thời điểm đề xuất đầu tiên có lệnh thực khác OFF và có flush_plans. Tầng v6 chỉ xét lệnh v6, còn tầng sát ngưỡng xét lệnh nới cổng và xếp vào v6 nếu lệnh v6 đã đổi cùng bước. Nếu không sinh lệnh trong cửa sổ, ghi không đổi lệnh. Nếu v6 không trùng một nhánh, thu thêm quỹ đạo v6 tự nhiên. Quan sát sau quyết định chỉ để chấm và xác định có cần nhánh đối chứng v6 thứ ba hay không."
+  },
+  "thresholds": {
+    "tank_k": 0.1,
+    "zone_max_k": 0.1,
+    "mass_max_k": 0.15,
+    "near_tie_score_total": 0.005,
+    "comfort_gate_score_per_occupied_step": 1e-07
+  },
+  "analysis": {
+    "unit": "Một buổi sáng ghép cặp; cụm bất định là tòa. Một seed, mỗi buổi chạy độc lập từ reset.",
+    "primary": "Tổng âm reward từ quyết định đến mốc hồi phục chung cả ON/OFF/v6. Cặp đổi lệnh và đã hồi phục.",
+    "sensitivity": "Tất cả cặp đổi lệnh trên cùng mốc hạn 19:00 ngày sau, báo riêng cặp chưa hồi phục. Không bù nhiệt trong tiêu chí chính.",
+    "rules": "Một ngưỡng trên biến đã có lúc quyết định, chọn ON hoặc OFF khi thỏa điều kiện, ngoài ra giữ v6. Giữ v6 luôn là ứng viên. Lưới ngưỡng khóa trong mã phân tích trước khi đọc kết quả. Chọn trung bình lợi ích theo tòa train với chốt tiện nghi, xem validation sau khi chọn. Cần ít nhất 4 ca hữu dụng trên ≥3 tòa train, 3 ca hữu dụng trên ≥2 tòa validation và đủ ca có lợi lẫn có hại trên train để chọn quy tắc.",
+    "bootstrap": {
+      "iterations": 10000,
+      "seed": 20612,
+      "unit": "building"
+    },
+    "world_model_gate": "Pilot dự báo đối chứng cần tối thiểu 24 cặp đổi lệnh hồi phục, ít nhất 12 train/8 validation, hơn một tòa và hơn một khí hậu ở mỗi phía lợi/hại, ít nhất 3 tòa train/2 tòa validation, 4 khí hậu phủ chung. Mốc khả thi thu thập, không phải kiểm định sức mạnh thống kê."
+  },
+  "budget": {
+    "cases": 7,
+    "max_steps_per_arm": 780,
+    "max_arms": 12,
+    "max_runs_parallel": 1,
+    "native_threads": 1,
+    "approximate_cpu_minutes": 28,
+    "trace_storage_mib": 3072,
+    "minimum_available_ram_mib": 650,
+    "priority": "below_normal",
+    "resource_policy": "Một lượt CPU nền, ưu tiên thấp. Kiểm tra RAM trước khi nạp mỗi ca, dừng nhận ca mới nếu RAM khả dụng dưới ngưỡng. Chạy tiếp từ checkpoint; không can thiệp tiến trình khác. Dự trù tối đa 8 GiB đĩa cho trace chính thức, đọc/ghi khối nhiệt theo lô.",
+    "max_screen_steps_per_case": 336,
+    "max_scored_cases": 4
+  },
+  "cases": [
+    {
+      "id": "n01",
+      "name": "building_train_1/atlanta_2",
+      "building": 1,
+      "split": "train",
+      "climate": "atlanta",
+      "morning": "2023-03-27",
+      "start": "2023-03-26 02:00",
+      "override_start": true,
+      "stratum_priority": "sat_nguong",
+      "past_weather_at_0200_c": [
+        15.6,
+        19.9083,
+        25.6
+      ],
+      "inputs": {
+        "smart_buildings/training_scenarios/building_train_1/atlanta_2/config.gin": "08533748557ba141464d86a8877823b5ea82616f2bfe60cb454dd46e4c3351a5",
+        "smart_buildings/training_scenarios/building_train_1/atlanta_2/floor_plan.npy": "ca7b71a758dc30e61f8034260106b0bb18965302427693249bde2bba376d01b3",
+        "smart_buildings/training_scenarios/building_train_1/atlanta_2/zone_map.npy": "985efc96044283a32c80af32580d4c3f0669eb279a4c8250bfc30b57cd6ec7e3",
+        "smart_buildings/weather/csv/atlanta.csv": "cc52b44e6748b16517cae805c040ff03827dce13530d22d5b55cb015c286a746"
+      },
+      "effective_config_sha256": "38e1fd468ab9bf85ddc5b0ee2b24f8f6d3fe05ae8368ce3d8c03b6ad29bf435c"
+    },
+    {
+      "id": "n02",
+      "name": "building_train_5/fairbanks_5",
+      "building": 5,
+      "split": "validation",
+      "climate": "fairbanks",
+      "morning": "2023-06-26",
+      "start": "2023-06-25 02:00",
+      "override_start": true,
+      "stratum_priority": "sat_nguong",
+      "past_weather_at_0200_c": [
+        12.8,
+        18.9667,
+        24.4
+      ],
+      "inputs": {
+        "smart_buildings/training_scenarios/building_train_5/fairbanks_5/config.gin": "1de1dbdb71bdc0c8dc7f16b1d8ae5608f1ea8b125a9d19c3f98fed585d1eaf5c",
+        "smart_buildings/training_scenarios/building_train_5/fairbanks_5/floor_plan.npy": "297ade0c0b0b2a80b553a9c5d1d35bf227736e3372ee913b554a0159e2377b4c",
+        "smart_buildings/training_scenarios/building_train_5/fairbanks_5/zone_map.npy": "e2657fa2996f974bd47b9a43af370efbc3aea07c281f6b64334ca6bde0d38a54",
+        "smart_buildings/weather/csv/fairbanks.csv": "6afb9c6c2aabc35734e9399982699c4aa6e2db9a509fd8a274014cff84ec9d46"
+      },
+      "effective_config_sha256": "ca2b58e6b822294b08e584b5d86bf1b99bca9f3aba3854e36d5daeca97bee591"
+    },
+    {
+      "id": "n03",
+      "name": "building_train_7/phoenix_3",
+      "building": 7,
+      "split": "train",
+      "climate": "phoenix",
+      "morning": "2023-05-08",
+      "start": "2023-05-07 02:00",
+      "override_start": true,
+      "stratum_priority": "sat_nguong",
+      "past_weather_at_0200_c": [
+        20.6,
+        20.7375,
+        25.0
+      ],
+      "inputs": {
+        "smart_buildings/training_scenarios/building_train_7/phoenix_3/config.gin": "622f101bf5831db2d055a4dc7f58c18541638db73f29dda0b238401a044900ef",
+        "smart_buildings/training_scenarios/building_train_7/phoenix_3/floor_plan.npy": "9c7fe4e658b4d441397531da7a27dfdcf2b7d134be3328700bf0535315f90e7f",
+        "smart_buildings/training_scenarios/building_train_7/phoenix_3/zone_map.npy": "adceed60263993cfabe4eb98b71c2647d1ec9ad3e7b759e9be0494c31b45266b",
+        "smart_buildings/weather/csv/phoenix.csv": "49823d1b405ee604cb84a3f158f8ef1d9e5b1107a27d7e2426a17f960ce36f79"
+      },
+      "effective_config_sha256": "da8e7758b3fc67ca93804b6ce63e4437cfbd084beadb41c2c07287983f0612e2"
+    },
+    {
+      "id": "n04",
+      "name": "building_train_2/atlanta_3",
+      "building": 2,
+      "split": "validation",
+      "climate": "atlanta",
+      "morning": "2023-04-25",
+      "start": "2023-04-24 02:00",
+      "override_start": true,
+      "stratum_priority": "sat_nguong",
+      "past_weather_at_0200_c": [
+        14.4,
+        18.9292,
+        24.4
+      ],
+      "inputs": {
+        "smart_buildings/training_scenarios/building_train_2/atlanta_3/config.gin": "96081ecff79c9d390fc51254d594de4964fed56b1f56574e5fc05106247e5429",
+        "smart_buildings/training_scenarios/building_train_2/atlanta_3/floor_plan.npy": "c5ad1d2e5add3675587481a45533de0b46ef51cf50f0230b483baea377786d3e",
+        "smart_buildings/training_scenarios/building_train_2/atlanta_3/zone_map.npy": "888a5cb6077bc048e1460565b33b25b7cc959aec30899930271845833b37f1c8",
+        "smart_buildings/weather/csv/atlanta.csv": "cc52b44e6748b16517cae805c040ff03827dce13530d22d5b55cb015c286a746"
+      },
+      "effective_config_sha256": "a77180e33ead7e7f45fb10f9bce5cf1ed1cc4dc6563d8c44a6f05d95e60273a8"
+    },
+    {
+      "id": "n05",
+      "name": "building_train_5/fairbanks_5",
+      "building": 5,
+      "split": "validation",
+      "climate": "fairbanks",
+      "morning": "2023-06-21",
+      "start": "2023-06-20 02:00",
+      "override_start": true,
+      "stratum_priority": "sat_nguong",
+      "past_weather_at_0200_c": [
+        15.6,
+        19.2875,
+        23.9
+      ],
+      "inputs": {
+        "smart_buildings/training_scenarios/building_train_5/fairbanks_5/config.gin": "1de1dbdb71bdc0c8dc7f16b1d8ae5608f1ea8b125a9d19c3f98fed585d1eaf5c",
+        "smart_buildings/training_scenarios/building_train_5/fairbanks_5/floor_plan.npy": "297ade0c0b0b2a80b553a9c5d1d35bf227736e3372ee913b554a0159e2377b4c",
+        "smart_buildings/training_scenarios/building_train_5/fairbanks_5/zone_map.npy": "e2657fa2996f974bd47b9a43af370efbc3aea07c281f6b64334ca6bde0d38a54",
+        "smart_buildings/weather/csv/fairbanks.csv": "6afb9c6c2aabc35734e9399982699c4aa6e2db9a509fd8a274014cff84ec9d46"
+      },
+      "effective_config_sha256": "defb1a80750f84a61f520596cd8e19b2dc034569bd4d9e08fce31b969ee0eb3a"
+    },
+    {
+      "id": "n06",
+      "name": "building_train_1/atlanta_2",
+      "building": 1,
+      "split": "train",
+      "climate": "atlanta",
+      "morning": "2023-03-28",
+      "start": "2023-03-27 02:00",
+      "override_start": true,
+      "stratum_priority": "sat_nguong",
+      "past_weather_at_0200_c": [
+        17.8,
+        20.3833,
+        25.0
+      ],
+      "inputs": {
+        "smart_buildings/training_scenarios/building_train_1/atlanta_2/config.gin": "08533748557ba141464d86a8877823b5ea82616f2bfe60cb454dd46e4c3351a5",
+        "smart_buildings/training_scenarios/building_train_1/atlanta_2/floor_plan.npy": "ca7b71a758dc30e61f8034260106b0bb18965302427693249bde2bba376d01b3",
+        "smart_buildings/training_scenarios/building_train_1/atlanta_2/zone_map.npy": "985efc96044283a32c80af32580d4c3f0669eb279a4c8250bfc30b57cd6ec7e3",
+        "smart_buildings/weather/csv/atlanta.csv": "cc52b44e6748b16517cae805c040ff03827dce13530d22d5b55cb015c286a746"
+      },
+      "effective_config_sha256": "cd4b57f1259a7fea5656d1d6d453d7f4b4a1f4d2899c4c7ce19e4e26612a0774"
+    },
+    {
+      "id": "n07",
+      "name": "building_train_5/fairbanks_5",
+      "building": 5,
+      "split": "validation",
+      "climate": "fairbanks",
+      "morning": "2023-07-12",
+      "start": "2023-07-11 02:00",
+      "override_start": true,
+      "stratum_priority": "sat_nguong",
+      "past_weather_at_0200_c": [
+        11.7,
+        19.35,
+        24.4
+      ],
+      "inputs": {
+        "smart_buildings/training_scenarios/building_train_5/fairbanks_5/config.gin": "1de1dbdb71bdc0c8dc7f16b1d8ae5608f1ea8b125a9d19c3f98fed585d1eaf5c",
+        "smart_buildings/training_scenarios/building_train_5/fairbanks_5/floor_plan.npy": "297ade0c0b0b2a80b553a9c5d1d35bf227736e3372ee913b554a0159e2377b4c",
+        "smart_buildings/training_scenarios/building_train_5/fairbanks_5/zone_map.npy": "e2657fa2996f974bd47b9a43af370efbc3aea07c281f6b64334ca6bde0d38a54",
+        "smart_buildings/weather/csv/fairbanks.csv": "6afb9c6c2aabc35734e9399982699c4aa6e2db9a509fd8a274014cff84ec9d46"
+      },
+      "effective_config_sha256": "b274198c675beabac9092e503c084ff475ca1909b7f812117276bce423fc93b0"
+    }
+  ],
+  "training_set_sha256": "2af1656ef29b062c52698e60afbd3baada1f26541840466153f32f8d706d8188",
+  "locked_before": "Sửa mốc sàng lọc 03:00 thành 02:00 trước bước sớm nhất 02:30. Không đưa lượt thử v1 vào báo cáo; chỉ dùng dữ liệu chính thức thu lại sau khi khóa v2.",
+  "base_manifest_sha256": "24764a5d325367c449a024386eca3d0aef78620ed8c8954803051c165ff6fd9d",
+  "supplement": "Sàng lọc sát cổng ấm theo quan sát trước quyết định. Chỉ giữ đề xuất đầu tiên đổi lệnh AHU với gap (0; 0,5] K, trước mọi lệnh preflush thực của v6. Các cặp đủ điều kiện được chọn theo thứ tự khóa, tối đa một buổi/tòa và bốn buổi. Chốt danh sách trước khi chạy các nhánh vòng kín. Đợt chính giữ nguyên; báo đợt bổ sung riêng. Quy tắc chọn theo ngưỡng học và kiểm định trên đợt chính."
+}
