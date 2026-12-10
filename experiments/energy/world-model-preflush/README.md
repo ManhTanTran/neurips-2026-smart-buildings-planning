@@ -9,17 +9,17 @@ Chạy từ thư mục gốc của repo. Dùng Python 3.12.13, starter-kit `1fb7
 ```powershell
 git -c core.autocrlf=false clone https://github.com/smart-buildings-2026/starter-kit.git starter-kit
 git -C starter-kit checkout 1fb75606d12e016463fbc63de704967c5b2bf9d5
-uv venv --python 3.12.13 .venv-preflush
-uv pip install --python .venv-preflush/Scripts/python.exe -e starter-kit threadpoolctl==3.6.0
-$python = '.venv-preflush/Scripts/python.exe'
-$trace = 'experiments/energy/world-model-preflush/traces-v1'
+uv venv --python 3.12.13 starter-kit/.venv-preflush
+$python = 'starter-kit/.venv-preflush/Scripts/python.exe'
+uv pip install --python $python -e starter-kit threadpoolctl==3.6.0
+$trace = 'experiments/energy/world-model-preflush/traces-v2'
 & $python -X utf8 -u -m research.energy.world_model_preflush.run --starter starter-kit --output $trace
 & $python -X utf8 -m research.energy.world_model_preflush.analyze --traces $trace
 ```
 
 `--case p01` chọn một ID đã khóa. Có thể lặp `--case`. Khi gián đoạn, gọi lại cùng `--output` và runner kiểm SHA-256 của các nhánh hoàn tất trước khi dùng lại. Mỗi nhánh chốt tệp NPZ và sidecar theo thứ tự, nên gián đoạn trước khi sidecar xuất hiện sẽ chạy lại nhánh đó. Dùng thư mục đầu ra mới khi đổi môi trường hoặc tái lập độc lập. Chạy một runner tại một thời điểm. `--partial --output <thư-mục-khác>` chấm tạm các cặp đã hoàn tất.
 
-Runner hạ ưu tiên CPU, khóa luồng tính toán số về một và kiểm RAM khả dụng trước mỗi nhánh. Dự trù vài GiB đĩa cho NPZ. Tệp đầu tiên lên khoảng 135 MiB mỗi nhánh vì lưu toàn bộ nút khối nhiệt. Ước tính 200 MiB khi khóa manifest đã thấp hơn dung lượng đo được. Mã chấm đọc khối nhiệt theo lô 8 MiB mỗi nhánh để giới hạn RAM. Chỉ kiểm checksum byte giữa lần chạy lại trong cùng môi trường. Khác hệ điều hành hoặc bản dựng thư viện số có thể cho sai số dấu phẩy động.
+Runner hạ ưu tiên CPU, khóa luồng tính toán số về một và kiểm RAM khả dụng trước mỗi nhánh. Manifest v2 dự trù 8 GiB đĩa cho NPZ. Ước tính v1 thấp vì mỗi nhánh lưu toàn bộ nút khối nhiệt. Mã thu nén ZIP mức 1 và cấp phát lưới khối nhiệt một lần. Mã chấm đọc khối nhiệt theo lô 8 MiB mỗi nhánh để giới hạn RAM. Chỉ kiểm checksum byte giữa lần chạy lại trong cùng môi trường. Khác hệ điều hành hoặc bản dựng thư viện số có thể cho sai số dấu phẩy động.
 
 ## Cách ghép và tính kết quả
 

@@ -14,3 +14,9 @@ Kiểm kê ngày 10/12/2026. Một mẫu là một buổi sáng có hai quỹ đ
 **Quyết định.** Dữ liệu đã tìm thấy đủ để kiểm tra bộ đọc và cách tính điểm. Một buổi sáng có can thiệp, thiếu ca bật gây hại có đủ hai trace, chưa đủ để huấn luyện và kiểm định trên tòa giữ lại. Nhãn Phase 5 cũ đo tác động của thay đổi nhiệt độ phòng trong mô hình RC; mục tiêu ở đây là kết quả simulator khi thay đổi lệnh preflush. [Thiết kế Phase 5](https://github.com/ManhTanTran/neurips-2026-smart-buildings-planning/blob/b2598ab/reports/phase5_value_guided_adp.md)
 
 **Đợt thu tiếp theo.** Chọn nhiều tòa và khí hậu, dành riêng tòa kiểm định. Từ cùng lịch sử trước quyết định, chạy bật/tắt đúng một buổi sáng, sau đó trả về cùng quy tắc và theo dõi hết hồi phục. Lưu quan sát công khai, lệnh thực, điểm tiện nghi/năng lượng/carbon và trạng thái nhiệt cuối kỳ. Kiểm tra phân bố các buổi bật có lợi, có hại và gần hòa trước khi so world model với v6 Rule.
+
+## Đợt thu ghép cặp v2
+
+Ngày 10/12/2026, khóa 12 buổi sáng trong bốn trạm của public train, trên sáu tòa. Tòa 1, 4, 7, 8 dùng để chọn quy tắc. Tòa 2 và 5 giữ lại để kiểm tra. Mỗi nhánh khởi tạo sạch và phát lại đến thời điểm ra lệnh. Can thiệp chỉ có hiệu lực trong buổi mục tiêu. Mốc hồi phục dùng cùng một cửa sổ cho ON, OFF và v6, đo nhiệt bồn, nhiệt độ phòng, khối nhiệt và cả ca có người. [Manifest đã khóa](../../experiments/energy/world-model-preflush/manifest.json) · [Tái lập và schema](../../experiments/energy/world-model-preflush/README.md)
+
+Mốc sàng lọc v1 dùng dữ liệu thời tiết đến 03:00, muộn hơn thời điểm v6 có thể bắt đầu lúc 02:30. V2 sàng lọc đến 02:00, giữ 11 buổi và đổi Phoenix của tòa 5 từ 21/02 sang 22/02. Toàn bộ nhãn chính thức thu theo v2. [Bản khóa v2](https://github.com/ManhTanTran/neurips-2026-smart-buildings-planning/commit/cfe3910)
