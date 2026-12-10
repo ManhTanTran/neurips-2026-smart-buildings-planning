@@ -21,6 +21,7 @@ for variable in ("OPENBLAS_NUM_THREADS", "MKL_NUM_THREADS", "OMP_NUM_THREADS", "
     os.environ[variable] = "1"
 
 import numpy as np
+import pandas as pd
 from smart_buildings.smart_control.simulator import finite_difference_solver as fd
 from smart_buildings.smart_control.utils import constants
 from threadpoolctl import threadpool_limits
@@ -56,9 +57,11 @@ def load_protocol():
 
 def reduce_priority():
     if os.name == "nt":
-        kernel = ctypes.windll.kernel32
+        kernel = ctypes.WinDLL("kernel32", use_last_error=True)
+        kernel.GetCurrentProcess.restype = ctypes.c_void_p
+        kernel.SetPriorityClass.argtypes = (ctypes.c_void_p, ctypes.c_uint32)
         if not kernel.SetPriorityClass(kernel.GetCurrentProcess(), 0x4000):
-            raise OSError("Không đặt được ưu tiên CPU thấp.")
+            raise ctypes.WinError(ctypes.get_last_error())
     elif hasattr(os, "nice"):
         os.nice(8)
 
@@ -163,8 +166,8 @@ def simulate(starter, case, protocol, label, policy_type, selected=None):
     schedule = sim.hvac.schedule
     if (end != protocol["budget"]["max_steps_per_arm"] or sim.time_step_sec != dt.total_seconds()
             or not tank.energy_balance or env.building.current_timestamp != start
-            or not schedule.is_comfort_mode(morning + timedelta(hours=6))
-            or not schedule.is_comfort_mode(morning + timedelta(hours=30))):
+            or not schedule.is_comfort_mode(pd.Timestamp(morning + timedelta(hours=6)))
+            or not schedule.is_comfort_mode(pd.Timestamp(morning + timedelta(hours=30)))):
         raise ValueError("Khung giờ, bồn hoặc trạng thái reset lệch manifest.")
     initial = fingerprint(obs, policy, sim, occupancy_model)
     solver = sim._solver
@@ -200,8 +203,10 @@ def simulate(starter, case, protocol, label, policy_type, selected=None):
             raise ValueError(f"Đồng hồ simulator lệch ở bước {step}.")
         in_window = begin <= step < opening
         if label == "off" and step == begin:
-            candidate_policies = {"v6": deepcopy(policy), "sat_nguong": deepcopy(policy)}
-            candidate_policies["sat_nguong"].WARM_MARGIN_K += protocol["treatment"]["near_gap_k"]
+            candidate_policies = {"v6": deepcopy(policy)}
+            if case["stratum_priority"] == "sat_nguong":
+                candidate_policies["sat_nguong"] = deepcopy(policy)
+                candidate_policies["sat_nguong"].WARM_MARGIN_K += protocol["treatment"]["near_gap_k"]
         policy.suppress = label == "off" and in_window
         near_on = (label == "on" and near_selected
                    and selected["step"] <= step < opening)
@@ -233,7 +238,7 @@ def simulate(starter, case, protocol, label, policy_type, selected=None):
         columns["observation"].append(obs.copy())
         columns["continuous"].append(action["continuous_action"].copy())
         columns["discrete"].append(action["discrete_action"].copy())
-        columns["in_shift"].append(schedule.is_comfort_mode(stamp))
+        columns["in_shift"].append(schedule.is_comfort_mode(env.building.current_timestamp))
         active_ahus = np.zeros(policy.na, dtype=bool)
         for plan in policy.flush_plans:
             active_ahus[plan["ahu"]] = True
@@ -277,7 +282,9 @@ def simulate(starter, case, protocol, label, policy_type, selected=None):
 def choose_candidate(case, candidates):
     nominal = candidates.get("v6")
     near = candidates.get("sat_nguong")
-    if nominal and (case["stratum_priority"] == "v6" or not near or nominal["step"] <= near["step"]):
+    if case["stratum_priority"] == "v6" or not near:
+        return nominal
+    if nominal and nominal["step"] <= near["step"]:
         return nominal
     return near
 

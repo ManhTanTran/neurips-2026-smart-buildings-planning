@@ -41,7 +41,7 @@
   "treatment": {
     "near_gap_k": 0.5,
     "options": "OFF chặn đúng kế hoạch gió preflush trong buổi mục tiêu, vẫn cập nhật lịch sử OAT và các điều khiển nền. ON trên tầng v6 giữ đúng v6; tầng sát ngưỡng nới cổng ấm 0,5 K từ bước đã chọn đến 06:00. Mọi chốt vật lý, lịch và điều khiển khác giữ nguyên. Trước rẽ nhánh và từ 06:00, cả hai dùng nguyên v6.",
-    "decision": "Tạo hai đề xuất trên quỹ đạo tiền tố chung, lấy bước đầu tiên có lệnh thực khác OFF và có flush_plans. Tầng v6 ưu tiên bước đầu v6 đổi lệnh, nếu thiếu mới xét sát ngưỡng. Tầng sát ngưỡng lấy sự kiện sớm hơn, ưu tiên v6 nếu cùng bước. Nhãn tầng thực dựa trên đề xuất tại bước đó. Nếu v6 không trùng một nhánh, thu thêm quỹ đạo v6 tự nhiên."
+    "decision": "Chọn tại thời điểm đề xuất đầu tiên có lệnh thực khác OFF và có flush_plans. Tầng v6 chỉ xét lệnh v6, còn tầng sát ngưỡng xét lệnh nới cổng và xếp vào v6 nếu lệnh v6 đã đổi cùng bước. Nếu không sinh lệnh trong cửa sổ, ghi không đổi lệnh. Nếu v6 không trùng một nhánh, thu thêm quỹ đạo v6 tự nhiên. Quan sát sau quyết định chỉ để chấm và xác định có cần nhánh đối chứng v6 thứ ba hay không."
   },
   "thresholds": {
     "tank_k": 0.1,
@@ -54,7 +54,7 @@
     "unit": "Một buổi sáng ghép cặp; cụm bất định là tòa. Một seed, mỗi buổi chạy độc lập từ reset.",
     "primary": "Tổng âm reward từ quyết định đến mốc hồi phục chung cả ON/OFF/v6. Cặp đổi lệnh và đã hồi phục.",
     "sensitivity": "Tất cả cặp đổi lệnh trên cùng mốc hạn 19:00 ngày sau, báo riêng cặp chưa hồi phục. Không bù nhiệt trong tiêu chí chính.",
-    "rules": "Một ngưỡng trên biến đã có lúc quyết định, áp dụng ON nếu x >= ngưỡng hoặc x <= ngưỡng, ngoài ra giữ v6. Giữ v6 luôn là ứng viên. Lưới ngưỡng khóa trong mã phân tích trước khi đọc kết quả. Chọn trung bình lợi ích theo tòa train với chốt tiện nghi, xem validation sau khi chọn. Cần ít nhất 4 ca hữu dụng trên ≥3 tòa train, 3 ca hữu dụng trên ≥2 tòa validation và đủ ca có lợi lẫn có hại trên train để chọn quy tắc.",
+    "rules": "Một ngưỡng trên biến đã có lúc quyết định, chọn ON hoặc OFF khi thỏa điều kiện, ngoài ra giữ v6. Giữ v6 luôn là ứng viên. Lưới ngưỡng khóa trong mã phân tích trước khi đọc kết quả. Chọn trung bình lợi ích theo tòa train với chốt tiện nghi, xem validation sau khi chọn. Cần ít nhất 4 ca hữu dụng trên ≥3 tòa train, 3 ca hữu dụng trên ≥2 tòa validation và đủ ca có lợi lẫn có hại trên train để chọn quy tắc.",
     "bootstrap": {
       "iterations": 10000,
       "seed": 20612,
