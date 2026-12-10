@@ -6,7 +6,6 @@ from datetime import timedelta
 from hashlib import sha256
 import json
 from pathlib import Path
-import random
 import subprocess
 from time import perf_counter
 
@@ -67,22 +66,10 @@ def load_prior(case, protocol):
                    "training_buildings": sorted(training)}
 
 
-def make_dev_env(config, protocol):
-    random.seed(protocol["global_seed"])
-    np.random.seed(protocol["seed_numpy"])
-    env = evaluate.load_hybrid_environment(config)
-    env.metrics_path = None
-    env.building._occupancy._random_state.seed(protocol["seed"])
-    return env, evaluate.create_building_meta_data(env, config.parent), env.action_spec()
-
-
-def rollout(starter, case, protocol, arms, label, endpoints, controls=(), dev_config=None):
+def rollout(starter, case, protocol, arms, label, endpoints, controls=()):
     started = perf_counter()
     steps = endpoints[-1]
-    if dev_config is None:
-        env, meta, spec = make_env(starter, case, protocol)
-    else:
-        env, meta, spec = make_dev_env(dev_config, protocol)
+    env, meta, spec = make_env(starter, case, protocol)
     policy = arms[label](meta, spec)
     verifiers = [kind(meta, spec) for kind in controls]
     obs, _ = env.reset()
@@ -131,7 +118,7 @@ def rollout(starter, case, protocol, arms, label, endpoints, controls=(), dev_co
         action = check_action(policy, obs, spec, env)[0]
         for verifier in verifiers:
             compare_action(action, check_action(verifier, obs, spec, env)[0], f"{case['name']} · {step}")
-        if step < 288 and dev_config is None:
+        if step < 288:
             saved_obs.append(obs.copy())
 
         c, d = action["continuous_action"], action["discrete_action"]
@@ -174,7 +161,7 @@ def rollout(starter, case, protocol, arms, label, endpoints, controls=(), dev_co
                      reheat_w, tank.supply_water_temperature_sensor, in_shift, occupied))
         if step + 1 in endpoints:
             receipts[step + 1] = (info, response)
-        if (step + 1) % (288 if dev_config is None else 1440) == 0:
+        if (step + 1) % 288 == 0:
             print(f"{case['name']} · {label} · {step + 1}/{steps} bước.", flush=True)
 
     names = ("comfort", "energy", "carbon", "score", "cost_electric", "cost_gas", "carbon_kg",
@@ -251,9 +238,6 @@ def action_delta(left, right, limits, start, end):
     for key in ("pump_pressure", "water_setpoint"):
         masks[key] = c[:, slots[key]] & water[:, None]
     masks["reheat_valve"] = c[:, slots["reheat_valve"]] & water[:, None] & zone_load
-    for key in ("ahu_on", "pump_on", "sat", "static_pressure", "recirculation"):
-        if masks[key].shape[0] != end - start:
-            raise ValueError("Số bước lệnh không khớp.")
     loaded = {k: mask.any(axis=1) for k, mask in masks.items()}
     return {"steps": end - start, "changed": int(any_changed.sum()),
             "under_load": int(np.column_stack(list(loaded.values())).any(axis=1).sum()),
@@ -280,22 +264,20 @@ def metrics(trace, start, end, duration):
                 preflush_ahu_steps=int(part["preflush"].sum()))
 
 
-def paired_case(starter, case, protocol, local, downloaded, output, dev_config=None, selected=None):
+def paired_case(starter, case, protocol, local, downloaded, output):
     components = phase3_observer(protocol["phase3_commit"])
     base, submitted = load_baseline(local, downloaded, protocol)
     prior, receipt = load_prior(case, protocol)
-    treatment = protocol["treatment_steps"] if dev_config is None else None
+    treatment = protocol["treatment_steps"]
     policies = {"A": base, "B": candidate_factory(base, components, treatment_steps=treatment),
-                "C": candidate_factory(base, components, prior, treatment)}
-    disabled = candidate_factory(base, components, prior, treatment, enabled=False)
-    labels = LABELS if selected is None else ("A", selected)
-    pairs = PAIRS if selected is None else ((selected, "A"),)
+                "C": candidate_factory(base, components, treatment_steps=treatment, prior=prior)}
+    disabled = candidate_factory(base, components, treatment_steps=treatment, prior=prior, enabled=False)
     endpoints = protocol["endpoints"]
     results = {}
     with chdir(starter), threadpool_limits(1):
-        for label in labels:
+        for label in LABELS:
             controls = (submitted, disabled) if label == "A" else ()
-            results[label] = rollout(starter, case, protocol, policies, label, endpoints, controls, dev_config)
+            results[label] = rollout(starter, case, protocol, policies, label, endpoints, controls)
     traces = {key: value[0] for key, value in results.items()}
     status = {key: value[1] for key, value in results.items()}
     for key in ("initial_sha256", "occupancy_sha256", "steps"):
@@ -303,19 +285,17 @@ def paired_case(starter, case, protocol, local, downloaded, output, dev_config=N
             raise ValueError(f"Lượt ghép có sai lệch {key}.")
     by_endpoint = {}
     for end in endpoints:
-        time_ranges = {"full": (0, end)}
-        if treatment is not None:
-            time_ranges.update(treatment=(0, treatment), recovery=(treatment, end))
-        tank_k = {label: float(traces[label]["tank_k"][end - 1]) for label in labels}
+        time_ranges = {"full": (0, end), "treatment": (0, treatment), "recovery": (treatment, end)}
+        tank_k = {label: float(traces[label]["tank_k"][end - 1]) for label in LABELS}
         reference_tank = max(tank_k.values())
-        values = {phase: {key: metrics(traces[key], start, stop, protocol["step_seconds"]) for key in labels}
+        values = {phase: {key: metrics(traces[key], start, stop, protocol["step_seconds"]) for key in LABELS}
                   for phase, (start, stop) in time_ranges.items()}
-        for key in labels:
+        for key in LABELS:
             adjust = results[key][2](end, reference_tank)
             values["full"][key]["tank_adjustment"] = adjust
             values["full"][key]["score_adjusted_mean"] = (values["full"][key]["score_total"] + adjust["score"]) / end
         comparisons = {}
-        for left, right in pairs:
+        for left, right in PAIRS:
             comparisons[f"{left}-{right}"] = {
                 "tank_gap_k": abs(tank_k[left] - tank_k[right]),
                 "zone_air_end_max_k": float(np.max(np.abs(traces[left]["zone_k"][end - 1]
@@ -326,7 +306,7 @@ def paired_case(starter, case, protocol, local, downloaded, output, dev_config=N
         by_endpoint[str(end)] = {"tank_k": tank_k, "metrics": values, "pairs": comparisons}
     payload = dict(case=case["name"], start=case["start"], prior=receipt, arms=status, endpoints=by_endpoint)
     json_write(output, payload)
-    print(f"Đã lưu {case['name']} · {', '.join(labels)}.", flush=True)
+    print(f"Đã lưu {case['name']} · A, B, C.", flush=True)
 
 
 def summarize(rows, protocol):

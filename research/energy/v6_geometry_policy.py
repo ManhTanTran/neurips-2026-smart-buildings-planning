@@ -2,9 +2,11 @@
 
 import ast
 import json
+from pathlib import Path
 import subprocess
 import sys
 from types import ModuleType
+from typing import Any
 
 import numpy as np
 
@@ -30,13 +32,13 @@ def phase3_observer(commit):
     symbols = {"_eval_rf_trees", "GeometryPriorModel", "AdaptiveRLSObserver"}
     tree = ast.parse(phase3_source(commit, path), filename=path)
     tree.body = [node for node in tree.body if getattr(node, "name", None) in symbols]
-    scope = {"np": np, "Any": object, "Path": type(ROOT), "json": json,
+    scope = {"np": np, "Any": Any, "Path": Path, "json": json,
              "BuildingGeometry": geometry.BuildingGeometry}
     exec(compile(tree, path, "exec"), scope)
     return geometry.extract_building_geometry, scope["AdaptiveRLSObserver"], scope["GeometryPriorModel"]
 
 
-def candidate_factory(base, components, prior=None, treatment_steps=None, enabled=True):
+def candidate_factory(base, components, *, treatment_steps, prior=None, enabled=True):
     geometry_for, observer_type, prior_type = components
     hbd = next(cls for cls in base.__mro__ if cls.__name__ == "HeatBalanceDispatchPolicy")
 
@@ -50,7 +52,7 @@ def candidate_factory(base, components, prior=None, treatment_steps=None, enable
                 raise ValueError("Metadata hình học thiếu hoặc sai thứ tự phòng/AHU.")
             self.geometry = geometry
             self.prior_predictions = prior_type(prior).predict(geometry) if prior is not None else None
-            self.nominal = base(meta, spec) if treatment_steps is not None else None
+            self.nominal = base(meta, spec) if enabled else None
             self.reset()
 
         def reset(self):
@@ -62,8 +64,7 @@ def candidate_factory(base, components, prior=None, treatment_steps=None, enable
                 self.observer = observer_type(geom.area_m2, geom.ext_wall_length_m,
                                               geom.int_wall_length_m, geom.neighbor_weights,
                                               self.prior_predictions)
-                if self.nominal is not None:
-                    self.nominal.reset()
+                self.nominal.reset()
                 self._sync_observer()
 
         def _sync_observer(self):
@@ -114,17 +115,16 @@ def candidate_factory(base, components, prior=None, treatment_steps=None, enable
                 return super()._decide(obs)
 
             values = np.asarray(obs, dtype=float).reshape(-1)
-            if self.nominal is not None:
-                # Cùng cảm biến và lệnh thực, với quỹ đạo nhiệt khối của bộ quan sát gốc.
-                nominal = self.nominal
-                reading = self._zone_temperatures(values)
-                nominal._observe(reading)
-                estimate = reading
-                if nominal.applied:
-                    previous = nominal.applied[-1]
-                    estimate = nominal._step_model(reading, previous, nominal._mode_load(previous[3]))
-                    estimate = np.clip(estimate, reading - 6., reading + 6.)
-                mass = nominal.mass + nominal.MASS_RATE * (estimate - nominal.mass)
+            # Cùng cảm biến và lệnh thực, với quỹ đạo nhiệt khối của bộ quan sát gốc.
+            nominal = self.nominal
+            reading = self._zone_temperatures(values)
+            nominal._observe(reading)
+            estimate = reading
+            if nominal.applied:
+                previous = nominal.applied[-1]
+                estimate = nominal._step_model(reading, previous, nominal._mode_load(previous[3]))
+                estimate = np.clip(estimate, reading - 6., reading + 6.)
+            mass = nominal.mass + nominal.MASS_RATE * (estimate - nominal.mass)
 
             outside = np.array([self._kelvin(values[i], "outside_air_temperature_sensor", 290.)
                                 if i is not None else 290. for i in self.outside_col])[self.zone_ahu]
@@ -132,8 +132,7 @@ def candidate_factory(base, components, prior=None, treatment_steps=None, enable
             action = super()._decide(values)
             self.context.append((outside, count if np.isfinite(count) and count >= 0. else 0.))
             self.context = self.context[-4:]
-            if self.nominal is not None:
-                nominal.applied = (nominal.applied + [(*self.applied[-1][:4], mass)])[-4:]
+            nominal.applied = (nominal.applied + [(*self.applied[-1][:4], mass)])[-4:]
             return action
 
     class Candidate(base, ThermalObserver):
