@@ -130,7 +130,9 @@ Chủ dự án yêu cầu nộp nguyên policy PW đã khóa sau khi xem kết q
 
 Notebook v10 có SHA-256 `bd26e74f78292708e0f818f25d70ac00ddfae43d4219bb53de20a825bcaa3520`. Lệnh khớp từng byte trên 4.032 quan sát của hai trace PW khi tái lập lịch công tắc pilot. Replay với hai công tắc luôn bật cũng khớp policy PW đã khóa trên cùng 4.032 quan sát. Thời gian suy luận P95 lần lượt là 2,926 ms ở Phoenix 8 và 1,710 ms ở Phoenix 4, gồm kiểm tra action spec. [Notebook v10](../../kaggle_submission/v10_preflush_coil_hot_water.ipynb) · [Kiểm tra notebook](../../experiments/energy/preflush-coil/package_v10.json)
 
-Kaggle Version 1 · bài nộp [#59626850](https://www.kaggle.com/code/tantranmanh/smart-buildings-v10-preflush-coil-hot-water?scriptVersionId=380556444) · đang chờ chấm. Tiếp nhận lúc 07:29:54 ngày 10/12/2026 (UTC+7).
+Kaggle Version 1 · bài nộp [#59626850](https://www.kaggle.com/code/tantranmanh/smart-buildings-v10-preflush-coil-hot-water?scriptVersionId=380556444) · điểm công khai **0.00941**. Tiếp nhận lúc 07:29:54 ngày 10/12/2026 (UTC+7).
+
+Điểm công khai của PW bằng P (0.00941) và thấp hơn A và W (cùng 0.00944) theo độ chính xác Kaggle hiển thị.
 
 Gateway Kaggle chạy xong ca công khai Atlanta 2, 8.641 bước trong 784 giây. Mã từng ô và thiết lập CPU ngoại tuyến đã khớp khi tải lại Version 1.
 

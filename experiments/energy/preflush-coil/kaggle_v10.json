@@ -8,8 +8,9 @@
   "uploaded_cells_match": true,
   "submission_id": 59626850,
   "submission_url": "https://www.kaggle.com/code/tantranmanh/smart-buildings-v10-preflush-coil-hot-water?scriptVersionId=380556444",
-  "submission_status": "PENDING",
+  "submission_status": "COMPLETE",
   "date_utc": "2026-12-10T00:29:54.603000",
-  "score": null,
-  "status": "đã tiếp nhận"
+  "score": "0.00941",
+  "status": "đã chấm",
+  "error": null
 }
