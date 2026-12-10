@@ -66,6 +66,50 @@ A, B và C phát lệnh qua cùng action spec. Đếm theo bước với ngưỡ
 
 Bảng trên dùng độ lớn chênh nhiệt bồn. JSON lưu riêng điểm, chi phí, carbon trong đoạn hồi phục và chênh nhiệt phòng cuối kỳ.
 
+## Denver 6 theo từng bước
+
+**Điều khiển trong giờ có người gây hai cụm phạt cuối ca.** Khi lấy lệnh A trong các cửa sổ 17:00–17:50 của 14 và 15/08, cả B và C đều hết phạt ở hai cửa sổ, dù giữ nguyên quỹ đạo của từng nhánh đến 17:00, gồm cả preflush sáng và trạng thái nhiệt đã tích lũy. Preflush có ảnh hưởng gián tiếp khác nhau giữa hai cấu hình RLS. Trong 732 bước can thiệp, cả ba bản có 45/47/51 bước preflush tương ứng A/B/C, và số bước vừa preflush vừa có người là 0. [Số đo từng bước, theo phòng và đối chứng](../../experiments/energy/v6-geometry/denver6_diagnosis.json)
+
+### Khi nào và phòng nào
+
+Chỉ số bước bắt đầu từ 1. Mốc giờ là giờ simulator. Lệnh phát lúc đầu bước, còn reward ghi nhiệt độ và mức có người ở mốc sau lệnh 5 phút. Các số trong bảng là tổng chênh lệch phạt tiện nghi trong cụm.
+
+| Ngày | Bước phát lệnh | Giờ phát lệnh | Giờ bắt đầu cửa sổ reward | B−A | C−A | Phòng đóng góp chính |
+|---|---:|---|---|---:|---:|---|
+| 14/08 | 423–431 | 17:10–17:50 | 17:15–17:55 | +0,003792 | +0,005053 | 1, 16, 25, 27 |
+| 15/08 | 711–717 | 17:10–17:40 | 17:15–17:45 | +0,001133 | +0,001674 | 1, 13, 25 |
+
+Hai cụm chiếm **96,0%** phần tăng gộp B−A và **98,3%** phần tăng gộp C−A, tính trước khi trừ các bước cải thiện. Sáng 15/08, phạt từ 06:00–08:55 theo giờ phát lệnh giảm từ **0,001419** ở A xuống **0,000200** ở B và **0,000168** ở C. Phần cải thiện sáng làm chênh lệch cả ca nhỏ hơn chênh lệch ở hai cụm.
+
+Đỉnh chung là **bước 426**, lệnh 17:25 ngày 14/08, reward 17:30. Phạt của A/B/C lần lượt bằng **0 / 0,000751 / 0,000880**. Toàn bộ phạt trong giờ có người của sáu lượt bật/tắt preflush là do **vượt biên nóng**. Ví dụ phòng 16 có biên **23,850 °C**, nhiệt độ lúc chấm của A/B/C lần lượt là **23,785 / 23,877 / 23,880 °C**. Ở mốc ra lệnh, B/C ước lượng phòng này **23,826 / 23,829 °C**, thấp hơn nhiệt độ simulator cùng mốc khoảng **0,048 / 0,047 K**. Lưu lượng thực của phòng 16 giảm từ **0,0891 m³/s** ở A xuống **0,0834 m³/s** ở cả B và C. Các AHU phục vụ phòng bị phạt vẫn chạy và các phòng này chưa được đánh dấu trống ở hai bước đỉnh 426 và 714.
+
+### Đối chứng thay lệnh vào cuối ca
+
+Chạy lại đúng seed và lệnh B/C đến 17:00, xác nhận lệnh, nhiệt độ phòng và phạt trước can thiệp khớp trace gốc. Từ 17:00 đến hết lệnh 17:50, phát lại chuỗi lệnh theo giờ, rồi kết thúc lượt. Với thử nghiệm chỉ thay một nhóm, phần còn lại lấy từ trace B/C tương ứng. Nhóm AHU gồm bật/tắt, nhiệt độ gió cấp, áp suất tĩnh và hồi gió. Bảng dùng **10⁻³ điểm phạt cộng dồn**.
+
+| Ngày | Nhánh | Lệnh gốc | Thay toàn bộ bằng A | Chỉ thay nhóm AHU | Chỉ thay damper |
+|---|---|---:|---:|---:|---:|
+| 14/08 | B | 3,792 | 0 | 3,148 | 4,818 |
+| 14/08 | C | 5,053 | 0 | 2,558 | 46,974 |
+| 15/08 | B | 1,133 | 0 | 14,935 | 0 |
+| 15/08 | C | 1,674 | 0 | 14,689 | 56,732 |
+
+Thay damper đủ để xoá phạt riêng ở B ngày 15/08. Ở ba lượt còn lại, kết quả phụ thuộc cách phối hợp giữa lệnh AHU và damper. Các phép thay một nhóm có thể làm phạt tăng khi lệch với nhóm còn lại. Đây là đối chứng trên chuỗi lệnh cố định trong cửa sổ ngắn.
+
+### Ảnh hưởng gián tiếp của preflush
+
+Chạy A/B/C với preflush tắt từ đầu đến hết hồi phục, cùng seed và lịch 465 bước có người. Tương tác là chênh lệch ghép cặp khi bật trừ chênh lệch ghép cặp khi tắt. Bảng dùng **điểm phạt trung bình mỗi bước có người**.
+
+| Cặp | Preflush bật | Preflush tắt | Tương tác bật − tắt |
+|---|---:|---:|---:|
+| B−A | +8,153e-06 | +9,392e-06 | −1,239e-06 |
+| C−A | +1,169e-05 | +4,743e-06 | +6,947e-06 |
+| C−B | +3,537e-06 | −4,649e-06 | +8,186e-06 |
+
+Phạt của B và C vẫn tăng so với A khi tắt preflush. Với B, bật preflush thu hẹp phần phạt tăng. Với C, bật preflush làm phần phạt tăng lớn hơn và đổi dấu C−B. Phép bật/tắt toàn lượt đo ảnh hưởng lên quỹ đạo và tương tác với RLS trên ca Denver này. Phép phát lại lệnh A cho thấy điều khiển trong giờ là nguyên nhân trực tiếp của hai cụm phạt lớn.
+
+Có thể tái lập bằng [trình chạy chẩn đoán](../../research/energy/diagnose_v6_denver.py) với cùng `--starter`, `--downloaded` và `--output` như pilot. Chạy `--arm A/B/C` từng nhánh, mỗi nhánh một lần bật mặc định và một lần thêm `--without-preflush`. Sau đó chạy B/C với `--replace-with-a 14` và `15` cho từng nhóm `--replace-group all`, `ahu` và `damper`. Dùng `--output` trỏ vào thư mục trace và `--summary <tệp.json>` để tổng hợp.
+
 ## Quyết định theo tiêu chí đã khóa
 
 | Tiêu chí | B so với A | C so với A |

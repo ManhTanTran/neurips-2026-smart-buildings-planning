@@ -1,0 +1,2446 @@
+{
+  "case": "building_train_8/denver_6",
+  "horizon": 1152,
+  "seed": 72001,
+  "reward_offset_seconds": 300,
+  "occupied_steps": 465,
+  "totals": {
+    "A-on": 0.0019494188870339713,
+    "B-on": 0.005740591489706048,
+    "C-on": 0.007385362181003075,
+    "A-off": 0.002173746575363111,
+    "B-off": 0.006541215116885723,
+    "C-off": 0.004379359629820102
+  },
+  "paired": {
+    "B-A": {
+      "on_total": 0.003791172602672077,
+      "off_total": 0.0043674685415226126,
+      "interaction_total": -0.0005762959388505351,
+      "on_positive": 0.005128530629394845,
+      "on_negative": -0.0013373580267227677
+    },
+    "C-A": {
+      "on_total": 0.005435943293969104,
+      "off_total": 0.0022056130544569896,
+      "interaction_total": 0.0032303302395121133,
+      "on_positive": 0.006842357746336346,
+      "on_negative": -0.001406414452367244
+    },
+    "C-B": {
+      "on_total": 0.001644770691297026,
+      "off_total": -0.002161855487065623,
+      "interaction_total": 0.0038066261783626485,
+      "on_positive": 0.0018133280711481348,
+      "on_negative": -0.00016855737985110866
+    }
+  },
+  "windows": {
+    "morning_14": {
+      "first_step_1based": 289,
+      "last_step_1based": 324,
+      "command_start": "2023-08-14 06:00",
+      "command_last": "2023-08-14 08:55",
+      "reward_start": "2023-08-14 06:05",
+      "reward_last": "2023-08-14 09:00",
+      "penalty": {
+        "A-on": 0.0,
+        "B-on": 3.641182993305847e-05,
+        "C-on": 1.904296805150807e-05,
+        "A-off": 0.00032108803407027153,
+        "B-off": 0.00026368550770712314,
+        "C-off": 0.0002168260387406917
+      }
+    },
+    "shift_14": {
+      "first_step_1based": 289,
+      "last_step_1based": 444,
+      "command_start": "2023-08-14 06:00",
+      "command_last": "2023-08-14 18:55",
+      "reward_start": "2023-08-14 06:05",
+      "reward_last": "2023-08-14 19:00",
+      "penalty": {
+        "A-on": 0.00012460640500648877,
+        "B-on": 0.004008161372280483,
+        "C-on": 0.005156288734269765,
+        "A-off": 0.0005805092054288252,
+        "B-off": 0.004287651256709068,
+        "C-off": 0.002895771380099177
+      }
+    },
+    "late_14": {
+      "first_step_1based": 421,
+      "last_step_1based": 431,
+      "command_start": "2023-08-14 17:00",
+      "command_last": "2023-08-14 17:50",
+      "reward_start": "2023-08-14 17:05",
+      "reward_last": "2023-08-14 17:55",
+      "penalty": {
+        "A-on": 0.0,
+        "B-on": 0.0037917407986242323,
+        "C-on": 0.005052780921687372,
+        "A-off": 0.0,
+        "B-off": 0.0036144836150924678,
+        "C-off": 0.0024385998673096764
+      }
+    },
+    "morning_15": {
+      "first_step_1based": 577,
+      "last_step_1based": 612,
+      "command_start": "2023-08-15 06:00",
+      "command_last": "2023-08-15 08:55",
+      "reward_start": "2023-08-15 06:05",
+      "reward_last": "2023-08-15 09:00",
+      "penalty": {
+        "A-on": 0.0014193426410201936,
+        "B-on": 0.00019999185496999417,
+        "C-on": 0.00016759535064920781,
+        "A-off": 0.0011111228905065218,
+        "B-off": 0.000347788369981572,
+        "C-off": 0.00043951200786978005
+      }
+    },
+    "shift_15": {
+      "first_step_1based": 577,
+      "last_step_1based": 732,
+      "command_start": "2023-08-15 06:00",
+      "command_last": "2023-08-15 18:55",
+      "reward_start": "2023-08-15 06:05",
+      "reward_last": "2023-08-15 19:00",
+      "penalty": {
+        "A-on": 0.0015475979995244415,
+        "B-on": 0.0014899145060269347,
+        "C-on": 0.0019849482545396314,
+        "A-off": 0.0013347926612368608,
+        "B-off": 0.0018766802273603388,
+        "C-off": 0.001099272194551304
+      }
+    },
+    "late_15": {
+      "first_step_1based": 709,
+      "last_step_1based": 719,
+      "command_start": "2023-08-15 17:00",
+      "command_last": "2023-08-15 17:50",
+      "reward_start": "2023-08-15 17:05",
+      "reward_last": "2023-08-15 17:55",
+      "penalty": {
+        "A-on": 0.0,
+        "B-on": 0.0011331928028084804,
+        "C-on": 0.0016737764730351047,
+        "A-off": 0.0,
+        "B-off": 0.0012004488274214963,
+        "C-off": 0.0004455613362551958
+      }
+    },
+    "recovery": {
+      "first_step_1based": 733,
+      "last_step_1based": 1152,
+      "command_start": "2023-08-15 19:00",
+      "command_last": "2023-08-17 05:55",
+      "reward_start": "2023-08-15 19:05",
+      "reward_last": "2023-08-17 06:00",
+      "penalty": {
+        "A-on": 0.0002772144825030409,
+        "B-on": 0.00024251561139863043,
+        "C-on": 0.00024412519219367822,
+        "A-off": 0.00025844470869742505,
+        "B-off": 0.00037688363281631606,
+        "C-off": 0.00038431605516962006
+      }
+    }
+  },
+  "preflush_and_cold": {
+    "A-on": {
+      "treatment_steps": 45,
+      "occupied_overlap": 0,
+      "cold_penalty": 0.0
+    },
+    "B-on": {
+      "treatment_steps": 47,
+      "occupied_overlap": 0,
+      "cold_penalty": 0.0
+    },
+    "C-on": {
+      "treatment_steps": 51,
+      "occupied_overlap": 0,
+      "cold_penalty": 0.0
+    },
+    "A-off": {
+      "treatment_steps": 0,
+      "occupied_overlap": 0,
+      "cold_penalty": 0.0
+    },
+    "B-off": {
+      "treatment_steps": 0,
+      "occupied_overlap": 0,
+      "cold_penalty": 0.0
+    },
+    "C-off": {
+      "treatment_steps": 0,
+      "occupied_overlap": 0,
+      "cold_penalty": 0.0
+    }
+  },
+  "peak_details": [
+    {
+      "first_step_1based": 426,
+      "last_step_1based": 426,
+      "command_start": "2023-08-14 17:25",
+      "command_last": "2023-08-14 17:25",
+      "reward_start": "2023-08-14 17:30",
+      "reward_last": "2023-08-14 17:30",
+      "rooms": {
+        "VAV_1": {
+          "A-on": {
+            "air_k": 296.93951416015625,
+            "air_at_decision_k": 296.941650390625,
+            "estimate_k": 296.9467269527702,
+            "high_k": 297.0,
+            "penalty": 0.0,
+            "airflow_m3_s": 0.19473277032375336,
+            "sat_measured_k": 288.0,
+            "damper_command_normalized": -0.38420096039772034,
+            "ahu_on": true,
+            "released": false
+          },
+          "B-on": {
+            "air_k": 297.01470947265625,
+            "air_at_decision_k": 297.01214599609375,
+            "estimate_k": 296.9736583218261,
+            "high_k": 297.0,
+            "penalty": 0.0001470947265625,
+            "airflow_m3_s": 0.18539458513259888,
+            "sat_measured_k": 288.0,
+            "damper_command_normalized": -0.4137308597564697,
+            "ahu_on": true,
+            "released": false
+          },
+          "C-on": {
+            "air_k": 297.01800537109375,
+            "air_at_decision_k": 297.0171203613281,
+            "estimate_k": 296.9775949288478,
+            "high_k": 297.0,
+            "penalty": 0.0001800537109375,
+            "airflow_m3_s": 0.1864512413740158,
+            "sat_measured_k": 288.0,
+            "damper_command_normalized": -0.41038942337036133,
+            "ahu_on": true,
+            "released": false
+          }
+        },
+        "VAV_16": {
+          "A-on": {
+            "air_k": 296.9347839355469,
+            "air_at_decision_k": 296.9375305175781,
+            "estimate_k": 296.942546528574,
+            "high_k": 297.0,
+            "penalty": 0.0,
+            "airflow_m3_s": 0.08910556882619858,
+            "sat_measured_k": 285.0,
+            "damper_command_normalized": -0.7182234525680542,
+            "ahu_on": true,
+            "released": false
+          },
+          "B-on": {
+            "air_k": 297.02685546875,
+            "air_at_decision_k": 297.0238037109375,
+            "estimate_k": 296.9757575647983,
+            "high_k": 297.0,
+            "penalty": 0.0002685546875,
+            "airflow_m3_s": 0.08344270288944244,
+            "sat_measured_k": 285.0,
+            "damper_command_normalized": -0.7361310124397278,
+            "ahu_on": true,
+            "released": false
+          },
+          "C-on": {
+            "air_k": 297.03021240234375,
+            "air_at_decision_k": 297.0256042480469,
+            "estimate_k": 296.97909854432044,
+            "high_k": 297.0,
+            "penalty": 0.0003021240234375,
+            "airflow_m3_s": 0.08335748314857483,
+            "sat_measured_k": 285.0,
+            "damper_command_normalized": -0.7364004850387573,
+            "ahu_on": true,
+            "released": false
+          }
+        },
+        "VAV_25": {
+          "A-on": {
+            "air_k": 296.9400329589844,
+            "air_at_decision_k": 296.9432067871094,
+            "estimate_k": 296.9475544599849,
+            "high_k": 297.0,
+            "penalty": 0.0,
+            "airflow_m3_s": 0.10484659671783447,
+            "sat_measured_k": 285.0,
+            "damper_command_normalized": -0.6684459447860718,
+            "ahu_on": true,
+            "released": false
+          },
+          "B-on": {
+            "air_k": 297.0198059082031,
+            "air_at_decision_k": 297.0188293457031,
+            "estimate_k": 296.97647042817414,
+            "high_k": 297.0,
+            "penalty": 0.00019805908203125,
+            "airflow_m3_s": 0.09939297288656235,
+            "sat_measured_k": 285.0,
+            "damper_command_normalized": -0.6856918334960938,
+            "ahu_on": true,
+            "released": false
+          },
+          "C-on": {
+            "air_k": 297.0231018066406,
+            "air_at_decision_k": 297.0238342285156,
+            "estimate_k": 296.98062233752904,
+            "high_k": 297.0,
+            "penalty": 0.00023101806640625,
+            "airflow_m3_s": 0.11347278952598572,
+            "sat_measured_k": 286.5,
+            "damper_command_normalized": -0.6411675214767456,
+            "ahu_on": true,
+            "released": false
+          }
+        },
+        "VAV_27": {
+          "A-on": {
+            "air_k": 296.9413146972656,
+            "air_at_decision_k": 296.9443664550781,
+            "estimate_k": 296.94891125332384,
+            "high_k": 297.0,
+            "penalty": 0.0,
+            "airflow_m3_s": 0.1883620321750641,
+            "sat_measured_k": 285.0,
+            "damper_command_normalized": -0.40434694290161133,
+            "ahu_on": true,
+            "released": false
+          },
+          "B-on": {
+            "air_k": 297.0137634277344,
+            "air_at_decision_k": 297.0122985839844,
+            "estimate_k": 296.9760166135086,
+            "high_k": 297.0,
+            "penalty": 0.00013763427734375,
+            "airflow_m3_s": 0.17977188527584076,
+            "sat_measured_k": 285.0,
+            "damper_command_normalized": -0.43151143193244934,
+            "ahu_on": true,
+            "released": false
+          },
+          "C-on": {
+            "air_k": 297.0167236328125,
+            "air_at_decision_k": 297.01629638671875,
+            "estimate_k": 296.97887662587755,
+            "high_k": 297.0,
+            "penalty": 0.000167236328125,
+            "airflow_m3_s": 0.20584581792354584,
+            "sat_measured_k": 286.5,
+            "damper_command_normalized": -0.3490583598613739,
+            "ahu_on": true,
+            "released": false
+          }
+        }
+      }
+    },
+    {
+      "first_step_1based": 714,
+      "last_step_1based": 714,
+      "command_start": "2023-08-15 17:25",
+      "command_last": "2023-08-15 17:25",
+      "reward_start": "2023-08-15 17:30",
+      "reward_last": "2023-08-15 17:30",
+      "rooms": {
+        "VAV_1": {
+          "A-on": {
+            "air_k": 296.9478454589844,
+            "air_at_decision_k": 296.94927978515625,
+            "estimate_k": 296.95117975594707,
+            "high_k": 297.0,
+            "penalty": 0.0,
+            "airflow_m3_s": 0.22043195366859436,
+            "sat_measured_k": 288.0,
+            "damper_command_normalized": -0.3029329478740692,
+            "ahu_on": true,
+            "released": false
+          },
+          "B-on": {
+            "air_k": 297.00787353515625,
+            "air_at_decision_k": 297.0062255859375,
+            "estimate_k": 296.97501959709143,
+            "high_k": 297.0,
+            "penalty": 7.87353515625e-05,
+            "airflow_m3_s": 0.18196122348308563,
+            "sat_measured_k": 286.5,
+            "damper_command_normalized": -0.42458805441856384,
+            "ahu_on": true,
+            "released": false
+          },
+          "C-on": {
+            "air_k": 297.01104736328125,
+            "air_at_decision_k": 297.0107116699219,
+            "estimate_k": 296.97734747346664,
+            "high_k": 297.0,
+            "penalty": 0.0001104736328125,
+            "airflow_m3_s": 0.1818729043006897,
+            "sat_measured_k": 286.5,
+            "damper_command_normalized": -0.4248673915863037,
+            "ahu_on": true,
+            "released": false
+          }
+        },
+        "VAV_13": {
+          "A-on": {
+            "air_k": 296.94537353515625,
+            "air_at_decision_k": 296.94708251953125,
+            "estimate_k": 296.94927621114516,
+            "high_k": 297.0,
+            "penalty": 0.0,
+            "airflow_m3_s": 0.1262183040380478,
+            "sat_measured_k": 285.0,
+            "damper_command_normalized": -0.6008626818656921,
+            "ahu_on": true,
+            "released": false
+          },
+          "B-on": {
+            "air_k": 297.0103454589844,
+            "air_at_decision_k": 297.0081787109375,
+            "estimate_k": 296.97455403172125,
+            "high_k": 297.0,
+            "penalty": 0.00010345458984375,
+            "airflow_m3_s": 0.12138809263706207,
+            "sat_measured_k": 285.0,
+            "damper_command_normalized": -0.6161371469497681,
+            "ahu_on": true,
+            "released": false
+          },
+          "C-on": {
+            "air_k": 297.0140686035156,
+            "air_at_decision_k": 297.01324462890625,
+            "estimate_k": 296.9778742321776,
+            "high_k": 297.0,
+            "penalty": 0.00014068603515625,
+            "airflow_m3_s": 0.1212746649980545,
+            "sat_measured_k": 285.0,
+            "damper_command_normalized": -0.6164958477020264,
+            "ahu_on": true,
+            "released": false
+          }
+        },
+        "VAV_25": {
+          "A-on": {
+            "air_k": 296.9465637207031,
+            "air_at_decision_k": 296.94891357421875,
+            "estimate_k": 296.9512570530231,
+            "high_k": 297.0,
+            "penalty": 0.0,
+            "airflow_m3_s": 0.12070652842521667,
+            "sat_measured_k": 285.0,
+            "damper_command_normalized": -0.6182924509048462,
+            "ahu_on": true,
+            "released": false
+          },
+          "B-on": {
+            "air_k": 297.0141906738281,
+            "air_at_decision_k": 297.0136413574219,
+            "estimate_k": 296.9778111302127,
+            "high_k": 297.0,
+            "penalty": 0.00014190673828125,
+            "airflow_m3_s": 0.11653430014848709,
+            "sat_measured_k": 285.0,
+            "damper_command_normalized": -0.631486177444458,
+            "ahu_on": true,
+            "released": false
+          },
+          "C-on": {
+            "air_k": 297.0166931152344,
+            "air_at_decision_k": 297.01702880859375,
+            "estimate_k": 296.97947094791283,
+            "high_k": 297.0,
+            "penalty": 0.00016693115234375,
+            "airflow_m3_s": 0.13315212726593018,
+            "sat_measured_k": 286.5,
+            "damper_command_normalized": -0.578935980796814,
+            "ahu_on": true,
+            "released": false
+          }
+        }
+      }
+    }
+  ],
+  "replays": {
+    "B-on-replay-14": {
+      "original": 0.0037917407986242323,
+      "first_step_1based": 421,
+      "last_step_1based": 431,
+      "command_start": "2023-08-14 17:00",
+      "command_last": "2023-08-14 17:50",
+      "reward_start": "2023-08-14 17:05",
+      "reward_last": "2023-08-14 17:55",
+      "all": {
+        "penalty": 0.0,
+        "action_sha256": "9f99de0989ce9c72a8bffaeb4a87845230fe0bb430f6558ba5b05ae651ac7764"
+      },
+      "ahu": {
+        "penalty": 0.003147819876903668,
+        "action_sha256": "a20a05938b19e4425521c63cb4a4e2a7f96eadce58fb12aa8104de5ff8d9f335"
+      },
+      "damper": {
+        "penalty": 0.004817645828006789,
+        "action_sha256": "3402518f6a3ec750a07d665a1a3dd79489ad6aa888f06dfd86476142099516e5"
+      }
+    },
+    "B-on-replay-15": {
+      "original": 0.0011331928028084804,
+      "first_step_1based": 709,
+      "last_step_1based": 719,
+      "command_start": "2023-08-15 17:00",
+      "command_last": "2023-08-15 17:50",
+      "reward_start": "2023-08-15 17:05",
+      "reward_last": "2023-08-15 17:55",
+      "all": {
+        "penalty": 0.0,
+        "action_sha256": "24ba0d432e6f40058dba5da6f4ec988ab7000de85f9f83946639b446919ce9c7"
+      },
+      "ahu": {
+        "penalty": 0.014935357556532837,
+        "action_sha256": "2f50c5923fbb82066b2700c3badb5772aa01b654daa287f244a57816f631dd5c"
+      },
+      "damper": {
+        "penalty": 0.0,
+        "action_sha256": "75d9afc99456541ffc2a4194bf83d1759141d302e5e8adeccc62979824c1b4c9"
+      }
+    },
+    "C-on-replay-14": {
+      "original": 0.005052780921687372,
+      "first_step_1based": 421,
+      "last_step_1based": 431,
+      "command_start": "2023-08-14 17:00",
+      "command_last": "2023-08-14 17:50",
+      "reward_start": "2023-08-14 17:05",
+      "reward_last": "2023-08-14 17:55",
+      "all": {
+        "penalty": 0.0,
+        "action_sha256": "de8b9a460093ad3083dfa152d6c59000ee5a6759085ced7a2aaec9beb97a8366"
+      },
+      "ahu": {
+        "penalty": 0.0025577935208275443,
+        "action_sha256": "9863bd4d43098c0ea5b1b109fcd85f351076592175ba537aa751948464755754"
+      },
+      "damper": {
+        "penalty": 0.0469737300183624,
+        "action_sha256": "595fc4070e8269cdbcb0c1199876e6f77c7f2eaa275239b0f0b41425005a9704"
+      }
+    },
+    "C-on-replay-15": {
+      "original": 0.0016737764730351047,
+      "first_step_1based": 709,
+      "last_step_1based": 719,
+      "command_start": "2023-08-15 17:00",
+      "command_last": "2023-08-15 17:50",
+      "reward_start": "2023-08-15 17:05",
+      "reward_last": "2023-08-15 17:55",
+      "all": {
+        "penalty": 0.0,
+        "action_sha256": "42c030a91cafe1fead14e4cabc3b33b54c0e157f19bf53cb6bef3297f5e36a7a"
+      },
+      "ahu": {
+        "penalty": 0.014689290258684195,
+        "action_sha256": "a9f9a2b0797320832c8419d989d8ea55c706eb5ef6acd3d3782b14d83fae4950"
+      },
+      "damper": {
+        "penalty": 0.056732479669153686,
+        "action_sha256": "3a59ea17894fbebdb48b568da05fb41c9fa0ca38f379528fa1dbe671eeca29da"
+      }
+    }
+  },
+  "steps_with_penalty": [
+    {
+      "first_step_1based": 297,
+      "last_step_1based": 297,
+      "command_start": "2023-08-14 06:40",
+      "command_last": "2023-08-14 06:40",
+      "reward_start": "2023-08-14 06:45",
+      "reward_last": "2023-08-14 06:45",
+      "penalty": {
+        "A-on": -0.0,
+        "B-on": -0.0,
+        "C-on": -0.0,
+        "A-off": 8.358226041309536e-05,
+        "B-off": 6.89338248776039e-06,
+        "C-off": -0.0
+      }
+    },
+    {
+      "first_step_1based": 304,
+      "last_step_1based": 304,
+      "command_start": "2023-08-14 07:15",
+      "command_last": "2023-08-14 07:15",
+      "reward_start": "2023-08-14 07:20",
+      "reward_last": "2023-08-14 07:20",
+      "penalty": {
+        "A-on": -0.0,
+        "B-on": -0.0,
+        "C-on": -0.0,
+        "A-off": 7.740367145743221e-05,
+        "B-off": 9.488192154094577e-05,
+        "C-off": 9.671298321336507e-05
+      }
+    },
+    {
+      "first_step_1based": 306,
+      "last_step_1based": 306,
+      "command_start": "2023-08-14 07:25",
+      "command_last": "2023-08-14 07:25",
+      "reward_start": "2023-08-14 07:30",
+      "reward_last": "2023-08-14 07:30",
+      "penalty": {
+        "A-on": -0.0,
+        "B-on": -0.0,
+        "C-on": -0.0,
+        "A-off": 8.850097401591484e-06,
+        "B-off": 1.5869140770519153e-05,
+        "C-off": -0.0
+      }
+    },
+    {
+      "first_step_1based": 308,
+      "last_step_1based": 308,
+      "command_start": "2023-08-14 07:35",
+      "command_last": "2023-08-14 07:35",
+      "reward_start": "2023-08-14 07:40",
+      "reward_last": "2023-08-14 07:40",
+      "penalty": {
+        "A-on": -0.0,
+        "B-on": -0.0,
+        "C-on": -0.0,
+        "A-off": 2.9035296756774186e-05,
+        "B-off": 4.551478632492944e-05,
+        "C-off": 2.9427663685055448e-05
+      }
+    },
+    {
+      "first_step_1based": 309,
+      "last_step_1based": 309,
+      "command_start": "2023-08-14 07:40",
+      "command_last": "2023-08-14 07:40",
+      "reward_start": "2023-08-14 07:45",
+      "reward_last": "2023-08-14 07:45",
+      "penalty": {
+        "A-on": -0.0,
+        "B-on": -0.0,
+        "C-on": -0.0,
+        "A-off": 4.2245049553457643e-05,
+        "B-off": 5.2577425958588715e-05,
+        "C-off": 5.4670059762429445e-05
+      }
+    },
+    {
+      "first_step_1based": 316,
+      "last_step_1based": 316,
+      "command_start": "2023-08-14 08:15",
+      "command_last": "2023-08-14 08:15",
+      "reward_start": "2023-08-14 08:20",
+      "reward_last": "2023-08-14 08:20",
+      "penalty": {
+        "A-on": -0.0,
+        "B-on": 3.641182993305847e-05,
+        "C-on": 1.904296805150807e-05,
+        "A-off": 7.114955587894655e-06,
+        "B-off": 1.6531807705177926e-05,
+        "C-off": 2.406529092695564e-05
+      }
+    },
+    {
+      "first_step_1based": 323,
+      "last_step_1based": 323,
+      "command_start": "2023-08-14 08:50",
+      "command_last": "2023-08-14 08:50",
+      "reward_start": "2023-08-14 08:55",
+      "reward_last": "2023-08-14 08:55",
+      "penalty": {
+        "A-on": -0.0,
+        "B-on": -0.0,
+        "C-on": -0.0,
+        "A-off": 7.2856702900026e-05,
+        "B-off": 3.1417042919201776e-05,
+        "C-off": 1.1950041152886114e-05
+      }
+    },
+    {
+      "first_step_1based": 342,
+      "last_step_1based": 342,
+      "command_start": "2023-08-14 10:25",
+      "command_last": "2023-08-14 10:25",
+      "reward_start": "2023-08-14 10:30",
+      "reward_last": "2023-08-14 10:30",
+      "penalty": {
+        "A-on": -0.0,
+        "B-on": 2.786387449305039e-06,
+        "C-on": 1.1145549933644361e-06,
+        "A-off": -0.0,
+        "B-off": 9.473718091612681e-06,
+        "C-off": 1.1543606160557828e-05
+      }
+    },
+    {
+      "first_step_1based": 346,
+      "last_step_1based": 346,
+      "command_start": "2023-08-14 10:45",
+      "command_last": "2023-08-14 10:45",
+      "reward_start": "2023-08-14 10:50",
+      "reward_last": "2023-08-14 10:50",
+      "penalty": {
+        "A-on": -0.0,
+        "B-on": 7.629394758623675e-07,
+        "C-on": 7.629394758623675e-07,
+        "A-off": -0.0,
+        "B-off": 1.2512207104009575e-05,
+        "C-off": 2.227783261332661e-05
+      }
+    },
+    {
+      "first_step_1based": 355,
+      "last_step_1based": 355,
+      "command_start": "2023-08-14 11:30",
+      "command_last": "2023-08-14 11:30",
+      "reward_start": "2023-08-14 11:35",
+      "reward_last": "2023-08-14 11:35",
+      "penalty": {
+        "A-on": 2.7085790497949345e-05,
+        "B-on": -0.0,
+        "C-on": -0.0,
+        "A-off": 2.1281691442709415e-05,
+        "B-off": -0.0,
+        "C-off": -0.0
+      }
+    },
+    {
+      "first_step_1based": 356,
+      "last_step_1based": 356,
+      "command_start": "2023-08-14 11:35",
+      "command_last": "2023-08-14 11:35",
+      "reward_start": "2023-08-14 11:40",
+      "reward_last": "2023-08-14 11:40",
+      "penalty": {
+        "A-on": -0.0,
+        "B-on": -0.0,
+        "C-on": -0.0,
+        "A-off": 2.1005306916777044e-05,
+        "B-off": 1.8517835269449278e-05,
+        "C-off": 2.0590727945091204e-05
+      }
+    },
+    {
+      "first_step_1based": 357,
+      "last_step_1based": 357,
+      "command_start": "2023-08-14 11:40",
+      "command_last": "2023-08-14 11:40",
+      "reward_start": "2023-08-14 11:45",
+      "reward_last": "2023-08-14 11:45",
+      "penalty": {
+        "A-on": -0.0,
+        "B-on": -0.0,
+        "C-on": -0.0,
+        "A-off": 0.00010903412767220289,
+        "B-off": 0.00010696123063098639,
+        "C-off": 0.00010875774314627052
+      }
+    },
+    {
+      "first_step_1based": 364,
+      "last_step_1based": 364,
+      "command_start": "2023-08-14 12:15",
+      "command_last": "2023-08-14 12:15",
+      "reward_start": "2023-08-14 12:20",
+      "reward_last": "2023-08-14 12:20",
+      "penalty": {
+        "A-on": -0.0,
+        "B-on": 2.2243923012865707e-05,
+        "C-on": 3.3908419027284254e-06,
+        "A-off": 1.4241536700865253e-05,
+        "B-off": 5.560981080634519e-05,
+        "C-off": 5.696614789485466e-06
+      }
+    },
+    {
+      "first_step_1based": 365,
+      "last_step_1based": 365,
+      "command_start": "2023-08-14 12:20",
+      "command_last": "2023-08-14 12:20",
+      "reward_start": "2023-08-14 12:25",
+      "reward_last": "2023-08-14 12:25",
+      "penalty": {
+        "A-on": 9.752061450853943e-05,
+        "B-on": 6.442599697038531e-05,
+        "C-on": 4.367404617369175e-05,
+        "A-off": 9.385850862599909e-05,
+        "B-off": 0.000138617618358694,
+        "C-off": 7.147894939407706e-05
+      }
+    },
+    {
+      "first_step_1based": 366,
+      "last_step_1based": 366,
+      "command_start": "2023-08-14 12:25",
+      "command_last": "2023-08-14 12:25",
+      "reward_start": "2023-08-14 12:30",
+      "reward_last": "2023-08-14 12:30",
+      "penalty": {
+        "A-on": -0.0,
+        "B-on": 3.811306378338486e-05,
+        "C-on": -0.0,
+        "A-off": -0.0,
+        "B-off": 3.8519965892191975e-05,
+        "C-off": -0.0
+      }
+    },
+    {
+      "first_step_1based": 367,
+      "last_step_1based": 367,
+      "command_start": "2023-08-14 12:30",
+      "command_last": "2023-08-14 12:30",
+      "reward_start": "2023-08-14 12:35",
+      "reward_last": "2023-08-14 12:35",
+      "penalty": {
+        "A-on": -0.0,
+        "B-on": 1.749674484017305e-05,
+        "C-on": -0.0,
+        "A-off": -0.0,
+        "B-off": 1.3156466593500227e-05,
+        "C-off": -0.0
+      }
+    },
+    {
+      "first_step_1based": 368,
+      "last_step_1based": 368,
+      "command_start": "2023-08-14 12:35",
+      "command_last": "2023-08-14 12:35",
+      "reward_start": "2023-08-14 12:40",
+      "reward_last": "2023-08-14 12:40",
+      "penalty": {
+        "A-on": -0.0,
+        "B-on": 4.882812754658516e-06,
+        "C-on": -0.0,
+        "A-off": -0.0,
+        "B-off": -0.0,
+        "C-off": -0.0
+      }
+    },
+    {
+      "first_step_1based": 423,
+      "last_step_1based": 423,
+      "command_start": "2023-08-14 17:10",
+      "command_last": "2023-08-14 17:10",
+      "reward_start": "2023-08-14 17:15",
+      "reward_last": "2023-08-14 17:15",
+      "penalty": {
+        "A-on": -0.0,
+        "B-on": 0.00010901817586272955,
+        "C-on": 0.0004487492493353784,
+        "A-off": -0.0,
+        "B-off": 6.507286598207429e-05,
+        "C-off": 0.0003073354717344046
+      }
+    },
+    {
+      "first_step_1based": 424,
+      "last_step_1based": 424,
+      "command_start": "2023-08-14 17:15",
+      "command_last": "2023-08-14 17:15",
+      "reward_start": "2023-08-14 17:20",
+      "reward_last": "2023-08-14 17:20",
+      "penalty": {
+        "A-on": -0.0,
+        "B-on": 0.0005120849702507257,
+        "C-on": 0.0008319091983139514,
+        "A-off": -0.0,
+        "B-off": 0.00046020507579669356,
+        "C-off": 0.00048980712890625
+      }
+    },
+    {
+      "first_step_1based": 425,
+      "last_step_1based": 425,
+      "command_start": "2023-08-14 17:20",
+      "command_last": "2023-08-14 17:20",
+      "reward_start": "2023-08-14 17:25",
+      "reward_last": "2023-08-14 17:25",
+      "penalty": {
+        "A-on": -0.0,
+        "B-on": 0.00067077639978379,
+        "C-on": 0.00082855224609375,
+        "A-off": -0.0,
+        "B-off": 0.0006683349609375,
+        "C-off": 0.00035583494463935493
+      }
+    },
+    {
+      "first_step_1based": 426,
+      "last_step_1based": 426,
+      "command_start": "2023-08-14 17:25",
+      "command_last": "2023-08-14 17:25",
+      "reward_start": "2023-08-14 17:30",
+      "reward_last": "2023-08-14 17:30",
+      "penalty": {
+        "A-on": -0.0,
+        "B-on": 0.0007513427641242743,
+        "C-on": 0.0008804321056231855,
+        "A-off": -0.0,
+        "B-off": 0.0007330322172492742,
+        "C-off": 0.00048034668434411283
+      }
+    },
+    {
+      "first_step_1based": 427,
+      "last_step_1based": 427,
+      "command_start": "2023-08-14 17:30",
+      "command_last": "2023-08-14 17:30",
+      "reward_start": "2023-08-14 17:35",
+      "reward_last": "2023-08-14 17:35",
+      "penalty": {
+        "A-on": -0.0,
+        "B-on": 0.0006887817056849599,
+        "C-on": 0.0008233642671257258,
+        "A-off": -0.0,
+        "B-off": 0.0006677246186882257,
+        "C-off": 0.0004470825078897178
+      }
+    },
+    {
+      "first_step_1based": 428,
+      "last_step_1based": 428,
+      "command_start": "2023-08-14 17:35",
+      "command_last": "2023-08-14 17:35",
+      "reward_start": "2023-08-14 17:40",
+      "reward_last": "2023-08-14 17:40",
+      "penalty": {
+        "A-on": -0.0,
+        "B-on": 0.0005468750023283064,
+        "C-on": 0.0006344604771584272,
+        "A-off": -0.0,
+        "B-off": 0.00053558349609375,
+        "C-off": 0.0002383422804996371
+      }
+    },
+    {
+      "first_step_1based": 429,
+      "last_step_1based": 429,
+      "command_start": "2023-08-14 17:40",
+      "command_last": "2023-08-14 17:40",
+      "reward_start": "2023-08-14 17:45",
+      "reward_last": "2023-08-14 17:45",
+      "penalty": {
+        "A-on": -0.0,
+        "B-on": 0.0003012917353771627,
+        "C-on": 0.00033957740524783727,
+        "A-off": -0.0,
+        "B-off": 0.00029330168617889283,
+        "C-off": 8.52272700285539e-05
+      }
+    },
+    {
+      "first_step_1based": 430,
+      "last_step_1based": 430,
+      "command_start": "2023-08-14 17:45",
+      "command_last": "2023-08-14 17:45",
+      "reward_start": "2023-08-14 17:50",
+      "reward_last": "2023-08-14 17:50",
+      "penalty": {
+        "A-on": -0.0,
+        "B-on": 0.00013649680477101356,
+        "C-on": 0.0001661265967413783,
+        "A-off": -0.0,
+        "B-off": 0.00012750799069181085,
+        "C-off": 3.4623579267645255e-05
+      }
+    },
+    {
+      "first_step_1based": 431,
+      "last_step_1based": 431,
+      "command_start": "2023-08-14 17:50",
+      "command_last": "2023-08-14 17:50",
+      "reward_start": "2023-08-14 17:55",
+      "reward_last": "2023-08-14 17:55",
+      "penalty": {
+        "A-on": -0.0,
+        "B-on": 7.507324044127017e-05,
+        "C-on": 9.96093760477379e-05,
+        "A-off": -0.0,
+        "B-off": 6.372070347424596e-05,
+        "C-off": -0.0
+      }
+    },
+    {
+      "first_step_1based": 432,
+      "last_step_1based": 432,
+      "command_start": "2023-08-14 17:55",
+      "command_last": "2023-08-14 17:55",
+      "reward_start": "2023-08-14 18:00",
+      "reward_last": "2023-08-14 18:00",
+      "penalty": {
+        "A-on": -0.0,
+        "B-on": 2.9296875436557456e-05,
+        "C-on": 3.5522461985237896e-05,
+        "A-off": -0.0,
+        "B-off": 1.611328116268851e-05,
+        "C-off": -0.0
+      }
+    },
+    {
+      "first_step_1based": 577,
+      "last_step_1based": 577,
+      "command_start": "2023-08-15 06:00",
+      "command_last": "2023-08-15 06:00",
+      "reward_start": "2023-08-15 06:05",
+      "reward_last": "2023-08-15 06:05",
+      "penalty": {
+        "A-on": 0.00044677733676508065,
+        "B-on": -0.0,
+        "C-on": -0.0,
+        "A-off": -0.0,
+        "B-off": -0.0,
+        "C-off": -0.0
+      }
+    },
+    {
+      "first_step_1based": 578,
+      "last_step_1based": 578,
+      "command_start": "2023-08-15 06:05",
+      "command_last": "2023-08-15 06:05",
+      "reward_start": "2023-08-15 06:10",
+      "reward_last": "2023-08-15 06:10",
+      "penalty": {
+        "A-on": 0.0002362060477025807,
+        "B-on": -0.0,
+        "C-on": -0.0,
+        "A-off": -0.0,
+        "B-off": -0.0,
+        "C-off": -0.0
+      }
+    },
+    {
+      "first_step_1based": 586,
+      "last_step_1based": 586,
+      "command_start": "2023-08-15 06:45",
+      "command_last": "2023-08-15 06:45",
+      "reward_start": "2023-08-15 06:50",
+      "reward_last": "2023-08-15 06:50",
+      "penalty": {
+        "A-on": 8.972168143372983e-05,
+        "B-on": -0.0,
+        "C-on": -0.0,
+        "A-off": 2.8686524456134065e-05,
+        "B-off": -0.0,
+        "C-off": -0.0
+      }
+    },
+    {
+      "first_step_1based": 589,
+      "last_step_1based": 589,
+      "command_start": "2023-08-15 07:00",
+      "command_last": "2023-08-15 07:00",
+      "reward_start": "2023-08-15 07:05",
+      "reward_last": "2023-08-15 07:05",
+      "penalty": {
+        "A-on": 0.00010469324479345232,
+        "B-on": -0.0,
+        "C-on": -0.0,
+        "A-off": 0.00014433019096031784,
+        "B-off": -0.0,
+        "C-off": -0.0
+      }
+    },
+    {
+      "first_step_1based": 590,
+      "last_step_1based": 590,
+      "command_start": "2023-08-15 07:05",
+      "command_last": "2023-08-15 07:05",
+      "reward_start": "2023-08-15 07:10",
+      "reward_last": "2023-08-15 07:10",
+      "penalty": {
+        "A-on": 0.0005118336528539657,
+        "B-on": 0.0001904296805150807,
+        "C-on": 0.00016759535064920781,
+        "A-off": 0.0004851217847317457,
+        "B-off": 0.0001594094617757946,
+        "C-off": 0.00010081571526825428
+      }
+    },
+    {
+      "first_step_1based": 591,
+      "last_step_1based": 591,
+      "command_start": "2023-08-15 07:10",
+      "command_last": "2023-08-15 07:10",
+      "reward_start": "2023-08-15 07:15",
+      "reward_last": "2023-08-15 07:15",
+      "penalty": {
+        "A-on": 3.0110677471384406e-05,
+        "B-on": 9.562174454913475e-06,
+        "C-on": -0.0,
+        "A-off": 7.97526037786156e-05,
+        "B-off": -0.0,
+        "C-off": 6.286621210165322e-05
+      }
+    },
+    {
+      "first_step_1based": 599,
+      "last_step_1based": 599,
+      "command_start": "2023-08-15 07:50",
+      "command_last": "2023-08-15 07:50",
+      "reward_start": "2023-08-15 07:55",
+      "reward_last": "2023-08-15 07:55",
+      "penalty": {
+        "A-on": -0.0,
+        "B-on": -0.0,
+        "C-on": -0.0,
+        "A-off": 2.7160644822288305e-05,
+        "B-off": -0.0,
+        "C-off": -0.0
+      }
+    },
+    {
+      "first_step_1based": 600,
+      "last_step_1based": 600,
+      "command_start": "2023-08-15 07:55",
+      "command_last": "2023-08-15 07:55",
+      "reward_start": "2023-08-15 08:00",
+      "reward_last": "2023-08-15 08:00",
+      "penalty": {
+        "A-on": -0.0,
+        "B-on": -0.0,
+        "C-on": -0.0,
+        "A-off": 0.0002501953043974936,
+        "B-off": 0.0001883789082057774,
+        "C-off": 0.0002758300804998726
+      }
+    },
+    {
+      "first_step_1based": 602,
+      "last_step_1based": 602,
+      "command_start": "2023-08-15 08:05",
+      "command_last": "2023-08-15 08:05",
+      "reward_start": "2023-08-15 08:10",
+      "reward_last": "2023-08-15 08:10",
+      "penalty": {
+        "A-on": -0.0,
+        "B-on": -0.0,
+        "C-on": -0.0,
+        "A-off": 4.991319437976927e-05,
+        "B-off": -0.0,
+        "C-off": -0.0
+      }
+    },
+    {
+      "first_step_1based": 604,
+      "last_step_1based": 604,
+      "command_start": "2023-08-15 08:15",
+      "command_last": "2023-08-15 08:15",
+      "reward_start": "2023-08-15 08:20",
+      "reward_last": "2023-08-15 08:20",
+      "penalty": {
+        "A-on": -0.0,
+        "B-on": -0.0,
+        "C-on": -0.0,
+        "A-off": 3.308977393317036e-05,
+        "B-off": -0.0,
+        "C-off": -0.0
+      }
+    },
+    {
+      "first_step_1based": 612,
+      "last_step_1based": 612,
+      "command_start": "2023-08-15 08:55",
+      "command_last": "2023-08-15 08:55",
+      "reward_start": "2023-08-15 09:00",
+      "reward_last": "2023-08-15 09:00",
+      "penalty": {
+        "A-on": -0.0,
+        "B-on": -0.0,
+        "C-on": -0.0,
+        "A-off": 1.2872869046987034e-05,
+        "B-off": -0.0,
+        "C-off": -0.0
+      }
+    },
+    {
+      "first_step_1based": 620,
+      "last_step_1based": 620,
+      "command_start": "2023-08-15 09:35",
+      "command_last": "2023-08-15 09:35",
+      "reward_start": "2023-08-15 09:40",
+      "reward_last": "2023-08-15 09:40",
+      "penalty": {
+        "A-on": -0.0,
+        "B-on": -0.0,
+        "C-on": -0.0,
+        "A-off": 1.0788375948322936e-05,
+        "B-off": -0.0,
+        "C-off": -0.0
+      }
+    },
+    {
+      "first_step_1based": 629,
+      "last_step_1based": 629,
+      "command_start": "2023-08-15 10:20",
+      "command_last": "2023-08-15 10:20",
+      "reward_start": "2023-08-15 10:25",
+      "reward_last": "2023-08-15 10:25",
+      "penalty": {
+        "A-on": -0.0,
+        "B-on": -0.0,
+        "C-on": -0.0,
+        "A-off": 3.0212403544283005e-06,
+        "B-off": 9.70458931988105e-06,
+        "C-off": 7.507324153266381e-06
+      }
+    },
+    {
+      "first_step_1based": 633,
+      "last_step_1based": 633,
+      "command_start": "2023-08-15 10:40",
+      "command_last": "2023-08-15 10:40",
+      "reward_start": "2023-08-15 10:45",
+      "reward_last": "2023-08-15 10:45",
+      "penalty": {
+        "A-on": -0.0,
+        "B-on": -0.0,
+        "C-on": -0.0,
+        "A-off": -0.0,
+        "B-off": 2.2142986836115596e-06,
+        "C-off": 3.5769441637967245e-06
+      }
+    },
+    {
+      "first_step_1based": 634,
+      "last_step_1based": 634,
+      "command_start": "2023-08-15 10:45",
+      "command_last": "2023-08-15 10:45",
+      "reward_start": "2023-08-15 10:50",
+      "reward_last": "2023-08-15 10:50",
+      "penalty": {
+        "A-on": 1.94757645658683e-05,
+        "B-on": 7.107821584213525e-05,
+        "C-on": 7.257635006681084e-05,
+        "A-off": 5.077015230199322e-05,
+        "B-off": 0.00011835271725431084,
+        "C-off": 0.00012284711992833762
+      }
+    },
+    {
+      "first_step_1based": 640,
+      "last_step_1based": 640,
+      "command_start": "2023-08-15 11:15",
+      "command_last": "2023-08-15 11:15",
+      "reward_start": "2023-08-15 11:20",
+      "reward_last": "2023-08-15 11:20",
+      "penalty": {
+        "A-on": 5.4931642807787284e-06,
+        "B-on": 1.5258789858307862e-07,
+        "C-on": -0.0,
+        "A-off": 3.1738281541038306e-05,
+        "B-off": 1.8768310110317542e-05,
+        "C-off": -0.0
+      }
+    },
+    {
+      "first_step_1based": 641,
+      "last_step_1based": 641,
+      "command_start": "2023-08-15 11:20",
+      "command_last": "2023-08-15 11:20",
+      "reward_start": "2023-08-15 11:25",
+      "reward_last": "2023-08-15 11:25",
+      "penalty": {
+        "A-on": 0.00010328642965760081,
+        "B-on": 8.549904450774192e-05,
+        "C-on": 7.100008078850805e-05,
+        "A-off": 0.00012735172058455645,
+        "B-off": 9.940010786522179e-05,
+        "C-off": 8.02674621809274e-05
+      }
+    },
+    {
+      "first_step_1based": 652,
+      "last_step_1based": 652,
+      "command_start": "2023-08-15 12:15",
+      "command_last": "2023-08-15 12:15",
+      "reward_start": "2023-08-15 12:20",
+      "reward_last": "2023-08-15 12:20",
+      "penalty": {
+        "A-on": -0.0,
+        "B-on": -0.0,
+        "C-on": -0.0,
+        "A-off": -0.0,
+        "B-off": 1.9719050669664283e-06,
+        "C-off": -0.0
+      }
+    },
+    {
+      "first_step_1based": 653,
+      "last_step_1based": 653,
+      "command_start": "2023-08-15 12:20",
+      "command_last": "2023-08-15 12:20",
+      "reward_start": "2023-08-15 12:25",
+      "reward_last": "2023-08-15 12:25",
+      "penalty": {
+        "A-on": -0.0,
+        "B-on": -0.0,
+        "C-on": -0.0,
+        "A-off": -0.0,
+        "B-off": 2.0141601999057455e-05,
+        "C-off": -0.0
+      }
+    },
+    {
+      "first_step_1based": 654,
+      "last_step_1based": 654,
+      "command_start": "2023-08-15 12:25",
+      "command_last": "2023-08-15 12:25",
+      "reward_start": "2023-08-15 12:30",
+      "reward_last": "2023-08-15 12:30",
+      "penalty": {
+        "A-on": -0.0,
+        "B-on": -0.0,
+        "C-on": -0.0,
+        "A-off": -0.0,
+        "B-off": 2.591646698419936e-05,
+        "C-off": -0.0
+      }
+    },
+    {
+      "first_step_1based": 655,
+      "last_step_1based": 655,
+      "command_start": "2023-08-15 12:30",
+      "command_last": "2023-08-15 12:30",
+      "reward_start": "2023-08-15 12:35",
+      "reward_last": "2023-08-15 12:35",
+      "penalty": {
+        "A-on": -0.0,
+        "B-on": -0.0,
+        "C-on": -0.0,
+        "A-off": -0.0,
+        "B-off": 2.1409255714388562e-05,
+        "C-off": -0.0
+      }
+    },
+    {
+      "first_step_1based": 656,
+      "last_step_1based": 656,
+      "command_start": "2023-08-15 12:35",
+      "command_last": "2023-08-15 12:35",
+      "reward_start": "2023-08-15 12:40",
+      "reward_last": "2023-08-15 12:40",
+      "penalty": {
+        "A-on": -0.0,
+        "B-on": -0.0,
+        "C-on": -0.0,
+        "A-off": -0.0,
+        "B-off": 1.0563776959315873e-05,
+        "C-off": -0.0
+      }
+    },
+    {
+      "first_step_1based": 711,
+      "last_step_1based": 711,
+      "command_start": "2023-08-15 17:10",
+      "command_last": "2023-08-15 17:10",
+      "reward_start": "2023-08-15 17:15",
+      "reward_last": "2023-08-15 17:15",
+      "penalty": {
+        "A-on": -0.0,
+        "B-on": 2.7043269801652057e-05,
+        "C-on": 0.00014986477908678352,
+        "A-off": -0.0,
+        "B-off": 3.9438101339328565e-06,
+        "C-off": 4.929762653773651e-05
+      }
+    },
+    {
+      "first_step_1based": 712,
+      "last_step_1based": 712,
+      "command_start": "2023-08-15 17:15",
+      "command_last": "2023-08-15 17:15",
+      "reward_start": "2023-08-15 17:20",
+      "reward_last": "2023-08-15 17:20",
+      "penalty": {
+        "A-on": -0.0,
+        "B-on": 0.00020057091023772955,
+        "C-on": 0.00035466119879856706,
+        "A-off": -0.0,
+        "B-off": 0.00020761343766935168,
+        "C-off": 0.00012423002044670284
+      }
+    },
+    {
+      "first_step_1based": 713,
+      "last_step_1based": 713,
+      "command_start": "2023-08-15 17:20",
+      "command_last": "2023-08-15 17:20",
+      "reward_start": "2023-08-15 17:25",
+      "reward_last": "2023-08-15 17:25",
+      "penalty": {
+        "A-on": -0.0,
+        "B-on": 0.0002804565418045968,
+        "C-on": 0.00040985107189044355,
+        "A-off": -0.0,
+        "B-off": 0.0003350829938426614,
+        "C-off": 7.32421875e-05
+      }
+    },
+    {
+      "first_step_1based": 714,
+      "last_step_1based": 714,
+      "command_start": "2023-08-15 17:25",
+      "command_last": "2023-08-15 17:25",
+      "reward_start": "2023-08-15 17:30",
+      "reward_last": "2023-08-15 17:30",
+      "penalty": {
+        "A-on": -0.0,
+        "B-on": 0.0003240966936573386,
+        "C-on": 0.00041809083195403217,
+        "A-off": -0.0,
+        "B-off": 0.0003692626836709678,
+        "C-off": 0.00013580321974586694
+      }
+    },
+    {
+      "first_step_1based": 715,
+      "last_step_1based": 715,
+      "command_start": "2023-08-15 17:30",
+      "command_last": "2023-08-15 17:30",
+      "reward_start": "2023-08-15 17:35",
+      "reward_last": "2023-08-15 17:35",
+      "penalty": {
+        "A-on": -0.0,
+        "B-on": 0.00014575195382349193,
+        "C-on": 0.00016845702775754033,
+        "A-off": -0.0,
+        "B-off": 0.00014208984794095159,
+        "C-off": 5.859375087311491e-05
+      }
+    },
+    {
+      "first_step_1based": 716,
+      "last_step_1based": 716,
+      "command_start": "2023-08-15 17:35",
+      "command_last": "2023-08-15 17:35",
+      "reward_start": "2023-08-15 17:40",
+      "reward_last": "2023-08-15 17:40",
+      "penalty": {
+        "A-on": -0.0,
+        "B-on": 0.0001029052713420242,
+        "C-on": 0.00011938476527575403,
+        "A-off": -0.0,
+        "B-off": 0.0001018066395772621,
+        "C-off": 4.394531151774572e-06
+      }
+    },
+    {
+      "first_step_1based": 717,
+      "last_step_1based": 717,
+      "command_start": "2023-08-15 17:40",
+      "command_last": "2023-08-15 17:40",
+      "reward_start": "2023-08-15 17:45",
+      "reward_last": "2023-08-15 17:45",
+      "penalty": {
+        "A-on": -0.0,
+        "B-on": 5.2368162141647186e-05,
+        "C-on": 5.346679827198386e-05,
+        "A-off": -0.0,
+        "B-off": 4.064941458636895e-05,
+        "C-off": -0.0
+      }
+    },
+    {
+      "first_step_1based": 898,
+      "last_step_1based": 898,
+      "command_start": "2023-08-16 08:45",
+      "command_last": "2023-08-16 08:45",
+      "reward_start": "2023-08-16 08:50",
+      "reward_last": "2023-08-16 08:50",
+      "penalty": {
+        "A-on": -0.0,
+        "B-on": -0.0,
+        "C-on": -0.0,
+        "A-off": 1.5184356470854254e-06,
+        "B-off": 5.359184251574333e-06,
+        "C-off": 3.3048305340344087e-06
+      }
+    },
+    {
+      "first_step_1based": 908,
+      "last_step_1based": 908,
+      "command_start": "2023-08-16 09:35",
+      "command_last": "2023-08-16 09:35",
+      "reward_start": "2023-08-16 09:40",
+      "reward_last": "2023-08-16 09:40",
+      "penalty": {
+        "A-on": 7.642662967555225e-05,
+        "B-on": 7.531207229476422e-05,
+        "C-on": 7.92926293797791e-05,
+        "A-off": 5.079186666989699e-05,
+        "B-off": 4.87219775095582e-05,
+        "C-off": 4.88811987452209e-05
+      }
+    },
+    {
+      "first_step_1based": 916,
+      "last_step_1based": 916,
+      "command_start": "2023-08-16 10:15",
+      "command_last": "2023-08-16 10:15",
+      "reward_start": "2023-08-16 10:20",
+      "reward_last": "2023-08-16 10:20",
+      "penalty": {
+        "A-on": 3.1738281541038306e-05,
+        "B-on": 1.6479491750942544e-05,
+        "C-on": 1.5716553025413305e-05,
+        "A-off": 1.1291504051769152e-05,
+        "B-off": 1.1749267287086695e-05,
+        "C-off": -0.0
+      }
+    },
+    {
+      "first_step_1based": 917,
+      "last_step_1based": 917,
+      "command_start": "2023-08-16 10:20",
+      "command_last": "2023-08-16 10:20",
+      "reward_start": "2023-08-16 10:25",
+      "reward_last": "2023-08-16 10:25",
+      "penalty": {
+        "A-on": 0.00012084960762877017,
+        "B-on": 0.00010543823009356856,
+        "C-on": 0.0001046752935508266,
+        "A-off": 8.377074846066535e-05,
+        "B-off": 8.422851387877016e-05,
+        "C-off": 0.00010116577323060483
+      }
+    },
+    {
+      "first_step_1based": 919,
+      "last_step_1based": 919,
+      "command_start": "2023-08-16 10:30",
+      "command_last": "2023-08-16 10:30",
+      "reward_start": "2023-08-16 10:35",
+      "reward_last": "2023-08-16 10:35",
+      "penalty": {
+        "A-on": -0.0,
+        "B-on": -0.0,
+        "C-on": -0.0,
+        "A-off": 3.6023197753820566e-05,
+        "B-off": -0.0,
+        "C-off": -0.0
+      }
+    },
+    {
+      "first_step_1based": 920,
+      "last_step_1based": 920,
+      "command_start": "2023-08-16 10:35",
+      "command_last": "2023-08-16 10:35",
+      "reward_start": "2023-08-16 10:40",
+      "reward_last": "2023-08-16 10:40",
+      "penalty": {
+        "A-on": -0.0,
+        "B-on": -0.0,
+        "C-on": -0.0,
+        "A-off": -0.0,
+        "B-off": 0.00015350964968092738,
+        "C-off": 0.00015530332457274197
+      }
+    },
+    {
+      "first_step_1based": 928,
+      "last_step_1based": 928,
+      "command_start": "2023-08-16 11:15",
+      "command_last": "2023-08-16 11:15",
+      "reward_start": "2023-08-16 11:20",
+      "reward_last": "2023-08-16 11:20",
+      "penalty": {
+        "A-on": 4.662146820919588e-05,
+        "B-on": 4.4086160778533666e-05,
+        "C-on": 4.3241059756837785e-05,
+        "A-off": 7.056602917145937e-05,
+        "B-off": 6.845327443443239e-05,
+        "C-off": 7.09885818650946e-05
+      }
+    },
+    {
+      "first_step_1based": 945,
+      "last_step_1based": 945,
+      "command_start": "2023-08-16 12:40",
+      "command_last": "2023-08-16 12:40",
+      "reward_start": "2023-08-16 12:45",
+      "reward_last": "2023-08-16 12:45",
+      "penalty": {
+        "A-on": 1.5784954484843182e-06,
+        "B-on": 1.1996564808214316e-06,
+        "C-on": 1.1996564808214316e-06,
+        "A-off": 4.482926942728227e-06,
+        "B-off": 4.8617657739669085e-06,
+        "C-off": 4.6723462219233625e-06
+      }
+    }
+  ],
+  "provenance": {
+    "A-on": {
+      "status": {
+        "initial_sha256": "f69aac1f7effe3668b89d802b7c013cd59e932bb7759974c13b6f7cecd9c0078",
+        "occupancy_sha256": "22651a859f7dd66764927cecb336f32f32ebc0e9d3c7e9e2e81aeec872efbadf",
+        "action_sha256": "f48e795da161287d2935cdd231023d4210b38cad7408c9c3068a3bd6032d60d2",
+        "observation_sha256": "cf648668385261e8ca70d18bdb00e86de509a8b75a7716f7682310003b261b98",
+        "steps": 2016,
+        "parity_steps": 2016,
+        "reset_replay_steps": 288,
+        "seconds": 63.18446469999981
+      },
+      "rooms": [
+        "VAV_1",
+        "VAV_2",
+        "VAV_3",
+        "VAV_4",
+        "VAV_5",
+        "VAV_6",
+        "VAV_7",
+        "VAV_8",
+        "VAV_9",
+        "VAV_10",
+        "VAV_11",
+        "VAV_12",
+        "VAV_13",
+        "VAV_14",
+        "VAV_15",
+        "VAV_16",
+        "VAV_17",
+        "VAV_18",
+        "VAV_19",
+        "VAV_20",
+        "VAV_21",
+        "VAV_22",
+        "VAV_23",
+        "VAV_24",
+        "VAV_25",
+        "VAV_26",
+        "VAV_27",
+        "VAV_28",
+        "VAV_29",
+        "VAV_30"
+      ],
+      "ahus": [
+        "ahu_1",
+        "ahu_2",
+        "ahu_3"
+      ],
+      "reward_offset_seconds": 300.0,
+      "action_slots": {
+        "sat": [
+          0,
+          3,
+          6
+        ],
+        "static_pressure": [
+          1,
+          4,
+          7
+        ],
+        "recirculation": [
+          2,
+          5,
+          8
+        ],
+        "damper": [
+          11,
+          33,
+          55,
+          59,
+          61,
+          63,
+          65,
+          67,
+          69,
+          13,
+          15,
+          17,
+          19,
+          21,
+          23,
+          25,
+          27,
+          29,
+          31,
+          35,
+          37,
+          39,
+          41,
+          43,
+          45,
+          47,
+          49,
+          51,
+          53,
+          57
+        ],
+        "pump_pressure": [
+          10
+        ],
+        "water_setpoint": [
+          9
+        ],
+        "reheat_valve": [
+          12,
+          34,
+          56,
+          60,
+          62,
+          64,
+          66,
+          68,
+          70,
+          14,
+          16,
+          18,
+          20,
+          22,
+          24,
+          26,
+          28,
+          30,
+          32,
+          36,
+          38,
+          40,
+          42,
+          44,
+          46,
+          48,
+          50,
+          52,
+          54,
+          58
+        ]
+      },
+      "start": "2023-08-13 06:00",
+      "seed": 72001,
+      "prior": null
+    },
+    "B-on": {
+      "status": {
+        "initial_sha256": "f69aac1f7effe3668b89d802b7c013cd59e932bb7759974c13b6f7cecd9c0078",
+        "occupancy_sha256": "22651a859f7dd66764927cecb336f32f32ebc0e9d3c7e9e2e81aeec872efbadf",
+        "action_sha256": "57fc5313e6cbf14c309a0c645d1e1454cb4e1c18f3e2ae2e4cca057f4aada0ea",
+        "observation_sha256": "04b58b93202f7ca7e0403c80671e03386596da4ac4b7eefe41b5d9e6cc4e701f",
+        "steps": 2016,
+        "parity_steps": 0,
+        "reset_replay_steps": 288,
+        "seconds": 61.15322369999922
+      },
+      "rooms": [
+        "VAV_1",
+        "VAV_2",
+        "VAV_3",
+        "VAV_4",
+        "VAV_5",
+        "VAV_6",
+        "VAV_7",
+        "VAV_8",
+        "VAV_9",
+        "VAV_10",
+        "VAV_11",
+        "VAV_12",
+        "VAV_13",
+        "VAV_14",
+        "VAV_15",
+        "VAV_16",
+        "VAV_17",
+        "VAV_18",
+        "VAV_19",
+        "VAV_20",
+        "VAV_21",
+        "VAV_22",
+        "VAV_23",
+        "VAV_24",
+        "VAV_25",
+        "VAV_26",
+        "VAV_27",
+        "VAV_28",
+        "VAV_29",
+        "VAV_30"
+      ],
+      "ahus": [
+        "ahu_1",
+        "ahu_2",
+        "ahu_3"
+      ],
+      "reward_offset_seconds": 300.0,
+      "action_slots": {
+        "sat": [
+          0,
+          3,
+          6
+        ],
+        "static_pressure": [
+          1,
+          4,
+          7
+        ],
+        "recirculation": [
+          2,
+          5,
+          8
+        ],
+        "damper": [
+          11,
+          33,
+          55,
+          59,
+          61,
+          63,
+          65,
+          67,
+          69,
+          13,
+          15,
+          17,
+          19,
+          21,
+          23,
+          25,
+          27,
+          29,
+          31,
+          35,
+          37,
+          39,
+          41,
+          43,
+          45,
+          47,
+          49,
+          51,
+          53,
+          57
+        ],
+        "pump_pressure": [
+          10
+        ],
+        "water_setpoint": [
+          9
+        ],
+        "reheat_valve": [
+          12,
+          34,
+          56,
+          60,
+          62,
+          64,
+          66,
+          68,
+          70,
+          14,
+          16,
+          18,
+          20,
+          22,
+          24,
+          26,
+          28,
+          30,
+          32,
+          36,
+          38,
+          40,
+          42,
+          44,
+          46,
+          48,
+          50,
+          52,
+          54,
+          58
+        ]
+      },
+      "start": "2023-08-13 06:00",
+      "seed": 72001,
+      "prior": null
+    },
+    "C-on": {
+      "status": {
+        "initial_sha256": "f69aac1f7effe3668b89d802b7c013cd59e932bb7759974c13b6f7cecd9c0078",
+        "occupancy_sha256": "22651a859f7dd66764927cecb336f32f32ebc0e9d3c7e9e2e81aeec872efbadf",
+        "action_sha256": "0a8e08c8df86e211ed8b2c78b8e7420cb953507087394be39c4c2709b80edbad",
+        "observation_sha256": "f724da470dc2681c7df0bd845787a42fb668134e7428d8441229ed13b886c139",
+        "steps": 2016,
+        "parity_steps": 0,
+        "reset_replay_steps": 288,
+        "seconds": 61.235126700001274
+      },
+      "rooms": [
+        "VAV_1",
+        "VAV_2",
+        "VAV_3",
+        "VAV_4",
+        "VAV_5",
+        "VAV_6",
+        "VAV_7",
+        "VAV_8",
+        "VAV_9",
+        "VAV_10",
+        "VAV_11",
+        "VAV_12",
+        "VAV_13",
+        "VAV_14",
+        "VAV_15",
+        "VAV_16",
+        "VAV_17",
+        "VAV_18",
+        "VAV_19",
+        "VAV_20",
+        "VAV_21",
+        "VAV_22",
+        "VAV_23",
+        "VAV_24",
+        "VAV_25",
+        "VAV_26",
+        "VAV_27",
+        "VAV_28",
+        "VAV_29",
+        "VAV_30"
+      ],
+      "ahus": [
+        "ahu_1",
+        "ahu_2",
+        "ahu_3"
+      ],
+      "reward_offset_seconds": 300.0,
+      "action_slots": {
+        "sat": [
+          0,
+          3,
+          6
+        ],
+        "static_pressure": [
+          1,
+          4,
+          7
+        ],
+        "recirculation": [
+          2,
+          5,
+          8
+        ],
+        "damper": [
+          11,
+          33,
+          55,
+          59,
+          61,
+          63,
+          65,
+          67,
+          69,
+          13,
+          15,
+          17,
+          19,
+          21,
+          23,
+          25,
+          27,
+          29,
+          31,
+          35,
+          37,
+          39,
+          41,
+          43,
+          45,
+          47,
+          49,
+          51,
+          53,
+          57
+        ],
+        "pump_pressure": [
+          10
+        ],
+        "water_setpoint": [
+          9
+        ],
+        "reheat_valve": [
+          12,
+          34,
+          56,
+          60,
+          62,
+          64,
+          66,
+          68,
+          70,
+          14,
+          16,
+          18,
+          20,
+          22,
+          24,
+          26,
+          28,
+          30,
+          32,
+          36,
+          38,
+          40,
+          42,
+          44,
+          46,
+          48,
+          50,
+          52,
+          54,
+          58
+        ]
+      },
+      "start": "2023-08-13 06:00",
+      "seed": 72001,
+      "prior": {
+        "name": "fold_building_train_8",
+        "sha256": "8c4b9e5c4a5deaf082759449a05b8a0469c39250eb3e9f590a277e96c915ac32",
+        "training_buildings": [
+          "building_train_1",
+          "building_train_2",
+          "building_train_4",
+          "building_train_5",
+          "building_train_7"
+        ]
+      }
+    },
+    "A-off": {
+      "status": {
+        "initial_sha256": "f69aac1f7effe3668b89d802b7c013cd59e932bb7759974c13b6f7cecd9c0078",
+        "occupancy_sha256": "13ca6c4027e0266a65018efbd3b8d55029996a86064b5991ba6573aff5acb6bc",
+        "action_sha256": "5484872a1d354a1069b9dbe69885b5e27abbd8bccdbfe7c840ffaa64a06fb9fc",
+        "observation_sha256": "41f43eaef471bd91c632ba5a35f7f7e20c3c57efb7eb587819c4d1bdb19e7100",
+        "steps": 1152,
+        "parity_steps": 0,
+        "reset_replay_steps": 288,
+        "seconds": 36.19671959999687
+      },
+      "rooms": [
+        "VAV_1",
+        "VAV_2",
+        "VAV_3",
+        "VAV_4",
+        "VAV_5",
+        "VAV_6",
+        "VAV_7",
+        "VAV_8",
+        "VAV_9",
+        "VAV_10",
+        "VAV_11",
+        "VAV_12",
+        "VAV_13",
+        "VAV_14",
+        "VAV_15",
+        "VAV_16",
+        "VAV_17",
+        "VAV_18",
+        "VAV_19",
+        "VAV_20",
+        "VAV_21",
+        "VAV_22",
+        "VAV_23",
+        "VAV_24",
+        "VAV_25",
+        "VAV_26",
+        "VAV_27",
+        "VAV_28",
+        "VAV_29",
+        "VAV_30"
+      ],
+      "ahus": [
+        "ahu_1",
+        "ahu_2",
+        "ahu_3"
+      ],
+      "reward_offset_seconds": 300.0,
+      "action_slots": {
+        "sat": [
+          0,
+          3,
+          6
+        ],
+        "static_pressure": [
+          1,
+          4,
+          7
+        ],
+        "recirculation": [
+          2,
+          5,
+          8
+        ],
+        "damper": [
+          11,
+          33,
+          55,
+          59,
+          61,
+          63,
+          65,
+          67,
+          69,
+          13,
+          15,
+          17,
+          19,
+          21,
+          23,
+          25,
+          27,
+          29,
+          31,
+          35,
+          37,
+          39,
+          41,
+          43,
+          45,
+          47,
+          49,
+          51,
+          53,
+          57
+        ],
+        "pump_pressure": [
+          10
+        ],
+        "water_setpoint": [
+          9
+        ],
+        "reheat_valve": [
+          12,
+          34,
+          56,
+          60,
+          62,
+          64,
+          66,
+          68,
+          70,
+          14,
+          16,
+          18,
+          20,
+          22,
+          24,
+          26,
+          28,
+          30,
+          32,
+          36,
+          38,
+          40,
+          42,
+          44,
+          46,
+          48,
+          50,
+          52,
+          54,
+          58
+        ]
+      },
+      "start": "2023-08-13 06:00",
+      "seed": 72001,
+      "prior": null
+    },
+    "B-off": {
+      "status": {
+        "initial_sha256": "f69aac1f7effe3668b89d802b7c013cd59e932bb7759974c13b6f7cecd9c0078",
+        "occupancy_sha256": "13ca6c4027e0266a65018efbd3b8d55029996a86064b5991ba6573aff5acb6bc",
+        "action_sha256": "f725c9cb3cd5c4110f72ed7cbb3dc3edcbf552be9dffbc6f88b474c5b11c0108",
+        "observation_sha256": "6e91bd47c0c20e230a6934c83776e2be74f0161b8914b604252bcb83429d6794",
+        "steps": 1152,
+        "parity_steps": 0,
+        "reset_replay_steps": 288,
+        "seconds": 36.98243410000214
+      },
+      "rooms": [
+        "VAV_1",
+        "VAV_2",
+        "VAV_3",
+        "VAV_4",
+        "VAV_5",
+        "VAV_6",
+        "VAV_7",
+        "VAV_8",
+        "VAV_9",
+        "VAV_10",
+        "VAV_11",
+        "VAV_12",
+        "VAV_13",
+        "VAV_14",
+        "VAV_15",
+        "VAV_16",
+        "VAV_17",
+        "VAV_18",
+        "VAV_19",
+        "VAV_20",
+        "VAV_21",
+        "VAV_22",
+        "VAV_23",
+        "VAV_24",
+        "VAV_25",
+        "VAV_26",
+        "VAV_27",
+        "VAV_28",
+        "VAV_29",
+        "VAV_30"
+      ],
+      "ahus": [
+        "ahu_1",
+        "ahu_2",
+        "ahu_3"
+      ],
+      "reward_offset_seconds": 300.0,
+      "action_slots": {
+        "sat": [
+          0,
+          3,
+          6
+        ],
+        "static_pressure": [
+          1,
+          4,
+          7
+        ],
+        "recirculation": [
+          2,
+          5,
+          8
+        ],
+        "damper": [
+          11,
+          33,
+          55,
+          59,
+          61,
+          63,
+          65,
+          67,
+          69,
+          13,
+          15,
+          17,
+          19,
+          21,
+          23,
+          25,
+          27,
+          29,
+          31,
+          35,
+          37,
+          39,
+          41,
+          43,
+          45,
+          47,
+          49,
+          51,
+          53,
+          57
+        ],
+        "pump_pressure": [
+          10
+        ],
+        "water_setpoint": [
+          9
+        ],
+        "reheat_valve": [
+          12,
+          34,
+          56,
+          60,
+          62,
+          64,
+          66,
+          68,
+          70,
+          14,
+          16,
+          18,
+          20,
+          22,
+          24,
+          26,
+          28,
+          30,
+          32,
+          36,
+          38,
+          40,
+          42,
+          44,
+          46,
+          48,
+          50,
+          52,
+          54,
+          58
+        ]
+      },
+      "start": "2023-08-13 06:00",
+      "seed": 72001,
+      "prior": null
+    },
+    "C-off": {
+      "status": {
+        "initial_sha256": "f69aac1f7effe3668b89d802b7c013cd59e932bb7759974c13b6f7cecd9c0078",
+        "occupancy_sha256": "13ca6c4027e0266a65018efbd3b8d55029996a86064b5991ba6573aff5acb6bc",
+        "action_sha256": "366da5f15b04f0dc65cc7e42f3afcdaad12af27b225de0a83d591ef2f4eba79c",
+        "observation_sha256": "57f0904e684ca4e8a34b9f4c179bcf9456c99cec92ef4f830f5102b6b2565313",
+        "steps": 1152,
+        "parity_steps": 0,
+        "reset_replay_steps": 288,
+        "seconds": 37.10579249999864
+      },
+      "rooms": [
+        "VAV_1",
+        "VAV_2",
+        "VAV_3",
+        "VAV_4",
+        "VAV_5",
+        "VAV_6",
+        "VAV_7",
+        "VAV_8",
+        "VAV_9",
+        "VAV_10",
+        "VAV_11",
+        "VAV_12",
+        "VAV_13",
+        "VAV_14",
+        "VAV_15",
+        "VAV_16",
+        "VAV_17",
+        "VAV_18",
+        "VAV_19",
+        "VAV_20",
+        "VAV_21",
+        "VAV_22",
+        "VAV_23",
+        "VAV_24",
+        "VAV_25",
+        "VAV_26",
+        "VAV_27",
+        "VAV_28",
+        "VAV_29",
+        "VAV_30"
+      ],
+      "ahus": [
+        "ahu_1",
+        "ahu_2",
+        "ahu_3"
+      ],
+      "reward_offset_seconds": 300.0,
+      "action_slots": {
+        "sat": [
+          0,
+          3,
+          6
+        ],
+        "static_pressure": [
+          1,
+          4,
+          7
+        ],
+        "recirculation": [
+          2,
+          5,
+          8
+        ],
+        "damper": [
+          11,
+          33,
+          55,
+          59,
+          61,
+          63,
+          65,
+          67,
+          69,
+          13,
+          15,
+          17,
+          19,
+          21,
+          23,
+          25,
+          27,
+          29,
+          31,
+          35,
+          37,
+          39,
+          41,
+          43,
+          45,
+          47,
+          49,
+          51,
+          53,
+          57
+        ],
+        "pump_pressure": [
+          10
+        ],
+        "water_setpoint": [
+          9
+        ],
+        "reheat_valve": [
+          12,
+          34,
+          56,
+          60,
+          62,
+          64,
+          66,
+          68,
+          70,
+          14,
+          16,
+          18,
+          20,
+          22,
+          24,
+          26,
+          28,
+          30,
+          32,
+          36,
+          38,
+          40,
+          42,
+          44,
+          46,
+          48,
+          50,
+          52,
+          54,
+          58
+        ]
+      },
+      "start": "2023-08-13 06:00",
+      "seed": 72001,
+      "prior": {
+        "name": "fold_building_train_8",
+        "sha256": "8c4b9e5c4a5deaf082759449a05b8a0469c39250eb3e9f590a277e96c915ac32",
+        "training_buildings": [
+          "building_train_1",
+          "building_train_2",
+          "building_train_4",
+          "building_train_5",
+          "building_train_7"
+        ]
+      }
+    }
+  }
+}

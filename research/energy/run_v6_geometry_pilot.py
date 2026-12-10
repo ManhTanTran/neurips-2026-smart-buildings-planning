@@ -66,11 +66,13 @@ def load_prior(case, protocol):
                    "training_buildings": sorted(training)}
 
 
-def rollout(starter, case, protocol, arms, label, endpoints, controls=()):
+def rollout(starter, case, protocol, arms, label, endpoints, controls=(), *,
+            preflush_enabled=True, observe_step=None):
     started = perf_counter()
     steps = endpoints[-1]
     env, meta, spec = make_env(starter, case, protocol)
     policy = arms[label](meta, spec)
+    policy.PREFLUSH_ENABLED = preflush_enabled
     verifiers = [kind(meta, spec) for kind in controls]
     obs, _ = env.reset()
     sim = env.building.simulator
@@ -112,7 +114,7 @@ def rollout(starter, case, protocol, arms, label, endpoints, controls=()):
     checkpoint = timedelta(seconds=duration)
     for step in range(steps):
         stamp = env.building.current_timestamp
-        if stamp != clock + step * checkpoint or not policy.PREFLUSH_ENABLED:
+        if stamp != clock + step * checkpoint or policy.PREFLUSH_ENABLED != preflush_enabled:
             raise ValueError(f"Giờ simulator hoặc công tắc preflush lệch tại bước {step + 1}.")
         observations.update(obs.tobytes())
         action = check_action(policy, obs, spec, env)[0]
@@ -152,6 +154,8 @@ def rollout(starter, case, protocol, arms, label, endpoints, controls=()):
         comfort = -.6 * response.normalized_productivity_regret
         if not np.isclose(energy + carbon + comfort, -reward, atol=1e-8, rtol=1e-6):
             raise ValueError("Điểm thành phần lệch reward chính thức.")
+        if observe_step is not None:
+            observe_step(env, policy, stamp, zones, info, response)
         fan = sum(a.blower_electrical_energy_rate for a in info.air_handler_reward_infos.values())
         cool = sum(abs(a.air_conditioning_electrical_energy_rate) for a in info.air_handler_reward_infos.values())
         pump = sum(b.pump_electrical_energy_rate for b in info.boiler_reward_infos.values())
