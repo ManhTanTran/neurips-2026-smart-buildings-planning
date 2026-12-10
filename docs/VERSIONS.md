@@ -11,7 +11,7 @@
 | `v4` | Tắt AHU ở bước cuối ca tiện nghi | 0.00757927 | -0.214% | 0.00921402 | -0.128% | 0.00953 | giữ | [Chi tiết](../reports/versions/v4.md) |
 | `v5` | Hạ điểm đặt nước nóng trong giờ cuối khi van còn dư | 0.00757927 | +0.000% | 0.00921402 | +0.000014% | — | loại | [Chi tiết](../reports/versions/v5.md) |
 | `v8` | Điểm đặt nước nóng 4C theo tải coil | — | — | — | — | 0.00944 | giữ làm đối chiếu | [Chi tiết](../reports/versions/v8.md) |
-| `v9` | Áp suất quạt trung gian | — | — | — | — | Chờ | chờ Kaggle | [Chi tiết](../reports/versions/v9.md) |
+| `v9` | Áp suất quạt trung gian | — | — | — | — | 0.00943 | giữ làm biến thể v3 | [Chi tiết](../reports/versions/v9.md) |
 
 Screen gồm 5 cặp, 1.440 bước mỗi lượt, seed 72001. Dev gồm 14 cặp, 8.640 bước mỗi lượt, seed 71004. Các thay đổi của v4 và v5 tính so với phiên bản cha. Điểm càng thấp càng tốt.
 

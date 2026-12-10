@@ -55,4 +55,4 @@ Fairbanks tăng phạt tiện nghi 5,275e−10 điểm/bước, dưới ngưỡn
 
 ## Notebook và Kaggle
 
-Thông tin phiên bản, kiểm tra ngoại tuyến và trạng thái chấm nằm trong [phiếu thử nghiệm](../../docs/experiments/fan-pressure.md). Mốc Kaggle của v3 CMA là **0.00944**.
+Kaggle chấm xong bài **#59625098**, notebook `v9_fan_pressure.ipynb` Version 1. Điểm công khai **0.00943** thấp hơn **0.00001 (0,106%)** so với v3 CMA **0.00944**. [Bài nộp](https://www.kaggle.com/code/tantranmanh/smart-buildings-v9-fan-pressure?scriptVersionId=380540428) · [Phiếu thử nghiệm và kiểm tra ngoại tuyến](../../docs/experiments/fan-pressure.md)

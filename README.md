@@ -14,7 +14,7 @@ Dự án xây bộ điều khiển HVAC để giữ tiện nghi trong khi giảm
 | [v6 Rule · Làm mát trước giờ](docs/experiments/preflush.md) | v3 | Pilot Denver −2,41%; Phoenix 4 hòa | **0.00941** | **Nền cho thử nghiệm mới** |
 | [v6 ML · Học thời điểm làm mát](docs/experiments/preflush.md) | v3 | Pilot Denver −2,13%; Phoenix 4 hòa | **0.00941** | Hòa Rule ở độ chính xác hiển thị |
 | [v8 · Nước nóng theo tải coil](docs/experiments/coil-hot-water.md) | v3 | Pilot 2 ca −0,118%; gas Atlanta −1,134% | 0.00944 | Đối chứng cho bản ghép |
-| [v9 · Áp suất quạt trung gian](docs/experiments/fan-pressure.md) | v3 | Pilot 3 ca −0,0353%; điện quạt −0,541 kWh/ca | Chờ | Đối chiếu với v3 |
+| [v9 · Áp suất quạt trung gian](docs/experiments/fan-pressure.md) | v3 | Pilot 3 ca −0,0353%; điện quạt −0,541 kWh/ca | 0.00943 | Tốt hơn v3 0,106% |
 | [v10 · Preflush + coil](docs/experiments/preflush-coil-hot-water.md) | v6 Rule | Pilot 2 ca −0,057% so với Rule sau bù nhiệt; bồn Phoenix 8 lệch 6,156 K | Chờ | Trượt tiêu chí hồi phục; đã nộp thử |
 | [Geometry Prior + RLS](docs/experiments/v6-geometry-rls.md) | v6 Rule | Pilot 3 ca, điểm đã bù B−A +0,303%, C−A +0,165%, C−B -0,138% | — | Dừng vì phạt tiện nghi ở Denver |
 
@@ -35,7 +35,7 @@ Tốt nhất trong các policy đã đăng ký ở bảng dưới · `v3` đạt
 | [`v4`](reports/versions/v4.md) | Tắt AHU ở bước cuối ca tiện nghi | 0.00921402 | 0.00953 | giữ |
 | [`v5`](reports/versions/v5.md) | Hạ điểm đặt nước nóng trong giờ cuối khi van còn dư | 0.00921402 | — | loại |
 | [`v8`](reports/versions/v8.md) | Điểm đặt nước nóng 4C theo tải coil | — | 0.00944 | giữ làm đối chiếu |
-| [`v9`](reports/versions/v9.md) | Áp suất quạt trung gian | — | Chờ | chờ Kaggle |
+| [`v9`](reports/versions/v9.md) | Áp suất quạt trung gian | — | 0.00943 | giữ làm biến thể v3 |
 
 Điểm v1 kế thừa v0 vì hai policy khớp lệnh từng byte trên hai tòa thử. Điểm Kaggle của v0 và v3 lấy từ các notebook đã nộp có lệnh tương đương.
 

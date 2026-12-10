@@ -1066,17 +1066,19 @@
         "source_sha256": "846f0db894a89488a7898713f16e08507c842e376599773ee95e4165b3873f68"
       },
       "kaggle": {
-        "public": null,
+        "public": 0.00943,
         "submitted": "2026-12-10",
         "notebook": "kaggle_submission/v9_fan_pressure.ipynb",
         "sha256": "098eedc841f399dd4123f4b9d3222099941b2809f86311628cc9283146cf53b6",
         "version": 1,
         "submission_id": 59625098,
-        "kernel_url": "https://www.kaggle.com/code/tantranmanh/smart-buildings-v9-fan-pressure?scriptVersionId=380540428"
+        "kernel_url": "https://www.kaggle.com/code/tantranmanh/smart-buildings-v9-fan-pressure?scriptVersionId=380540428",
+        "status": "COMPLETE",
+        "delta_vs_v3": -1e-05
       },
-      "decision": "chờ Kaggle",
+      "decision": "giữ làm biến thể v3",
       "report": "reports/versions/v9.md",
-      "decision_reason": "Đạt pilot ba ca. Kaggle đã nhận bài #59625098, Version 1. Mốc v3 CMA là 0.00944.",
+      "decision_reason": "Đạt pilot ba ca. Bài Kaggle #59625098, Version 1, đạt 0.00943, thấp hơn 0.00001 (0,106%) so với v3 CMA 0.00944.",
       "results_from": {}
     }
   ],

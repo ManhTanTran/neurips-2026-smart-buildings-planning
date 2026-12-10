@@ -5,7 +5,7 @@ Nguồn là danh sách bài nộp của tài khoản trên Kaggle. Giữ mô t�
 | Submission ID | Mô tả bài nộp | Trạng thái | Điểm công khai |
 |---|---|---|---:|
 | 59626850 | v10 PW · bd26e74f7829 | PENDING | — |
-| 59625098 | v9 fan pressure · 098eedc841f3 | PENDING | — |
+| 59625098 | v9 fan pressure · 098eedc841f3 | COMPLETE | 0.00943 |
 | 59613608 | v8 coil hot water · 40decacc6cb3 | COMPLETE | 0.00944 |
 | 59612289 | Notebook Smart Buildings v6 rule · Version 2 | COMPLETE | 0.00941 |
 | 59612270 | Notebook Smart Buildings v6 ml · Version 2 | COMPLETE | 0.00941 |
