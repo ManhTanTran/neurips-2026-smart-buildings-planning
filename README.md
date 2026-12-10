@@ -18,6 +18,7 @@ Dự án xây bộ điều khiển HVAC để giữ tiện nghi trong khi giảm
 | [v10 · Preflush + coil](docs/experiments/preflush-coil-hot-water.md) | v6 Rule | Pilot 2 ca −0,057% so với Rule sau bù nhiệt; bồn Phoenix 8 lệch 6,156 K | **0.00941** | Hòa v6 Rule ở độ chính xác hiển thị; trượt tiêu chí hồi phục |
 | [Geometry Prior + RLS](docs/experiments/v6-geometry-rls.md) | v6 Rule | Pilot 3 ca, điểm đã bù B−A +0,303%, C−A +0,165%, C−B -0,138% | — | Dừng vì phạt tiện nghi ở Denver |
 | [Áp suất quạt trung gian trên v6 Rule](docs/experiments/v6-fan-pressure.md) | v6 Rule | Pilot 3 cặp −0,176408 kWh quạt/ca, −1,41098e−06 điểm/bước | — | Dừng vì vượt dung sai tiện nghi |
+| [SAT trung gian sau preflush](docs/experiments/v6-sat-midpoint.md) | v6 Rule | Pilot 3 cặp hồi phục, +1,27804e−07 điểm/bước | — | Dừng vì tăng điểm và vượt dung sai tiện nghi Denver |
 
 [Hướng đã dừng và kế hoạch](docs/experiments/README.md) · [Dữ liệu cho world model](docs/experiments/world-model-preflush.md)
 
