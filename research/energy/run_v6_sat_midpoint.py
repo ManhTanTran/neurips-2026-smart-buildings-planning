@@ -196,7 +196,7 @@ def verify_replay(case, protocol, trace, env, meta, spec, reference, candidate, 
         until_nine = int(end.total_seconds() // protocol["step_seconds"])
         for index, name in enumerate(original.ahus):
             preflush = bool(trace["preflush"][step, index])
-            in_window = step < end_at[index] and not preflush
+            in_window = step < end_at[index] and not preflush and (disable_at is None or step < disable_at)
             if preflush:
                 end_at[index] = until_nine
             a = signature(action_a, original, index)

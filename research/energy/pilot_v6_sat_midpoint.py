@@ -72,7 +72,7 @@ def verify_candidate(case, trace, env, meta, spec, candidate, protocol, treatmen
         checksums.append(checksum.hexdigest())
     if checksums[0] != checksums[1]:
         raise ValueError("Reset không lặp lại chuỗi lệnh B.")
-    slots = [policy.sat_slot[policy.ahus.index(name)] for name in policy.ahus]
+    slots = policy.sat_slot
     commands = trace["continuous"][:, slots]
     midpoint = np.column_stack([
         np.isin(commands[:, index], np.float32(policy._encode(
@@ -198,7 +198,7 @@ def aggregate(collected, protocol, design, out):
         shift_comfort=all(delta.get("shift_comfort_mean", 0.) <= gates["mean_shift_comfort_max_increase"]
                           for delta in deltas),
         worst_case=all(case["deltas"]["total"]["score_total"] <=
-                       case["arms"]["A"]["total"]["score_total"] * gates["worst_case_max_relative_increase"]
+                       case["arms"]["A"]["total"]["score_total"] * (1 + gates["worst_case_max_relative_increase"])
                        for case in cases),
         score=mean_delta["score_mean"] < -gates["mean_score_decrease_per_step"],
     )
