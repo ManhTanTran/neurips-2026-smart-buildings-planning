@@ -38,7 +38,8 @@ def phase3_observer(commit):
     return geometry.extract_building_geometry, scope["AdaptiveRLSObserver"], scope["GeometryPriorModel"]
 
 
-def candidate_factory(base, components, *, treatment_steps, prior=None, enabled=True):
+def candidate_factory(base, components, *, treatment_steps, prior=None, enabled=True,
+                      nominal_in_comfort=False):
     geometry_for, observer_type, prior_type = components
     hbd = next(cls for cls in base.__mro__ if cls.__name__ == "HeatBalanceDispatchPolicy")
 
@@ -50,6 +51,8 @@ def candidate_factory(base, components, *, treatment_steps, prior=None, enabled=
             if (geometry.used_fallback or geometry.zones != self.zones
                     or not np.array_equal(geometry.zone_ahu, self.zone_ahu)):
                 raise ValueError("Metadata hình học thiếu hoặc sai thứ tự phòng/AHU.")
+            if nominal_in_comfort and self.now_col is None:
+                raise ValueError("Cần cờ giờ tiện nghi công khai để chuyển bộ điều khiển.")
             self.geometry = geometry
             self.prior_predictions = prior_type(prior).predict(geometry) if prior is not None else None
             self.nominal = base(meta, spec) if enabled else None
@@ -58,6 +61,7 @@ def candidate_factory(base, components, *, treatment_steps, prior=None, enabled=
         def reset(self):
             super().reset()
             self.context = []
+            self.used_rls = False
             self.rls_active = enabled and hasattr(self, "geometry")
             if self.rls_active:
                 geom = self.geometry
@@ -106,18 +110,56 @@ def candidate_factory(base, components, *, treatment_steps, prior=None, enabled=
 
         def _decide(self, obs):
             if self.rls_active and self.k == treatment_steps:
-                for name in THERMAL_STATE:
-                    setattr(self, name, getattr(self.nominal, name))
-                # Bản gốc dùng nhiệt khối lưu trong record khi cập nhật gain.
-                self.applied = self.nominal.applied
+                self._load_nominal_observer()
                 self.rls_active = False
+            self.used_rls = False
             if not self.rls_active:
                 return super()._decide(obs)
 
             values = np.asarray(obs, dtype=float).reshape(-1)
+            reading = self._zone_temperatures(values)
+            outside = np.array([self._kelvin(values[i], "outside_air_temperature_sensor", 290.)
+                                if i is not None else 290. for i in self.outside_col])[self.zone_ahu]
+            count = float(values[self.count_col]) if self.count_col is not None and not self.sense_dead else 0.
+            if nominal_in_comfort and values[self.now_col] > 0.5:
+                action = self._decide_nominal(values, reading)
+            else:
+                action = self._decide_rls(values, reading)
+                self.used_rls = True
+            self.context.append((outside, count if np.isfinite(count) and count >= 0. else 0.))
+            self.context = self.context[-4:]
+            return action
+
+        def _load_nominal_observer(self):
+            for name in THERMAL_STATE:
+                setattr(self, name, getattr(self.nominal, name))
+            # Bản gốc dùng nhiệt khối lưu trong record khi cập nhật gain.
+            self.applied = self.nominal.applied
+
+        def _decide_nominal(self, values, reading):
+            # RLS cập nhật ngầm từ lệnh thực quá khứ rồi nhường toàn bộ quyết định cho v6.
+            self._observe(reading)
+            rls_applied = self.applied
+            self._load_nominal_observer()
+            self.rls_active = False
+            try:
+                action = self._choose_nominal_action(values)
+                for name in THERMAL_STATE:
+                    setattr(self.nominal, name, getattr(self, name))
+                self.nominal.applied = self.applied
+                rls_applied = (rls_applied + [self.applied[-1]])[-4:]
+            finally:
+                self.rls_active = True
+                self._sync_observer()
+                self.applied = rls_applied
+            return action
+
+        def _choose_nominal_action(self, values):
+            return super()._decide(values)
+
+        def _decide_rls(self, values, reading):
             # Cùng cảm biến và lệnh thực, với quỹ đạo nhiệt khối của bộ quan sát gốc.
             nominal = self.nominal
-            reading = self._zone_temperatures(values)
             nominal._observe(reading)
             estimate = reading
             if nominal.applied:
@@ -126,12 +168,7 @@ def candidate_factory(base, components, *, treatment_steps, prior=None, enabled=
                 estimate = np.clip(estimate, reading - 6., reading + 6.)
             mass = nominal.mass + nominal.MASS_RATE * (estimate - nominal.mass)
 
-            outside = np.array([self._kelvin(values[i], "outside_air_temperature_sensor", 290.)
-                                if i is not None else 290. for i in self.outside_col])[self.zone_ahu]
-            count = float(values[self.count_col]) if self.count_col is not None and not self.sense_dead else 0.
             action = super()._decide(values)
-            self.context.append((outside, count if np.isfinite(count) and count >= 0. else 0.))
-            self.context = self.context[-4:]
             nominal.applied = (nominal.applied + [(*self.applied[-1][:4], mass)])[-4:]
             return action
 

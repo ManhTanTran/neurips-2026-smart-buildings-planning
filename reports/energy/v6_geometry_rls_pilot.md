@@ -122,6 +122,35 @@ Có thể tái lập bằng [trình chạy chẩn đoán](../../research/energy/
 
 **Đóng góp của hình học qua C−B.** Điểm đã bù trung bình đổi -1,611e-05 điểm/bước (-0,138%). Chênh từng ca là Denver 6 -2,098e-05, Phoenix 4 -3,021e-05, Minneapolis 1 · tòa 0500 +2,868e-06. Phạt tiện nghi có người ở Denver đổi +3,537e-06 điểm/bước so với B. Trên tòa ngoài tập huấn luyện, prior giảm phạt tiện nghi và chi phí so với B. Carbon tăng 1,9924 kg và điểm tổng tăng 0,003303 so với B. Lợi ích về điểm của prior xuất hiện ở hai ca train giữ lại và chưa lặp lại ở ca ngoài tập.
 
+## Biến thể D dùng v6 Rule trong giờ có người
+
+**D xoá phạt ở cả hai cụm cuối ca Denver.** Qua hồi phục, điểm giảm **0,241% so với A** và **0,127% so với C**. Phạt tiện nghi mỗi bước có người giảm lần lượt **40,4%** và **84,3%**. Đây là kết quả của một ca Denver 6. [Số đo, chênh lệch theo cặp và checksum](../../experiments/energy/v6-geometry/denver6_occupied_controller.json)
+
+D giữ cấu hình C ngoài giờ tiện nghi trong 732 bước đầu. Khi cờ công khai `comfort_mode_now` bật, D tính lệnh trực tuyến bằng bộ quan sát và đường điều khiển gốc v6 Rule, kể cả bước trong lịch có số người bằng 0. Cả hai bộ quan sát theo dõi cùng lệnh thực đã phát của D. Khi rời giờ tiện nghi, RLS tiếp tục với trạng thái đã cập nhật. Từ bước 733, cả C và D dùng bộ quan sát gốc như pilot. Quy tắc preflush, ngưỡng và cách phát lệnh giữ nguyên.
+
+A, C và D dùng `building_train_8/denver_6`, seed người **72001**, cùng trạng thái đầu và chuỗi người theo phòng. Mỗi nhánh chạy 2.016 bước để đối chiếu SHA-256 của A và C với pilot gốc. Báo cáo chấm đúng mốc **1.152 bước**, gồm 732 bước can thiệp và **420 bước hồi phục**, với **465 bước có người trong lịch**. A và C tái lập từng byte mảng lệnh và quan sát. D dùng đường v6 ở cả **312 bước theo lịch tiện nghi trong thời gian can thiệp**. Tại sáu bước kiểm tra, lệnh D khớp từng byte khi chạy trực tiếp notebook v6 từ cùng trạng thái điều khiển của D.
+
+| Nhánh | Điểm/bước sau hồi phục | Tổng điểm | Phạt/bước có người | Chi phí (USD) | Carbon (kg) | Bước preflush khi can thiệp |
+|---|---:|---:|---:|---:|---:|---:|
+| A · v6 Rule | 0,003679705 | 4,239020 | 4,192e-06 | 86,4724 | 45,5360 | 45 |
+| C · RLS + Geometry Prior | 0,003675495 | 4,234171 | 1,588e-05 | 86,2417 | 45,4357 | 51 |
+| D · C dùng v6 Rule trong giờ tiện nghi | **0,003670833** | **4,228800** | **2,498e-06** | 86,2724 | 45,4481 | 49 |
+
+| Cặp | Δ điểm/bước | Δ phạt/bước có người | Δ chi phí (USD) | Δ carbon (kg) | Bước đổi lệnh dưới tải khi can thiệp |
+|---|---:|---:|---:|---:|---:|
+| C−A | −4,209e-06 | +1,169e-05 | −0,2307 | −0,1003 | 369 |
+| D−A | −8,872e-06 | −1,694e-06 | −0,2000 | −0,0879 | 369 |
+| D−C | −4,663e-06 | −1,338e-05 | +0,0307 | +0,0123 | 325 |
+
+| Cửa sổ lệnh | Phạt cộng dồn A | Phạt cộng dồn C | Phạt cộng dồn D |
+|---|---:|---:|---:|
+| 14/08, 17:00–17:50 | 0 | 0,005053 | 0 |
+| 15/08, 17:00–17:50 | 0 | 0,001674 | 0 |
+
+Trong cửa sổ preflush sáng đầu, C và D có cùng 17 bước kích hoạt và khớp từng byte ở lệnh cuối. Trong cả can thiệp, trạng thái kích hoạt theo AHU khác ở 6 bước sau khi hai quỹ đạo nhiệt đã tách. Cả ba có 72 bước preflush trong hồi phục. Nhiệt bồn cuối kỳ khớp **328,871890 K**, nên điểm đo bằng điểm đã bù. Riêng đoạn hồi phục, điểm/bước của A, C và D lần lượt là **0,002839526**, **0,002832827** và **0,002834757**. D giữ phần lớn lợi ích về chi phí và carbon của C so với A. Phần giảm phạt tiện nghi giúp D có tổng điểm thấp hơn C trên toàn cửa sổ.
+
+[Tái lập phép thử D](../../research/energy/run_denver_occupied_controller.py) bằng `python -X utf8 -m research.energy.run_denver_occupied_controller` với cùng `--starter`, `--downloaded` và `--output` như pilot. Chạy riêng từng `--arm A`, `C` và `D`, rồi bỏ `--arm` để tổng hợp.
+
 ## Tái lập
 
 Đã chạy đạt 21 kiểm thử HVAC và 17 kiểm thử EDA với fixture starter-kit chuẩn cho EDA.
