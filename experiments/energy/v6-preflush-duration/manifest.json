@@ -1,0 +1,207 @@
+{
+  "starter_commit": "1fb75606d12e016463fbc63de704967c5b2bf9d5",
+  "v6": {
+    "submission": 59612289,
+    "score": 0.00941,
+    "kaggle_version": 2,
+    "script_version_id": 380435058,
+    "published_cells_verified_by": "experiments/energy/preflush-coil/manifest.json",
+    "notebook": "kaggle_submission/v6_rule.ipynb",
+    "sha256": "e363c0397bc3c79a691bb448d46334f045ab13b8088e081fedcbdccc3ec1ed9b"
+  },
+  "split": {
+    "train": [
+      1,
+      4,
+      7,
+      8
+    ],
+    "validation": [
+      2,
+      5
+    ]
+  },
+  "seed": 72101,
+  "global_seed": 1729,
+  "seed_numpy": 1729,
+  "step_seconds": 300,
+  "training_set_sha256": "2af1656ef29b062c52698e60afbd3baada1f26541840466153f32f8d706d8188",
+  "windows": {
+    "warmup_start": "02:00 ngày trước",
+    "eligible": "02:30–06:00 ngày mục tiêu",
+    "shift": "06:00–19:00 ngày mục tiêu",
+    "recovery_earliest": "06:00 ngày kế tiếp",
+    "recovery_deadline": "19:00 ngày kế tiếp",
+    "stable_steps": 12
+  },
+  "thresholds": {
+    "tank_k": 0.1,
+    "zone_max_k": 0.1,
+    "mass_max_k": 0.15,
+    "near_tie_score_total": 0.005,
+    "comfort_gate_score_per_occupied_step": 1e-07
+  },
+  "protocol_version": 1,
+  "date": "2026-12-10",
+  "source_plan": "5b7e344",
+  "source_manifest_sha256": "24764a5d325367c449a024386eca3d0aef78620ed8c8954803051c165ff6fd9d",
+  "source_trace_index_sha256": "1a92fbf8e75bc648ac9ce5d3fec8aab49f0b7cb002dd652f035696210b465d6f",
+  "audit": [
+    "p01",
+    "p03",
+    "p12",
+    "p06",
+    "p09",
+    "p07",
+    "p11",
+    "p05"
+  ],
+  "audit_order": "Kiểm hai tòa đầu trước; chạy tiếp các ca audit còn lại để thống kê. p05 chỉ chẩn đoán, không đóng góp gate.",
+  "excluded_diagnostics": [
+    "p05",
+    "p10"
+  ],
+  "treatment": {
+    "fraction": [
+      3,
+      4
+    ],
+    "nominal_window_hours": 3.5,
+    "nominal_steps": 42,
+    "cap_steps_per_ahu": 31,
+    "count": "Đếm lần AHU phát kế hoạch preflush v6 thực trong cửa sổ 02:30–06:00, kể cả bước đầu; nghỉ do chốt không tăng bộ đếm và không reset. Chặn riêng AHU đã đủ 31 bước bằng nhánh dispatch CMA sẵn có. Reset ở đầu mỗi buổi. Chỉ hạn chế buổi mục tiêu, từ 06:00 cả hai về nguyên v6.",
+    "gate": "Lệnh RUN cuối 1→0, lưu lượng v6 >0,000001 m³/s và quạt v6 >1 W ở cùng quan sát trên ít nhất hai tòa train, bỏ p05.",
+    "fan_w": 1.0,
+    "flow_m3s": 1e-06
+  },
+  "analysis": {
+    "eligibility": "Dùng một buổi một bản ghi. Ca và seed khóa trước khi chạy. Chọn thủ công ngày đủ cửa sổ trong public train, dựa trên OAT 24 giờ tới 02:00 và phủ bốn tòa, không dùng lệnh, score hay quan sát sau quyết định. Hai ngày giữ lại trên tòa 2/5 nằm trong danh sách nhưng không chạy trong Chat 1.",
+    "label": "Tổng âm reward ngắn trừ đủ từ kế hoạch v6 đầu tiên đến hồi phục chung. Cặp không đổi lệnh hoặc chưa hồi phục để trống nhãn chính; lưu Δ tới hạn riêng. Điểm âm có lợi cho ngắn.",
+    "recovery_cost": "Từ 19:00 buổi mục tiêu đến mốc hồi phục hoặc hạn chung, không bù nhiệt.",
+    "split": "Cấm tòa 2/5 trong lệnh chạy train. p05 và p10 đã xem trước, chẩn đoán riêng."
+  },
+  "budget": {
+    "max_steps_per_arm": 780
+  },
+  "cases": [
+    {
+      "name": "building_train_8/denver_6",
+      "building": 8,
+      "split": "train",
+      "climate": "denver",
+      "inputs": {
+        "smart_buildings/training_scenarios/building_train_8/denver_6/config.gin": "e2770f988f64b10b90c9d3b0bdeac8cbb0109dda870b5fc05884786bd06e2f40",
+        "smart_buildings/training_scenarios/building_train_8/denver_6/floor_plan.npy": "dc67ea5deaf95f66e1c3515f7b667df99924b2933cdfb155d0231c6357969112",
+        "smart_buildings/training_scenarios/building_train_8/denver_6/zone_map.npy": "72a544a1216d39998df79930446868636262f0eeb8385de1483dd772b4a7a265",
+        "smart_buildings/weather/csv/denver.csv": "07cfd7c330d2121b6c91c863d5d62236e42834c2f0cd7443c5d7ec10093b3b86"
+      },
+      "id": "d01",
+      "morning": "2023-08-23",
+      "start": "2023-08-22 02:00",
+      "override_start": true,
+      "effective_config_sha256": "7130dfc8cf1409b36ac9b5d4446a885a15e2ae5e08d7a705166d0fe300d7d401"
+    },
+    {
+      "name": "building_train_7/phoenix_3",
+      "building": 7,
+      "split": "train",
+      "climate": "phoenix",
+      "inputs": {
+        "smart_buildings/training_scenarios/building_train_7/phoenix_3/config.gin": "622f101bf5831db2d055a4dc7f58c18541638db73f29dda0b238401a044900ef",
+        "smart_buildings/training_scenarios/building_train_7/phoenix_3/floor_plan.npy": "9c7fe4e658b4d441397531da7a27dfdcf2b7d134be3328700bf0535315f90e7f",
+        "smart_buildings/training_scenarios/building_train_7/phoenix_3/zone_map.npy": "adceed60263993cfabe4eb98b71c2647d1ec9ad3e7b759e9be0494c31b45266b",
+        "smart_buildings/weather/csv/phoenix.csv": "49823d1b405ee604cb84a3f158f8ef1d9e5b1107a27d7e2426a17f960ce36f79"
+      },
+      "id": "d02",
+      "morning": "2023-04-26",
+      "start": "2023-04-25 02:00",
+      "override_start": true,
+      "effective_config_sha256": "9b78efb03f061e71dcc13bf2d23f9456656bd891c081f89379c6b3ac8d7a247e"
+    },
+    {
+      "name": "building_train_4/atlanta_5",
+      "building": 4,
+      "split": "train",
+      "climate": "atlanta",
+      "inputs": {
+        "smart_buildings/training_scenarios/building_train_4/atlanta_5/config.gin": "358382cd58783af4f7d625c269431d6e30eda04ec0eef16793fa766dcfdbd28f",
+        "smart_buildings/training_scenarios/building_train_4/atlanta_5/floor_plan.npy": "be2f99a922c984593abdf502661c40216f6468f5fc6db81870a72b2355bc3b4d",
+        "smart_buildings/training_scenarios/building_train_4/atlanta_5/zone_map.npy": "04eab637a71db1241e199af4d567fcc544e753811e8118ba97eec3c1df6ed45c",
+        "smart_buildings/weather/csv/atlanta.csv": "cc52b44e6748b16517cae805c040ff03827dce13530d22d5b55cb015c286a746"
+      },
+      "id": "d03",
+      "morning": "2023-07-17",
+      "start": "2023-07-16 02:00",
+      "override_start": true,
+      "effective_config_sha256": "5aa84dc5e8d933f2954a93bd55bc2070d4950999c7dcabb7527040adaa1ed8db"
+    },
+    {
+      "name": "building_train_7/phoenix_3",
+      "building": 7,
+      "split": "train",
+      "climate": "phoenix",
+      "inputs": {
+        "smart_buildings/training_scenarios/building_train_7/phoenix_3/config.gin": "622f101bf5831db2d055a4dc7f58c18541638db73f29dda0b238401a044900ef",
+        "smart_buildings/training_scenarios/building_train_7/phoenix_3/floor_plan.npy": "9c7fe4e658b4d441397531da7a27dfdcf2b7d134be3328700bf0535315f90e7f",
+        "smart_buildings/training_scenarios/building_train_7/phoenix_3/zone_map.npy": "adceed60263993cfabe4eb98b71c2647d1ec9ad3e7b759e9be0494c31b45266b",
+        "smart_buildings/weather/csv/phoenix.csv": "49823d1b405ee604cb84a3f158f8ef1d9e5b1107a27d7e2426a17f960ce36f79"
+      },
+      "id": "d04",
+      "morning": "2023-05-15",
+      "start": "2023-05-14 02:00",
+      "override_start": true,
+      "effective_config_sha256": "755f59559fb606cdfca9a6b14b49d84be761b99c40d45ab6cb455ea90c3d398e"
+    },
+    {
+      "name": "building_train_1/atlanta_2",
+      "building": 1,
+      "split": "train",
+      "climate": "atlanta",
+      "inputs": {
+        "smart_buildings/training_scenarios/building_train_1/atlanta_2/config.gin": "08533748557ba141464d86a8877823b5ea82616f2bfe60cb454dd46e4c3351a5",
+        "smart_buildings/training_scenarios/building_train_1/atlanta_2/floor_plan.npy": "ca7b71a758dc30e61f8034260106b0bb18965302427693249bde2bba376d01b3",
+        "smart_buildings/training_scenarios/building_train_1/atlanta_2/zone_map.npy": "985efc96044283a32c80af32580d4c3f0669eb279a4c8250bfc30b57cd6ec7e3",
+        "smart_buildings/weather/csv/atlanta.csv": "cc52b44e6748b16517cae805c040ff03827dce13530d22d5b55cb015c286a746"
+      },
+      "id": "d05",
+      "morning": "2023-03-29",
+      "start": "2023-03-28 02:00",
+      "override_start": true,
+      "effective_config_sha256": "c451f314b2460b8f821183f8332f79183bce08f883d412423334bc72b1f3cc86"
+    },
+    {
+      "name": "building_train_2/atlanta_3",
+      "building": 2,
+      "split": "validation",
+      "climate": "atlanta",
+      "inputs": {
+        "smart_buildings/training_scenarios/building_train_2/atlanta_3/config.gin": "96081ecff79c9d390fc51254d594de4964fed56b1f56574e5fc05106247e5429",
+        "smart_buildings/training_scenarios/building_train_2/atlanta_3/floor_plan.npy": "c5ad1d2e5add3675587481a45533de0b46ef51cf50f0230b483baea377786d3e",
+        "smart_buildings/training_scenarios/building_train_2/atlanta_3/zone_map.npy": "888a5cb6077bc048e1460565b33b25b7cc959aec30899930271845833b37f1c8",
+        "smart_buildings/weather/csv/atlanta.csv": "cc52b44e6748b16517cae805c040ff03827dce13530d22d5b55cb015c286a746"
+      },
+      "id": "h01",
+      "morning": "2023-05-01",
+      "start": "2023-04-30 02:00",
+      "override_start": true,
+      "effective_config_sha256": "38e037845382372027ab883f80fba0c835a8764b95a6d9df137bb392ba34fe0c"
+    },
+    {
+      "name": "building_train_5/fairbanks_5",
+      "building": 5,
+      "split": "validation",
+      "climate": "fairbanks",
+      "inputs": {
+        "smart_buildings/training_scenarios/building_train_5/fairbanks_5/config.gin": "1de1dbdb71bdc0c8dc7f16b1d8ae5608f1ea8b125a9d19c3f98fed585d1eaf5c",
+        "smart_buildings/training_scenarios/building_train_5/fairbanks_5/floor_plan.npy": "297ade0c0b0b2a80b553a9c5d1d35bf227736e3372ee913b554a0159e2377b4c",
+        "smart_buildings/training_scenarios/building_train_5/fairbanks_5/zone_map.npy": "e2657fa2996f974bd47b9a43af370efbc3aea07c281f6b64334ca6bde0d38a54",
+        "smart_buildings/weather/csv/fairbanks.csv": "6afb9c6c2aabc35734e9399982699c4aa6e2db9a509fd8a274014cff84ec9d46"
+      },
+      "id": "h02",
+      "morning": "2023-07-03",
+      "start": "2023-07-02 02:00",
+      "override_start": true,
+      "effective_config_sha256": "d0266a31184542465656551e3420dcec2ab6f2ab4ffc941002eb87e0394c0a48"
+    }
+  ]
+}
