@@ -82,7 +82,7 @@ def meter(env, ahus, action, slots, stamp, info):
     return flow_and_cooling
 
 
-def rollout(starter, case, protocol, policy_type, steps, *, disable_at=None, thermal=False):
+def rollout(starter, case, protocol, policy_type, steps, *, disable_at=None, thermal=False, initial_reference=None):
     env, meta, spec = make_env(starter, case, protocol)
     policy = policy_type(meta, spec)
     obs, _ = env.reset(seed=protocol["global_seed"])
@@ -95,7 +95,8 @@ def rollout(starter, case, protocol, policy_type, steps, *, disable_at=None, the
     slots = command_fields(env, policy)
     ahus = {ahu.device_id(): ahu for ahu in sim.hvac.air_handler.ahus}
     ahus = {name: ahus[name] for name in policy.ahus}
-    initial = fingerprint(obs, policy, sim, env.building._occupancy)
+    initial_policy = policy if initial_reference is None else initial_reference(meta, spec)
+    initial = fingerprint(obs, initial_policy, sim, env.building._occupancy)
     captured = None
     get_reward = env.get_reward_info_and_response
 
