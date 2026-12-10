@@ -14,7 +14,9 @@ from pathlib import Path
 import pickle
 import platform
 import random
+import shutil
 from time import perf_counter
+from zipfile import ZIP_DEFLATED, ZipFile
 
 # Các thư viện đọc biến này khi import. Chạy tuần tự cùng pilot RLS.
 for variable in ("OPENBLAS_NUM_THREADS", "MKL_NUM_THREADS", "OMP_NUM_THREADS", "NUMBA_NUM_THREADS"):
@@ -189,7 +191,8 @@ def simulate(starter, case, protocol, label, policy_type, selected=None):
 
     env.get_reward_info_and_response = capture_reward
     columns = {key: [] for key in ("observation", "continuous", "discrete", "zone_occupancy",
-                                  "zone_air_k", "mass_k", "in_shift", "preflush_ahu")}
+                                  "zone_air_k", "in_shift", "preflush_ahu")}
+    mass_grid = np.empty((end, active_mass.sum()), dtype=np.float32)
     values = []
     candidates = {}
     zone_keys = None
@@ -259,12 +262,13 @@ def simulate(starter, case, protocol, label, policy_type, selected=None):
                        *degree_people, outside))
         columns["zone_air_k"].append(air)
         columns["zone_occupancy"].append(people)
-        columns["mass_k"].append(mass.astype(np.float32))
+        mass_grid[step] = mass
         if (step + 1) % 260 == 0:
             print(f"{case['id']} · {label} · {step + 1}/{end} bước", flush=True)
 
     columns["observation"].append(obs.copy())
     trace = {key: np.asarray(data) for key, data in columns.items()}
+    trace["mass_k"] = mass_grid
     line_values = np.asarray(values)
     trace.update(zip(METRICS, line_values.T, strict=True))
     trace["timestamp_s"] = np.arange(end + 1, dtype=np.int64) * int(dt.total_seconds()) + int(
@@ -289,11 +293,24 @@ def choose_candidate(case, candidates):
     return near
 
 
-def arrays_hash(trace, fields, end):
+def arrays_hash(trace, archive, fields, end):
     checksum = sha256()
     for field in fields:
-        last = end + (field in ("observation", "timestamp_s"))
-        checksum.update(trace[field][:last].tobytes())
+        if field == "mass_k":
+            with archive.open("mass_k.npy") as source:
+                if np.lib.format.read_magic(source) != (1, 0):
+                    raise ValueError("Phiên bản mảng nhiệt khối lệch schema.")
+                (_, width), _, dtype = np.lib.format.read_array_header_1_0(source)
+                remaining = end * width * dtype.itemsize
+                while remaining:
+                    chunk = source.read(min(remaining, 4 * 2**20))
+                    if not chunk:
+                        raise ValueError("Thiếu dữ liệu khi đọc tiền tố khối nhiệt.")
+                    checksum.update(chunk)
+                    remaining -= len(chunk)
+        else:
+            last = end + (field in ("observation", "timestamp_s"))
+            checksum.update(trace[field][:last].tobytes())
     return checksum.hexdigest()
 
 
@@ -313,8 +330,10 @@ def run_arm(folder, label, provenance, starter, case, protocol, policy_type, dec
     print(f"{case['id']} · {case['name']} · {label} · RAM trống {available_ram_mib()} MiB", flush=True)
     trace, run = simulate(starter, case, protocol, label, policy_type, decision)
     temp = npz.with_suffix(".tmp")
-    with temp.open("wb") as output:
-        np.savez_compressed(output, **trace)
+    with ZipFile(temp, "w", compression=ZIP_DEFLATED, compresslevel=1) as archive:
+        for field, values in trace.items():
+            with archive.open(f"{field}.npy", "w", force_zip64=True) as entry:
+                np.lib.format.write_array(entry, values, allow_pickle=False)
     temp.replace(npz)
     previous = dict(identity=identity, **run, sha256=digest(npz))
     save_json(sidecar, previous)
@@ -332,9 +351,12 @@ def verify_pair(folder, off, other, decision, label):
         raise ValueError("Không xác minh được trạng thái ở bước quyết định.")
     prefix_fields = ("observation", "timestamp_s", "continuous", "discrete",
                      "zone_occupancy", "score", "tank_k", "zone_air_k", "mass_k")
-    with np.load(folder / "off.npz") as left, np.load(folder / f"{label}.npz") as right:
-        checksum = arrays_hash(left, prefix_fields, end)
-        if checksum != arrays_hash(right, prefix_fields, end):
+    off_file = folder / "off.npz"
+    other_file = folder / f"{label}.npz"
+    with (np.load(off_file) as left, np.load(other_file) as right,
+          ZipFile(off_file) as left_zip, ZipFile(other_file) as right_zip):
+        checksum = arrays_hash(left, left_zip, prefix_fields, end)
+        if checksum != arrays_hash(right, right_zip, prefix_fields, end):
             raise ValueError(f"Tiền tố quan sát hoặc lệnh thật lệch ở nhánh {label}.")
         if any(not np.array_equal(left[k], right[k]) for k in ("timestamp_s", "zone_occupancy", "oat_k")):
             raise ValueError(f"Lịch, số người theo phòng hoặc thời tiết lệch ở nhánh {label}.")
@@ -390,6 +412,8 @@ def main():
     starter = args.starter.resolve()
     output = args.output.resolve()
     output.mkdir(parents=True, exist_ok=True)
+    if shutil.disk_usage(output).free < protocol["budget"]["trace_storage_mib"] * 2**20:
+        raise OSError("Dung lượng trống thấp hơn mức dự trù trace đã khóa.")
     notebook = ROOT / protocol["v6"]["notebook"]
     if digest(notebook) != protocol["v6"]["sha256"]:
         raise ValueError("Notebook v6 lệch SHA-256 đã khóa.")
