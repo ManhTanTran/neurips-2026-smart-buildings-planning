@@ -2,22 +2,35 @@
 
 Mỗi hướng có một phiếu ghi giả thuyết, đối chứng, kết quả và quyết định. Điểm Kaggle thấp hơn là tốt hơn. Bản nền cho các phép thử mới là **v6 Rule (0.00941)**. v6 ML cũng đạt 0.00941 ở độ chính xác hiển thị. v3 CMA và v8 coil cùng đạt 0.00944, v4 đạt 0.00953. [Toàn bộ lượt nộp và trạng thái Kaggle ngày 10/12](kaggle-results.md) · [Lịch sử phiên bản](../VERSIONS.md)
 
-| Phiếu | Bản nền | Câu hỏi cần trả lời |
+<!-- methods:start -->
+| Phương pháp | Bản cha | Kết quả local (điểm thấp hơn tốt hơn) | Kaggle | Quyết định |
+|---|---|---|---:|---|
+| [v3 · Tối ưu CMA-ES](../../reports/versions/v3.md) | v2 | Dev 14 cặp −1,594% | 0.00944 | Đối chứng cho các nhánh từ v3 |
+| [v4 · Tắt AHU cuối ca](../../reports/versions/v4.md) | v3 | Dev 14 cặp −0,128% | 0.00953 | Cải thiện dev, điểm Kaggle cao hơn v3 |
+| [v6 Rule · Làm mát trước giờ](preflush.md) | v3 | Pilot Denver −2,41%; Phoenix 4 hòa | **0.00941** | **Nền cho thử nghiệm mới** |
+| [v6 ML · Học thời điểm làm mát](preflush.md) | v3 | Pilot Denver −2,13%; Phoenix 4 hòa | **0.00941** | Hòa Rule ở độ chính xác hiển thị |
+| [v8 · Nước nóng theo tải coil](coil-hot-water.md) | v3 | Pilot 2 ca −0,118%; gas Atlanta −1,134% | 0.00944 | Đối chứng cho bản ghép |
+| [v9 · Áp suất quạt trung gian](fan-pressure.md) | v3 | Pilot 3 ca −0,0353%; điện quạt −0,541 kWh/ca | Chờ | Đối chiếu với v3 |
+| [v10 · Preflush + coil](preflush-coil-hot-water.md) | v6 Rule | Pilot 2 ca −0,057% so với Rule sau bù nhiệt; bồn Phoenix 8 lệch 6,156 K | Chờ | Trượt tiêu chí hồi phục; đã nộp thử |
+| Geometry Prior + RLS | v6 Rule | Pilot so nền, RLS và RLS + prior trên cùng ca/seed | — | Đã giao chạy pilot |
+<!-- methods:end -->
+
+### Các thử nghiệm dừng trước khi nộp
+
+| Thay đổi | Bản cha | Lý do dừng |
 |---|---|---|
-| [Nhận biết phòng trống buổi chiều](occupancy-3k.md) · Dừng ở pilot | v3 CMA | Sau hồi phục, điểm giảm 1,921% trên hai ca. Phạt tiện nghi bằng 42,60% phần tiết kiệm, vượt trần 25%. |
-| [Trung bình động phần dư nhiệt](moving-average-v4.md) | v4 | Loại sau 14 cặp dev. Điểm tăng 0,107% và phạt tiện nghi tăng. |
-| [Làm mát trước giờ bằng gió ngoài](preflush.md) | v3 CMA | B và C đều đạt **0.00941** trên Kaggle. Chọn B làm mốc tiếp theo. |
-| [Nước nóng theo tải coil](coil-hot-water.md) · Đã chấm | v3 CMA | Gas Atlanta giảm 1,134% sau hồi phục, tiện nghi đạt ngưỡng và điểm hai ca giảm 0,118%. Kaggle #59613608 đạt 0.00944, bằng v3 CMA. |
-| [Áp suất quạt trung gian](fan-pressure.md) · Chờ Kaggle | v3 CMA | Đạt pilot ba ca. Điện quạt giảm 0,541 kWh/ca, điểm giảm 0,0353%, tiện nghi đạt dung sai. Kaggle đã nhận bài #59625098. |
-| [Làm mát trước giờ + nước nóng theo tải coil](preflush-coil-hot-water.md) · Chờ Kaggle | v3 CMA | PW giảm điểm đã bù 0,057% so với P và 0,225% so với W. Bồn Phoenix 8 còn chênh 6,156 K cuối pilot. |
-| [Nhiệt độ gió cấp trung gian](../../reports/energy/sat_and_cold_stop.md) · Dừng ở pilot | v3 CMA | Atlanta hòa, Denver tăng điểm 0,026%, Phoenix giảm 0,00015%. |
-| [Dừng preflush theo xu hướng phòng lạnh nhất](../../reports/energy/sat_and_cold_stop.md) · Dừng ở pilot | v6_rule (B) | Denver tăng điểm 0,491%, Phoenix hòa. |
+| [Nới 3 K cho phòng trống](occupancy-3k.md) | v3 | Điểm sau hồi phục −1,921% trên 2 ca; phạt tiện nghi bằng 42,60% phần tiết kiệm, vượt trần 25%. |
+| [Trung bình động phần dư nhiệt](moving-average-v4.md) | v4 | Dev 14 cặp +0,107%; phạt tiện nghi tăng. |
+| [Nhiệt độ gió cấp trung gian](../../reports/energy/sat_and_cold_stop.md) | v3 | Atlanta hòa, Denver +0,026%, Phoenix −0,00015%. |
+| [Dừng preflush sớm](../../reports/energy/sat_and_cold_stop.md) | v6 Rule | Denver +0,491%, Phoenix hòa. |
+
+[Kiểm kê dữ liệu bật/tắt preflush cho world model](world-model-preflush.md)
 
 ### Khi có kết quả
 
 1. Mở đúng phiếu và thêm dòng có ngày vào nhật ký. Với kết quả local, ghi tên tập, số ca, đối chứng, chênh lệch và đường dẫn báo cáo hoặc commit khi có. Với Kaggle, ghi đúng ứng viên, phiên bản notebook, submission ID và điểm hiển thị.
 2. Ghi kết luận và việc tiếp theo trên cùng phiếu. Nếu phép thử dừng, giữ nguyên các dòng cũ để thấy lý do. Ghi riêng từng ứng viên nếu cùng một thí nghiệm có hai notebook.
-3. Khi kết quả thuộc một phiên bản đã đăng ký, cập nhật nguồn `hvac/versions.json` và chạy `python -m tools.update_versions` từ gốc repo để đồng bộ các bảng phiên bản. Thêm hướng mới bằng cách sao chép [mẫu phiếu](template.md) và thêm một dòng vào bảng trên.
+3. Khi kết quả thuộc một phiên bản đã đăng ký, cập nhật nguồn `hvac/versions.json` và chạy `python -m tools.update_versions` từ gốc repo để đồng bộ các bảng phiên bản. Thêm hướng mới bằng cách sao chép [mẫu phiếu](template.md) và thêm một dòng vào bảng tương ứng. Sau khi sửa bảng phương pháp, chạy cùng lệnh trên để đồng bộ README gốc.
 
 ### Ý tưởng chờ triển khai
 
