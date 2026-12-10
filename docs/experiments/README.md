@@ -38,6 +38,7 @@ Mỗi hướng có một phiếu ghi giả thuyết, đối chứng, kết quả
 |---|---|---|
 | Dự báo ngoại tuyến | Ridge sửa dự báo trên v4 | Trượt điều kiện mở vòng kín. Trung bình động được thử riêng và dừng ở dev. |
 | Phân tích các buổi bật/tắt | [World model / chọn buổi preflush](../../reports/energy/world_model_preflush.md) | Đủ 12/12 cặp, 9 hồi phục theo hạn gốc. Cả 6 buổi train hồi phục đều có lợi khi bật. Dư địa chỉ xuất hiện ở p10 trên validation (0,023607 điểm tích lũy). Chưa đạt điều kiện 24 cặp hồi phục để thử world model. |
+| So hai chính sách trên cặp đã khóa | [Trần preflush 31 bước/AHU](v6-preflush-duration.md) | Chat 2 dừng vì tổng điểm tăng 0,0461% trên 5 buổi train, một ca vượt dung sai tiện nghi và dư địa chọn nhánh trên train bằng 0. Giữ v6 Rule chạy đủ, chưa mở Chat 3. Tòa 2 và 5 vẫn dành cho xác nhận. |
 | Pilot trên v6 | [RLS và prior](v6-geometry-rls.md), [áp suất quạt](v6-fan-pressure.md), [SAT sau preflush](v6-sat-midpoint.md) | Cả ba hướng đã dừng. RLS tăng điểm. Áp suất quạt vượt dung sai tiện nghi Fairbanks. SAT tăng điểm trung bình và vượt dung sai tiện nghi Denver. |
 | Dev trên v4 | [v5 xả bồn](../../reports/versions/v5.md), trung bình động, CMA-ES lượt 2 | v5 gần hòa; trung bình động tăng điểm 0,107%; CMA lượt 2 giảm 0,195% nhưng phạt tiện nghi bằng 78,71% phần tiết kiệm, vượt trần 25%. |
 | Kaggle | v6 Rule, v6 ML, v10 PW | Cùng đạt 0.00941 ở độ chính xác hiển thị. Dùng Rule làm đối chứng cho mọi phép ghép mới. |
@@ -48,8 +49,7 @@ Mỗi hướng có một phiếu ghi giả thuyết, đối chứng, kết quả
 
 [Kế hoạch v6: Chat 1 kiểm tra trace và tạo nhãn ngắn/đủ → Chat 2 thử rule → Chat 3 thử ML nếu đủ dữ liệu](ke-hoach-cai-tien-v6.md)
 
-1. **Đã bàn giao dữ liệu thời lượng preflush cho Chat 2.** Replay qua parity và cắt RUN dưới tải ở tòa 1 và 4. Trần khóa ở 31 bước mỗi AHU. Trên 5 buổi train, 3 cặp đổi lệnh hồi phục với Δ ngắn − đủ dương và gần hòa, 1 trong 3 cặp vượt dung sai tiện nghi. Hai buổi còn lại giữ nguyên lệnh. Tòa 2 và 5 dành cho xác nhận. [Phiếu thử nghiệm](v6-preflush-duration.md) · [Manifest và dữ liệu](../../experiments/energy/v6-preflush-duration/README.md).
-2. **Giữ p05/p10 làm ca chẩn đoán.** p05 Atlanta nối dài hậu nghiệm vẫn có lợi khi tắt (0,015830 điểm tích lũy) nhưng OFF tăng phạt tiện nghi; p10 Phoenix đã được xem trên validation. Hai ca giúp giải thích cơ chế, tránh dùng để chọn ngưỡng rồi báo lại như kiểm định độc lập. [Số liệu từng buổi](../../reports/energy/world_model_preflush.md)
+**Giữ p05/p10 làm ca chẩn đoán.** p05 Atlanta nối dài hậu nghiệm vẫn có lợi khi tắt (0,015830 điểm tích lũy) nhưng OFF tăng phạt tiện nghi; p10 Phoenix đã được xem trên validation. Hai ca giúp giải thích cơ chế, tránh dùng để chọn ngưỡng rồi báo lại như kiểm định độc lập. [Số liệu từng buổi](../../reports/energy/world_model_preflush.md)
 
 ### Khi có kết quả
 
