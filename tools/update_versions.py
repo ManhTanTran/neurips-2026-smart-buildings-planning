@@ -3,6 +3,8 @@
 from contextlib import contextmanager
 import json
 import msvcrt
+import posixpath
+import re
 from pathlib import Path
 from tempfile import NamedTemporaryFile
 
@@ -223,8 +225,22 @@ def render(history):
     for row in rows:
         write_atomic(ROOT / row["report"], report(row))
 
+    ledger = (ROOT / "docs/experiments/README.md").read_text(encoding="utf-8")
+    start = ledger.index("<!-- methods:start -->") + len("<!-- methods:start -->")
+    end = ledger.index("<!-- methods:end -->", start)
+    overview = re.sub(
+        r"\]\((?![a-z]+:|#)([^)]+)\)",
+        lambda m: "](" + posixpath.normpath(posixpath.join("docs/experiments", m[1])) + ")",
+        ledger[start:end].strip(),
+    )
     write_managed_section(ROOT / "README.md", "hvac-versions", [
-        "## Lịch sử phiên bản HVAC",
+        "## Phương pháp và kết quả",
+        "",
+        *overview.splitlines(),
+        "",
+        "[Hướng đã dừng và kế hoạch](docs/experiments/README.md) · [Dữ liệu cho world model](docs/experiments/world-model-preflush.md)",
+        "",
+        "<details><summary>Lịch sử phiên bản đã đăng ký và điểm dev</summary>",
         "",
         "Tốt nhất trong các policy đã đăng ký ở bảng dưới · " + best_version(rows),
         "",
@@ -236,6 +252,8 @@ def render(history):
         "Điểm Kaggle của v0 và v3 lấy từ các notebook đã nộp có lệnh tương đương.",
         "",
         "[Bảng đầy đủ gồm sàng lọc, kết quả bị loại và báo cáo từng phiên bản](docs/VERSIONS.md)",
+        "",
+        "</details>",
     ])
 
     notebook_index = ROOT / "kaggle_submission/README.md"

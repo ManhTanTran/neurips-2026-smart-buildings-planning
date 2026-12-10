@@ -5,7 +5,22 @@ Dự án xây bộ điều khiển HVAC để giữ tiện nghi trong khi giảm
 [Sổ thử nghiệm đang theo dõi](docs/experiments/README.md) · [Tiến độ từng phase](#kết-quả-từng-phase) · [Lịch sử HVAC](docs/VERSIONS.md) · [Danh mục notebook](kaggle_submission/README.md) · [Kiến trúc](docs/ARCHITECTURE.md)
 
 <!-- hvac-versions:start -->
-## Lịch sử phiên bản HVAC
+## Phương pháp và kết quả
+
+| Phương pháp | Bản cha | Kết quả local (điểm thấp hơn tốt hơn) | Kaggle | Quyết định |
+|---|---|---|---:|---|
+| [v3 · Tối ưu CMA-ES](reports/versions/v3.md) | v2 | Dev 14 cặp −1,594% | 0.00944 | Đối chứng cho các nhánh từ v3 |
+| [v4 · Tắt AHU cuối ca](reports/versions/v4.md) | v3 | Dev 14 cặp −0,128% | 0.00953 | Cải thiện dev, điểm Kaggle cao hơn v3 |
+| [v6 Rule · Làm mát trước giờ](docs/experiments/preflush.md) | v3 | Pilot Denver −2,41%; Phoenix 4 hòa | **0.00941** | **Nền cho thử nghiệm mới** |
+| [v6 ML · Học thời điểm làm mát](docs/experiments/preflush.md) | v3 | Pilot Denver −2,13%; Phoenix 4 hòa | **0.00941** | Hòa Rule ở độ chính xác hiển thị |
+| [v8 · Nước nóng theo tải coil](docs/experiments/coil-hot-water.md) | v3 | Pilot 2 ca −0,118%; gas Atlanta −1,134% | 0.00944 | Đối chứng cho bản ghép |
+| [v9 · Áp suất quạt trung gian](docs/experiments/fan-pressure.md) | v3 | Pilot 3 ca −0,0353%; điện quạt −0,541 kWh/ca | Chờ | Đối chiếu với v3 |
+| [v10 · Preflush + coil](docs/experiments/preflush-coil-hot-water.md) | v6 Rule | Pilot 2 ca −0,057% so với Rule sau bù nhiệt; bồn Phoenix 8 lệch 6,156 K | Chờ | Trượt tiêu chí hồi phục; đã nộp thử |
+| Geometry Prior + RLS | v6 Rule | Pilot so nền, RLS và RLS + prior trên cùng ca/seed | — | Đã giao chạy pilot |
+
+[Hướng đã dừng và kế hoạch](docs/experiments/README.md) · [Dữ liệu cho world model](docs/experiments/world-model-preflush.md)
+
+<details><summary>Lịch sử phiên bản đã đăng ký và điểm dev</summary>
 
 Tốt nhất trong các policy đã đăng ký ở bảng dưới · `v3` đạt **0.00944** trên Kaggle.
 
@@ -25,6 +40,8 @@ Tốt nhất trong các policy đã đăng ký ở bảng dưới · `v3` đạt
 Điểm v1 kế thừa v0 vì hai policy khớp lệnh từng byte trên hai tòa thử. Điểm Kaggle của v0 và v3 lấy từ các notebook đã nộp có lệnh tương đương.
 
 [Bảng đầy đủ gồm sàng lọc, kết quả bị loại và báo cáo từng phiên bản](docs/VERSIONS.md)
+
+</details>
 <!-- hvac-versions:end -->
 
 ## Kết quả từng phase
