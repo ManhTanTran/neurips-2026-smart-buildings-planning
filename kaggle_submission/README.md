@@ -13,7 +13,7 @@ Bảng phân biệt notebook đóng gói từ source hiện tại, bản đã d�
 | [`v3_cma.ipynb`](v3_cma.ipynb) | Bộ tham số CMA-ES g04-06 (15 tham số) | 0.00922580 | 0.00944 | giữ |
 | [`v4_last_step.ipynb`](v4_last_step.ipynb) | Tắt AHU ở bước cuối ca tiện nghi | 0.00921402 | 0.00953 | giữ |
 | [`v5_tank_drain.ipynb`](v5_tank_drain.ipynb) | Hạ điểm đặt nước nóng trong giờ cuối khi van còn dư | 0.00921402 | — | loại |
-| [`v8_coil_hot_water.ipynb`](v8_coil_hot_water.ipynb) | Điểm đặt nước nóng 4C theo tải coil | — | Chờ | chờ Kaggle |
+| [`v8_coil_hot_water.ipynb`](v8_coil_hot_water.ipynb) | Điểm đặt nước nóng 4C theo tải coil | — | 0.00944 | giữ làm đối chiếu |
 | [`v9_fan_pressure.ipynb`](v9_fan_pressure.ipynb) | Áp suất quạt trung gian | — | Chờ | chờ Kaggle |
 
 Điểm Kaggle ở bảng này theo policy. v0 và v3 lấy điểm từ notebook HBD đã nộp tương đương. v1 kế thừa điểm của v0. Dấu — biểu thị chưa có điểm trên tập tương ứng.

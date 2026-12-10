@@ -17,7 +17,7 @@ Bản tốt nhất hiện tại · `v3` đạt **0.00944** trên Kaggle.
 | [`v3`](reports/versions/v3.md) | Bộ tham số CMA-ES g04-06 (15 tham số) | 0.00922580 | 0.00944 | giữ |
 | [`v4`](reports/versions/v4.md) | Tắt AHU ở bước cuối ca tiện nghi | 0.00921402 | 0.00953 | giữ |
 | [`v5`](reports/versions/v5.md) | Hạ điểm đặt nước nóng trong giờ cuối khi van còn dư | 0.00921402 | — | loại |
-| [`v8`](reports/versions/v8.md) | Điểm đặt nước nóng 4C theo tải coil | — | Chờ | chờ Kaggle |
+| [`v8`](reports/versions/v8.md) | Điểm đặt nước nóng 4C theo tải coil | — | 0.00944 | giữ làm đối chiếu |
 | [`v9`](reports/versions/v9.md) | Áp suất quạt trung gian | — | Chờ | chờ Kaggle |
 
 Điểm v1 kế thừa v0 vì hai policy khớp lệnh từng byte trên hai tòa thử. Điểm Kaggle của v0 và v3 lấy từ các notebook đã nộp có lệnh tương đương.

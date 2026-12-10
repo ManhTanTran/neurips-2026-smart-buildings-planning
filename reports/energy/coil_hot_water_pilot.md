@@ -48,6 +48,8 @@ Notebook **v8**, Kaggle **Version 1**, chạy CPU ngoại tuyến. Notebook kh�
 
 Kaggle tiếp nhận đúng một bài nộp, **#59613608**, lúc 00:51 ngày 10/12/2026 (UTC+7). [Kaggle Version 1 đã nộp](https://www.kaggle.com/code/tantranmanh/smart-buildings-v8-coil-hot-water?scriptVersionId=380447600)
 
+Kaggle đã chấm xong bài **#59613608** với điểm công khai **0.00944**. Chênh lệch so với v3 CMA là **0.00000** ở độ chính xác hiển thị. Giữ v8 làm bản đối chiếu và kết thúc lượt thử với một bài nộp.
+
 ## Tái lập
 
 Chạy từ gốc repo với môi trường Python của starter-kit. Thư mục đích phải mới. Mỗi ca ghi hai tệp NPZ chứa chuỗi quan sát, lệnh, công suất và điểm theo bước. [Trình chạy](../../research/energy/run_coil_hot_water_pilot.py)

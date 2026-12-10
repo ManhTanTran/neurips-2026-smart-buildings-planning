@@ -965,17 +965,18 @@
         "source": "reports/energy/coil_hot_water_pilot.md"
       },
       "kaggle": {
-        "public": null,
+        "public": 0.00944,
         "submitted": "2026-12-10",
         "notebook": "kaggle_submission/v8_coil_hot_water.ipynb",
         "sha256": "40decacc6cb385d5162dccf4696797d9f8bf09b485ebde631c6ebae84e74f7a5",
         "version": 1,
         "submission_id": 59613608,
+        "status": "COMPLETE",
         "kernel_url": "https://www.kaggle.com/code/tantranmanh/smart-buildings-v8-coil-hot-water?scriptVersionId=380447600"
       },
-      "decision": "chờ Kaggle",
+      "decision": "giữ làm đối chiếu",
       "report": "reports/versions/v8.md",
-      "decision_reason": "Đạt toàn bộ tiêu chí pilot. Kaggle đang chấm bài nộp #59613608, Version 1.",
+      "decision_reason": "Đạt toàn bộ tiêu chí pilot. Bài Kaggle #59613608, Version 1, đạt 0.00944, bằng v3 CMA ở độ chính xác hiển thị.",
       "results_from": {},
       "packaged": {
         "building": "building_train_8",
