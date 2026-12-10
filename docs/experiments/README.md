@@ -48,7 +48,7 @@ Mỗi hướng có một phiếu ghi giả thuyết, đối chứng, kết quả
 
 [Kế hoạch v6: Chat 1 kiểm tra trace và tạo nhãn ngắn/đủ → Chat 2 thử rule → Chat 3 thử ML nếu đủ dữ liệu](ke-hoach-cai-tien-v6.md)
 
-1. **Đề xuất kế tiếp: thử thời lượng preflush trên các buổi v6 đã chọn bật.** Phép thử bật/tắt chỉ so hai đầu. Chưa đo liệu chạy ngắn hơn có giữ đủ lợi ích làm mát và tiết kiệm điện quạt hay không. Trên train mới, khóa trước một biến thể giới hạn số bước bật trên mỗi AHU ở mức 75% ngân sách thời gian danh định (xác định từ cấu hình/lịch tại lúc quyết định); nếu v6 không có ngân sách cố định thì dùng trần số bước cố định khóa trên train. Giữ thời điểm bắt đầu, các chốt và bộ điều khiển sau preflush. Trước hết kiểm tra replay có cắt được lệnh quạt thực. Chỉ khi có thì so vòng kín với v6, cùng seed, tính điện quạt, tải lạnh, gas, tiện nghi và tổng điểm qua hồi phục. Dùng tòa mới để xác nhận nếu train đạt.
+1. **Đã bàn giao dữ liệu thời lượng preflush cho Chat 2.** Replay qua parity và cắt RUN dưới tải ở tòa 1 và 4. Trần khóa ở 31 bước mỗi AHU. Trên 5 buổi train, 3 cặp đổi lệnh hồi phục với Δ ngắn − đủ dương và gần hòa, 1 trong 3 cặp vượt dung sai tiện nghi. Hai buổi còn lại giữ nguyên lệnh. Tòa 2 và 5 dành cho xác nhận. [Phiếu thử nghiệm](v6-preflush-duration.md) · [Manifest và dữ liệu](../../experiments/energy/v6-preflush-duration/README.md).
 2. **Giữ p05/p10 làm ca chẩn đoán.** p05 Atlanta nối dài hậu nghiệm vẫn có lợi khi tắt (0,015830 điểm tích lũy) nhưng OFF tăng phạt tiện nghi; p10 Phoenix đã được xem trên validation. Hai ca giúp giải thích cơ chế, tránh dùng để chọn ngưỡng rồi báo lại như kiểm định độc lập. [Số liệu từng buổi](../../reports/energy/world_model_preflush.md)
 
 ### Khi có kết quả

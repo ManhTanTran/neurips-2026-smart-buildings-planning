@@ -1,0 +1,29 @@
+{
+  "manifest_sha256": "f2695ffc05cd8ec4e3d59bb088a3f5dfe33e4fe77ebce681c7715e7b0cace3c2",
+  "passed": true,
+  "train_buildings": [
+    1,
+    4
+  ],
+  "complete": 8,
+  "expected": 8,
+  "failure": null,
+  "simulator_provenance": {
+    "manifest_sha256": "f2695ffc05cd8ec4e3d59bb088a3f5dfe33e4fe77ebce681c7715e7b0cace3c2",
+    "notebook_sha256": "e363c0397bc3c79a691bb448d46334f045ab13b8088e081fedcbdccc3ec1ed9b",
+    "starter_commit": "1fb75606d12e016463fbc63de704967c5b2bf9d5",
+    "python": "3.12.13",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "runner_sha256": "ea2610074e2b0c7b8f576e2184c3881790490ec57041260f291351ab42c18cc3",
+    "packages": {
+      "numpy": "2.0.2",
+      "scipy": "1.16.3",
+      "pandas": "2.3.3",
+      "numba": "0.60.0",
+      "gin-config": "0.5.0",
+      "gymnasium": "1.2.0",
+      "protobuf": "5.29.5",
+      "threadpoolctl": "3.6.0"
+    }
+  }
+}

@@ -71,6 +71,22 @@ def compact_trace(raw, output):
     return run.digest(output)
 
 
+def audit_buildings(per_case):
+    groups = defaultdict(list)
+    for row in per_case:
+        if row["eligible_gate"]:
+            groups[row["building"]].append(row)
+    return [
+        dict(building=building, mornings=len(rows),
+             mornings_with_loaded_cut=sum(row["loaded_cut_steps_any_ahu"] > 0 for row in rows),
+             loaded_preflush_minutes_any_ahu=sum(row["loaded_preflush_minutes_any_ahu"] for row in rows),
+             loaded_cut_morning_steps=sum(row["loaded_cut_steps_any_ahu"] for row in rows),
+             loaded_cut_ahu_steps=sum(row["loaded_run_cut_ahu_steps"] for row in rows),
+             tail_fan_kwh=sum(row["tail_fan_kwh"] for row in rows))
+        for building, rows in sorted(groups.items())
+    ]
+
+
 def export_pairs(local, output, design):
     pair_rows, metadata, stats, index = [], [], [], []
     for case in design["cases"]:
@@ -129,6 +145,7 @@ def main():
     per_ahu, per_case, events = audit_tables(audit, design["step_seconds"])
     write_csv(output / "audit-ahu.csv", per_ahu)
     write_csv(output / "audit-mornings.csv", per_case)
+    write_csv(output / "audit-buildings.csv", audit_buildings(per_case))
     write_csv(output / "audit-events.csv", events)
     failure_path = args.local / "failure-audit.json"
     failure = run.read_json(failure_path) if failure_path.exists() else None
@@ -150,4 +167,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-
