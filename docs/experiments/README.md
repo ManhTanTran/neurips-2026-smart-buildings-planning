@@ -13,6 +13,7 @@ Mỗi hướng có một phiếu ghi giả thuyết, đối chứng, kết quả
 | [v9 · Áp suất quạt trung gian](fan-pressure.md) | v3 | Pilot 3 ca −0,0353%; điện quạt −0,541 kWh/ca | 0.00943 | Tốt hơn v3 0,106% |
 | [v10 · Preflush + coil](preflush-coil-hot-water.md) | v6 Rule | Pilot 2 ca −0,057% so với Rule sau bù nhiệt; bồn Phoenix 8 lệch 6,156 K | **0.00941** | Hòa v6 Rule ở độ chính xác hiển thị; trượt tiêu chí hồi phục |
 | [Geometry Prior + RLS](v6-geometry-rls.md) | v6 Rule | Pilot 3 ca, điểm đã bù B−A +0,303%, C−A +0,165%, C−B -0,138% | — | Dừng vì phạt tiện nghi ở Denver |
+| [Áp suất quạt trung gian trên v6 Rule](v6-fan-pressure.md) | v6 Rule | Pilot 3 cặp −0,176408 kWh quạt/ca, −1,41098e−06 điểm/bước | — | Dừng vì vượt dung sai tiện nghi |
 <!-- methods:end -->
 
 ### Các thử nghiệm dừng trước khi nộp
@@ -41,7 +42,7 @@ Mỗi hướng có một phiếu ghi giả thuyết, đối chứng, kết quả
 | Thứ tự | Thử nghiệm | Đối chứng và điều kiện đi tiếp |
 |---|---|---|
 | 1 | [RLS và prior hình học theo phòng](v6-geometry-rls.md) | Đã chạy pilot. Cả hai ứng viên trượt ngưỡng tiện nghi ở Denver. |
-| 2 | Áp suất quạt trung gian sau preflush. | v9 đạt 0.00943 so với v3 ở 0.00944. Bước đề xuất là so v6 Rule với v6 Rule + áp suất trung gian trên ca có tải quạt và một ca đối chứng. Tách điện quạt khỏi tổng điểm. |
+| 2 | [Áp suất quạt trung gian trên v6 Rule](v6-fan-pressure.md) | Đã chạy ba cặp. Dừng vì vượt dung sai tiện nghi. |
 | 3 | Nhiệt độ gió cấp trung gian sau preflush. | Ưu tiên thấp. Chỉ chạy nếu bản ghi cho thấy preflush đổi trạng thái nhiệt và tạo cơ hội chọn lệnh khác. Đối chiếu Denver có kích hoạt với ca ít kích hoạt. |
 | 4 | ML chọn buổi sáng nên preflush. | Chỉ mở khi có dữ liệu ghép cặp đủ cả những buổi bật có lợi và có hại. Tách tòa train/validation, so trực tiếp với quy tắc v6 vì v6 ML hiện hòa điểm Kaggle. |
 

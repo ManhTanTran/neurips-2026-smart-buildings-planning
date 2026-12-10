@@ -12,3 +12,5 @@
 | 2026-12-10 | Kaggle chấm xong Version 1 | Bài **#59625098** đạt **0.00943**, giảm 0.00001 (0,106%) so với v3 CMA 0.00944. [Bài nộp](https://www.kaggle.com/code/tantranmanh/smart-buildings-v9-fan-pressure?scriptVersionId=380540428) |
 
 **Đạt pilot và cải thiện điểm Kaggle so với v3 CMA.** Giữ v9 làm biến thể v3 đã chấm.
+
+[Thử cùng logic áp suất trên nền v6 Rule](v6-fan-pressure.md).
