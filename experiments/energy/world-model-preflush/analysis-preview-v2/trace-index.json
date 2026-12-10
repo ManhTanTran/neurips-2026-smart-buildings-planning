@@ -1,0 +1,565 @@
+[
+  {
+    "id": "p01",
+    "name": "building_train_8/denver_6",
+    "morning": "2023-08-15",
+    "decision": {
+      "kind": "v6",
+      "step": 294,
+      "stamp": "2023-08-15T02:30:00",
+      "state_hash": "1c6505e87b69633c43d69547108c44cfd5c66e68a79626b17e939867f1fb8a58",
+      "on_action_hash": "52ae20181f94aabac09b2c261468d7b898bfba25863cfdaad19175607f9299f1",
+      "off_action_hash": "faa5dc940184d71bf47184a7b62e15557c9fc1fe2be0ac596ddecc006432a088",
+      "features": {
+        "oat_k": 291.5,
+        "oat_24h_k": 296.57135518391925,
+        "warm_gap_k": -1.6985639324901172,
+        "outside_advantage_k": 5.785762690389163,
+        "min_room_buffer_k": 2.6312320576807338,
+        "max_room_k": 297.9436644911766,
+        "hours_to_open": 3.499999948524883,
+        "public_occupancy": 0.0
+      },
+      "active_ahus": [
+        0,
+        1,
+        2
+      ]
+    },
+    "trace_sha256": {
+      "on": "88af840715063116f9172350adade3746f0a3a237745b8d13645f640d517a206",
+      "off": "5f0459ef6f54ca4a891d5802123cf77f099fdcfe9bacc7e79d4eeda83b582d76"
+    },
+    "checks": {
+      "on": {
+        "prefix_steps": 294,
+        "prefix_sha256": "e6823314f5b60cb9c3f5fd30c30e91f5c3e26554abee55cf544ca6f1ecb16838",
+        "initial_equal": true,
+        "occupancy_weather_equal": true,
+        "changed_in_window": 38,
+        "first_different_step": 294
+      }
+    },
+    "provenance": {
+      "manifest_sha256": "24764a5d325367c449a024386eca3d0aef78620ed8c8954803051c165ff6fd9d",
+      "starter_commit": "1fb75606d12e016463fbc63de704967c5b2bf9d5",
+      "notebook_sha256": "e363c0397bc3c79a691bb448d46334f045ab13b8088e081fedcbdccc3ec1ed9b",
+      "runner_sha256": "34d070cf09f3273edccec80fe525e5917850fa65b8fd9a057e835e7630752803",
+      "python": "3.12.13",
+      "platform": "Windows-11-10.0.26300-SP0",
+      "packages": {
+        "numpy": "2.0.2",
+        "scipy": "1.16.3",
+        "pandas": "2.3.3",
+        "numba": "0.60.0",
+        "gin-config": "0.5.0",
+        "gymnasium": "1.2.0",
+        "protobuf": "5.29.5",
+        "threadpoolctl": "3.6.0"
+      }
+    }
+  },
+  {
+    "id": "p02",
+    "name": "building_train_2/atlanta_3",
+    "morning": "2023-05-03",
+    "decision": {
+      "kind": "v6",
+      "step": 294,
+      "stamp": "2023-05-03T02:30:00",
+      "state_hash": "c072cf56e06354eb29707a92964a4bec8ab8566145045e2e5a7637d45452ae04",
+      "on_action_hash": "dc46a2d0ef764cebc529d5d6c7f7640e8e3a70f631000c7df6814be5181d1010",
+      "off_action_hash": "f211fe01c860e94ac6130cca133ec12479f819e5961b60a08f07f9e609b18f07",
+      "features": {
+        "oat_k": 292.54998779296875,
+        "oat_24h_k": 297.19053798251684,
+        "warm_gap_k": -1.807471970983329,
+        "outside_advantage_k": 4.934059983337363,
+        "min_room_buffer_k": 2.433304143040232,
+        "max_room_k": 298.04812610149384,
+        "hours_to_open": 3.499999948524883,
+        "public_occupancy": 0.0
+      },
+      "active_ahus": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    "trace_sha256": {
+      "on": "546de9cb961e39aa6b728b3e9293d1e43ca4b4bad027663983f5dc85c3d04efd",
+      "off": "eae9befaea635b928cb392059b642aff6a300f561e8327921e3eac4ac6ce79f9"
+    },
+    "checks": {
+      "on": {
+        "prefix_steps": 294,
+        "prefix_sha256": "f542bec39599be71cdbced993bd1bbae089b24a9b2c0281add7790cac6d16d4f",
+        "initial_equal": true,
+        "occupancy_weather_equal": true,
+        "changed_in_window": 42,
+        "first_different_step": 294
+      }
+    },
+    "provenance": {
+      "manifest_sha256": "24764a5d325367c449a024386eca3d0aef78620ed8c8954803051c165ff6fd9d",
+      "starter_commit": "1fb75606d12e016463fbc63de704967c5b2bf9d5",
+      "notebook_sha256": "e363c0397bc3c79a691bb448d46334f045ab13b8088e081fedcbdccc3ec1ed9b",
+      "runner_sha256": "34d070cf09f3273edccec80fe525e5917850fa65b8fd9a057e835e7630752803",
+      "python": "3.12.13",
+      "platform": "Windows-11-10.0.26300-SP0",
+      "packages": {
+        "numpy": "2.0.2",
+        "scipy": "1.16.3",
+        "pandas": "2.3.3",
+        "numba": "0.60.0",
+        "gin-config": "0.5.0",
+        "gymnasium": "1.2.0",
+        "protobuf": "5.29.5",
+        "threadpoolctl": "3.6.0"
+      }
+    }
+  },
+  {
+    "id": "p03",
+    "name": "building_train_7/phoenix_3",
+    "morning": "2023-05-02",
+    "decision": {
+      "kind": "v6",
+      "step": 294,
+      "stamp": "2023-05-02T02:30:00",
+      "state_hash": "d6f6f89fa2506bbd5b7b1d962621d7997f353ec5c75768dc5bc962d0ae544673",
+      "on_action_hash": "9c3a9679f20f91bf26433e598512a375ba60f392537b9d0548e17e64f498af43",
+      "off_action_hash": "d4a3556e3535509e1852ca5e49f5eb8f967e7ce83207d66f782ecd6a409d6cd8",
+      "features": {
+        "oat_k": 294.25,
+        "oat_24h_k": 300.2025186750624,
+        "warm_gap_k": -1.4218309521891115,
+        "outside_advantage_k": 3.013731855697756,
+        "min_room_buffer_k": 2.8597717583179474,
+        "max_room_k": 297.68902599811554,
+        "hours_to_open": 3.499999948524883,
+        "public_occupancy": 0.0
+      },
+      "active_ahus": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    "trace_sha256": {
+      "on": "9f24a3849ef1f788df540b1c3a0c4a7984fc724d583ebc25cde7287fa4d76282",
+      "off": "0bdddbc39166e52ae2e1a99e439bed5b4bad0637841dee5d157bc57362a59f49"
+    },
+    "checks": {
+      "on": {
+        "prefix_steps": 294,
+        "prefix_sha256": "1acdf9cef3d819df9fdea0a97c0d0d79f12f2ebe889448ec5ed1fbc71a77de0d",
+        "initial_equal": true,
+        "occupancy_weather_equal": true,
+        "changed_in_window": 33,
+        "first_different_step": 294
+      }
+    },
+    "provenance": {
+      "manifest_sha256": "24764a5d325367c449a024386eca3d0aef78620ed8c8954803051c165ff6fd9d",
+      "starter_commit": "1fb75606d12e016463fbc63de704967c5b2bf9d5",
+      "notebook_sha256": "e363c0397bc3c79a691bb448d46334f045ab13b8088e081fedcbdccc3ec1ed9b",
+      "runner_sha256": "34d070cf09f3273edccec80fe525e5917850fa65b8fd9a057e835e7630752803",
+      "python": "3.12.13",
+      "platform": "Windows-11-10.0.26300-SP0",
+      "packages": {
+        "numpy": "2.0.2",
+        "scipy": "1.16.3",
+        "pandas": "2.3.3",
+        "numba": "0.60.0",
+        "gin-config": "0.5.0",
+        "gymnasium": "1.2.0",
+        "protobuf": "5.29.5",
+        "threadpoolctl": "3.6.0"
+      }
+    }
+  },
+  {
+    "id": "p04",
+    "name": "building_train_5/fairbanks_5",
+    "morning": "2023-07-05",
+    "decision": {
+      "kind": "v6",
+      "step": 294,
+      "stamp": "2023-07-05T02:30:00",
+      "state_hash": "e74ec7967ff0bdbad2fad9ac26a1f36262e2e4691701b67495beadcac919c7ae",
+      "on_action_hash": "01c074ed675c67f2080b703916ffcae86d2abed54273128d3e8fbd629ede399e",
+      "off_action_hash": "dcf4d80c453536a9ee50a48e7126110b25951e48906ffd102537f4cda0df6c6b",
+      "features": {
+        "oat_k": 289.29998779296875,
+        "oat_24h_k": 295.03263759613037,
+        "warm_gap_k": -1.4221940686076664,
+        "outside_advantage_k": 7.587619170768676,
+        "min_room_buffer_k": 1.8323505853486495,
+        "max_room_k": 297.6694029569626,
+        "hours_to_open": 3.499999948524883,
+        "public_occupancy": 0.0
+      },
+      "active_ahus": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    "trace_sha256": {
+      "on": "193f9f6175334e76511e9d4f26fe8e94be8e8c1b669866fcf66b1098ee43ee5e",
+      "off": "e2358c9968496307c584058ee78f6af94453e93b8f02ebed3cb78496d551b7f3"
+    },
+    "checks": {
+      "on": {
+        "prefix_steps": 294,
+        "prefix_sha256": "fab5547c600e4cd87b4ee859b4e5b25fa780557a56f74ad38a4eda53522569aa",
+        "initial_equal": true,
+        "occupancy_weather_equal": true,
+        "changed_in_window": 42,
+        "first_different_step": 294
+      }
+    },
+    "provenance": {
+      "manifest_sha256": "24764a5d325367c449a024386eca3d0aef78620ed8c8954803051c165ff6fd9d",
+      "starter_commit": "1fb75606d12e016463fbc63de704967c5b2bf9d5",
+      "notebook_sha256": "e363c0397bc3c79a691bb448d46334f045ab13b8088e081fedcbdccc3ec1ed9b",
+      "runner_sha256": "34d070cf09f3273edccec80fe525e5917850fa65b8fd9a057e835e7630752803",
+      "python": "3.12.13",
+      "platform": "Windows-11-10.0.26300-SP0",
+      "packages": {
+        "numpy": "2.0.2",
+        "scipy": "1.16.3",
+        "pandas": "2.3.3",
+        "numba": "0.60.0",
+        "gin-config": "0.5.0",
+        "gymnasium": "1.2.0",
+        "protobuf": "5.29.5",
+        "threadpoolctl": "3.6.0"
+      }
+    }
+  },
+  {
+    "id": "p05",
+    "name": "building_train_1/atlanta_2",
+    "morning": "2023-03-22",
+    "decision": {
+      "kind": "v6",
+      "step": 294,
+      "stamp": "2023-03-22T02:30:00",
+      "state_hash": "f3ecf28268a66b63287653c80dc2f4c7e213e24806015fa4dd46fcc7e46b26ea",
+      "on_action_hash": "3a924be95243be38824a47c1d0c2d90e277292cbfb2ff0f3a874ed965295c890",
+      "off_action_hash": "fa813f6121e26cc3f106452aa33c9aaf591894485c48fb863f678a2d53397d23",
+      "features": {
+        "oat_k": 287.8500061035156,
+        "oat_24h_k": 294.4336808522542,
+        "warm_gap_k": -1.2967106356485374,
+        "outside_advantage_k": 8.894728561525426,
+        "min_room_buffer_k": 1.98009832570375,
+        "max_room_k": 297.5446167588234,
+        "hours_to_open": 3.499999948524883,
+        "public_occupancy": 0.0
+      },
+      "active_ahus": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    "trace_sha256": {
+      "on": "7d7eff8d75c2187aacd0ca2a4e59a91c0fe386e2a6e0c29e1b4fc2327a9d4210",
+      "off": "2fcc2ed42385ee64853b7b62eb758012ed2933fade18b9d85e7775255c74872b"
+    },
+    "checks": {
+      "on": {
+        "prefix_steps": 294,
+        "prefix_sha256": "57188ba0e20d3b38d9fd88a788c64ee3ec9a940e19deb8af716562bb9d420933",
+        "initial_equal": true,
+        "occupancy_weather_equal": true,
+        "changed_in_window": 37,
+        "first_different_step": 294
+      }
+    },
+    "provenance": {
+      "manifest_sha256": "24764a5d325367c449a024386eca3d0aef78620ed8c8954803051c165ff6fd9d",
+      "starter_commit": "1fb75606d12e016463fbc63de704967c5b2bf9d5",
+      "notebook_sha256": "e363c0397bc3c79a691bb448d46334f045ab13b8088e081fedcbdccc3ec1ed9b",
+      "runner_sha256": "34d070cf09f3273edccec80fe525e5917850fa65b8fd9a057e835e7630752803",
+      "python": "3.12.13",
+      "platform": "Windows-11-10.0.26300-SP0",
+      "packages": {
+        "numpy": "2.0.2",
+        "scipy": "1.16.3",
+        "pandas": "2.3.3",
+        "numba": "0.60.0",
+        "gin-config": "0.5.0",
+        "gymnasium": "1.2.0",
+        "protobuf": "5.29.5",
+        "threadpoolctl": "3.6.0"
+      }
+    }
+  },
+  {
+    "id": "p06",
+    "name": "building_train_4/phoenix_8",
+    "morning": "2023-11-21",
+    "decision": {
+      "kind": "v6",
+      "step": 294,
+      "stamp": "2023-11-21T02:30:00",
+      "state_hash": "1d2f656b1a66d28f4732888dcd580ad323677df3ace91b923bb201749142a994",
+      "on_action_hash": "787512e4cafdc51e6c781458febb90df33534cee331a88160ec489f2f309ada5",
+      "off_action_hash": "7b0cfc9c1abaffd5db310f32bdb99cba45178f42647b650ec2741762004638ff",
+      "features": {
+        "oat_k": 291.45001220703125,
+        "oat_24h_k": 293.8518242306179,
+        "warm_gap_k": -1.8887921316807024,
+        "outside_advantage_k": 5.930365770801814,
+        "min_room_buffer_k": 2.1208484253471624,
+        "max_room_k": 298.1340330839157,
+        "hours_to_open": 3.499999948524883,
+        "public_occupancy": 0.0
+      },
+      "active_ahus": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    "trace_sha256": {
+      "on": "4a169a98f00ad56fed4372a55ce5efd432bfd931bdcc265a4c28b6e7151d4718",
+      "off": "8e4cc48c16b04a09b11ba8841a32b388c0fa57ab5c4bf8d155d219813aeb2652"
+    },
+    "checks": {
+      "on": {
+        "prefix_steps": 294,
+        "prefix_sha256": "b0e35ce0f06d2b51e19ad5db87a309ccd87d39930a0b774449c4c55c9dc97ff1",
+        "initial_equal": true,
+        "occupancy_weather_equal": true,
+        "changed_in_window": 42,
+        "first_different_step": 294
+      }
+    },
+    "provenance": {
+      "manifest_sha256": "24764a5d325367c449a024386eca3d0aef78620ed8c8954803051c165ff6fd9d",
+      "starter_commit": "1fb75606d12e016463fbc63de704967c5b2bf9d5",
+      "notebook_sha256": "e363c0397bc3c79a691bb448d46334f045ab13b8088e081fedcbdccc3ec1ed9b",
+      "runner_sha256": "34d070cf09f3273edccec80fe525e5917850fa65b8fd9a057e835e7630752803",
+      "python": "3.12.13",
+      "platform": "Windows-11-10.0.26300-SP0",
+      "packages": {
+        "numpy": "2.0.2",
+        "scipy": "1.16.3",
+        "pandas": "2.3.3",
+        "numba": "0.60.0",
+        "gin-config": "0.5.0",
+        "gymnasium": "1.2.0",
+        "protobuf": "5.29.5",
+        "threadpoolctl": "3.6.0"
+      }
+    }
+  },
+  {
+    "id": "p07",
+    "name": "building_train_8/denver_6",
+    "morning": "2023-08-30",
+    "decision": {
+      "kind": "v6",
+      "step": 294,
+      "stamp": "2023-08-30T02:30:00",
+      "state_hash": "72e927cc184275fe83ad09ce3e98132b669b72b1e75c1b7191c2d35724c1962e",
+      "on_action_hash": "7ddc0e8c55f286d2efc327829a8c054b46c63334fabac3661948e81628cd9b1d",
+      "off_action_hash": "faa5dc940184d71bf47184a7b62e15557c9fc1fe2be0ac596ddecc006432a088",
+      "features": {
+        "oat_k": 289.25,
+        "oat_24h_k": 297.3204011917114,
+        "warm_gap_k": -1.6032739364601412,
+        "outside_advantage_k": 7.619231989561854,
+        "min_room_buffer_k": 1.945789253771693,
+        "max_room_k": 297.8505554795265,
+        "hours_to_open": 3.499999948524883,
+        "public_occupancy": 0.0
+      },
+      "active_ahus": [
+        0,
+        1,
+        2
+      ]
+    },
+    "trace_sha256": {
+      "on": "bfcbd5c98c53f0ddea8d9e5e08dedff7808a634a8e6f2a29d03a0e3dbfcb92f5",
+      "off": "ef45ef2f0c14a628494bc4b7a3105036a2e80409e3ccdef97df12816f9ce4e7e"
+    },
+    "checks": {
+      "on": {
+        "prefix_steps": 294,
+        "prefix_sha256": "84a9e1558707911c71f6fa49c39fa93c5f072b630d4f03b45d32a86795543d84",
+        "initial_equal": true,
+        "occupancy_weather_equal": true,
+        "changed_in_window": 25,
+        "first_different_step": 294
+      }
+    },
+    "provenance": {
+      "manifest_sha256": "24764a5d325367c449a024386eca3d0aef78620ed8c8954803051c165ff6fd9d",
+      "starter_commit": "1fb75606d12e016463fbc63de704967c5b2bf9d5",
+      "notebook_sha256": "e363c0397bc3c79a691bb448d46334f045ab13b8088e081fedcbdccc3ec1ed9b",
+      "runner_sha256": "34d070cf09f3273edccec80fe525e5917850fa65b8fd9a057e835e7630752803",
+      "python": "3.12.13",
+      "platform": "Windows-11-10.0.26300-SP0",
+      "packages": {
+        "numpy": "2.0.2",
+        "scipy": "1.16.3",
+        "pandas": "2.3.3",
+        "numba": "0.60.0",
+        "gin-config": "0.5.0",
+        "gymnasium": "1.2.0",
+        "protobuf": "5.29.5",
+        "threadpoolctl": "3.6.0"
+      }
+    }
+  },
+  {
+    "id": "p08",
+    "name": "building_train_2/atlanta_3",
+    "morning": "2023-04-26",
+    "decision": {
+      "kind": "v6",
+      "step": 294,
+      "stamp": "2023-04-26T02:30:00",
+      "state_hash": "1fbdb238bad8f8da0d34d3ff98f46ef9e567768237faddd6c5eb26c577a2dd9d",
+      "on_action_hash": "dc46a2d0ef764cebc529d5d6c7f7640e8e3a70f631000c7df6814be5181d1010",
+      "off_action_hash": "f211fe01c860e94ac6130cca133ec12479f819e5961b60a08f07f9e609b18f07",
+      "features": {
+        "oat_k": 290.3500061035156,
+        "oat_24h_k": 293.8215270572239,
+        "warm_gap_k": -1.8249509390457774,
+        "outside_advantage_k": 6.6938830069858,
+        "min_room_buffer_k": 1.174613963800084,
+        "max_room_k": 298.0657348036766,
+        "hours_to_open": 3.499999948524883,
+        "public_occupancy": 0.0
+      },
+      "active_ahus": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    "trace_sha256": {
+      "on": "d31692463a9699a54e94584d06aed2e14b0f176cdab65cad45541efc4c8b32e0",
+      "off": "21cd3471c25e02121106c76cbcabe9a94ed566f999394df3341975e93467493d"
+    },
+    "checks": {
+      "on": {
+        "prefix_steps": 294,
+        "prefix_sha256": "76f48608f70b88157b87808f99e17338ddf1d4dd1beda2d4a1a7009345197847",
+        "initial_equal": true,
+        "occupancy_weather_equal": true,
+        "changed_in_window": 42,
+        "first_different_step": 294
+      }
+    },
+    "provenance": {
+      "manifest_sha256": "24764a5d325367c449a024386eca3d0aef78620ed8c8954803051c165ff6fd9d",
+      "starter_commit": "1fb75606d12e016463fbc63de704967c5b2bf9d5",
+      "notebook_sha256": "e363c0397bc3c79a691bb448d46334f045ab13b8088e081fedcbdccc3ec1ed9b",
+      "runner_sha256": "34d070cf09f3273edccec80fe525e5917850fa65b8fd9a057e835e7630752803",
+      "python": "3.12.13",
+      "platform": "Windows-11-10.0.26300-SP0",
+      "packages": {
+        "numpy": "2.0.2",
+        "scipy": "1.16.3",
+        "pandas": "2.3.3",
+        "numba": "0.60.0",
+        "gin-config": "0.5.0",
+        "gymnasium": "1.2.0",
+        "protobuf": "5.29.5",
+        "threadpoolctl": "3.6.0"
+      }
+    }
+  },
+  {
+    "id": "p09",
+    "name": "building_train_7/phoenix_3",
+    "morning": "2023-05-09",
+    "decision": {
+      "kind": "v6",
+      "step": 294,
+      "stamp": "2023-05-09T02:30:00",
+      "state_hash": "1bc155be6383b0b3545647144cc5dd515fe82449aea32786521b054d3152765e",
+      "on_action_hash": "9c3a9679f20f91bf26433e598512a375ba60f392537b9d0548e17e64f498af43",
+      "off_action_hash": "d4a3556e3535509e1852ca5e49f5eb8f967e7ce83207d66f782ecd6a409d6cd8",
+      "features": {
+        "oat_k": 293.1499938964844,
+        "oat_24h_k": 296.98220263587103,
+        "warm_gap_k": -1.1881329183476623,
+        "outside_advantage_k": 3.7850690143976635,
+        "min_room_buffer_k": 2.1634680091123073,
+        "max_room_k": 297.435302734375,
+        "hours_to_open": 3.499999948524883,
+        "public_occupancy": 0.0
+      },
+      "active_ahus": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    "trace_sha256": {
+      "on": "bb55e950b593f254d62112bde9895dd677bf1e44c762adcf9818317ea6f116e1",
+      "off": "c325b911fd395e34d68c94a1c1c31d76db97481fc8860ef9d3f464229f74e9d3"
+    },
+    "checks": {
+      "on": {
+        "prefix_steps": 294,
+        "prefix_sha256": "45ba49873717ca62324b9745fe1c0c2b0b7c79dabb56f39c885cfb9e13488ad4",
+        "initial_equal": true,
+        "occupancy_weather_equal": true,
+        "changed_in_window": 37,
+        "first_different_step": 294
+      }
+    },
+    "provenance": {
+      "manifest_sha256": "24764a5d325367c449a024386eca3d0aef78620ed8c8954803051c165ff6fd9d",
+      "starter_commit": "1fb75606d12e016463fbc63de704967c5b2bf9d5",
+      "notebook_sha256": "e363c0397bc3c79a691bb448d46334f045ab13b8088e081fedcbdccc3ec1ed9b",
+      "runner_sha256": "34d070cf09f3273edccec80fe525e5917850fa65b8fd9a057e835e7630752803",
+      "python": "3.12.13",
+      "platform": "Windows-11-10.0.26300-SP0",
+      "packages": {
+        "numpy": "2.0.2",
+        "scipy": "1.16.3",
+        "pandas": "2.3.3",
+        "numba": "0.60.0",
+        "gin-config": "0.5.0",
+        "gymnasium": "1.2.0",
+        "protobuf": "5.29.5",
+        "threadpoolctl": "3.6.0"
+      }
+    }
+  }
+]
