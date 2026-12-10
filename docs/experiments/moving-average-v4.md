@@ -5,5 +5,6 @@
 | Ngày | Phép thử | Kết quả |
 |---|---|---|
 | 10/12/2026 | Sàng lọc 5 cặp với v4 | Điểm trung bình giảm 0,013%. Phạt tiện nghi giảm 0,00000034. |
+| 10/12/2026 | Dev 14/14 cặp với v4 | Điểm tăng từ 0.00921402 lên 0.00922386 (+0,107%). Phạt tiện nghi tăng 0,00000659. |
 
-**Đang chờ** 14 cặp dev trên ứng viên đã khóa. Đối chiếu mức giảm với ngưỡng 0,5% cùng các điều kiện về tiện nghi, khí hậu và khoảng bootstrap.
+**Loại sau dev.** Mục tiêu giảm ít nhất 0,5%. Khoảng bootstrap 95% từ −0,013% đến +0,281% chứa 0. Sáu khí hậu đều đạt giới hạn hồi quy 1%, tăng nhiều nhất ở Denver (+0,651%). Thử nghiệm kết thúc trước bước đóng gói.

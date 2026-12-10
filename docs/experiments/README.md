@@ -5,7 +5,7 @@ Mỗi hướng có một phiếu ghi giả thuyết, đối chứng, kết quả
 | Phiếu | Bản nền | Câu hỏi cần trả lời |
 |---|---|---|
 | [Nhận biết phòng trống buổi chiều](occupancy-3k.md) · Dừng ở pilot | v3 CMA | Sau hồi phục, điểm giảm 1,921% trên hai ca. Phạt tiện nghi bằng 42,60% phần tiết kiệm, vượt trần 25%. |
-| [Trung bình động phần dư nhiệt](moving-average-v4.md) | v4 | Dự báo chính xác hơn có giảm điểm trên 14 cặp dev? |
+| [Trung bình động phần dư nhiệt](moving-average-v4.md) | v4 | Loại sau 14 cặp dev. Điểm tăng 0,107% và phạt tiện nghi tăng. |
 | [Làm mát trước giờ bằng gió ngoài](preflush.md) | v3 CMA | B và C đều đạt **0.00941** trên Kaggle. Chọn B làm mốc tiếp theo. |
 | [Nước nóng theo tải coil](coil-hot-water.md) · Chờ Kaggle | v3 CMA | Gas Atlanta giảm 1,134% sau hồi phục, tiện nghi đạt ngưỡng và điểm hai ca giảm 0,118%. Kaggle đã nhận bài #59613608. |
 | [Áp suất quạt trung gian](fan-pressure.md) · Chờ Kaggle | v3 CMA | Đạt pilot ba ca. Điện quạt giảm 0,541 kWh/ca, điểm giảm 0,0353%, tiện nghi đạt dung sai. Kaggle đã nhận bài #59625098. |
@@ -21,4 +21,4 @@ Mỗi hướng có một phiếu ghi giả thuyết, đối chứng, kết quả
 
 ### Ý tưởng chờ triển khai
 
-- **V3 + trung bình động.** Thử riêng khả năng đổi lệnh trên v3 khi đã có kết quả dev của phiếu dùng v4.
+- **V3 + trung bình động.** Tạm hoãn sau khi thử nghiệm trên v4 trượt dev. V3 chưa được chấm riêng.
