@@ -16,7 +16,7 @@ Dự án xây bộ điều khiển HVAC để giữ tiện nghi trong khi giảm
 | [v8 · Nước nóng theo tải coil](docs/experiments/coil-hot-water.md) | v3 | Pilot 2 ca −0,118%; gas Atlanta −1,134% | 0.00944 | Đối chứng cho bản ghép |
 | [v9 · Áp suất quạt trung gian](docs/experiments/fan-pressure.md) | v3 | Pilot 3 ca −0,0353%; điện quạt −0,541 kWh/ca | Chờ | Đối chiếu với v3 |
 | [v10 · Preflush + coil](docs/experiments/preflush-coil-hot-water.md) | v6 Rule | Pilot 2 ca −0,057% so với Rule sau bù nhiệt; bồn Phoenix 8 lệch 6,156 K | Chờ | Trượt tiêu chí hồi phục; đã nộp thử |
-| Geometry Prior + RLS | v6 Rule | Pilot so nền, RLS và RLS + prior trên cùng ca/seed | — | Đã giao chạy pilot |
+| [Geometry Prior + RLS](docs/experiments/v6-geometry-rls.md) | v6 Rule | Pilot 3 ca, điểm đã bù B−A +0,303%, C−A +0,165%, C−B -0,138% | — | Dừng vì phạt tiện nghi ở Denver |
 
 [Hướng đã dừng và kế hoạch](docs/experiments/README.md) · [Dữ liệu cho world model](docs/experiments/world-model-preflush.md)
 

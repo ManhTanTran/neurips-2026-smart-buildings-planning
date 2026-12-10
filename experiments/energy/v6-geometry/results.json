@@ -1,0 +1,4897 @@
+{
+  "manifest_sha256": "ca924a6c0132fe6055d8e1fd6b23fafd7deac66cebdd351dd73015bf350b5915",
+  "selected": null,
+  "scoring_end": 1152,
+  "decisions": {
+    "B": {
+      "changes_under_load": true,
+      "improves_scores": false,
+      "comfort": false,
+      "worst_case": true,
+      "recovery": true
+    },
+    "C": {
+      "changes_under_load": true,
+      "improves_scores": false,
+      "comfort": false,
+      "worst_case": true,
+      "recovery": true
+    }
+  },
+  "means": {
+    "A": {
+      "score_mean": 0.011653008971773328,
+      "score_adjusted_mean": 0.011653008971773328,
+      "comfort_in_shift": 4.3247015927438765e-05,
+      "comfort_occupied": 4.352602893342225e-05,
+      "score_total": 13.424266335482875,
+      "cost_currency": 365.17383909986046,
+      "carbon_kg": 1382.220143807276
+    },
+    "B": {
+      "score_mean": 0.011688339614450012,
+      "score_adjusted_mean": 0.011688339614450012,
+      "comfort_in_shift": 4.512643573676565e-05,
+      "comfort_occupied": 4.541757403184155e-05,
+      "score_total": 13.464967235846416,
+      "cost_currency": 366.3623545273052,
+      "carbon_kg": 1386.5385857965641
+    },
+    "C": {
+      "score_mean": 0.01167223047056188,
+      "score_adjusted_mean": 0.01167223047056188,
+      "comfort_in_shift": 4.5306633481758636e-05,
+      "comfort_occupied": 4.559893434293127e-05,
+      "score_total": 13.446409502087286,
+      "cost_currency": 365.6503572486884,
+      "carbon_kg": 1386.9965226188845
+    }
+  },
+  "mean_deltas": {
+    "B-A": {
+      "score_mean": 3.533064267668452e-05,
+      "score_adjusted_mean": 3.533064267668452e-05,
+      "comfort_in_shift": 1.8794198093268822e-06,
+      "comfort_occupied": 1.8915450984193028e-06,
+      "score_total": 0.04070090036354124,
+      "cost_currency": 1.1885154274447132,
+      "carbon_kg": 4.318441989288203
+    },
+    "C-A": {
+      "score_mean": 1.922149878855195e-05,
+      "score_adjusted_mean": 1.922149878855195e-05,
+      "comfort_in_shift": 2.0596175543198715e-06,
+      "comfort_occupied": 2.0729054095090208e-06,
+      "score_total": 0.022143166604411846,
+      "cost_currency": 0.4765181488279495,
+      "carbon_kg": 4.776378811608538
+    },
+    "C-B": {
+      "score_mean": -1.6109143888132574e-05,
+      "score_adjusted_mean": -1.6109143888132574e-05,
+      "comfort_in_shift": 1.8019774499298928e-07,
+      "comfort_occupied": 1.8136031108971794e-07,
+      "score_total": -0.01855773375912939,
+      "cost_currency": -0.7119972786167637,
+      "carbon_kg": 0.4579368223203346
+    }
+  },
+  "cases": [
+    {
+      "case": "building_train_8/denver_6",
+      "start": "2023-08-13 06:00",
+      "prior": {
+        "name": "fold_building_train_8",
+        "sha256": "8c4b9e5c4a5deaf082759449a05b8a0469c39250eb3e9f590a277e96c915ac32",
+        "training_buildings": [
+          "building_train_1",
+          "building_train_2",
+          "building_train_4",
+          "building_train_5",
+          "building_train_7"
+        ]
+      },
+      "arms": {
+        "A": {
+          "initial_sha256": "f69aac1f7effe3668b89d802b7c013cd59e932bb7759974c13b6f7cecd9c0078",
+          "occupancy_sha256": "22651a859f7dd66764927cecb336f32f32ebc0e9d3c7e9e2e81aeec872efbadf",
+          "action_sha256": "f48e795da161287d2935cdd231023d4210b38cad7408c9c3068a3bd6032d60d2",
+          "observation_sha256": "cf648668385261e8ca70d18bdb00e86de509a8b75a7716f7682310003b261b98",
+          "steps": 2016,
+          "parity_steps": 2016,
+          "reset_replay_steps": 288,
+          "seconds": 50.17330199999924
+        },
+        "B": {
+          "initial_sha256": "f69aac1f7effe3668b89d802b7c013cd59e932bb7759974c13b6f7cecd9c0078",
+          "occupancy_sha256": "22651a859f7dd66764927cecb336f32f32ebc0e9d3c7e9e2e81aeec872efbadf",
+          "action_sha256": "57fc5313e6cbf14c309a0c645d1e1454cb4e1c18f3e2ae2e4cca057f4aada0ea",
+          "observation_sha256": "04b58b93202f7ca7e0403c80671e03386596da4ac4b7eefe41b5d9e6cc4e701f",
+          "steps": 2016,
+          "parity_steps": 0,
+          "reset_replay_steps": 288,
+          "seconds": 57.511086200000136
+        },
+        "C": {
+          "initial_sha256": "f69aac1f7effe3668b89d802b7c013cd59e932bb7759974c13b6f7cecd9c0078",
+          "occupancy_sha256": "22651a859f7dd66764927cecb336f32f32ebc0e9d3c7e9e2e81aeec872efbadf",
+          "action_sha256": "0a8e08c8df86e211ed8b2c78b8e7420cb953507087394be39c4c2709b80edbad",
+          "observation_sha256": "f724da470dc2681c7df0bd845787a42fb668134e7428d8441229ed13b886c139",
+          "steps": 2016,
+          "parity_steps": 0,
+          "reset_replay_steps": 288,
+          "seconds": 57.83160649999991
+        }
+      },
+      "endpoints": {
+        "1152": {
+          "tank_k": {
+            "A": 328.87188950715387,
+            "B": 328.87188950715387,
+            "C": 328.87188950715387
+          },
+          "metrics": {
+            "full": {
+              "A": {
+                "steps": 1152,
+                "shift_steps": 468,
+                "occupied_steps": 465,
+                "comfort_in_shift": 4.16542497229481e-06,
+                "comfort_occupied": 4.192298681793486e-06,
+                "comfort_mean": 1.6922038949947667e-06,
+                "energy_mean": 0.0029780319261792304,
+                "carbon_mean": 0.0006999805453587114,
+                "score_mean": 0.0036797046805203434,
+                "fan_kwh": 64.3382147509257,
+                "cooling_kwh": 383.7695391221046,
+                "pump_kwh": 1.452608027345074e-08,
+                "gas_kwh": 3.446095649719238,
+                "reheat_kwh": 0.06835260287936347,
+                "cost_currency": 86.47237181523815,
+                "carbon_kg": 45.535999458283186,
+                "score_total": 4.239019791959436,
+                "preflush_steps": 117,
+                "preflush_ahu_steps": 294,
+                "tank_adjustment": {
+                  "gas_kwh": 0.0,
+                  "cost": 0.0,
+                  "carbon_kg": 0.0,
+                  "score": 0.0
+                },
+                "score_adjusted_mean": 0.0036797046805203434
+              },
+              "B": {
+                "steps": 1152,
+                "shift_steps": 468,
+                "occupied_steps": 465,
+                "comfort_in_shift": 1.226622113185053e-05,
+                "comfort_occupied": 1.2345358042378597e-05,
+                "comfort_mean": 4.9831523348142774e-06,
+                "energy_mean": 0.0029890908512874787,
+                "carbon_mean": 0.0007024014583066674,
+                "score_mean": 0.0036964754632814825,
+                "fan_kwh": 64.19923446909587,
+                "cooling_kwh": 385.55470059968036,
+                "pump_kwh": 2.3158112677871637e-08,
+                "gas_kwh": 3.45565443166097,
+                "reheat_kwh": 0.07872488246545702,
+                "cost_currency": 86.80548457731493,
+                "carbon_kg": 45.691642238991335,
+                "score_total": 4.258339733700268,
+                "preflush_steps": 119,
+                "preflush_ahu_steps": 296,
+                "tank_adjustment": {
+                  "gas_kwh": 0.0,
+                  "cost": 0.0,
+                  "carbon_kg": 0.0,
+                  "score": 0.0
+                },
+                "score_adjusted_mean": 0.0036964754632814825
+              },
+              "C": {
+                "steps": 1152,
+                "shift_steps": 468,
+                "occupied_steps": 465,
+                "comfort_in_shift": 1.5780688420946742e-05,
+                "comfort_occupied": 1.5882499313985108e-05,
+                "comfort_mean": 6.410904671009613e-06,
+                "energy_mean": 0.002970616567495199,
+                "carbon_mean": 0.000698467990918693,
+                "score_mean": 0.0036754954677336274,
+                "fan_kwh": 64.81669714101156,
+                "cooling_kwh": 382.18803583434226,
+                "pump_kwh": 1.1133114427745264e-07,
+                "gas_kwh": 3.5535990676879883,
+                "reheat_kwh": 0.175855878362049,
+                "cost_currency": 86.2417071586242,
+                "carbon_kg": 45.43574203539174,
+                "score_total": 4.234170778829139,
+                "preflush_steps": 123,
+                "preflush_ahu_steps": 299,
+                "tank_adjustment": {
+                  "gas_kwh": 0.0,
+                  "cost": 0.0,
+                  "carbon_kg": 0.0,
+                  "score": 0.0
+                },
+                "score_adjusted_mean": 0.0036754954677336274
+              }
+            },
+            "treatment": {
+              "A": {
+                "steps": 732,
+                "shift_steps": 312,
+                "occupied_steps": 310,
+                "comfort_in_shift": 5.3596295017016995e-06,
+                "comfort_occupied": 5.394207756551388e-06,
+                "comfort_mean": 2.284432246626954e-06,
+                "energy_mean": 0.003363305043659422,
+                "carbon_mean": 0.0007961851588095401,
+                "score_mean": 0.0041617746372268885,
+                "fan_kwh": 32.7155936164856,
+                "cooling_kwh": 288.3922498188019,
+                "pump_kwh": 1.452608027345074e-08,
+                "gas_kwh": 3.446095649719238,
+                "reheat_kwh": 0.06835260287936347,
+                "cost_currency": 62.21593989012763,
+                "carbon_kg": 32.92633169365581,
+                "score_total": 3.046419034450082,
+                "preflush_steps": 45,
+                "preflush_ahu_steps": 89
+              },
+              "B": {
+                "steps": 732,
+                "shift_steps": 312,
+                "occupied_steps": 310,
+                "comfort_in_shift": 1.7622038071498135e-05,
+                "comfort_occupied": 1.773572863970135e-05,
+                "comfort_mean": 7.511032620638549e-06,
+                "energy_mean": 0.003387803744046493,
+                "carbon_mean": 0.0008016346599275304,
+                "score_mean": 0.004196949439166849,
+                "fan_kwh": 32.9370806757609,
+                "cooling_kwh": 290.50537332550687,
+                "pump_kwh": 2.3158112677871637e-08,
+                "gas_kwh": 3.45565443166097,
+                "reheat_kwh": 0.07872488246545702,
+                "cost_currency": 62.674312059534714,
+                "carbon_kg": 33.14952180045657,
+                "score_total": 3.0721669894701336,
+                "preflush_steps": 47,
+                "preflush_ahu_steps": 91
+              },
+              "C": {
+                "steps": 732,
+                "shift_steps": 312,
+                "occupied_steps": 310,
+                "comfort_in_shift": 2.2888580092337808e-05,
+                "comfort_occupied": 2.3036248350998052e-05,
+                "comfort_mean": 9.75578823607841e-06,
+                "energy_mean": 0.0033547139555017676,
+                "carbon_mean": 0.0007945237901297784,
+                "score_mean": 0.004158993536696128,
+                "fan_kwh": 33.382730041503905,
+                "cooling_kwh": 286.9194755543868,
+                "pump_kwh": 1.1133114427745264e-07,
+                "gas_kwh": 3.5535990676879883,
+                "reheat_kwh": 0.175855878362049,
+                "cost_currency": 62.04028037597891,
+                "carbon_kg": 32.8557845458854,
+                "score_total": 3.0443832688615657,
+                "preflush_steps": 51,
+                "preflush_ahu_steps": 93
+              }
+            },
+            "recovery": {
+              "A": {
+                "steps": 420,
+                "shift_steps": 156,
+                "occupied_steps": 155,
+                "comfort_in_shift": 1.7770159134810314e-06,
+                "comfort_occupied": 1.7884805322776832e-06,
+                "comfort_mean": 6.600344821500974e-07,
+                "energy_mean": 0.0023065559214280385,
+                "carbon_mean": 0.000532309647630124,
+                "score_mean": 0.0028395256131175084,
+                "fan_kwh": 31.622621134440106,
+                "cooling_kwh": 95.37728930330276,
+                "pump_kwh": 0.0,
+                "gas_kwh": 0.0,
+                "reheat_kwh": 0.0,
+                "cost_currency": 24.25643192511052,
+                "carbon_kg": 12.609667764627375,
+                "score_total": 1.1926007575093536,
+                "preflush_steps": 72,
+                "preflush_ahu_steps": 205
+              },
+              "B": {
+                "steps": 420,
+                "shift_steps": 156,
+                "occupied_steps": 155,
+                "comfort_in_shift": 1.5545872525553233e-06,
+                "comfort_occupied": 1.5646168477330996e-06,
+                "comfort_mean": 5.774181223776915e-07,
+                "energy_mean": 0.002294191238193196,
+                "carbon_mean": 0.000529452164053163,
+                "score_mean": 0.002824220819595558,
+                "fan_kwh": 31.26215379333496,
+                "cooling_kwh": 95.04932727417349,
+                "pump_kwh": 0.0,
+                "gas_kwh": 0.0,
+                "reheat_kwh": 0.0,
+                "cost_currency": 24.131172517780215,
+                "carbon_kg": 12.542120438534766,
+                "score_total": 1.1861727442301344,
+                "preflush_steps": 72,
+                "preflush_ahu_steps": 205
+              },
+              "C": {
+                "steps": 420,
+                "shift_steps": 156,
+                "occupied_steps": 155,
+                "comfort_in_shift": 1.564905078164604e-06,
+                "comfort_occupied": 1.5750012399592143e-06,
+                "comfort_mean": 5.812504576039958e-07,
+                "energy_mean": 0.0023011896912551798,
+                "carbon_mean": 0.000531056455150801,
+                "score_mean": 0.0028328274046846976,
+                "fan_kwh": 31.43396709950765,
+                "cooling_kwh": 95.26856027995547,
+                "pump_kwh": 0.0,
+                "gas_kwh": 0.0,
+                "reheat_kwh": 0.0,
+                "cost_currency": 24.201426782645285,
+                "carbon_kg": 12.579957489506342,
+                "score_total": 1.189787509967573,
+                "preflush_steps": 72,
+                "preflush_ahu_steps": 206
+              }
+            }
+          },
+          "pairs": {
+            "B-A": {
+              "tank_gap_k": 0.0,
+              "zone_air_end_max_k": 0.00799560546875,
+              "actions": {
+                "full": {
+                  "steps": 1152,
+                  "changed": 551,
+                  "under_load": 547,
+                  "types_under_load": {
+                    "ahu_on": 58,
+                    "sat": 101,
+                    "static_pressure": 59,
+                    "recirculation": 89,
+                    "damper": 540,
+                    "pump_on": 0,
+                    "pump_pressure": 0,
+                    "water_setpoint": 0,
+                    "reheat_valve": 0
+                  }
+                },
+                "treatment": {
+                  "steps": 732,
+                  "changed": 365,
+                  "under_load": 361,
+                  "types_under_load": {
+                    "ahu_on": 41,
+                    "sat": 66,
+                    "static_pressure": 42,
+                    "recirculation": 55,
+                    "damper": 359,
+                    "pump_on": 0,
+                    "pump_pressure": 0,
+                    "water_setpoint": 0,
+                    "reheat_valve": 0
+                  }
+                },
+                "recovery": {
+                  "steps": 420,
+                  "changed": 186,
+                  "under_load": 186,
+                  "types_under_load": {
+                    "ahu_on": 17,
+                    "sat": 35,
+                    "static_pressure": 17,
+                    "recirculation": 34,
+                    "damper": 181,
+                    "pump_on": 0,
+                    "pump_pressure": 0,
+                    "water_setpoint": 0,
+                    "reheat_valve": 0
+                  }
+                }
+              }
+            },
+            "C-A": {
+              "tank_gap_k": 0.0,
+              "zone_air_end_max_k": 0.0035400390625,
+              "actions": {
+                "full": {
+                  "steps": 1152,
+                  "changed": 552,
+                  "under_load": 548,
+                  "types_under_load": {
+                    "ahu_on": 58,
+                    "sat": 125,
+                    "static_pressure": 59,
+                    "recirculation": 90,
+                    "damper": 542,
+                    "pump_on": 0,
+                    "pump_pressure": 0,
+                    "water_setpoint": 0,
+                    "reheat_valve": 0
+                  }
+                },
+                "treatment": {
+                  "steps": 732,
+                  "changed": 373,
+                  "under_load": 369,
+                  "types_under_load": {
+                    "ahu_on": 52,
+                    "sat": 102,
+                    "static_pressure": 53,
+                    "recirculation": 70,
+                    "damper": 367,
+                    "pump_on": 0,
+                    "pump_pressure": 0,
+                    "water_setpoint": 0,
+                    "reheat_valve": 0
+                  }
+                },
+                "recovery": {
+                  "steps": 420,
+                  "changed": 179,
+                  "under_load": 179,
+                  "types_under_load": {
+                    "ahu_on": 6,
+                    "sat": 23,
+                    "static_pressure": 6,
+                    "recirculation": 20,
+                    "damper": 175,
+                    "pump_on": 0,
+                    "pump_pressure": 0,
+                    "water_setpoint": 0,
+                    "reheat_valve": 0
+                  }
+                }
+              }
+            },
+            "C-B": {
+              "tank_gap_k": 0.0,
+              "zone_air_end_max_k": 0.00640869140625,
+              "actions": {
+                "full": {
+                  "steps": 1152,
+                  "changed": 545,
+                  "under_load": 543,
+                  "types_under_load": {
+                    "ahu_on": 57,
+                    "sat": 105,
+                    "static_pressure": 57,
+                    "recirculation": 69,
+                    "damper": 538,
+                    "pump_on": 0,
+                    "pump_pressure": 0,
+                    "water_setpoint": 0,
+                    "reheat_valve": 0
+                  }
+                },
+                "treatment": {
+                  "steps": 732,
+                  "changed": 363,
+                  "under_load": 361,
+                  "types_under_load": {
+                    "ahu_on": 45,
+                    "sat": 83,
+                    "static_pressure": 45,
+                    "recirculation": 47,
+                    "damper": 357,
+                    "pump_on": 0,
+                    "pump_pressure": 0,
+                    "water_setpoint": 0,
+                    "reheat_valve": 0
+                  }
+                },
+                "recovery": {
+                  "steps": 420,
+                  "changed": 182,
+                  "under_load": 182,
+                  "types_under_load": {
+                    "ahu_on": 12,
+                    "sat": 22,
+                    "static_pressure": 12,
+                    "recirculation": 22,
+                    "damper": 181,
+                    "pump_on": 0,
+                    "pump_pressure": 0,
+                    "water_setpoint": 0,
+                    "reheat_valve": 0
+                  }
+                }
+              }
+            }
+          }
+        },
+        "1440": {
+          "tank_k": {
+            "A": 326.2004600155691,
+            "B": 326.2004600155691,
+            "C": 326.2004600155691
+          },
+          "metrics": {
+            "full": {
+              "A": {
+                "steps": 1440,
+                "shift_steps": 624,
+                "occupied_steps": 620,
+                "comfort_in_shift": 3.6308145406739924e-06,
+                "comfort_occupied": 3.6542391506138245e-06,
+                "comfort_mean": 1.5733529676253964e-06,
+                "energy_mean": 0.0032812190042507917,
+                "carbon_mean": 0.00076911309826149,
+                "score_mean": 0.0040519054579009305,
+                "fan_kwh": 82.42456766382853,
+                "cooling_kwh": 535.1324210673968,
+                "pump_kwh": 1.452608027345074e-08,
+                "gas_kwh": 3.446095649719238,
+                "reheat_kwh": 0.06835260287936347,
+                "cost_currency": 118.94294774951413,
+                "carbon_kg": 62.551232361700386,
+                "score_total": 5.83474385937734,
+                "preflush_steps": 140,
+                "preflush_ahu_steps": 336,
+                "tank_adjustment": {
+                  "gas_kwh": 0.0,
+                  "cost": 0.0,
+                  "carbon_kg": 0.0,
+                  "score": 0.0
+                },
+                "score_adjusted_mean": 0.0040519054579009305
+              },
+              "B": {
+                "steps": 1440,
+                "shift_steps": 624,
+                "occupied_steps": 620,
+                "comfort_in_shift": 9.710057440907113e-06,
+                "comfort_occupied": 9.772702972783932e-06,
+                "comfort_mean": 4.207691557726416e-06,
+                "energy_mean": 0.00329091317085234,
+                "carbon_mean": 0.0007712372152814674,
+                "score_mean": 0.0040663580809551705,
+                "fan_kwh": 82.42731429290771,
+                "cooling_kwh": 536.9416518198749,
+                "pump_kwh": 2.3158112677871637e-08,
+                "gas_kwh": 3.45565443166097,
+                "reheat_kwh": 0.07872488246545702,
+                "cost_currency": 119.30341630219482,
+                "carbon_kg": 62.72185155679472,
+                "score_total": 5.8555556365754455,
+                "preflush_steps": 143,
+                "preflush_ahu_steps": 340,
+                "tank_adjustment": {
+                  "gas_kwh": 0.0,
+                  "cost": 0.0,
+                  "carbon_kg": 0.0,
+                  "score": 0.0
+                },
+                "score_adjusted_mean": 0.0040663580809551705
+              },
+              "C": {
+                "steps": 1440,
+                "shift_steps": 624,
+                "occupied_steps": 620,
+                "comfort_in_shift": 1.234257312089627e-05,
+                "comfort_occupied": 1.2422202624902052e-05,
+                "comfort_mean": 5.348448352388384e-06,
+                "energy_mean": 0.003275687306678365,
+                "carbon_mean": 0.0007679915684962504,
+                "score_mean": 0.004049027323000902,
+                "fan_kwh": 82.97476445261637,
+                "cooling_kwh": 533.5577379560768,
+                "pump_kwh": 1.1133114427745264e-07,
+                "gas_kwh": 3.5535990676879883,
+                "reheat_kwh": 0.175855878362049,
+                "cost_currency": 118.72516169666778,
+                "carbon_kg": 62.45804549905006,
+                "score_total": 5.8305993451213,
+                "preflush_steps": 148,
+                "preflush_ahu_steps": 342,
+                "tank_adjustment": {
+                  "gas_kwh": 0.0,
+                  "cost": 0.0,
+                  "carbon_kg": 0.0,
+                  "score": 0.0
+                },
+                "score_adjusted_mean": 0.004049027323000902
+              }
+            },
+            "treatment": {
+              "A": {
+                "steps": 732,
+                "shift_steps": 312,
+                "occupied_steps": 310,
+                "comfort_in_shift": 5.3596295017016995e-06,
+                "comfort_occupied": 5.394207756551388e-06,
+                "comfort_mean": 2.284432246626954e-06,
+                "energy_mean": 0.003363305043659422,
+                "carbon_mean": 0.0007961851588095401,
+                "score_mean": 0.0041617746372268885,
+                "fan_kwh": 32.7155936164856,
+                "cooling_kwh": 288.3922498188019,
+                "pump_kwh": 1.452608027345074e-08,
+                "gas_kwh": 3.446095649719238,
+                "reheat_kwh": 0.06835260287936347,
+                "cost_currency": 62.21593989012763,
+                "carbon_kg": 32.92633169365581,
+                "score_total": 3.046419034450082,
+                "preflush_steps": 45,
+                "preflush_ahu_steps": 89
+              },
+              "B": {
+                "steps": 732,
+                "shift_steps": 312,
+                "occupied_steps": 310,
+                "comfort_in_shift": 1.7622038071498135e-05,
+                "comfort_occupied": 1.773572863970135e-05,
+                "comfort_mean": 7.511032620638549e-06,
+                "energy_mean": 0.003387803744046493,
+                "carbon_mean": 0.0008016346599275304,
+                "score_mean": 0.004196949439166849,
+                "fan_kwh": 32.9370806757609,
+                "cooling_kwh": 290.50537332550687,
+                "pump_kwh": 2.3158112677871637e-08,
+                "gas_kwh": 3.45565443166097,
+                "reheat_kwh": 0.07872488246545702,
+                "cost_currency": 62.674312059534714,
+                "carbon_kg": 33.14952180045657,
+                "score_total": 3.0721669894701336,
+                "preflush_steps": 47,
+                "preflush_ahu_steps": 91
+              },
+              "C": {
+                "steps": 732,
+                "shift_steps": 312,
+                "occupied_steps": 310,
+                "comfort_in_shift": 2.2888580092337808e-05,
+                "comfort_occupied": 2.3036248350998052e-05,
+                "comfort_mean": 9.75578823607841e-06,
+                "energy_mean": 0.0033547139555017676,
+                "carbon_mean": 0.0007945237901297784,
+                "score_mean": 0.004158993536696128,
+                "fan_kwh": 33.382730041503905,
+                "cooling_kwh": 286.9194755543868,
+                "pump_kwh": 1.1133114427745264e-07,
+                "gas_kwh": 3.5535990676879883,
+                "reheat_kwh": 0.175855878362049,
+                "cost_currency": 62.04028037597891,
+                "carbon_kg": 32.8557845458854,
+                "score_total": 3.0443832688615657,
+                "preflush_steps": 51,
+                "preflush_ahu_steps": 93
+              }
+            },
+            "recovery": {
+              "A": {
+                "steps": 708,
+                "shift_steps": 312,
+                "occupied_steps": 310,
+                "comfort_in_shift": 1.9019995796462843e-06,
+                "comfort_occupied": 1.9142705446762604e-06,
+                "comfort_mean": 8.381693062848033e-07,
+                "energy_mean": 0.003196350387235088,
+                "carbon_mean": 0.0007411233407457091,
+                "score_mean": 0.0039383118996147715,
+                "fan_kwh": 49.708974047342934,
+                "cooling_kwh": 246.74017124859492,
+                "pump_kwh": 0.0,
+                "gas_kwh": 0.0,
+                "reheat_kwh": 0.0,
+                "cost_currency": 56.727007859386504,
+                "carbon_kg": 29.624900668044575,
+                "score_total": 2.7883248249272583,
+                "preflush_steps": 95,
+                "preflush_ahu_steps": 247
+              },
+              "B": {
+                "steps": 708,
+                "shift_steps": 312,
+                "occupied_steps": 310,
+                "comfort_in_shift": 1.7980768103160908e-06,
+                "comfort_occupied": 1.8096773058665172e-06,
+                "comfort_mean": 7.92372831664718e-07,
+                "energy_mean": 0.0031907381714482153,
+                "carbon_mean": 0.0007398093487829956,
+                "score_mean": 0.003931339897041401,
+                "fan_kwh": 49.49023361714681,
+                "cooling_kwh": 246.436278494368,
+                "pump_kwh": 0.0,
+                "gas_kwh": 0.0,
+                "reheat_kwh": 0.0,
+                "cost_currency": 56.629104242660105,
+                "carbon_kg": 29.57232975633815,
+                "score_total": 2.783388647105312,
+                "preflush_steps": 96,
+                "preflush_ahu_steps": 249
+              },
+              "C": {
+                "steps": 708,
+                "shift_steps": 312,
+                "occupied_steps": 310,
+                "comfort_in_shift": 1.79656614945473e-06,
+                "comfort_occupied": 1.808156898806051e-06,
+                "comfort_mean": 7.917071167088641e-07,
+                "energy_mean": 0.0031939817884033238,
+                "carbon_mean": 0.0007405599495192126,
+                "score_mean": 0.003935333441044822,
+                "fan_kwh": 49.592034411112465,
+                "cooling_kwh": 246.6382624016901,
+                "pump_kwh": 0.0,
+                "gas_kwh": 0.0,
+                "reheat_kwh": 0.0,
+                "cost_currency": 56.68488132068887,
+                "carbon_kg": 29.60226095316466,
+                "score_total": 2.786216076259734,
+                "preflush_steps": 97,
+                "preflush_ahu_steps": 249
+              }
+            }
+          },
+          "pairs": {
+            "B-A": {
+              "tank_gap_k": 0.0,
+              "zone_air_end_max_k": 0.12969970703125,
+              "actions": {
+                "full": {
+                  "steps": 1440,
+                  "changed": 744,
+                  "under_load": 740,
+                  "types_under_load": {
+                    "ahu_on": 85,
+                    "sat": 106,
+                    "static_pressure": 86,
+                    "recirculation": 116,
+                    "damper": 733,
+                    "pump_on": 0,
+                    "pump_pressure": 0,
+                    "water_setpoint": 0,
+                    "reheat_valve": 0
+                  }
+                },
+                "treatment": {
+                  "steps": 732,
+                  "changed": 365,
+                  "under_load": 361,
+                  "types_under_load": {
+                    "ahu_on": 41,
+                    "sat": 66,
+                    "static_pressure": 42,
+                    "recirculation": 55,
+                    "damper": 359,
+                    "pump_on": 0,
+                    "pump_pressure": 0,
+                    "water_setpoint": 0,
+                    "reheat_valve": 0
+                  }
+                },
+                "recovery": {
+                  "steps": 708,
+                  "changed": 379,
+                  "under_load": 379,
+                  "types_under_load": {
+                    "ahu_on": 44,
+                    "sat": 40,
+                    "static_pressure": 44,
+                    "recirculation": 61,
+                    "damper": 374,
+                    "pump_on": 0,
+                    "pump_pressure": 0,
+                    "water_setpoint": 0,
+                    "reheat_valve": 0
+                  }
+                }
+              }
+            },
+            "C-A": {
+              "tank_gap_k": 0.0,
+              "zone_air_end_max_k": 0.051849365234375,
+              "actions": {
+                "full": {
+                  "steps": 1440,
+                  "changed": 738,
+                  "under_load": 734,
+                  "types_under_load": {
+                    "ahu_on": 79,
+                    "sat": 130,
+                    "static_pressure": 80,
+                    "recirculation": 111,
+                    "damper": 728,
+                    "pump_on": 0,
+                    "pump_pressure": 0,
+                    "water_setpoint": 0,
+                    "reheat_valve": 0
+                  }
+                },
+                "treatment": {
+                  "steps": 732,
+                  "changed": 373,
+                  "under_load": 369,
+                  "types_under_load": {
+                    "ahu_on": 52,
+                    "sat": 102,
+                    "static_pressure": 53,
+                    "recirculation": 70,
+                    "damper": 367,
+                    "pump_on": 0,
+                    "pump_pressure": 0,
+                    "water_setpoint": 0,
+                    "reheat_valve": 0
+                  }
+                },
+                "recovery": {
+                  "steps": 708,
+                  "changed": 365,
+                  "under_load": 365,
+                  "types_under_load": {
+                    "ahu_on": 27,
+                    "sat": 28,
+                    "static_pressure": 27,
+                    "recirculation": 41,
+                    "damper": 361,
+                    "pump_on": 0,
+                    "pump_pressure": 0,
+                    "water_setpoint": 0,
+                    "reheat_valve": 0
+                  }
+                }
+              }
+            },
+            "C-B": {
+              "tank_gap_k": 0.0,
+              "zone_air_end_max_k": 0.077850341796875,
+              "actions": {
+                "full": {
+                  "steps": 1440,
+                  "changed": 739,
+                  "under_load": 737,
+                  "types_under_load": {
+                    "ahu_on": 84,
+                    "sat": 105,
+                    "static_pressure": 84,
+                    "recirculation": 96,
+                    "damper": 732,
+                    "pump_on": 0,
+                    "pump_pressure": 0,
+                    "water_setpoint": 0,
+                    "reheat_valve": 0
+                  }
+                },
+                "treatment": {
+                  "steps": 732,
+                  "changed": 363,
+                  "under_load": 361,
+                  "types_under_load": {
+                    "ahu_on": 45,
+                    "sat": 83,
+                    "static_pressure": 45,
+                    "recirculation": 47,
+                    "damper": 357,
+                    "pump_on": 0,
+                    "pump_pressure": 0,
+                    "water_setpoint": 0,
+                    "reheat_valve": 0
+                  }
+                },
+                "recovery": {
+                  "steps": 708,
+                  "changed": 376,
+                  "under_load": 376,
+                  "types_under_load": {
+                    "ahu_on": 39,
+                    "sat": 22,
+                    "static_pressure": 39,
+                    "recirculation": 49,
+                    "damper": 375,
+                    "pump_on": 0,
+                    "pump_pressure": 0,
+                    "water_setpoint": 0,
+                    "reheat_valve": 0
+                  }
+                }
+              }
+            }
+          }
+        },
+        "1728": {
+          "tank_k": {
+            "A": 323.7925057408699,
+            "B": 323.7925057408699,
+            "C": 323.7925057408699
+          },
+          "metrics": {
+            "full": {
+              "A": {
+                "steps": 1728,
+                "shift_steps": 780,
+                "occupied_steps": 775,
+                "comfort_in_shift": 3.1112355820648815e-06,
+                "comfort_occupied": 3.1313080696911064e-06,
+                "comfort_mean": 1.4043771724598426e-06,
+                "energy_mean": 0.0032619407205048546,
+                "carbon_mean": 0.0007634565161694169,
+                "score_mean": 0.004026801614238003,
+                "fan_kwh": 95.78977346928914,
+                "cooling_kwh": 640.3992507155488,
+                "pump_kwh": 1.452608027345074e-08,
+                "gas_kwh": 3.446095649719238,
+                "reheat_kwh": 0.06835260287936347,
+                "cost_currency": 142.25153540773317,
+                "carbon_kg": 74.52469705976546,
+                "score_total": 6.95831318940327,
+                "preflush_steps": 140,
+                "preflush_ahu_steps": 336,
+                "tank_adjustment": {
+                  "gas_kwh": 0.0,
+                  "cost": 0.0,
+                  "carbon_kg": 0.0,
+                  "score": 0.0
+                },
+                "score_adjusted_mean": 0.004026801614238003
+              },
+              "B": {
+                "steps": 1728,
+                "shift_steps": 780,
+                "occupied_steps": 775,
+                "comfort_in_shift": 7.968309232047394e-06,
+                "comfort_occupied": 8.019717678705764e-06,
+                "comfort_mean": 3.5968062505769497e-06,
+                "energy_mean": 0.003266775616121878,
+                "carbon_mean": 0.0007644663882863959,
+                "score_mean": 0.0040348388082983785,
+                "fan_kwh": 95.73655804697673,
+                "cooling_kwh": 641.5326357784271,
+                "pump_kwh": 2.3158112677871637e-08,
+                "gas_kwh": 3.45565443166097,
+                "reheat_kwh": 0.07872488246545702,
+                "cost_currency": 142.4701659528073,
+                "carbon_kg": 74.62092959252186,
+                "score_total": 6.972201460739598,
+                "preflush_steps": 143,
+                "preflush_ahu_steps": 340,
+                "tank_adjustment": {
+                  "gas_kwh": 0.0,
+                  "cost": 0.0,
+                  "carbon_kg": 0.0,
+                  "score": 0.0
+                },
+                "score_adjusted_mean": 0.0040348388082983785
+              },
+              "C": {
+                "steps": 1728,
+                "shift_steps": 780,
+                "occupied_steps": 775,
+                "comfort_in_shift": 1.0075495967280052e-05,
+                "comfort_occupied": 1.0140499167068954e-05,
+                "comfort_mean": 4.547966929675024e-06,
+                "energy_mean": 0.003256566978869294,
+                "carbon_mean": 0.0007623424380418094,
+                "score_mean": 0.004023457385318141,
+                "fan_kwh": 96.2985125096639,
+                "cooling_kwh": 638.6927265685499,
+                "pump_kwh": 1.1133114427745264e-07,
+                "gas_kwh": 3.5535990676879883,
+                "reheat_kwh": 0.175855878362049,
+                "cost_currency": 142.00092107232194,
+                "carbon_kg": 74.41396381019149,
+                "score_total": 6.952534361829748,
+                "preflush_steps": 148,
+                "preflush_ahu_steps": 342,
+                "tank_adjustment": {
+                  "gas_kwh": 0.0,
+                  "cost": 0.0,
+                  "carbon_kg": 0.0,
+                  "score": 0.0
+                },
+                "score_adjusted_mean": 0.004023457385318141
+              }
+            },
+            "treatment": {
+              "A": {
+                "steps": 732,
+                "shift_steps": 312,
+                "occupied_steps": 310,
+                "comfort_in_shift": 5.3596295017016995e-06,
+                "comfort_occupied": 5.394207756551388e-06,
+                "comfort_mean": 2.284432246626954e-06,
+                "energy_mean": 0.003363305043659422,
+                "carbon_mean": 0.0007961851588095401,
+                "score_mean": 0.0041617746372268885,
+                "fan_kwh": 32.7155936164856,
+                "cooling_kwh": 288.3922498188019,
+                "pump_kwh": 1.452608027345074e-08,
+                "gas_kwh": 3.446095649719238,
+                "reheat_kwh": 0.06835260287936347,
+                "cost_currency": 62.21593989012763,
+                "carbon_kg": 32.92633169365581,
+                "score_total": 3.046419034450082,
+                "preflush_steps": 45,
+                "preflush_ahu_steps": 89
+              },
+              "B": {
+                "steps": 732,
+                "shift_steps": 312,
+                "occupied_steps": 310,
+                "comfort_in_shift": 1.7622038071498135e-05,
+                "comfort_occupied": 1.773572863970135e-05,
+                "comfort_mean": 7.511032620638549e-06,
+                "energy_mean": 0.003387803744046493,
+                "carbon_mean": 0.0008016346599275304,
+                "score_mean": 0.004196949439166849,
+                "fan_kwh": 32.9370806757609,
+                "cooling_kwh": 290.50537332550687,
+                "pump_kwh": 2.3158112677871637e-08,
+                "gas_kwh": 3.45565443166097,
+                "reheat_kwh": 0.07872488246545702,
+                "cost_currency": 62.674312059534714,
+                "carbon_kg": 33.14952180045657,
+                "score_total": 3.0721669894701336,
+                "preflush_steps": 47,
+                "preflush_ahu_steps": 91
+              },
+              "C": {
+                "steps": 732,
+                "shift_steps": 312,
+                "occupied_steps": 310,
+                "comfort_in_shift": 2.2888580092337808e-05,
+                "comfort_occupied": 2.3036248350998052e-05,
+                "comfort_mean": 9.75578823607841e-06,
+                "energy_mean": 0.0033547139555017676,
+                "carbon_mean": 0.0007945237901297784,
+                "score_mean": 0.004158993536696128,
+                "fan_kwh": 33.382730041503905,
+                "cooling_kwh": 286.9194755543868,
+                "pump_kwh": 1.1133114427745264e-07,
+                "gas_kwh": 3.5535990676879883,
+                "reheat_kwh": 0.175855878362049,
+                "cost_currency": 62.04028037597891,
+                "carbon_kg": 32.8557845458854,
+                "score_total": 3.0443832688615657,
+                "preflush_steps": 51,
+                "preflush_ahu_steps": 93
+              }
+            },
+            "recovery": {
+              "A": {
+                "steps": 996,
+                "shift_steps": 468,
+                "occupied_steps": 465,
+                "comfort_in_shift": 1.6123063023070035e-06,
+                "comfort_occupied": 1.6227082784509196e-06,
+                "comfort_mean": 7.575897083129293e-07,
+                "energy_mean": 0.003187444049270775,
+                "carbon_mean": 0.0007394029354339047,
+                "score_mean": 0.003927604573246173,
+                "fan_kwh": 63.074179852803546,
+                "cooling_kwh": 352.0070008967469,
+                "pump_kwh": 0.0,
+                "gas_kwh": 0.0,
+                "reheat_kwh": 0.0,
+                "cost_currency": 80.03559551760554,
+                "carbon_kg": 41.59836536610965,
+                "score_total": 3.9118941549531883,
+                "preflush_steps": 95,
+                "preflush_ahu_steps": 247
+              },
+              "B": {
+                "steps": 996,
+                "shift_steps": 468,
+                "occupied_steps": 465,
+                "comfort_in_shift": 1.5324900057469045e-06,
+                "comfort_occupied": 1.5423770380420458e-06,
+                "comfort_mean": 7.200856653509552e-07,
+                "energy_mean": 0.0031778272329483657,
+                "carbon_mean": 0.0007371499476826705,
+                "score_mean": 0.003915697260310707,
+                "fan_kwh": 62.79947737121582,
+                "cooling_kwh": 351.0272624529203,
+                "pump_kwh": 0.0,
+                "gas_kwh": 0.0,
+                "reheat_kwh": 0.0,
+                "cost_currency": 79.79585389327258,
+                "carbon_kg": 41.47140779206529,
+                "score_total": 3.900034471269464,
+                "preflush_steps": 96,
+                "preflush_ahu_steps": 249
+              },
+              "C": {
+                "steps": 996,
+                "shift_steps": 468,
+                "occupied_steps": 465,
+                "comfort_in_shift": 1.533439883908217e-06,
+                "comfort_occupied": 1.5433330444495603e-06,
+                "comfort_mean": 7.2053199364362e-07,
+                "energy_mean": 0.003184434863512898,
+                "carbon_mean": 0.0007386910828928199,
+                "score_mean": 0.003923846478883717,
+                "fan_kwh": 62.915782468159996,
+                "cooling_kwh": 351.7732510141631,
+                "pump_kwh": 0.0,
+                "gas_kwh": 0.0,
+                "reheat_kwh": 0.0,
+                "cost_currency": 79.96064069634303,
+                "carbon_kg": 41.55817926430609,
+                "score_total": 3.9081510929681826,
+                "preflush_steps": 97,
+                "preflush_ahu_steps": 249
+              }
+            }
+          },
+          "pairs": {
+            "B-A": {
+              "tank_gap_k": 0.0,
+              "zone_air_end_max_k": 0.307708740234375,
+              "actions": {
+                "full": {
+                  "steps": 1728,
+                  "changed": 900,
+                  "under_load": 896,
+                  "types_under_load": {
+                    "ahu_on": 85,
+                    "sat": 129,
+                    "static_pressure": 86,
+                    "recirculation": 120,
+                    "damper": 889,
+                    "pump_on": 0,
+                    "pump_pressure": 0,
+                    "water_setpoint": 0,
+                    "reheat_valve": 0
+                  }
+                },
+                "treatment": {
+                  "steps": 732,
+                  "changed": 365,
+                  "under_load": 361,
+                  "types_under_load": {
+                    "ahu_on": 41,
+                    "sat": 66,
+                    "static_pressure": 42,
+                    "recirculation": 55,
+                    "damper": 359,
+                    "pump_on": 0,
+                    "pump_pressure": 0,
+                    "water_setpoint": 0,
+                    "reheat_valve": 0
+                  }
+                },
+                "recovery": {
+                  "steps": 996,
+                  "changed": 535,
+                  "under_load": 535,
+                  "types_under_load": {
+                    "ahu_on": 44,
+                    "sat": 63,
+                    "static_pressure": 44,
+                    "recirculation": 65,
+                    "damper": 530,
+                    "pump_on": 0,
+                    "pump_pressure": 0,
+                    "water_setpoint": 0,
+                    "reheat_valve": 0
+                  }
+                }
+              }
+            },
+            "C-A": {
+              "tank_gap_k": 0.0,
+              "zone_air_end_max_k": 0.00164794921875,
+              "actions": {
+                "full": {
+                  "steps": 1728,
+                  "changed": 894,
+                  "under_load": 890,
+                  "types_under_load": {
+                    "ahu_on": 79,
+                    "sat": 135,
+                    "static_pressure": 80,
+                    "recirculation": 113,
+                    "damper": 884,
+                    "pump_on": 0,
+                    "pump_pressure": 0,
+                    "water_setpoint": 0,
+                    "reheat_valve": 0
+                  }
+                },
+                "treatment": {
+                  "steps": 732,
+                  "changed": 373,
+                  "under_load": 369,
+                  "types_under_load": {
+                    "ahu_on": 52,
+                    "sat": 102,
+                    "static_pressure": 53,
+                    "recirculation": 70,
+                    "damper": 367,
+                    "pump_on": 0,
+                    "pump_pressure": 0,
+                    "water_setpoint": 0,
+                    "reheat_valve": 0
+                  }
+                },
+                "recovery": {
+                  "steps": 996,
+                  "changed": 521,
+                  "under_load": 521,
+                  "types_under_load": {
+                    "ahu_on": 27,
+                    "sat": 33,
+                    "static_pressure": 27,
+                    "recirculation": 43,
+                    "damper": 517,
+                    "pump_on": 0,
+                    "pump_pressure": 0,
+                    "water_setpoint": 0,
+                    "reheat_valve": 0
+                  }
+                }
+              }
+            },
+            "C-B": {
+              "tank_gap_k": 0.0,
+              "zone_air_end_max_k": 0.307861328125,
+              "actions": {
+                "full": {
+                  "steps": 1728,
+                  "changed": 895,
+                  "under_load": 893,
+                  "types_under_load": {
+                    "ahu_on": 84,
+                    "sat": 125,
+                    "static_pressure": 84,
+                    "recirculation": 100,
+                    "damper": 888,
+                    "pump_on": 0,
+                    "pump_pressure": 0,
+                    "water_setpoint": 0,
+                    "reheat_valve": 0
+                  }
+                },
+                "treatment": {
+                  "steps": 732,
+                  "changed": 363,
+                  "under_load": 361,
+                  "types_under_load": {
+                    "ahu_on": 45,
+                    "sat": 83,
+                    "static_pressure": 45,
+                    "recirculation": 47,
+                    "damper": 357,
+                    "pump_on": 0,
+                    "pump_pressure": 0,
+                    "water_setpoint": 0,
+                    "reheat_valve": 0
+                  }
+                },
+                "recovery": {
+                  "steps": 996,
+                  "changed": 532,
+                  "under_load": 532,
+                  "types_under_load": {
+                    "ahu_on": 39,
+                    "sat": 42,
+                    "static_pressure": 39,
+                    "recirculation": 53,
+                    "damper": 531,
+                    "pump_on": 0,
+                    "pump_pressure": 0,
+                    "water_setpoint": 0,
+                    "reheat_valve": 0
+                  }
+                }
+              }
+            }
+          }
+        },
+        "2016": {
+          "tank_k": {
+            "A": 321.80699693936265,
+            "B": 321.80699693936265,
+            "C": 321.80699693936265
+          },
+          "metrics": {
+            "full": {
+              "A": {
+                "steps": 2016,
+                "shift_steps": 780,
+                "occupied_steps": 775,
+                "comfort_in_shift": 3.1112355820648815e-06,
+                "comfort_occupied": 3.1313080696911064e-06,
+                "comfort_mean": 1.2037518621084366e-06,
+                "energy_mean": 0.0027959491890041615,
+                "carbon_mean": 0.000654391299573786,
+                "score_mean": 0.0034515442407754317,
+                "fan_kwh": 95.78977346928914,
+                "cooling_kwh": 640.3992507155488,
+                "pump_kwh": 1.452608027345074e-08,
+                "gas_kwh": 3.446095649719238,
+                "reheat_kwh": 0.06835260287936347,
+                "cost_currency": 142.25153540773317,
+                "carbon_kg": 74.52469705976546,
+                "score_total": 6.95831318940327,
+                "preflush_steps": 140,
+                "preflush_ahu_steps": 336,
+                "tank_adjustment": {
+                  "gas_kwh": 0.0,
+                  "cost": 0.0,
+                  "carbon_kg": 0.0,
+                  "score": 0.0
+                },
+                "score_adjusted_mean": 0.0034515442407754317
+              },
+              "B": {
+                "steps": 2016,
+                "shift_steps": 780,
+                "occupied_steps": 775,
+                "comfort_in_shift": 7.968309232047394e-06,
+                "comfort_occupied": 8.019717678705764e-06,
+                "comfort_mean": 3.0829767862088138e-06,
+                "energy_mean": 0.0028000933852473232,
+                "carbon_mean": 0.0006552569042454823,
+                "score_mean": 0.0034584332642557526,
+                "fan_kwh": 95.73655804697673,
+                "cooling_kwh": 641.5326357784271,
+                "pump_kwh": 2.3158112677871637e-08,
+                "gas_kwh": 3.45565443166097,
+                "reheat_kwh": 0.07872488246545702,
+                "cost_currency": 142.4701659528073,
+                "carbon_kg": 74.62092959252186,
+                "score_total": 6.972201460739598,
+                "preflush_steps": 143,
+                "preflush_ahu_steps": 340,
+                "tank_adjustment": {
+                  "gas_kwh": 0.0,
+                  "cost": 0.0,
+                  "carbon_kg": 0.0,
+                  "score": 0.0
+                },
+                "score_adjusted_mean": 0.0034584332642557526
+              },
+              "C": {
+                "steps": 2016,
+                "shift_steps": 780,
+                "occupied_steps": 775,
+                "comfort_in_shift": 1.0075495967280052e-05,
+                "comfort_occupied": 1.0140499167068954e-05,
+                "comfort_mean": 3.898257368292878e-06,
+                "energy_mean": 0.002791343124745109,
+                "carbon_mean": 0.0006534363754644079,
+                "score_mean": 0.003448677758844121,
+                "fan_kwh": 96.2985125096639,
+                "cooling_kwh": 638.6927265685499,
+                "pump_kwh": 1.1133114427745264e-07,
+                "gas_kwh": 3.5535990676879883,
+                "reheat_kwh": 0.175855878362049,
+                "cost_currency": 142.00092107232194,
+                "carbon_kg": 74.41396381019149,
+                "score_total": 6.952534361829748,
+                "preflush_steps": 148,
+                "preflush_ahu_steps": 342,
+                "tank_adjustment": {
+                  "gas_kwh": 0.0,
+                  "cost": 0.0,
+                  "carbon_kg": 0.0,
+                  "score": 0.0
+                },
+                "score_adjusted_mean": 0.003448677758844121
+              }
+            },
+            "treatment": {
+              "A": {
+                "steps": 732,
+                "shift_steps": 312,
+                "occupied_steps": 310,
+                "comfort_in_shift": 5.3596295017016995e-06,
+                "comfort_occupied": 5.394207756551388e-06,
+                "comfort_mean": 2.284432246626954e-06,
+                "energy_mean": 0.003363305043659422,
+                "carbon_mean": 0.0007961851588095401,
+                "score_mean": 0.0041617746372268885,
+                "fan_kwh": 32.7155936164856,
+                "cooling_kwh": 288.3922498188019,
+                "pump_kwh": 1.452608027345074e-08,
+                "gas_kwh": 3.446095649719238,
+                "reheat_kwh": 0.06835260287936347,
+                "cost_currency": 62.21593989012763,
+                "carbon_kg": 32.92633169365581,
+                "score_total": 3.046419034450082,
+                "preflush_steps": 45,
+                "preflush_ahu_steps": 89
+              },
+              "B": {
+                "steps": 732,
+                "shift_steps": 312,
+                "occupied_steps": 310,
+                "comfort_in_shift": 1.7622038071498135e-05,
+                "comfort_occupied": 1.773572863970135e-05,
+                "comfort_mean": 7.511032620638549e-06,
+                "energy_mean": 0.003387803744046493,
+                "carbon_mean": 0.0008016346599275304,
+                "score_mean": 0.004196949439166849,
+                "fan_kwh": 32.9370806757609,
+                "cooling_kwh": 290.50537332550687,
+                "pump_kwh": 2.3158112677871637e-08,
+                "gas_kwh": 3.45565443166097,
+                "reheat_kwh": 0.07872488246545702,
+                "cost_currency": 62.674312059534714,
+                "carbon_kg": 33.14952180045657,
+                "score_total": 3.0721669894701336,
+                "preflush_steps": 47,
+                "preflush_ahu_steps": 91
+              },
+              "C": {
+                "steps": 732,
+                "shift_steps": 312,
+                "occupied_steps": 310,
+                "comfort_in_shift": 2.2888580092337808e-05,
+                "comfort_occupied": 2.3036248350998052e-05,
+                "comfort_mean": 9.75578823607841e-06,
+                "energy_mean": 0.0033547139555017676,
+                "carbon_mean": 0.0007945237901297784,
+                "score_mean": 0.004158993536696128,
+                "fan_kwh": 33.382730041503905,
+                "cooling_kwh": 286.9194755543868,
+                "pump_kwh": 1.1133114427745264e-07,
+                "gas_kwh": 3.5535990676879883,
+                "reheat_kwh": 0.175855878362049,
+                "cost_currency": 62.04028037597891,
+                "carbon_kg": 32.8557845458854,
+                "score_total": 3.0443832688615657,
+                "preflush_steps": 51,
+                "preflush_ahu_steps": 93
+              }
+            },
+            "recovery": {
+              "A": {
+                "steps": 1284,
+                "shift_steps": 468,
+                "occupied_steps": 465,
+                "comfort_in_shift": 1.6123063023070035e-06,
+                "comfort_occupied": 1.6227082784509196e-06,
+                "comfort_mean": 5.876630447661041e-07,
+                "energy_mean": 0.0024725033279390128,
+                "carbon_mean": 0.0005735555480468606,
+                "score_mean": 0.003046646538125536,
+                "fan_kwh": 63.074179852803546,
+                "cooling_kwh": 352.0070008967469,
+                "pump_kwh": 0.0,
+                "gas_kwh": 0.0,
+                "reheat_kwh": 0.0,
+                "cost_currency": 80.03559551760554,
+                "carbon_kg": 41.59836536610965,
+                "score_total": 3.9118941549531883,
+                "preflush_steps": 95,
+                "preflush_ahu_steps": 247
+              },
+              "B": {
+                "steps": 1284,
+                "shift_steps": 468,
+                "occupied_steps": 465,
+                "comfort_in_shift": 1.5324900057469045e-06,
+                "comfort_occupied": 1.5423770380420458e-06,
+                "comfort_mean": 5.585711235899933e-07,
+                "energy_mean": 0.002465043554530041,
+                "carbon_mean": 0.0005718079033426323,
+                "score_mean": 0.0030374100243531653,
+                "fan_kwh": 62.79947737121582,
+                "cooling_kwh": 351.0272624529203,
+                "pump_kwh": 0.0,
+                "gas_kwh": 0.0,
+                "reheat_kwh": 0.0,
+                "cost_currency": 79.79585389327258,
+                "carbon_kg": 41.47140779206529,
+                "score_total": 3.900034471269464,
+                "preflush_steps": 96,
+                "preflush_ahu_steps": 249
+              },
+              "C": {
+                "steps": 1284,
+                "shift_steps": 468,
+                "occupied_steps": 465,
+                "comfort_in_shift": 1.533439883908217e-06,
+                "comfort_occupied": 1.5433330444495603e-06,
+                "comfort_mean": 5.589173408637426e-07,
+                "energy_mean": 0.002470169099734304,
+                "carbon_mean": 0.0005730033633654583,
+                "score_mean": 0.0030437313808163416,
+                "fan_kwh": 62.915782468159996,
+                "cooling_kwh": 351.7732510141631,
+                "pump_kwh": 0.0,
+                "gas_kwh": 0.0,
+                "reheat_kwh": 0.0,
+                "cost_currency": 79.96064069634303,
+                "carbon_kg": 41.55817926430609,
+                "score_total": 3.9081510929681826,
+                "preflush_steps": 97,
+                "preflush_ahu_steps": 249
+              }
+            }
+          },
+          "pairs": {
+            "B-A": {
+              "tank_gap_k": 0.0,
+              "zone_air_end_max_k": 0.082672119140625,
+              "actions": {
+                "full": {
+                  "steps": 2016,
+                  "changed": 900,
+                  "under_load": 896,
+                  "types_under_load": {
+                    "ahu_on": 85,
+                    "sat": 129,
+                    "static_pressure": 86,
+                    "recirculation": 120,
+                    "damper": 889,
+                    "pump_on": 0,
+                    "pump_pressure": 0,
+                    "water_setpoint": 0,
+                    "reheat_valve": 0
+                  }
+                },
+                "treatment": {
+                  "steps": 732,
+                  "changed": 365,
+                  "under_load": 361,
+                  "types_under_load": {
+                    "ahu_on": 41,
+                    "sat": 66,
+                    "static_pressure": 42,
+                    "recirculation": 55,
+                    "damper": 359,
+                    "pump_on": 0,
+                    "pump_pressure": 0,
+                    "water_setpoint": 0,
+                    "reheat_valve": 0
+                  }
+                },
+                "recovery": {
+                  "steps": 1284,
+                  "changed": 535,
+                  "under_load": 535,
+                  "types_under_load": {
+                    "ahu_on": 44,
+                    "sat": 63,
+                    "static_pressure": 44,
+                    "recirculation": 65,
+                    "damper": 530,
+                    "pump_on": 0,
+                    "pump_pressure": 0,
+                    "water_setpoint": 0,
+                    "reheat_valve": 0
+                  }
+                }
+              }
+            },
+            "C-A": {
+              "tank_gap_k": 0.0,
+              "zone_air_end_max_k": 0.00048828125,
+              "actions": {
+                "full": {
+                  "steps": 2016,
+                  "changed": 894,
+                  "under_load": 890,
+                  "types_under_load": {
+                    "ahu_on": 79,
+                    "sat": 135,
+                    "static_pressure": 80,
+                    "recirculation": 113,
+                    "damper": 884,
+                    "pump_on": 0,
+                    "pump_pressure": 0,
+                    "water_setpoint": 0,
+                    "reheat_valve": 0
+                  }
+                },
+                "treatment": {
+                  "steps": 732,
+                  "changed": 373,
+                  "under_load": 369,
+                  "types_under_load": {
+                    "ahu_on": 52,
+                    "sat": 102,
+                    "static_pressure": 53,
+                    "recirculation": 70,
+                    "damper": 367,
+                    "pump_on": 0,
+                    "pump_pressure": 0,
+                    "water_setpoint": 0,
+                    "reheat_valve": 0
+                  }
+                },
+                "recovery": {
+                  "steps": 1284,
+                  "changed": 521,
+                  "under_load": 521,
+                  "types_under_load": {
+                    "ahu_on": 27,
+                    "sat": 33,
+                    "static_pressure": 27,
+                    "recirculation": 43,
+                    "damper": 517,
+                    "pump_on": 0,
+                    "pump_pressure": 0,
+                    "water_setpoint": 0,
+                    "reheat_valve": 0
+                  }
+                }
+              }
+            },
+            "C-B": {
+              "tank_gap_k": 0.0,
+              "zone_air_end_max_k": 0.082977294921875,
+              "actions": {
+                "full": {
+                  "steps": 2016,
+                  "changed": 895,
+                  "under_load": 893,
+                  "types_under_load": {
+                    "ahu_on": 84,
+                    "sat": 125,
+                    "static_pressure": 84,
+                    "recirculation": 100,
+                    "damper": 888,
+                    "pump_on": 0,
+                    "pump_pressure": 0,
+                    "water_setpoint": 0,
+                    "reheat_valve": 0
+                  }
+                },
+                "treatment": {
+                  "steps": 732,
+                  "changed": 363,
+                  "under_load": 361,
+                  "types_under_load": {
+                    "ahu_on": 45,
+                    "sat": 83,
+                    "static_pressure": 45,
+                    "recirculation": 47,
+                    "damper": 357,
+                    "pump_on": 0,
+                    "pump_pressure": 0,
+                    "water_setpoint": 0,
+                    "reheat_valve": 0
+                  }
+                },
+                "recovery": {
+                  "steps": 1284,
+                  "changed": 532,
+                  "under_load": 532,
+                  "types_under_load": {
+                    "ahu_on": 39,
+                    "sat": 42,
+                    "static_pressure": 39,
+                    "recirculation": 53,
+                    "damper": 531,
+                    "pump_on": 0,
+                    "pump_pressure": 0,
+                    "water_setpoint": 0,
+                    "reheat_valve": 0
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "case": "building_train_8/phoenix_4",
+      "start": "2023-06-04 06:00",
+      "prior": {
+        "name": "fold_building_train_8",
+        "sha256": "8c4b9e5c4a5deaf082759449a05b8a0469c39250eb3e9f590a277e96c915ac32",
+        "training_buildings": [
+          "building_train_1",
+          "building_train_2",
+          "building_train_4",
+          "building_train_5",
+          "building_train_7"
+        ]
+      },
+      "arms": {
+        "A": {
+          "initial_sha256": "1975db42ae9f6ab80b1b527045b0376bb73edc42d8662859b69499549acf4b40",
+          "occupancy_sha256": "22651a859f7dd66764927cecb336f32f32ebc0e9d3c7e9e2e81aeec872efbadf",
+          "action_sha256": "ad059f5da8ccb36f3a41016871b398607448adee7c19509db683b8f99895cfbf",
+          "observation_sha256": "58727b9735b3d28a3adbcebfbda0fb1fdca8b9cca12022e7909b249fed64783b",
+          "steps": 2016,
+          "parity_steps": 2016,
+          "reset_replay_steps": 288,
+          "seconds": 57.5657801999987
+        },
+        "B": {
+          "initial_sha256": "1975db42ae9f6ab80b1b527045b0376bb73edc42d8662859b69499549acf4b40",
+          "occupancy_sha256": "22651a859f7dd66764927cecb336f32f32ebc0e9d3c7e9e2e81aeec872efbadf",
+          "action_sha256": "a6683604ef94d2641f8ca2fbcd6b1764ebf14d2ff732077bebd7828db95fc242",
+          "observation_sha256": "048d0af243b0e41107bc3d9a864a3f9d3563afbdaaf39752fa255feb7a28cfe7",
+          "steps": 2016,
+          "parity_steps": 0,
+          "reset_replay_steps": 288,
+          "seconds": 56.34249980000095
+        },
+        "C": {
+          "initial_sha256": "1975db42ae9f6ab80b1b527045b0376bb73edc42d8662859b69499549acf4b40",
+          "occupancy_sha256": "22651a859f7dd66764927cecb336f32f32ebc0e9d3c7e9e2e81aeec872efbadf",
+          "action_sha256": "2f36ef43de9b170e90412e075f3cd15f9ad5c86cff7826d911183e45cb8d14c2",
+          "observation_sha256": "db299801c27800475a3754da370a30864cb74b2f9f1350455956325e322deed5",
+          "steps": 2016,
+          "parity_steps": 0,
+          "reset_replay_steps": 288,
+          "seconds": 58.192189899997175
+        }
+      },
+      "endpoints": {
+        "1152": {
+          "tank_k": {
+            "A": 330.32977290518835,
+            "B": 330.32977290518835,
+            "C": 330.32977290518835
+          },
+          "metrics": {
+            "full": {
+              "A": {
+                "steps": 1152,
+                "shift_steps": 468,
+                "occupied_steps": 465,
+                "comfort_in_shift": 2.9618793247684545e-06,
+                "comfort_occupied": 2.980988223637928e-06,
+                "comfort_mean": 1.2032634756871849e-06,
+                "energy_mean": 0.007328489050269128,
+                "carbon_mean": 0.0016875838110637334,
+                "score_mean": 0.009017276131392768,
+                "fan_kwh": 59.59021455383301,
+                "cooling_kwh": 1055.5714934082032,
+                "pump_kwh": 0.0,
+                "gas_kwh": 0.0,
+                "reheat_kwh": 0.0,
+                "cost_currency": 209.20972640812397,
+                "carbon_kg": 109.4212414547801,
+                "score_total": 10.387902103364468,
+                "preflush_steps": 0,
+                "preflush_ahu_steps": 0,
+                "tank_adjustment": {
+                  "gas_kwh": 0.0,
+                  "cost": 0.0,
+                  "carbon_kg": 0.0,
+                  "score": 0.0
+                },
+                "score_adjusted_mean": 0.009017276131392768
+              },
+              "B": {
+                "steps": 1152,
+                "shift_steps": 468,
+                "occupied_steps": 465,
+                "comfort_in_shift": 1.4613895204754557e-06,
+                "comfort_occupied": 1.4708178399623942e-06,
+                "comfort_mean": 5.936894926931539e-07,
+                "energy_mean": 0.007338694036783031,
+                "carbon_mean": 0.0016896478691907962,
+                "score_mean": 0.009028935617809312,
+                "fan_kwh": 59.79798105875651,
+                "cooling_kwh": 1056.9728486328124,
+                "pump_kwh": 0.0,
+                "gas_kwh": 0.0,
+                "reheat_kwh": 0.0,
+                "cost_currency": 209.4707874506712,
+                "carbon_kg": 109.55014821514487,
+                "score_total": 10.401333831716329,
+                "preflush_steps": 0,
+                "preflush_ahu_steps": 0,
+                "tank_adjustment": {
+                  "gas_kwh": 0.0,
+                  "cost": 0.0,
+                  "carbon_kg": 0.0,
+                  "score": 0.0
+                },
+                "score_adjusted_mean": 0.009028935617809312
+              },
+              "C": {
+                "steps": 1152,
+                "shift_steps": 468,
+                "occupied_steps": 465,
+                "comfort_in_shift": 1.6527132753451905e-06,
+                "comfort_occupied": 1.6633759416377401e-06,
+                "comfort_mean": 6.714147681089836e-07,
+                "energy_mean": 0.00731398304051254,
+                "carbon_mean": 0.0016840661721491618,
+                "score_mean": 0.008998720654441664,
+                "fan_kwh": 59.58830209859212,
+                "cooling_kwh": 1053.5402919108074,
+                "pump_kwh": 0.0,
+                "gas_kwh": 0.0,
+                "reheat_kwh": 0.0,
+                "cost_currency": 208.69926173239946,
+                "carbon_kg": 109.18750181049109,
+                "score_total": 10.366526193916798,
+                "preflush_steps": 0,
+                "preflush_ahu_steps": 0,
+                "tank_adjustment": {
+                  "gas_kwh": 0.0,
+                  "cost": 0.0,
+                  "carbon_kg": 0.0,
+                  "score": 0.0
+                },
+                "score_adjusted_mean": 0.008998720654441664
+              }
+            },
+            "treatment": {
+              "A": {
+                "steps": 732,
+                "shift_steps": 312,
+                "occupied_steps": 310,
+                "comfort_in_shift": 2.2757787598073685e-06,
+                "comfort_occupied": 2.290461203419029e-06,
+                "comfort_mean": 9.70004061557239e-07,
+                "energy_mean": 0.007828756233504234,
+                "carbon_mean": 0.0018034715034942973,
+                "score_mean": 0.009633197744320976,
+                "fan_kwh": 40.1505447845459,
+                "cooling_kwh": 716.6088628743489,
+                "pump_kwh": 0.0,
+                "gas_kwh": 0.0,
+                "reheat_kwh": 0.0,
+                "cost_currency": 142.10225023329258,
+                "carbon_kg": 74.31172127276659,
+                "score_total": 7.051500748842955,
+                "preflush_steps": 0,
+                "preflush_ahu_steps": 0
+              },
+              "B": {
+                "steps": 732,
+                "shift_steps": 312,
+                "occupied_steps": 310,
+                "comfort_in_shift": 2.3339063878106224e-08,
+                "comfort_occupied": 2.3489638483771424e-08,
+                "comfort_mean": 9.947797718537079e-09,
+                "energy_mean": 0.007850690741254822,
+                "carbon_mean": 0.0018080399356416015,
+                "score_mean": 0.009658740671819759,
+                "fan_kwh": 40.39314782714844,
+                "cooling_kwh": 718.5514151204427,
+                "pump_kwh": 0.0,
+                "gas_kwh": 0.0,
+                "reheat_kwh": 0.0,
+                "cost_currency": 142.46528059244156,
+                "carbon_kg": 74.49458303302526,
+                "score_total": 7.070198171772063,
+                "preflush_steps": 0,
+                "preflush_ahu_steps": 0
+              },
+              "C": {
+                "steps": 732,
+                "shift_steps": 312,
+                "occupied_steps": 310,
+                "comfort_in_shift": 3.0097647735461714e-07,
+                "comfort_occupied": 3.029182610794857e-07,
+                "comfort_mean": 1.2828505592164011e-07,
+                "energy_mean": 0.007825966918321907,
+                "carbon_mean": 0.0018025164833404329,
+                "score_mean": 0.00962861171221269,
+                "fan_kwh": 40.20320245869954,
+                "cooling_kwh": 716.4183087565104,
+                "pump_kwh": 0.0,
+                "gas_kwh": 0.0,
+                "reheat_kwh": 0.0,
+                "cost_currency": 141.9795668721199,
+                "carbon_kg": 74.26722990721464,
+                "score_total": 7.048143773339689,
+                "preflush_steps": 0,
+                "preflush_ahu_steps": 0
+              }
+            },
+            "recovery": {
+              "A": {
+                "steps": 420,
+                "shift_steps": 156,
+                "occupied_steps": 155,
+                "comfort_in_shift": 4.3340804546906285e-06,
+                "comfort_occupied": 4.362042264075729e-06,
+                "comfort_mean": 1.609801311742233e-06,
+                "energy_mean": 0.006456594816630795,
+                "carbon_mean": 0.0014856081185418933,
+                "score_mean": 0.007943812748860746,
+                "fan_kwh": 19.43966976928711,
+                "cooling_kwh": 338.96263053385417,
+                "pump_kwh": 0.0,
+                "gas_kwh": 0.0,
+                "reheat_kwh": 0.0,
+                "cost_currency": 67.10747617483139,
+                "carbon_kg": 35.10952018201351,
+                "score_total": 3.336401354521513,
+                "preflush_steps": 0,
+                "preflush_ahu_steps": 0
+              },
+              "B": {
+                "steps": 420,
+                "shift_steps": 156,
+                "occupied_steps": 155,
+                "comfort_in_shift": 4.3374904336701546e-06,
+                "comfort_occupied": 4.365474242919639e-06,
+                "comfort_mean": 1.6110678753632005e-06,
+                "energy_mean": 0.0064463569232750505,
+                "carbon_mean": 0.001483307410519393,
+                "score_mean": 0.007931275380819681,
+                "fan_kwh": 19.404833231608073,
+                "cooling_kwh": 338.4214335123698,
+                "pump_kwh": 0.0,
+                "gas_kwh": 0.0,
+                "reheat_kwh": 0.0,
+                "cost_currency": 67.00550685822964,
+                "carbon_kg": 35.05556518211961,
+                "score_total": 3.331135659944266,
+                "preflush_steps": 0,
+                "preflush_ahu_steps": 0
+              },
+              "C": {
+                "steps": 420,
+                "shift_steps": 156,
+                "occupied_steps": 155,
+                "comfort_in_shift": 4.3561868713263375e-06,
+                "comfort_occupied": 4.384291302754249e-06,
+                "comfort_mean": 1.6180122664926395e-06,
+                "energy_mean": 0.006421668282044785,
+                "carbon_mean": 0.0014776242012158034,
+                "score_mean": 0.007900910525183593,
+                "fan_kwh": 19.385099639892577,
+                "cooling_kwh": 337.12198315429686,
+                "pump_kwh": 0.0,
+                "gas_kwh": 0.0,
+                "reheat_kwh": 0.0,
+                "cost_currency": 66.71969486027956,
+                "carbon_kg": 34.92027190327644,
+                "score_total": 3.318382420577109,
+                "preflush_steps": 0,
+                "preflush_ahu_steps": 0
+              }
+            }
+          },
+          "pairs": {
+            "B-A": {
+              "tank_gap_k": 0.0,
+              "zone_air_end_max_k": 0.0003662109375,
+              "actions": {
+                "full": {
+                  "steps": 1152,
+                  "changed": 512,
+                  "under_load": 512,
+                  "types_under_load": {
+                    "ahu_on": 0,
+                    "sat": 4,
+                    "static_pressure": 1,
+                    "recirculation": 1,
+                    "damper": 512,
+                    "pump_on": 0,
+                    "pump_pressure": 0,
+                    "water_setpoint": 0,
+                    "reheat_valve": 0
+                  }
+                },
+                "treatment": {
+                  "steps": 732,
+                  "changed": 336,
+                  "under_load": 336,
+                  "types_under_load": {
+                    "ahu_on": 0,
+                    "sat": 4,
+                    "static_pressure": 1,
+                    "recirculation": 1,
+                    "damper": 336,
+                    "pump_on": 0,
+                    "pump_pressure": 0,
+                    "water_setpoint": 0,
+                    "reheat_valve": 0
+                  }
+                },
+                "recovery": {
+                  "steps": 420,
+                  "changed": 176,
+                  "under_load": 176,
+                  "types_under_load": {
+                    "ahu_on": 0,
+                    "sat": 0,
+                    "static_pressure": 0,
+                    "recirculation": 0,
+                    "damper": 176,
+                    "pump_on": 0,
+                    "pump_pressure": 0,
+                    "water_setpoint": 0,
+                    "reheat_valve": 0
+                  }
+                }
+              }
+            },
+            "C-A": {
+              "tank_gap_k": 0.0,
+              "zone_air_end_max_k": 0.00518798828125,
+              "actions": {
+                "full": {
+                  "steps": 1152,
+                  "changed": 512,
+                  "under_load": 512,
+                  "types_under_load": {
+                    "ahu_on": 0,
+                    "sat": 9,
+                    "static_pressure": 0,
+                    "recirculation": 2,
+                    "damper": 512,
+                    "pump_on": 0,
+                    "pump_pressure": 0,
+                    "water_setpoint": 0,
+                    "reheat_valve": 0
+                  }
+                },
+                "treatment": {
+                  "steps": 732,
+                  "changed": 336,
+                  "under_load": 336,
+                  "types_under_load": {
+                    "ahu_on": 0,
+                    "sat": 6,
+                    "static_pressure": 0,
+                    "recirculation": 1,
+                    "damper": 336,
+                    "pump_on": 0,
+                    "pump_pressure": 0,
+                    "water_setpoint": 0,
+                    "reheat_valve": 0
+                  }
+                },
+                "recovery": {
+                  "steps": 420,
+                  "changed": 176,
+                  "under_load": 176,
+                  "types_under_load": {
+                    "ahu_on": 0,
+                    "sat": 3,
+                    "static_pressure": 0,
+                    "recirculation": 1,
+                    "damper": 176,
+                    "pump_on": 0,
+                    "pump_pressure": 0,
+                    "water_setpoint": 0,
+                    "reheat_valve": 0
+                  }
+                }
+              }
+            },
+            "C-B": {
+              "tank_gap_k": 0.0,
+              "zone_air_end_max_k": 0.00518798828125,
+              "actions": {
+                "full": {
+                  "steps": 1152,
+                  "changed": 512,
+                  "under_load": 512,
+                  "types_under_load": {
+                    "ahu_on": 0,
+                    "sat": 9,
+                    "static_pressure": 1,
+                    "recirculation": 1,
+                    "damper": 512,
+                    "pump_on": 0,
+                    "pump_pressure": 0,
+                    "water_setpoint": 0,
+                    "reheat_valve": 0
+                  }
+                },
+                "treatment": {
+                  "steps": 732,
+                  "changed": 336,
+                  "under_load": 336,
+                  "types_under_load": {
+                    "ahu_on": 0,
+                    "sat": 6,
+                    "static_pressure": 1,
+                    "recirculation": 0,
+                    "damper": 336,
+                    "pump_on": 0,
+                    "pump_pressure": 0,
+                    "water_setpoint": 0,
+                    "reheat_valve": 0
+                  }
+                },
+                "recovery": {
+                  "steps": 420,
+                  "changed": 176,
+                  "under_load": 176,
+                  "types_under_load": {
+                    "ahu_on": 0,
+                    "sat": 3,
+                    "static_pressure": 0,
+                    "recirculation": 1,
+                    "damper": 176,
+                    "pump_on": 0,
+                    "pump_pressure": 0,
+                    "water_setpoint": 0,
+                    "reheat_valve": 0
+                  }
+                }
+              }
+            }
+          }
+        },
+        "1440": {
+          "tank_k": {
+            "A": 328.4782192268054,
+            "B": 328.4782192268054,
+            "C": 328.4782192268054
+          },
+          "metrics": {
+            "full": {
+              "A": {
+                "steps": 1440,
+                "shift_steps": 624,
+                "occupied_steps": 620,
+                "comfort_in_shift": 2.6088956325327655e-06,
+                "comfort_occupied": 2.6257272172587835e-06,
+                "comfort_mean": 1.1305214407641983e-06,
+                "energy_mean": 0.007836428839299414,
+                "carbon_mean": 0.001805754806328979,
+                "score_mean": 0.009643314199315177,
+                "fan_kwh": 78.80334518941244,
+                "cooling_kwh": 1411.3187771809896,
+                "pump_kwh": 0.0,
+                "gas_kwh": 0.0,
+                "reheat_kwh": 0.0,
+                "cost_currency": 279.8725652694702,
+                "carbon_kg": 146.38257603347301,
+                "score_total": 13.886372447013855,
+                "preflush_steps": 0,
+                "preflush_ahu_steps": 0,
+                "tank_adjustment": {
+                  "gas_kwh": 0.0,
+                  "cost": 0.0,
+                  "carbon_kg": 0.0,
+                  "score": 0.0
+                },
+                "score_adjusted_mean": 0.009643314199315177
+              },
+              "B": {
+                "steps": 1440,
+                "shift_steps": 624,
+                "occupied_steps": 620,
+                "comfort_in_shift": 1.4835234852265206e-06,
+                "comfort_occupied": 1.4930946044860466e-06,
+                "comfort_mean": 6.428601769314923e-07,
+                "energy_mean": 0.00784458009991795,
+                "carbon_mean": 0.0018074029889087089,
+                "score_mean": 0.009652625959198404,
+                "fan_kwh": 79.01093398030599,
+                "cooling_kwh": 1412.7178685709634,
+                "pump_kwh": 0.0,
+                "gas_kwh": 0.0,
+                "reheat_kwh": 0.0,
+                "cost_currency": 280.1331804096699,
+                "carbon_kg": 146.5112324692309,
+                "score_total": 13.899781381245703,
+                "preflush_steps": 0,
+                "preflush_ahu_steps": 0,
+                "tank_adjustment": {
+                  "gas_kwh": 0.0,
+                  "cost": 0.0,
+                  "carbon_kg": 0.0,
+                  "score": 0.0
+                },
+                "score_adjusted_mean": 0.009652625959198404
+              },
+              "C": {
+                "steps": 1440,
+                "shift_steps": 624,
+                "occupied_steps": 620,
+                "comfort_in_shift": 1.6223864748737399e-06,
+                "comfort_occupied": 1.6328534843890544e-06,
+                "comfort_mean": 7.03034139111954e-07,
+                "energy_mean": 0.00782754330145609,
+                "carbon_mean": 0.0018035646382486448,
+                "score_mean": 0.009631811002812659,
+                "fan_kwh": 78.82741723124187,
+                "cooling_kwh": 1409.7822810058594,
+                "pump_kwh": 0.0,
+                "gas_kwh": 0.0,
+                "reheat_kwh": 0.0,
+                "cost_currency": 279.45658967643976,
+                "carbon_kg": 146.1992939785123,
+                "score_total": 13.869807844050229,
+                "preflush_steps": 0,
+                "preflush_ahu_steps": 0,
+                "tank_adjustment": {
+                  "gas_kwh": 0.0,
+                  "cost": 0.0,
+                  "carbon_kg": 0.0,
+                  "score": 0.0
+                },
+                "score_adjusted_mean": 0.009631811002812659
+              }
+            },
+            "treatment": {
+              "A": {
+                "steps": 732,
+                "shift_steps": 312,
+                "occupied_steps": 310,
+                "comfort_in_shift": 2.2757787598073685e-06,
+                "comfort_occupied": 2.290461203419029e-06,
+                "comfort_mean": 9.70004061557239e-07,
+                "energy_mean": 0.007828756233504234,
+                "carbon_mean": 0.0018034715034942973,
+                "score_mean": 0.009633197744320976,
+                "fan_kwh": 40.1505447845459,
+                "cooling_kwh": 716.6088628743489,
+                "pump_kwh": 0.0,
+                "gas_kwh": 0.0,
+                "reheat_kwh": 0.0,
+                "cost_currency": 142.10225023329258,
+                "carbon_kg": 74.31172127276659,
+                "score_total": 7.051500748842955,
+                "preflush_steps": 0,
+                "preflush_ahu_steps": 0
+              },
+              "B": {
+                "steps": 732,
+                "shift_steps": 312,
+                "occupied_steps": 310,
+                "comfort_in_shift": 2.3339063878106224e-08,
+                "comfort_occupied": 2.3489638483771424e-08,
+                "comfort_mean": 9.947797718537079e-09,
+                "energy_mean": 0.007850690741254822,
+                "carbon_mean": 0.0018080399356416015,
+                "score_mean": 0.009658740671819759,
+                "fan_kwh": 40.39314782714844,
+                "cooling_kwh": 718.5514151204427,
+                "pump_kwh": 0.0,
+                "gas_kwh": 0.0,
+                "reheat_kwh": 0.0,
+                "cost_currency": 142.46528059244156,
+                "carbon_kg": 74.49458303302526,
+                "score_total": 7.070198171772063,
+                "preflush_steps": 0,
+                "preflush_ahu_steps": 0
+              },
+              "C": {
+                "steps": 732,
+                "shift_steps": 312,
+                "occupied_steps": 310,
+                "comfort_in_shift": 3.0097647735461714e-07,
+                "comfort_occupied": 3.029182610794857e-07,
+                "comfort_mean": 1.2828505592164011e-07,
+                "energy_mean": 0.007825966918321907,
+                "carbon_mean": 0.0018025164833404329,
+                "score_mean": 0.00962861171221269,
+                "fan_kwh": 40.20320245869954,
+                "cooling_kwh": 716.4183087565104,
+                "pump_kwh": 0.0,
+                "gas_kwh": 0.0,
+                "reheat_kwh": 0.0,
+                "cost_currency": 141.9795668721199,
+                "carbon_kg": 74.26722990721464,
+                "score_total": 7.048143773339689,
+                "preflush_steps": 0,
+                "preflush_ahu_steps": 0
+              }
+            },
+            "recovery": {
+              "A": {
+                "steps": 708,
+                "shift_steps": 312,
+                "occupied_steps": 310,
+                "comfort_in_shift": 2.942012505258163e-06,
+                "comfort_occupied": 2.960993231098538e-06,
+                "comfort_mean": 1.296480087062919e-06,
+                "energy_mean": 0.007844361533426634,
+                "carbon_mean": 0.0018081155092597515,
+                "score_mean": 0.009653773584987148,
+                "fan_kwh": 38.65280040486654,
+                "cooling_kwh": 694.7099143066406,
+                "pump_kwh": 0.0,
+                "gas_kwh": 0.0,
+                "reheat_kwh": 0.0,
+                "cost_currency": 137.77031503617764,
+                "carbon_kg": 72.07085476070642,
+                "score_total": 6.8348716981709,
+                "preflush_steps": 0,
+                "preflush_ahu_steps": 0
+              },
+              "B": {
+                "steps": 708,
+                "shift_steps": 312,
+                "occupied_steps": 310,
+                "comfort_in_shift": 2.943707906574935e-06,
+                "comfort_occupied": 2.9626995704883216e-06,
+                "comfort_mean": 1.2972272130669205e-06,
+                "energy_mean": 0.007838262318196775,
+                "carbon_mean": 0.0018067444507611423,
+                "score_mean": 0.009646303968183107,
+                "fan_kwh": 38.61778615315755,
+                "cooling_kwh": 694.1664534505209,
+                "pump_kwh": 0.0,
+                "gas_kwh": 0.0,
+                "reheat_kwh": 0.0,
+                "cost_currency": 137.66789981722832,
+                "carbon_kg": 72.01664943620563,
+                "score_total": 6.82958320947364,
+                "preflush_steps": 0,
+                "preflush_ahu_steps": 0
+              },
+              "C": {
+                "steps": 708,
+                "shift_steps": 312,
+                "occupied_steps": 310,
+                "comfort_in_shift": 2.9437964723928628e-06,
+                "comfort_occupied": 2.962788707698623e-06,
+                "comfort_mean": 1.297266242071431e-06,
+                "energy_mean": 0.007829173121306689,
+                "carbon_mean": 0.0018046483238317117,
+                "score_mean": 0.009635118743941441,
+                "fan_kwh": 38.62421477254232,
+                "cooling_kwh": 693.363972249349,
+                "pump_kwh": 0.0,
+                "gas_kwh": 0.0,
+                "reheat_kwh": 0.0,
+                "cost_currency": 137.47702280431986,
+                "carbon_kg": 71.93206407129765,
+                "score_total": 6.82166407071054,
+                "preflush_steps": 0,
+                "preflush_ahu_steps": 0
+              }
+            }
+          },
+          "pairs": {
+            "B-A": {
+              "tank_gap_k": 0.0,
+              "zone_air_end_max_k": 0.00030517578125,
+              "actions": {
+                "full": {
+                  "steps": 1440,
+                  "changed": 678,
+                  "under_load": 678,
+                  "types_under_load": {
+                    "ahu_on": 0,
+                    "sat": 4,
+                    "static_pressure": 1,
+                    "recirculation": 1,
+                    "damper": 678,
+                    "pump_on": 0,
+                    "pump_pressure": 0,
+                    "water_setpoint": 0,
+                    "reheat_valve": 0
+                  }
+                },
+                "treatment": {
+                  "steps": 732,
+                  "changed": 336,
+                  "under_load": 336,
+                  "types_under_load": {
+                    "ahu_on": 0,
+                    "sat": 4,
+                    "static_pressure": 1,
+                    "recirculation": 1,
+                    "damper": 336,
+                    "pump_on": 0,
+                    "pump_pressure": 0,
+                    "water_setpoint": 0,
+                    "reheat_valve": 0
+                  }
+                },
+                "recovery": {
+                  "steps": 708,
+                  "changed": 342,
+                  "under_load": 342,
+                  "types_under_load": {
+                    "ahu_on": 0,
+                    "sat": 0,
+                    "static_pressure": 0,
+                    "recirculation": 0,
+                    "damper": 342,
+                    "pump_on": 0,
+                    "pump_pressure": 0,
+                    "water_setpoint": 0,
+                    "reheat_valve": 0
+                  }
+                }
+              }
+            },
+            "C-A": {
+              "tank_gap_k": 0.0,
+              "zone_air_end_max_k": 0.005615234375,
+              "actions": {
+                "full": {
+                  "steps": 1440,
+                  "changed": 678,
+                  "under_load": 678,
+                  "types_under_load": {
+                    "ahu_on": 0,
+                    "sat": 9,
+                    "static_pressure": 0,
+                    "recirculation": 2,
+                    "damper": 678,
+                    "pump_on": 0,
+                    "pump_pressure": 0,
+                    "water_setpoint": 0,
+                    "reheat_valve": 0
+                  }
+                },
+                "treatment": {
+                  "steps": 732,
+                  "changed": 336,
+                  "under_load": 336,
+                  "types_under_load": {
+                    "ahu_on": 0,
+                    "sat": 6,
+                    "static_pressure": 0,
+                    "recirculation": 1,
+                    "damper": 336,
+                    "pump_on": 0,
+                    "pump_pressure": 0,
+                    "water_setpoint": 0,
+                    "reheat_valve": 0
+                  }
+                },
+                "recovery": {
+                  "steps": 708,
+                  "changed": 342,
+                  "under_load": 342,
+                  "types_under_load": {
+                    "ahu_on": 0,
+                    "sat": 3,
+                    "static_pressure": 0,
+                    "recirculation": 1,
+                    "damper": 342,
+                    "pump_on": 0,
+                    "pump_pressure": 0,
+                    "water_setpoint": 0,
+                    "reheat_valve": 0
+                  }
+                }
+              }
+            },
+            "C-B": {
+              "tank_gap_k": 0.0,
+              "zone_air_end_max_k": 0.00543212890625,
+              "actions": {
+                "full": {
+                  "steps": 1440,
+                  "changed": 678,
+                  "under_load": 678,
+                  "types_under_load": {
+                    "ahu_on": 0,
+                    "sat": 9,
+                    "static_pressure": 1,
+                    "recirculation": 1,
+                    "damper": 678,
+                    "pump_on": 0,
+                    "pump_pressure": 0,
+                    "water_setpoint": 0,
+                    "reheat_valve": 0
+                  }
+                },
+                "treatment": {
+                  "steps": 732,
+                  "changed": 336,
+                  "under_load": 336,
+                  "types_under_load": {
+                    "ahu_on": 0,
+                    "sat": 6,
+                    "static_pressure": 1,
+                    "recirculation": 0,
+                    "damper": 336,
+                    "pump_on": 0,
+                    "pump_pressure": 0,
+                    "water_setpoint": 0,
+                    "reheat_valve": 0
+                  }
+                },
+                "recovery": {
+                  "steps": 708,
+                  "changed": 342,
+                  "under_load": 342,
+                  "types_under_load": {
+                    "ahu_on": 0,
+                    "sat": 3,
+                    "static_pressure": 0,
+                    "recirculation": 1,
+                    "damper": 342,
+                    "pump_on": 0,
+                    "pump_pressure": 0,
+                    "water_setpoint": 0,
+                    "reheat_valve": 0
+                  }
+                }
+              }
+            }
+          }
+        },
+        "1728": {
+          "tank_k": {
+            "A": 326.7823319148575,
+            "B": 326.7823319148575,
+            "C": 326.7823319148575
+          },
+          "metrics": {
+            "full": {
+              "A": {
+                "steps": 1728,
+                "shift_steps": 780,
+                "occupied_steps": 775,
+                "comfort_in_shift": 2.6987146950738445e-06,
+                "comfort_occupied": 2.716125757622708e-06,
+                "comfort_mean": 1.218169827637499e-06,
+                "energy_mean": 0.008131243884390979,
+                "carbon_mean": 0.001875532844267717,
+                "score_mean": 0.0100079949253187,
+                "fan_kwh": 97.05357891337077,
+                "cooling_kwh": 1757.0804897460937,
+                "pump_kwh": 0.0,
+                "gas_kwh": 0.0,
+                "reheat_kwh": 0.0,
+                "cost_currency": 349.1491797864437,
+                "carbon_kg": 182.5070423334837,
+                "score_total": 17.293815230950713,
+                "preflush_steps": 0,
+                "preflush_ahu_steps": 0,
+                "tank_adjustment": {
+                  "gas_kwh": 0.0,
+                  "cost": 0.0,
+                  "carbon_kg": 0.0,
+                  "score": 0.0
+                },
+                "score_adjusted_mean": 0.0100079949253187
+              },
+              "B": {
+                "steps": 1728,
+                "shift_steps": 780,
+                "occupied_steps": 775,
+                "comfort_in_shift": 1.798591745730741e-06,
+                "comfort_occupied": 1.8101955634451331e-06,
+                "comfort_mean": 8.118643296701261e-07,
+                "energy_mean": 0.00813804109175517,
+                "carbon_mean": 0.0018769072060994976,
+                "score_mean": 0.010015760177338962,
+                "fan_kwh": 97.26127184041341,
+                "cooling_kwh": 1758.4805196126301,
+                "pump_kwh": 0.0,
+                "gas_kwh": 0.0,
+                "reheat_kwh": 0.0,
+                "cost_currency": 349.4099760055542,
+                "carbon_kg": 182.63578063622117,
+                "score_total": 17.307233586441725,
+                "preflush_steps": 0,
+                "preflush_ahu_steps": 0,
+                "tank_adjustment": {
+                  "gas_kwh": 0.0,
+                  "cost": 0.0,
+                  "carbon_kg": 0.0,
+                  "score": 0.0
+                },
+                "score_adjusted_mean": 0.010015760177338962
+              },
+              "C": {
+                "steps": 1728,
+                "shift_steps": 780,
+                "occupied_steps": 775,
+                "comfort_in_shift": 1.9147846202827167e-06,
+                "comfort_occupied": 1.9271380694458308e-06,
+                "comfort_mean": 8.643125022109484e-07,
+                "energy_mean": 0.008122889535217028,
+                "carbon_mean": 0.0018734935051826244,
+                "score_mean": 0.009997247374957186,
+                "fan_kwh": 97.06532600402832,
+                "cooling_kwh": 1755.3376105957032,
+                "pump_kwh": 0.0,
+                "gas_kwh": 0.0,
+                "reheat_kwh": 0.0,
+                "cost_currency": 348.6937628760934,
+                "carbon_kg": 182.3030580058694,
+                "score_total": 17.275243463926017,
+                "preflush_steps": 0,
+                "preflush_ahu_steps": 0,
+                "tank_adjustment": {
+                  "gas_kwh": 0.0,
+                  "cost": 0.0,
+                  "carbon_kg": 0.0,
+                  "score": 0.0
+                },
+                "score_adjusted_mean": 0.009997247374957186
+              }
+            },
+            "treatment": {
+              "A": {
+                "steps": 732,
+                "shift_steps": 312,
+                "occupied_steps": 310,
+                "comfort_in_shift": 2.2757787598073685e-06,
+                "comfort_occupied": 2.290461203419029e-06,
+                "comfort_mean": 9.70004061557239e-07,
+                "energy_mean": 0.007828756233504234,
+                "carbon_mean": 0.0018034715034942973,
+                "score_mean": 0.009633197744320976,
+                "fan_kwh": 40.1505447845459,
+                "cooling_kwh": 716.6088628743489,
+                "pump_kwh": 0.0,
+                "gas_kwh": 0.0,
+                "reheat_kwh": 0.0,
+                "cost_currency": 142.10225023329258,
+                "carbon_kg": 74.31172127276659,
+                "score_total": 7.051500748842955,
+                "preflush_steps": 0,
+                "preflush_ahu_steps": 0
+              },
+              "B": {
+                "steps": 732,
+                "shift_steps": 312,
+                "occupied_steps": 310,
+                "comfort_in_shift": 2.3339063878106224e-08,
+                "comfort_occupied": 2.3489638483771424e-08,
+                "comfort_mean": 9.947797718537079e-09,
+                "energy_mean": 0.007850690741254822,
+                "carbon_mean": 0.0018080399356416015,
+                "score_mean": 0.009658740671819759,
+                "fan_kwh": 40.39314782714844,
+                "cooling_kwh": 718.5514151204427,
+                "pump_kwh": 0.0,
+                "gas_kwh": 0.0,
+                "reheat_kwh": 0.0,
+                "cost_currency": 142.46528059244156,
+                "carbon_kg": 74.49458303302526,
+                "score_total": 7.070198171772063,
+                "preflush_steps": 0,
+                "preflush_ahu_steps": 0
+              },
+              "C": {
+                "steps": 732,
+                "shift_steps": 312,
+                "occupied_steps": 310,
+                "comfort_in_shift": 3.0097647735461714e-07,
+                "comfort_occupied": 3.029182610794857e-07,
+                "comfort_mean": 1.2828505592164011e-07,
+                "energy_mean": 0.007825966918321907,
+                "carbon_mean": 0.0018025164833404329,
+                "score_mean": 0.00962861171221269,
+                "fan_kwh": 40.20320245869954,
+                "cooling_kwh": 716.4183087565104,
+                "pump_kwh": 0.0,
+                "gas_kwh": 0.0,
+                "reheat_kwh": 0.0,
+                "cost_currency": 141.9795668721199,
+                "carbon_kg": 74.26722990721464,
+                "score_total": 7.048143773339689,
+                "preflush_steps": 0,
+                "preflush_ahu_steps": 0
+              }
+            },
+            "recovery": {
+              "A": {
+                "steps": 996,
+                "shift_steps": 468,
+                "occupied_steps": 465,
+                "comfort_in_shift": 2.9806719852514943e-06,
+                "comfort_occupied": 2.9999021270918265e-06,
+                "comfort_mean": 1.4005567159615454e-06,
+                "energy_mean": 0.008353554085645093,
+                "carbon_mean": 0.0019284935886915548,
+                "score_mean": 0.010283448275208593,
+                "fan_kwh": 56.90303412882487,
+                "cooling_kwh": 1040.4716268717448,
+                "pump_kwh": 0.0,
+                "gas_kwh": 0.0,
+                "reheat_kwh": 0.0,
+                "cost_currency": 207.04692955315113,
+                "carbon_kg": 108.1953210607171,
+                "score_total": 10.242314482107759,
+                "preflush_steps": 0,
+                "preflush_ahu_steps": 0
+              },
+              "B": {
+                "steps": 996,
+                "shift_steps": 468,
+                "occupied_steps": 465,
+                "comfort_in_shift": 2.9820935336324972e-06,
+                "comfort_occupied": 3.001332846752707e-06,
+                "comfort_mean": 1.4012246724297277e-06,
+                "energy_mean": 0.008349226289110848,
+                "carbon_mean": 0.001927520501255301,
+                "score_mean": 0.010278148006696448,
+                "fan_kwh": 56.868124013264975,
+                "cooling_kwh": 1039.9291044921874,
+                "pump_kwh": 0.0,
+                "gas_kwh": 0.0,
+                "reheat_kwh": 0.0,
+                "cost_currency": 206.94469541311264,
+                "carbon_kg": 108.1411976031959,
+                "score_total": 10.237035414669663,
+                "preflush_steps": 0,
+                "preflush_ahu_steps": 0
+              },
+              "C": {
+                "steps": 996,
+                "shift_steps": 468,
+                "occupied_steps": 465,
+                "comfort_in_shift": 2.9906567155681167e-06,
+                "comfort_occupied": 3.009951275023395e-06,
+                "comfort_mean": 1.4052483362308018e-06,
+                "energy_mean": 0.008341109771730311,
+                "carbon_mean": 0.0019256573405124278,
+                "score_mean": 0.010268172380106756,
+                "fan_kwh": 56.86212354532878,
+                "cooling_kwh": 1038.9193018391927,
+                "pump_kwh": 0.0,
+                "gas_kwh": 0.0,
+                "reheat_kwh": 0.0,
+                "cost_currency": 206.71419600397348,
+                "carbon_kg": 108.03582809865475,
+                "score_total": 10.227099690586329,
+                "preflush_steps": 0,
+                "preflush_ahu_steps": 0
+              }
+            }
+          },
+          "pairs": {
+            "B-A": {
+              "tank_gap_k": 0.0,
+              "zone_air_end_max_k": 3.0517578125e-05,
+              "actions": {
+                "full": {
+                  "steps": 1728,
+                  "changed": 834,
+                  "under_load": 834,
+                  "types_under_load": {
+                    "ahu_on": 0,
+                    "sat": 4,
+                    "static_pressure": 1,
+                    "recirculation": 1,
+                    "damper": 834,
+                    "pump_on": 0,
+                    "pump_pressure": 0,
+                    "water_setpoint": 0,
+                    "reheat_valve": 0
+                  }
+                },
+                "treatment": {
+                  "steps": 732,
+                  "changed": 336,
+                  "under_load": 336,
+                  "types_under_load": {
+                    "ahu_on": 0,
+                    "sat": 4,
+                    "static_pressure": 1,
+                    "recirculation": 1,
+                    "damper": 336,
+                    "pump_on": 0,
+                    "pump_pressure": 0,
+                    "water_setpoint": 0,
+                    "reheat_valve": 0
+                  }
+                },
+                "recovery": {
+                  "steps": 996,
+                  "changed": 498,
+                  "under_load": 498,
+                  "types_under_load": {
+                    "ahu_on": 0,
+                    "sat": 0,
+                    "static_pressure": 0,
+                    "recirculation": 0,
+                    "damper": 498,
+                    "pump_on": 0,
+                    "pump_pressure": 0,
+                    "water_setpoint": 0,
+                    "reheat_valve": 0
+                  }
+                }
+              }
+            },
+            "C-A": {
+              "tank_gap_k": 0.0,
+              "zone_air_end_max_k": 0.002655029296875,
+              "actions": {
+                "full": {
+                  "steps": 1728,
+                  "changed": 834,
+                  "under_load": 834,
+                  "types_under_load": {
+                    "ahu_on": 0,
+                    "sat": 9,
+                    "static_pressure": 0,
+                    "recirculation": 2,
+                    "damper": 834,
+                    "pump_on": 0,
+                    "pump_pressure": 0,
+                    "water_setpoint": 0,
+                    "reheat_valve": 0
+                  }
+                },
+                "treatment": {
+                  "steps": 732,
+                  "changed": 336,
+                  "under_load": 336,
+                  "types_under_load": {
+                    "ahu_on": 0,
+                    "sat": 6,
+                    "static_pressure": 0,
+                    "recirculation": 1,
+                    "damper": 336,
+                    "pump_on": 0,
+                    "pump_pressure": 0,
+                    "water_setpoint": 0,
+                    "reheat_valve": 0
+                  }
+                },
+                "recovery": {
+                  "steps": 996,
+                  "changed": 498,
+                  "under_load": 498,
+                  "types_under_load": {
+                    "ahu_on": 0,
+                    "sat": 3,
+                    "static_pressure": 0,
+                    "recirculation": 1,
+                    "damper": 498,
+                    "pump_on": 0,
+                    "pump_pressure": 0,
+                    "water_setpoint": 0,
+                    "reheat_valve": 0
+                  }
+                }
+              }
+            },
+            "C-B": {
+              "tank_gap_k": 0.0,
+              "zone_air_end_max_k": 0.002655029296875,
+              "actions": {
+                "full": {
+                  "steps": 1728,
+                  "changed": 834,
+                  "under_load": 834,
+                  "types_under_load": {
+                    "ahu_on": 0,
+                    "sat": 9,
+                    "static_pressure": 1,
+                    "recirculation": 1,
+                    "damper": 834,
+                    "pump_on": 0,
+                    "pump_pressure": 0,
+                    "water_setpoint": 0,
+                    "reheat_valve": 0
+                  }
+                },
+                "treatment": {
+                  "steps": 732,
+                  "changed": 336,
+                  "under_load": 336,
+                  "types_under_load": {
+                    "ahu_on": 0,
+                    "sat": 6,
+                    "static_pressure": 1,
+                    "recirculation": 0,
+                    "damper": 336,
+                    "pump_on": 0,
+                    "pump_pressure": 0,
+                    "water_setpoint": 0,
+                    "reheat_valve": 0
+                  }
+                },
+                "recovery": {
+                  "steps": 996,
+                  "changed": 498,
+                  "under_load": 498,
+                  "types_under_load": {
+                    "ahu_on": 0,
+                    "sat": 3,
+                    "static_pressure": 0,
+                    "recirculation": 1,
+                    "damper": 498,
+                    "pump_on": 0,
+                    "pump_pressure": 0,
+                    "water_setpoint": 0,
+                    "reheat_valve": 0
+                  }
+                }
+              }
+            }
+          }
+        },
+        "2016": {
+          "tank_k": {
+            "A": 325.1376056857954,
+            "B": 325.1376056857954,
+            "C": 325.1376056857954
+          },
+          "metrics": {
+            "full": {
+              "A": {
+                "steps": 2016,
+                "shift_steps": 780,
+                "occupied_steps": 775,
+                "comfort_in_shift": 2.6987146950738445e-06,
+                "comfort_occupied": 2.716125757622708e-06,
+                "comfort_mean": 1.044145566546428e-06,
+                "energy_mean": 0.006969637615192268,
+                "carbon_mean": 0.0016075995808009,
+                "score_mean": 0.008578281364558885,
+                "fan_kwh": 97.05357891337077,
+                "cooling_kwh": 1757.0804897460937,
+                "pump_kwh": 0.0,
+                "gas_kwh": 0.0,
+                "reheat_kwh": 0.0,
+                "cost_currency": 349.1491797864437,
+                "carbon_kg": 182.5070423334837,
+                "score_total": 17.293815230950713,
+                "preflush_steps": 0,
+                "preflush_ahu_steps": 0,
+                "tank_adjustment": {
+                  "gas_kwh": 0.0,
+                  "cost": 0.0,
+                  "carbon_kg": 0.0,
+                  "score": 0.0
+                },
+                "score_adjusted_mean": 0.008578281364558885
+              },
+              "B": {
+                "steps": 2016,
+                "shift_steps": 780,
+                "occupied_steps": 775,
+                "comfort_in_shift": 1.798591745730741e-06,
+                "comfort_occupied": 1.8101955634451331e-06,
+                "comfort_mean": 6.958837111458225e-07,
+                "energy_mean": 0.006975463792933004,
+                "carbon_mean": 0.0016087776052281409,
+                "score_mean": 0.008584937294861967,
+                "fan_kwh": 97.26127184041341,
+                "cooling_kwh": 1758.4805196126301,
+                "pump_kwh": 0.0,
+                "gas_kwh": 0.0,
+                "reheat_kwh": 0.0,
+                "cost_currency": 349.4099760055542,
+                "carbon_kg": 182.63578063622117,
+                "score_total": 17.307233586441725,
+                "preflush_steps": 0,
+                "preflush_ahu_steps": 0,
+                "tank_adjustment": {
+                  "gas_kwh": 0.0,
+                  "cost": 0.0,
+                  "carbon_kg": 0.0,
+                  "score": 0.0
+                },
+                "score_adjusted_mean": 0.008584937294861967
+              },
+              "C": {
+                "steps": 2016,
+                "shift_steps": 780,
+                "occupied_steps": 775,
+                "comfort_in_shift": 1.9147846202827167e-06,
+                "comfort_occupied": 1.9271380694458308e-06,
+                "comfort_mean": 7.408392876093845e-07,
+                "energy_mean": 0.006962476744471739,
+                "carbon_mean": 0.0016058515758708206,
+                "score_mean": 0.00856906917853473,
+                "fan_kwh": 97.06532600402832,
+                "cooling_kwh": 1755.3376105957032,
+                "pump_kwh": 0.0,
+                "gas_kwh": 0.0,
+                "reheat_kwh": 0.0,
+                "cost_currency": 348.6937628760934,
+                "carbon_kg": 182.3030580058694,
+                "score_total": 17.275243463926017,
+                "preflush_steps": 0,
+                "preflush_ahu_steps": 0,
+                "tank_adjustment": {
+                  "gas_kwh": 0.0,
+                  "cost": 0.0,
+                  "carbon_kg": 0.0,
+                  "score": 0.0
+                },
+                "score_adjusted_mean": 0.00856906917853473
+              }
+            },
+            "treatment": {
+              "A": {
+                "steps": 732,
+                "shift_steps": 312,
+                "occupied_steps": 310,
+                "comfort_in_shift": 2.2757787598073685e-06,
+                "comfort_occupied": 2.290461203419029e-06,
+                "comfort_mean": 9.70004061557239e-07,
+                "energy_mean": 0.007828756233504234,
+                "carbon_mean": 0.0018034715034942973,
+                "score_mean": 0.009633197744320976,
+                "fan_kwh": 40.1505447845459,
+                "cooling_kwh": 716.6088628743489,
+                "pump_kwh": 0.0,
+                "gas_kwh": 0.0,
+                "reheat_kwh": 0.0,
+                "cost_currency": 142.10225023329258,
+                "carbon_kg": 74.31172127276659,
+                "score_total": 7.051500748842955,
+                "preflush_steps": 0,
+                "preflush_ahu_steps": 0
+              },
+              "B": {
+                "steps": 732,
+                "shift_steps": 312,
+                "occupied_steps": 310,
+                "comfort_in_shift": 2.3339063878106224e-08,
+                "comfort_occupied": 2.3489638483771424e-08,
+                "comfort_mean": 9.947797718537079e-09,
+                "energy_mean": 0.007850690741254822,
+                "carbon_mean": 0.0018080399356416015,
+                "score_mean": 0.009658740671819759,
+                "fan_kwh": 40.39314782714844,
+                "cooling_kwh": 718.5514151204427,
+                "pump_kwh": 0.0,
+                "gas_kwh": 0.0,
+                "reheat_kwh": 0.0,
+                "cost_currency": 142.46528059244156,
+                "carbon_kg": 74.49458303302526,
+                "score_total": 7.070198171772063,
+                "preflush_steps": 0,
+                "preflush_ahu_steps": 0
+              },
+              "C": {
+                "steps": 732,
+                "shift_steps": 312,
+                "occupied_steps": 310,
+                "comfort_in_shift": 3.0097647735461714e-07,
+                "comfort_occupied": 3.029182610794857e-07,
+                "comfort_mean": 1.2828505592164011e-07,
+                "energy_mean": 0.007825966918321907,
+                "carbon_mean": 0.0018025164833404329,
+                "score_mean": 0.00962861171221269,
+                "fan_kwh": 40.20320245869954,
+                "cooling_kwh": 716.4183087565104,
+                "pump_kwh": 0.0,
+                "gas_kwh": 0.0,
+                "reheat_kwh": 0.0,
+                "cost_currency": 141.9795668721199,
+                "carbon_kg": 74.26722990721464,
+                "score_total": 7.048143773339689,
+                "preflush_steps": 0,
+                "preflush_ahu_steps": 0
+              }
+            },
+            "recovery": {
+              "A": {
+                "steps": 1284,
+                "shift_steps": 468,
+                "occupied_steps": 465,
+                "comfort_in_shift": 2.9806719852514943e-06,
+                "comfort_occupied": 2.9999021270918265e-06,
+                "comfort_mean": 1.086413153502881e-06,
+                "energy_mean": 0.0064798597112947914,
+                "carbon_mean": 0.0014959342790784962,
+                "score_mean": 0.007976880437778628,
+                "fan_kwh": 56.90303412882487,
+                "cooling_kwh": 1040.4716268717448,
+                "pump_kwh": 0.0,
+                "gas_kwh": 0.0,
+                "reheat_kwh": 0.0,
+                "cost_currency": 207.04692955315113,
+                "carbon_kg": 108.1953210607171,
+                "score_total": 10.242314482107759,
+                "preflush_steps": 0,
+                "preflush_ahu_steps": 0
+              },
+              "B": {
+                "steps": 1284,
+                "shift_steps": 468,
+                "occupied_steps": 465,
+                "comfort_in_shift": 2.9820935336324972e-06,
+                "comfort_occupied": 3.001332846752707e-06,
+                "comfort_mean": 1.0869312879595084e-06,
+                "energy_mean": 0.006476502635478509,
+                "carbon_mean": 0.0014951794542447665,
+                "score_mean": 0.007972769014540236,
+                "fan_kwh": 56.868124013264975,
+                "cooling_kwh": 1039.9291044921874,
+                "pump_kwh": 0.0,
+                "gas_kwh": 0.0,
+                "reheat_kwh": 0.0,
+                "cost_currency": 206.94469541311264,
+                "carbon_kg": 108.1411976031959,
+                "score_total": 10.237035414669663,
+                "preflush_steps": 0,
+                "preflush_ahu_steps": 0
+              },
+              "C": {
+                "steps": 1284,
+                "shift_steps": 468,
+                "occupied_steps": 465,
+                "comfort_in_shift": 2.9906567155681167e-06,
+                "comfort_occupied": 3.009951275023395e-06,
+                "comfort_mean": 1.090052447730435e-06,
+                "energy_mean": 0.006470206645360895,
+                "carbon_mean": 0.0014937341987152476,
+                "score_mean": 0.007965030911671596,
+                "fan_kwh": 56.86212354532878,
+                "cooling_kwh": 1038.9193018391927,
+                "pump_kwh": 0.0,
+                "gas_kwh": 0.0,
+                "reheat_kwh": 0.0,
+                "cost_currency": 206.71419600397348,
+                "carbon_kg": 108.03582809865475,
+                "score_total": 10.227099690586329,
+                "preflush_steps": 0,
+                "preflush_ahu_steps": 0
+              }
+            }
+          },
+          "pairs": {
+            "B-A": {
+              "tank_gap_k": 0.0,
+              "zone_air_end_max_k": 3.0517578125e-05,
+              "actions": {
+                "full": {
+                  "steps": 2016,
+                  "changed": 834,
+                  "under_load": 834,
+                  "types_under_load": {
+                    "ahu_on": 0,
+                    "sat": 4,
+                    "static_pressure": 1,
+                    "recirculation": 1,
+                    "damper": 834,
+                    "pump_on": 0,
+                    "pump_pressure": 0,
+                    "water_setpoint": 0,
+                    "reheat_valve": 0
+                  }
+                },
+                "treatment": {
+                  "steps": 732,
+                  "changed": 336,
+                  "under_load": 336,
+                  "types_under_load": {
+                    "ahu_on": 0,
+                    "sat": 4,
+                    "static_pressure": 1,
+                    "recirculation": 1,
+                    "damper": 336,
+                    "pump_on": 0,
+                    "pump_pressure": 0,
+                    "water_setpoint": 0,
+                    "reheat_valve": 0
+                  }
+                },
+                "recovery": {
+                  "steps": 1284,
+                  "changed": 498,
+                  "under_load": 498,
+                  "types_under_load": {
+                    "ahu_on": 0,
+                    "sat": 0,
+                    "static_pressure": 0,
+                    "recirculation": 0,
+                    "damper": 498,
+                    "pump_on": 0,
+                    "pump_pressure": 0,
+                    "water_setpoint": 0,
+                    "reheat_valve": 0
+                  }
+                }
+              }
+            },
+            "C-A": {
+              "tank_gap_k": 0.0,
+              "zone_air_end_max_k": 0.00054931640625,
+              "actions": {
+                "full": {
+                  "steps": 2016,
+                  "changed": 834,
+                  "under_load": 834,
+                  "types_under_load": {
+                    "ahu_on": 0,
+                    "sat": 9,
+                    "static_pressure": 0,
+                    "recirculation": 2,
+                    "damper": 834,
+                    "pump_on": 0,
+                    "pump_pressure": 0,
+                    "water_setpoint": 0,
+                    "reheat_valve": 0
+                  }
+                },
+                "treatment": {
+                  "steps": 732,
+                  "changed": 336,
+                  "under_load": 336,
+                  "types_under_load": {
+                    "ahu_on": 0,
+                    "sat": 6,
+                    "static_pressure": 0,
+                    "recirculation": 1,
+                    "damper": 336,
+                    "pump_on": 0,
+                    "pump_pressure": 0,
+                    "water_setpoint": 0,
+                    "reheat_valve": 0
+                  }
+                },
+                "recovery": {
+                  "steps": 1284,
+                  "changed": 498,
+                  "under_load": 498,
+                  "types_under_load": {
+                    "ahu_on": 0,
+                    "sat": 3,
+                    "static_pressure": 0,
+                    "recirculation": 1,
+                    "damper": 498,
+                    "pump_on": 0,
+                    "pump_pressure": 0,
+                    "water_setpoint": 0,
+                    "reheat_valve": 0
+                  }
+                }
+              }
+            },
+            "C-B": {
+              "tank_gap_k": 0.0,
+              "zone_air_end_max_k": 0.00054931640625,
+              "actions": {
+                "full": {
+                  "steps": 2016,
+                  "changed": 834,
+                  "under_load": 834,
+                  "types_under_load": {
+                    "ahu_on": 0,
+                    "sat": 9,
+                    "static_pressure": 1,
+                    "recirculation": 1,
+                    "damper": 834,
+                    "pump_on": 0,
+                    "pump_pressure": 0,
+                    "water_setpoint": 0,
+                    "reheat_valve": 0
+                  }
+                },
+                "treatment": {
+                  "steps": 732,
+                  "changed": 336,
+                  "under_load": 336,
+                  "types_under_load": {
+                    "ahu_on": 0,
+                    "sat": 6,
+                    "static_pressure": 1,
+                    "recirculation": 0,
+                    "damper": 336,
+                    "pump_on": 0,
+                    "pump_pressure": 0,
+                    "water_setpoint": 0,
+                    "reheat_valve": 0
+                  }
+                },
+                "recovery": {
+                  "steps": 1284,
+                  "changed": 498,
+                  "under_load": 498,
+                  "types_under_load": {
+                    "ahu_on": 0,
+                    "sat": 3,
+                    "static_pressure": 0,
+                    "recirculation": 1,
+                    "damper": 498,
+                    "pump_on": 0,
+                    "pump_pressure": 0,
+                    "water_setpoint": 0,
+                    "reheat_valve": 0
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "case": "building_0500/minneapolis_1",
+      "start": "2023-01-08 06:00",
+      "prior": {
+        "name": "geometry_prior_v1",
+        "sha256": "65a010f2fa1483b922a6e542e62b78d643a1df45ce550bf44e6b2be1202c6938",
+        "training_buildings": [
+          "building_train_1",
+          "building_train_2",
+          "building_train_4",
+          "building_train_5",
+          "building_train_7",
+          "building_train_8"
+        ]
+      },
+      "arms": {
+        "A": {
+          "initial_sha256": "ac17548234c8875c82be199d5af3ea214b1a63748de63d1359be91f94c8e9d91",
+          "occupancy_sha256": "254355df380fa0dfab25f0b2870efaf522436d880e023b92f2c50144ba7b4ed5",
+          "action_sha256": "914e72843e9600c3425c8410ea2b9120803babe8bf3f2fd036691782bf212945",
+          "observation_sha256": "cda26814c744b68be25ee014b394ba37cc5b4170e12499904895159a42f7a172",
+          "steps": 2016,
+          "parity_steps": 2016,
+          "reset_replay_steps": 288,
+          "seconds": 552.3210647000014
+        },
+        "B": {
+          "initial_sha256": "ac17548234c8875c82be199d5af3ea214b1a63748de63d1359be91f94c8e9d91",
+          "occupancy_sha256": "254355df380fa0dfab25f0b2870efaf522436d880e023b92f2c50144ba7b4ed5",
+          "action_sha256": "bb76daaf06e37c9bf8167d57e9afa4d866e7bd3f826050bafb0cdda1c694ab50",
+          "observation_sha256": "179c07a19e334b1a900d70a75de43ec066e83eeb3b0f09cef047f0c218743710",
+          "steps": 2016,
+          "parity_steps": 0,
+          "reset_replay_steps": 288,
+          "seconds": 705.4352995000008
+        },
+        "C": {
+          "initial_sha256": "ac17548234c8875c82be199d5af3ea214b1a63748de63d1359be91f94c8e9d91",
+          "occupancy_sha256": "254355df380fa0dfab25f0b2870efaf522436d880e023b92f2c50144ba7b4ed5",
+          "action_sha256": "4cba38865663942f8c4b680c5a4f62a4acaabc4998d6e1960743ca4d9e77d95d",
+          "observation_sha256": "733e208d274502bb19d6cc4f7768d2eb34c27b372fa6170a2ddabcfc54425256",
+          "steps": 2016,
+          "parity_steps": 0,
+          "reset_replay_steps": 288,
+          "seconds": 713.0284897999991
+        }
+      },
+      "endpoints": {
+        "1152": {
+          "tank_k": {
+            "A": 349.96746826171875,
+            "B": 349.96746826171875,
+            "C": 349.96746826171875
+          },
+          "metrics": {
+            "full": {
+              "A": {
+                "steps": 1152,
+                "shift_steps": 468,
+                "occupied_steps": 465,
+                "comfort_in_shift": 0.00012261374348525303,
+                "comfort_occupied": 0.00012340479989483532,
+                "comfort_mean": 4.981183329088405e-05,
+                "energy_mean": 0.006738318791810925,
+                "carbon_mean": 0.01547391547643808,
+                "score_mean": 0.022262046103406874,
+                "fan_kwh": 646.6128988850911,
+                "cooling_kwh": 1.6842304798016945,
+                "pump_kwh": 99.63357052020231,
+                "gas_kwh": 21630.69800085195,
+                "reheat_kwh": 21573.03349189785,
+                "cost_currency": 799.8394190762192,
+                "carbon_kg": 3991.7031905087642,
+                "score_total": 25.64587711112472,
+                "preflush_steps": 0,
+                "preflush_ahu_steps": 0,
+                "tank_adjustment": {
+                  "gas_kwh": 0.0,
+                  "cost": 0.0,
+                  "carbon_kg": 0.0,
+                  "score": 0.0
+                },
+                "score_adjusted_mean": 0.022262046103406874
+              },
+              "B": {
+                "steps": 1152,
+                "shift_steps": 468,
+                "occupied_steps": 465,
+                "comfort_in_shift": 0.00012165169655797096,
+                "comfort_occupied": 0.00012243654621318367,
+                "comfort_mean": 4.94210017266757e-05,
+                "energy_mean": 0.006765615953970736,
+                "carbon_mean": 0.015524570778072504,
+                "score_mean": 0.022339607762259246,
+                "fan_kwh": 651.9471594848633,
+                "cooling_kwh": 1.6298820301691692,
+                "pump_kwh": 99.58164288814862,
+                "gas_kwh": 21698.056636919657,
+                "reheat_kwh": 21640.42897732562,
+                "cost_currency": 802.8107915539294,
+                "carbon_kg": 4004.3739669355564,
+                "score_total": 25.73522814212265,
+                "preflush_steps": 0,
+                "preflush_ahu_steps": 0,
+                "tank_adjustment": {
+                  "gas_kwh": 0.0,
+                  "cost": 0.0,
+                  "carbon_kg": 0.0,
+                  "score": 0.0
+                },
+                "score_adjusted_mean": 0.022339607762259246
+              },
+              "C": {
+                "steps": 1152,
+                "shift_steps": 468,
+                "occupied_steps": 465,
+                "comfort_in_shift": 0.00011848649874898397,
+                "comfort_occupied": 0.00011925092777317096,
+                "comfort_mean": 4.813514011677474e-05,
+                "energy_mean": 0.006761368420011297,
+                "carbon_mean": 0.015532971733258214,
+                "score_mean": 0.02234247528951035,
+                "fan_kwh": 646.0026760050456,
+                "cooling_kwh": 1.4371417258481185,
+                "pump_kwh": 99.4828263670206,
+                "gas_kwh": 21712.56689961497,
+                "reheat_kwh": 21654.927434522695,
+                "cost_currency": 802.0101028550416,
+                "carbon_kg": 4006.3663240107708,
+                "score_total": 25.738531533515925,
+                "preflush_steps": 0,
+                "preflush_ahu_steps": 0,
+                "tank_adjustment": {
+                  "gas_kwh": 0.0,
+                  "cost": 0.0,
+                  "carbon_kg": 0.0,
+                  "score": 0.0
+                },
+                "score_adjusted_mean": 0.02234247528951035
+              }
+            },
+            "treatment": {
+              "A": {
+                "steps": 732,
+                "shift_steps": 312,
+                "occupied_steps": 310,
+                "comfort_in_shift": 0.00018264591949096378,
+                "comfort_occupied": 0.00018382428026187322,
+                "comfort_mean": 7.784908043877145e-05,
+                "energy_mean": 0.007519215262797589,
+                "carbon_mean": 0.017255698758606226,
+                "score_mean": 0.02485276312541788,
+                "fan_kwh": 466.49657843017576,
+                "cooling_kwh": 0.49332470891376334,
+                "pump_kwh": 78.40655336960157,
+                "gas_kwh": 15334.118222610474,
+                "reheat_kwh": 15311.577439668737,
+                "cost_currency": 569.8665631331969,
+                "carbon_kg": 2831.205931322649,
+                "score_total": 18.19222260780589,
+                "preflush_steps": 0,
+                "preflush_ahu_steps": 0
+              },
+              "B": {
+                "steps": 732,
+                "shift_steps": 312,
+                "occupied_steps": 310,
+                "comfort_in_shift": 0.00018094697089518028,
+                "comfort_occupied": 0.00018211437070740725,
+                "comfort_mean": 7.712493841433913e-05,
+                "energy_mean": 0.0075925818225748565,
+                "carbon_mean": 0.017423237337447103,
+                "score_mean": 0.025092944126891118,
+                "fan_kwh": 471.81716263834636,
+                "cooling_kwh": 0.6298660610914231,
+                "pump_kwh": 78.4892588587602,
+                "gas_kwh": 15481.749452428183,
+                "reheat_kwh": 15459.227429408387,
+                "cost_currency": 575.3635637939442,
+                "carbon_kg": 2858.449433879927,
+                "score_total": 18.3680351008843,
+                "preflush_steps": 0,
+                "preflush_ahu_steps": 0
+              },
+              "C": {
+                "steps": 732,
+                "shift_steps": 312,
+                "occupied_steps": 310,
+                "comfort_in_shift": 0.00017582122571079358,
+                "comfort_occupied": 0.0001769555561992503,
+                "comfort_mean": 7.494019456525628e-05,
+                "energy_mean": 0.007576806684103316,
+                "carbon_mean": 0.01739537852903436,
+                "score_mean": 0.02504712537116734,
+                "fan_kwh": 467.2799913736979,
+                "cooling_kwh": 0.6576620370969176,
+                "pump_kwh": 78.23829159267743,
+                "gas_kwh": 15457.119823196412,
+                "reheat_kwh": 15434.585285029958,
+                "cost_currency": 573.6358492255677,
+                "carbon_kg": 2853.502630488947,
+                "score_total": 18.334495771694492,
+                "preflush_steps": 0,
+                "preflush_ahu_steps": 0
+              }
+            },
+            "recovery": {
+              "A": {
+                "steps": 420,
+                "shift_steps": 156,
+                "occupied_steps": 155,
+                "comfort_in_shift": 2.549391473831537e-06,
+                "comfort_occupied": 2.565839160759482e-06,
+                "comfort_mean": 9.46916833137428e-07,
+                "energy_mean": 0.005377327799519879,
+                "carbon_mean": 0.012368521756087873,
+                "score_mean": 0.017746796436473405,
+                "fan_kwh": 180.11632045491535,
+                "cooling_kwh": 1.1909057708879311,
+                "pump_kwh": 21.22701715060075,
+                "gas_kwh": 6296.579778241476,
+                "reheat_kwh": 6261.456052229115,
+                "cost_currency": 229.9728559430223,
+                "carbon_kg": 1160.4972591861151,
+                "score_total": 7.45365450331883,
+                "preflush_steps": 0,
+                "preflush_ahu_steps": 0
+              },
+              "B": {
+                "steps": 420,
+                "shift_steps": 156,
+                "occupied_steps": 155,
+                "comfort_in_shift": 3.0611478835523417e-06,
+                "comfort_occupied": 3.0808972247365503e-06,
+                "comfort_mean": 1.136997785319441e-06,
+                "energy_mean": 0.0053243325829749845,
+                "carbon_mean": 0.012215466203162492,
+                "score_mean": 0.017540935812472267,
+                "fan_kwh": 180.12999684651692,
+                "cooling_kwh": 1.0000159690777461,
+                "pump_kwh": 21.092384029388427,
+                "gas_kwh": 6216.307184491476,
+                "reheat_kwh": 6181.201547917238,
+                "cost_currency": 227.44722775998525,
+                "carbon_kg": 1145.9245330556296,
+                "score_total": 7.367193041238352,
+                "preflush_steps": 0,
+                "preflush_ahu_steps": 0
+              },
+              "C": {
+                "steps": 420,
+                "shift_steps": 156,
+                "occupied_steps": 155,
+                "comfort_in_shift": 3.817044825364764e-06,
+                "comfort_occupied": 3.8416709210122785e-06,
+                "comfort_mean": 1.4177595065640552e-06,
+                "energy_mean": 0.00534017601687949,
+                "carbon_mean": 0.012287062746334065,
+                "score_mean": 0.017628656575765317,
+                "fan_kwh": 178.72268463134765,
+                "cooling_kwh": 0.7794796887512009,
+                "pump_kwh": 21.244534774343173,
+                "gas_kwh": 6255.447076418559,
+                "reheat_kwh": 6220.342149492746,
+                "cost_currency": 228.37425362947397,
+                "carbon_kg": 1152.8636935218237,
+                "score_total": 7.404035761821433,
+                "preflush_steps": 0,
+                "preflush_ahu_steps": 0
+              }
+            }
+          },
+          "pairs": {
+            "B-A": {
+              "tank_gap_k": 0.0,
+              "zone_air_end_max_k": 0.24163818359375,
+              "actions": {
+                "full": {
+                  "steps": 1152,
+                  "changed": 598,
+                  "under_load": 598,
+                  "types_under_load": {
+                    "ahu_on": 1,
+                    "sat": 215,
+                    "static_pressure": 216,
+                    "recirculation": 123,
+                    "damper": 598,
+                    "pump_on": 1,
+                    "pump_pressure": 547,
+                    "water_setpoint": 9,
+                    "reheat_valve": 598
+                  }
+                },
+                "treatment": {
+                  "steps": 732,
+                  "changed": 373,
+                  "under_load": 373,
+                  "types_under_load": {
+                    "ahu_on": 0,
+                    "sat": 113,
+                    "static_pressure": 157,
+                    "recirculation": 71,
+                    "damper": 373,
+                    "pump_on": 0,
+                    "pump_pressure": 324,
+                    "water_setpoint": 5,
+                    "reheat_valve": 373
+                  }
+                },
+                "recovery": {
+                  "steps": 420,
+                  "changed": 225,
+                  "under_load": 225,
+                  "types_under_load": {
+                    "ahu_on": 1,
+                    "sat": 102,
+                    "static_pressure": 59,
+                    "recirculation": 52,
+                    "damper": 225,
+                    "pump_on": 1,
+                    "pump_pressure": 223,
+                    "water_setpoint": 4,
+                    "reheat_valve": 225
+                  }
+                }
+              }
+            },
+            "C-A": {
+              "tank_gap_k": 0.0,
+              "zone_air_end_max_k": 0.432952880859375,
+              "actions": {
+                "full": {
+                  "steps": 1152,
+                  "changed": 597,
+                  "under_load": 597,
+                  "types_under_load": {
+                    "ahu_on": 0,
+                    "sat": 214,
+                    "static_pressure": 240,
+                    "recirculation": 116,
+                    "damper": 597,
+                    "pump_on": 0,
+                    "pump_pressure": 546,
+                    "water_setpoint": 10,
+                    "reheat_valve": 597
+                  }
+                },
+                "treatment": {
+                  "steps": 732,
+                  "changed": 373,
+                  "under_load": 373,
+                  "types_under_load": {
+                    "ahu_on": 0,
+                    "sat": 123,
+                    "static_pressure": 186,
+                    "recirculation": 70,
+                    "damper": 373,
+                    "pump_on": 0,
+                    "pump_pressure": 324,
+                    "water_setpoint": 7,
+                    "reheat_valve": 373
+                  }
+                },
+                "recovery": {
+                  "steps": 420,
+                  "changed": 224,
+                  "under_load": 224,
+                  "types_under_load": {
+                    "ahu_on": 0,
+                    "sat": 91,
+                    "static_pressure": 54,
+                    "recirculation": 46,
+                    "damper": 224,
+                    "pump_on": 0,
+                    "pump_pressure": 222,
+                    "water_setpoint": 3,
+                    "reheat_valve": 224
+                  }
+                }
+              }
+            },
+            "C-B": {
+              "tank_gap_k": 0.0,
+              "zone_air_end_max_k": 0.39031982421875,
+              "actions": {
+                "full": {
+                  "steps": 1152,
+                  "changed": 598,
+                  "under_load": 598,
+                  "types_under_load": {
+                    "ahu_on": 1,
+                    "sat": 158,
+                    "static_pressure": 196,
+                    "recirculation": 82,
+                    "damper": 598,
+                    "pump_on": 1,
+                    "pump_pressure": 547,
+                    "water_setpoint": 5,
+                    "reheat_valve": 598
+                  }
+                },
+                "treatment": {
+                  "steps": 732,
+                  "changed": 373,
+                  "under_load": 373,
+                  "types_under_load": {
+                    "ahu_on": 0,
+                    "sat": 64,
+                    "static_pressure": 131,
+                    "recirculation": 24,
+                    "damper": 373,
+                    "pump_on": 0,
+                    "pump_pressure": 324,
+                    "water_setpoint": 4,
+                    "reheat_valve": 373
+                  }
+                },
+                "recovery": {
+                  "steps": 420,
+                  "changed": 225,
+                  "under_load": 225,
+                  "types_under_load": {
+                    "ahu_on": 1,
+                    "sat": 94,
+                    "static_pressure": 65,
+                    "recirculation": 58,
+                    "damper": 225,
+                    "pump_on": 1,
+                    "pump_pressure": 223,
+                    "water_setpoint": 1,
+                    "reheat_valve": 225
+                  }
+                }
+              }
+            }
+          }
+        },
+        "1440": {
+          "tank_k": {
+            "A": 349.96746826171875,
+            "B": 349.96746826171875,
+            "C": 349.96746826171875
+          },
+          "metrics": {
+            "full": {
+              "A": {
+                "steps": 1440,
+                "shift_steps": 624,
+                "occupied_steps": 620,
+                "comfort_in_shift": 9.323013383139437e-05,
+                "comfort_occupied": 9.383161856579047e-05,
+                "comfort_mean": 8.485802205200343e-05,
+                "energy_mean": 0.008123084222073782,
+                "carbon_mean": 0.01879393052887382,
+                "score_mean": 0.027001872814020722,
+                "fan_kwh": 931.8427060343424,
+                "cooling_kwh": 1.7998809003879626,
+                "pump_kwh": 162.9749882448117,
+                "gas_kwh": 32875.93052086131,
+                "reheat_kwh": 32804.9607697981,
+                "cost_currency": 1208.9844607197447,
+                "carbon_kg": 6063.3264128542505,
+                "score_total": 38.88269685218984,
+                "preflush_steps": 0,
+                "preflush_ahu_steps": 0,
+                "tank_adjustment": {
+                  "gas_kwh": 0.0,
+                  "cost": 0.0,
+                  "carbon_kg": 0.0,
+                  "score": 0.0
+                },
+                "score_adjusted_mean": 0.027001872814020722
+              },
+              "B": {
+                "steps": 1440,
+                "shift_steps": 624,
+                "occupied_steps": 620,
+                "comfort_in_shift": 9.254635823546883e-05,
+                "comfort_occupied": 9.314343151440734e-05,
+                "comfort_mean": 8.452684436775826e-05,
+                "energy_mean": 0.008160547381639339,
+                "carbon_mean": 0.01888253410671395,
+                "score_mean": 0.027127608347887466,
+                "fan_kwh": 936.4159118245443,
+                "cooling_kwh": 1.7455021148820717,
+                "pump_kwh": 163.11375744287173,
+                "gas_kwh": 33030.200979845686,
+                "reheat_kwh": 32959.26810747568,
+                "cost_currency": 1214.5484614156885,
+                "carbon_kg": 6091.698852762114,
+                "score_total": 39.06375602095795,
+                "preflush_steps": 0,
+                "preflush_ahu_steps": 0,
+                "tank_adjustment": {
+                  "gas_kwh": 0.0,
+                  "cost": 0.0,
+                  "carbon_kg": 0.0,
+                  "score": 0.0
+                },
+                "score_adjusted_mean": 0.027127608347887466
+              },
+              "C": {
+                "steps": 1440,
+                "shift_steps": 624,
+                "occupied_steps": 620,
+                "comfort_in_shift": 9.02672560121468e-05,
+                "comfort_occupied": 9.084962540577357e-05,
+                "comfort_mean": 8.356430150361879e-05,
+                "energy_mean": 0.008157629967528616,
+                "carbon_mean": 0.018884412296873862,
+                "score_mean": 0.027125606569410998,
+                "fan_kwh": 932.1355412394206,
+                "cooling_kwh": 1.5434940818051497,
+                "pump_kwh": 163.25661493360997,
+                "gas_kwh": 33034.96412144724,
+                "reheat_kwh": 32964.019431851004,
+                "cost_currency": 1213.7918942541583,
+                "carbon_kg": 6092.108626123052,
+                "score_total": 39.060873459951836,
+                "preflush_steps": 0,
+                "preflush_ahu_steps": 0,
+                "tank_adjustment": {
+                  "gas_kwh": 0.0,
+                  "cost": 0.0,
+                  "carbon_kg": 0.0,
+                  "score": 0.0
+                },
+                "score_adjusted_mean": 0.027125606569410998
+              }
+            },
+            "treatment": {
+              "A": {
+                "steps": 732,
+                "shift_steps": 312,
+                "occupied_steps": 310,
+                "comfort_in_shift": 0.00018264591949096378,
+                "comfort_occupied": 0.00018382428026187322,
+                "comfort_mean": 7.784908043877145e-05,
+                "energy_mean": 0.007519215262797589,
+                "carbon_mean": 0.017255698758606226,
+                "score_mean": 0.02485276312541788,
+                "fan_kwh": 466.49657843017576,
+                "cooling_kwh": 0.49332470891376334,
+                "pump_kwh": 78.40655336960157,
+                "gas_kwh": 15334.118222610474,
+                "reheat_kwh": 15311.577439668737,
+                "cost_currency": 569.8665631331969,
+                "carbon_kg": 2831.205931322649,
+                "score_total": 18.19222260780589,
+                "preflush_steps": 0,
+                "preflush_ahu_steps": 0
+              },
+              "B": {
+                "steps": 732,
+                "shift_steps": 312,
+                "occupied_steps": 310,
+                "comfort_in_shift": 0.00018094697089518028,
+                "comfort_occupied": 0.00018211437070740725,
+                "comfort_mean": 7.712493841433913e-05,
+                "energy_mean": 0.0075925818225748565,
+                "carbon_mean": 0.017423237337447103,
+                "score_mean": 0.025092944126891118,
+                "fan_kwh": 471.81716263834636,
+                "cooling_kwh": 0.6298660610914231,
+                "pump_kwh": 78.4892588587602,
+                "gas_kwh": 15481.749452428183,
+                "reheat_kwh": 15459.227429408387,
+                "cost_currency": 575.3635637939442,
+                "carbon_kg": 2858.449433879927,
+                "score_total": 18.3680351008843,
+                "preflush_steps": 0,
+                "preflush_ahu_steps": 0
+              },
+              "C": {
+                "steps": 732,
+                "shift_steps": 312,
+                "occupied_steps": 310,
+                "comfort_in_shift": 0.00017582122571079358,
+                "comfort_occupied": 0.0001769555561992503,
+                "comfort_mean": 7.494019456525628e-05,
+                "energy_mean": 0.007576806684103316,
+                "carbon_mean": 0.01739537852903436,
+                "score_mean": 0.02504712537116734,
+                "fan_kwh": 467.2799913736979,
+                "cooling_kwh": 0.6576620370969176,
+                "pump_kwh": 78.23829159267743,
+                "gas_kwh": 15457.119823196412,
+                "reheat_kwh": 15434.585285029958,
+                "cost_currency": 573.6358492255677,
+                "carbon_kg": 2853.502630488947,
+                "score_total": 18.334495771694492,
+                "preflush_steps": 0,
+                "preflush_ahu_steps": 0
+              }
+            },
+            "recovery": {
+              "A": {
+                "steps": 708,
+                "shift_steps": 312,
+                "occupied_steps": 310,
+                "comfort_in_shift": 3.8143481718249783e-06,
+                "comfort_occupied": 3.83895686970772e-06,
+                "comfort_mean": 9.210455490636193e-05,
+                "energy_mean": 0.008747423315562731,
+                "carbon_mean": 0.02038430574898099,
+                "score_mean": 0.029223833678508403,
+                "fan_kwh": 465.34612760416667,
+                "cooling_kwh": 1.3065561914741992,
+                "pump_kwh": 84.56843487521013,
+                "gas_kwh": 17541.812298250836,
+                "reheat_kwh": 17493.38333012936,
+                "cost_currency": 639.1178975865478,
+                "carbon_kg": 3232.1204815316014,
+                "score_total": 20.69047424438395,
+                "preflush_steps": 0,
+                "preflush_ahu_steps": 0
+              },
+              "B": {
+                "steps": 708,
+                "shift_steps": 312,
+                "occupied_steps": 310,
+                "comfort_in_shift": 4.145745575757386e-06,
+                "comfort_occupied": 4.172492321407434e-06,
+                "comfort_mean": 9.217966238739497e-05,
+                "energy_mean": 0.008747766010502617,
+                "carbon_mean": 0.02039129856307458,
+                "score_mean": 0.02923124423739217,
+                "fan_kwh": 464.5987491861979,
+                "cooling_kwh": 1.1156360537906487,
+                "pump_kwh": 84.62449858411154,
+                "gas_kwh": 17548.4515274175,
+                "reheat_kwh": 17500.040678067293,
+                "cost_currency": 639.1848976217443,
+                "carbon_kg": 3233.2494188821875,
+                "score_total": 20.695720920073654,
+                "preflush_steps": 0,
+                "preflush_ahu_steps": 0
+              },
+              "C": {
+                "steps": 708,
+                "shift_steps": 312,
+                "occupied_steps": 310,
+                "comfort_in_shift": 4.713286313500038e-06,
+                "comfort_occupied": 4.7436946122968126e-06,
+                "comfort_mean": 9.248075105006137e-05,
+                "energy_mean": 0.008758142175815792,
+                "carbon_mean": 0.020423921785657072,
+                "score_mean": 0.029274544757425625,
+                "fan_kwh": 464.85554986572265,
+                "cooling_kwh": 0.8858320447082321,
+                "pump_kwh": 85.01832334093253,
+                "gas_kwh": 17577.844298250835,
+                "reheat_kwh": 17529.43414682105,
+                "cost_currency": 640.1560450285906,
+                "carbon_kg": 3238.605995634105,
+                "score_total": 20.726377688257344,
+                "preflush_steps": 0,
+                "preflush_ahu_steps": 0
+              }
+            }
+          },
+          "pairs": {
+            "B-A": {
+              "tank_gap_k": 0.0,
+              "zone_air_end_max_k": 0.593109130859375,
+              "actions": {
+                "full": {
+                  "steps": 1440,
+                  "changed": 789,
+                  "under_load": 789,
+                  "types_under_load": {
+                    "ahu_on": 1,
+                    "sat": 232,
+                    "static_pressure": 261,
+                    "recirculation": 123,
+                    "damper": 789,
+                    "pump_on": 1,
+                    "pump_pressure": 722,
+                    "water_setpoint": 9,
+                    "reheat_valve": 789
+                  }
+                },
+                "treatment": {
+                  "steps": 732,
+                  "changed": 373,
+                  "under_load": 373,
+                  "types_under_load": {
+                    "ahu_on": 0,
+                    "sat": 113,
+                    "static_pressure": 157,
+                    "recirculation": 71,
+                    "damper": 373,
+                    "pump_on": 0,
+                    "pump_pressure": 324,
+                    "water_setpoint": 5,
+                    "reheat_valve": 373
+                  }
+                },
+                "recovery": {
+                  "steps": 708,
+                  "changed": 416,
+                  "under_load": 416,
+                  "types_under_load": {
+                    "ahu_on": 1,
+                    "sat": 119,
+                    "static_pressure": 104,
+                    "recirculation": 52,
+                    "damper": 416,
+                    "pump_on": 1,
+                    "pump_pressure": 398,
+                    "water_setpoint": 4,
+                    "reheat_valve": 416
+                  }
+                }
+              }
+            },
+            "C-A": {
+              "tank_gap_k": 0.0,
+              "zone_air_end_max_k": 0.59136962890625,
+              "actions": {
+                "full": {
+                  "steps": 1440,
+                  "changed": 788,
+                  "under_load": 788,
+                  "types_under_load": {
+                    "ahu_on": 0,
+                    "sat": 243,
+                    "static_pressure": 274,
+                    "recirculation": 116,
+                    "damper": 788,
+                    "pump_on": 0,
+                    "pump_pressure": 721,
+                    "water_setpoint": 10,
+                    "reheat_valve": 788
+                  }
+                },
+                "treatment": {
+                  "steps": 732,
+                  "changed": 373,
+                  "under_load": 373,
+                  "types_under_load": {
+                    "ahu_on": 0,
+                    "sat": 123,
+                    "static_pressure": 186,
+                    "recirculation": 70,
+                    "damper": 373,
+                    "pump_on": 0,
+                    "pump_pressure": 324,
+                    "water_setpoint": 7,
+                    "reheat_valve": 373
+                  }
+                },
+                "recovery": {
+                  "steps": 708,
+                  "changed": 415,
+                  "under_load": 415,
+                  "types_under_load": {
+                    "ahu_on": 0,
+                    "sat": 120,
+                    "static_pressure": 88,
+                    "recirculation": 46,
+                    "damper": 415,
+                    "pump_on": 0,
+                    "pump_pressure": 397,
+                    "water_setpoint": 3,
+                    "reheat_valve": 415
+                  }
+                }
+              }
+            },
+            "C-B": {
+              "tank_gap_k": 0.0,
+              "zone_air_end_max_k": 0.064422607421875,
+              "actions": {
+                "full": {
+                  "steps": 1440,
+                  "changed": 789,
+                  "under_load": 789,
+                  "types_under_load": {
+                    "ahu_on": 1,
+                    "sat": 172,
+                    "static_pressure": 251,
+                    "recirculation": 82,
+                    "damper": 789,
+                    "pump_on": 1,
+                    "pump_pressure": 722,
+                    "water_setpoint": 5,
+                    "reheat_valve": 789
+                  }
+                },
+                "treatment": {
+                  "steps": 732,
+                  "changed": 373,
+                  "under_load": 373,
+                  "types_under_load": {
+                    "ahu_on": 0,
+                    "sat": 64,
+                    "static_pressure": 131,
+                    "recirculation": 24,
+                    "damper": 373,
+                    "pump_on": 0,
+                    "pump_pressure": 324,
+                    "water_setpoint": 4,
+                    "reheat_valve": 373
+                  }
+                },
+                "recovery": {
+                  "steps": 708,
+                  "changed": 416,
+                  "under_load": 416,
+                  "types_under_load": {
+                    "ahu_on": 1,
+                    "sat": 108,
+                    "static_pressure": 120,
+                    "recirculation": 58,
+                    "damper": 416,
+                    "pump_on": 1,
+                    "pump_pressure": 398,
+                    "water_setpoint": 1,
+                    "reheat_valve": 416
+                  }
+                }
+              }
+            }
+          }
+        },
+        "1728": {
+          "tank_k": {
+            "A": 347.02204485172626,
+            "B": 347.02204485172626,
+            "C": 347.02204485172626
+          },
+          "metrics": {
+            "full": {
+              "A": {
+                "steps": 1728,
+                "shift_steps": 780,
+                "occupied_steps": 775,
+                "comfort_in_shift": 0.0012536156582728627,
+                "comfort_occupied": 0.0012617035012294617,
+                "comfort_mean": 0.0006029167602412776,
+                "energy_mean": 0.009498151194427635,
+                "carbon_mean": 0.02189942973328572,
+                "score_mean": 0.03200049770697433,
+                "fan_kwh": 1368.2885143025717,
+                "cooling_kwh": 1.8068943028499682,
+                "pump_kwh": 259.3362687623898,
+                "gas_kwh": 45987.76775713857,
+                "reheat_kwh": 45908.29246734099,
+                "cost_currency": 1712.4267969697248,
+                "carbon_kg": 8492.453390285838,
+                "score_total": 55.29686003765164,
+                "preflush_steps": 0,
+                "preflush_ahu_steps": 0,
+                "tank_adjustment": {
+                  "gas_kwh": 0.0,
+                  "cost": 0.0,
+                  "carbon_kg": 0.0,
+                  "score": 0.0
+                },
+                "score_adjusted_mean": 0.03200049770697433
+              },
+              "B": {
+                "steps": 1728,
+                "shift_steps": 780,
+                "occupied_steps": 775,
+                "comfort_in_shift": 0.0012524434697477843,
+                "comfort_occupied": 0.0012605237501977702,
+                "comfort_mean": 0.0006023585849270318,
+                "energy_mean": 0.009518906122573131,
+                "carbon_mean": 0.02194859744312015,
+                "score_mean": 0.032069862173685765,
+                "fan_kwh": 1371.5646403401693,
+                "cooling_kwh": 1.7492627027332783,
+                "pump_kwh": 259.0996065639655,
+                "gas_kwh": 46089.96204945628,
+                "reheat_kwh": 46010.52365073566,
+                "cost_currency": 1716.079977717949,
+                "carbon_kg": 8511.222408028785,
+                "score_total": 55.416721836129,
+                "preflush_steps": 0,
+                "preflush_ahu_steps": 0,
+                "tank_adjustment": {
+                  "gas_kwh": 0.0,
+                  "cost": 0.0,
+                  "carbon_kg": 0.0,
+                  "score": 0.0
+                },
+                "score_adjusted_mean": 0.032069862173685765
+              },
+              "C": {
+                "steps": 1728,
+                "shift_steps": 780,
+                "occupied_steps": 775,
+                "comfort_in_shift": 0.0012517732885663252,
+                "comfort_occupied": 0.0012598492452667533,
+                "comfort_mean": 0.000602076962670929,
+                "energy_mean": 0.009518180659718265,
+                "carbon_mean": 0.021953548121264585,
+                "score_mean": 0.03207380573068711,
+                "fan_kwh": 1367.7476758422852,
+                "cooling_kwh": 1.5464383925894896,
+                "pump_kwh": 259.2949793134928,
+                "gas_kwh": 46101.70280564117,
+                "reheat_kwh": 46022.252513082465,
+                "cost_currency": 1715.6348099864554,
+                "carbon_kg": 8512.948619110975,
+                "score_total": 55.423536302627326,
+                "preflush_steps": 0,
+                "preflush_ahu_steps": 0,
+                "tank_adjustment": {
+                  "gas_kwh": 0.0,
+                  "cost": 0.0,
+                  "carbon_kg": 0.0,
+                  "score": 0.0
+                },
+                "score_adjusted_mean": 0.03207380573068711
+              }
+            },
+            "treatment": {
+              "A": {
+                "steps": 732,
+                "shift_steps": 312,
+                "occupied_steps": 310,
+                "comfort_in_shift": 0.00018264591949096378,
+                "comfort_occupied": 0.00018382428026187322,
+                "comfort_mean": 7.784908043877145e-05,
+                "energy_mean": 0.007519215262797589,
+                "carbon_mean": 0.017255698758606226,
+                "score_mean": 0.02485276312541788,
+                "fan_kwh": 466.49657843017576,
+                "cooling_kwh": 0.49332470891376334,
+                "pump_kwh": 78.40655336960157,
+                "gas_kwh": 15334.118222610474,
+                "reheat_kwh": 15311.577439668737,
+                "cost_currency": 569.8665631331969,
+                "carbon_kg": 2831.205931322649,
+                "score_total": 18.19222260780589,
+                "preflush_steps": 0,
+                "preflush_ahu_steps": 0
+              },
+              "B": {
+                "steps": 732,
+                "shift_steps": 312,
+                "occupied_steps": 310,
+                "comfort_in_shift": 0.00018094697089518028,
+                "comfort_occupied": 0.00018211437070740725,
+                "comfort_mean": 7.712493841433913e-05,
+                "energy_mean": 0.0075925818225748565,
+                "carbon_mean": 0.017423237337447103,
+                "score_mean": 0.025092944126891118,
+                "fan_kwh": 471.81716263834636,
+                "cooling_kwh": 0.6298660610914231,
+                "pump_kwh": 78.4892588587602,
+                "gas_kwh": 15481.749452428183,
+                "reheat_kwh": 15459.227429408387,
+                "cost_currency": 575.3635637939442,
+                "carbon_kg": 2858.449433879927,
+                "score_total": 18.3680351008843,
+                "preflush_steps": 0,
+                "preflush_ahu_steps": 0
+              },
+              "C": {
+                "steps": 732,
+                "shift_steps": 312,
+                "occupied_steps": 310,
+                "comfort_in_shift": 0.00017582122571079358,
+                "comfort_occupied": 0.0001769555561992503,
+                "comfort_mean": 7.494019456525628e-05,
+                "energy_mean": 0.007576806684103316,
+                "carbon_mean": 0.01739537852903436,
+                "score_mean": 0.02504712537116734,
+                "fan_kwh": 467.2799913736979,
+                "cooling_kwh": 0.6576620370969176,
+                "pump_kwh": 78.23829159267743,
+                "gas_kwh": 15457.119823196412,
+                "reheat_kwh": 15434.585285029958,
+                "cost_currency": 573.6358492255677,
+                "carbon_kg": 2853.502630488947,
+                "score_total": 18.334495771694492,
+                "preflush_steps": 0,
+                "preflush_ahu_steps": 0
+              }
+            },
+            "recovery": {
+              "A": {
+                "steps": 996,
+                "shift_steps": 468,
+                "occupied_steps": 465,
+                "comfort_in_shift": 0.001967595484127462,
+                "comfort_occupied": 0.0019802896485411874,
+                "comfort_mean": 0.000988809874312999,
+                "energy_mean": 0.010952549891167786,
+                "carbon_mean": 0.025312292256845344,
+                "score_mean": 0.03725365203799774,
+                "fan_kwh": 901.7919358723958,
+                "cooling_kwh": 1.3135695939362049,
+                "pump_kwh": 180.92971539278824,
+                "gas_kwh": 30653.649534528096,
+                "reheat_kwh": 30596.71502767226,
+                "cost_currency": 1142.560233836528,
+                "carbon_kg": 5661.247458963189,
+                "score_total": 37.10463742984575,
+                "preflush_steps": 0,
+                "preflush_ahu_steps": 0
+              },
+              "B": {
+                "steps": 996,
+                "shift_steps": 468,
+                "occupied_steps": 465,
+                "comfort_in_shift": 0.0019667744689828535,
+                "comfort_occupied": 0.0019794633365246782,
+                "comfort_mean": 0.0009883736745327457,
+                "energy_mean": 0.01093463843943933,
+                "carbon_mean": 0.02527446450873528,
+                "score_mean": 0.03719747664181195,
+                "fan_kwh": 899.747477701823,
+                "cooling_kwh": 1.1193966416418553,
+                "pump_kwh": 180.61034770520527,
+                "gas_kwh": 30608.212597028098,
+                "reheat_kwh": 30551.296221327273,
+                "cost_currency": 1140.7164139240049,
+                "carbon_kg": 5652.772974148858,
+                "score_total": 37.0486867352447,
+                "preflush_steps": 0,
+                "preflush_ahu_steps": 0
+              },
+              "C": {
+                "steps": 996,
+                "shift_steps": 468,
+                "occupied_steps": 465,
+                "comfort_in_shift": 0.0019690746638033464,
+                "comfort_occupied": 0.0019817783713117552,
+                "comfort_mean": 0.000989490732001604,
+                "energy_mean": 0.01094497358155576,
+                "carbon_mean": 0.025303528183024147,
+                "score_mean": 0.03723799250093658,
+                "fan_kwh": 900.4676844685872,
+                "cooling_kwh": 0.888776355492572,
+                "pump_kwh": 181.05668772081535,
+                "gas_kwh": 30644.582982444765,
+                "reheat_kwh": 30587.667228052513,
+                "cost_currency": 1141.9989607608877,
+                "carbon_kg": 5659.445988622028,
+                "score_total": 37.089040530932834,
+                "preflush_steps": 0,
+                "preflush_ahu_steps": 0
+              }
+            }
+          },
+          "pairs": {
+            "B-A": {
+              "tank_gap_k": 0.0,
+              "zone_air_end_max_k": 0.079681396484375,
+              "actions": {
+                "full": {
+                  "steps": 1728,
+                  "changed": 945,
+                  "under_load": 945,
+                  "types_under_load": {
+                    "ahu_on": 1,
+                    "sat": 236,
+                    "static_pressure": 316,
+                    "recirculation": 123,
+                    "damper": 945,
+                    "pump_on": 1,
+                    "pump_pressure": 724,
+                    "water_setpoint": 9,
+                    "reheat_valve": 945
+                  }
+                },
+                "treatment": {
+                  "steps": 732,
+                  "changed": 373,
+                  "under_load": 373,
+                  "types_under_load": {
+                    "ahu_on": 0,
+                    "sat": 113,
+                    "static_pressure": 157,
+                    "recirculation": 71,
+                    "damper": 373,
+                    "pump_on": 0,
+                    "pump_pressure": 324,
+                    "water_setpoint": 5,
+                    "reheat_valve": 373
+                  }
+                },
+                "recovery": {
+                  "steps": 996,
+                  "changed": 572,
+                  "under_load": 572,
+                  "types_under_load": {
+                    "ahu_on": 1,
+                    "sat": 123,
+                    "static_pressure": 159,
+                    "recirculation": 52,
+                    "damper": 572,
+                    "pump_on": 1,
+                    "pump_pressure": 400,
+                    "water_setpoint": 4,
+                    "reheat_valve": 572
+                  }
+                }
+              }
+            },
+            "C-A": {
+              "tank_gap_k": 0.0,
+              "zone_air_end_max_k": 0.07928466796875,
+              "actions": {
+                "full": {
+                  "steps": 1728,
+                  "changed": 944,
+                  "under_load": 944,
+                  "types_under_load": {
+                    "ahu_on": 0,
+                    "sat": 247,
+                    "static_pressure": 323,
+                    "recirculation": 116,
+                    "damper": 944,
+                    "pump_on": 0,
+                    "pump_pressure": 723,
+                    "water_setpoint": 10,
+                    "reheat_valve": 944
+                  }
+                },
+                "treatment": {
+                  "steps": 732,
+                  "changed": 373,
+                  "under_load": 373,
+                  "types_under_load": {
+                    "ahu_on": 0,
+                    "sat": 123,
+                    "static_pressure": 186,
+                    "recirculation": 70,
+                    "damper": 373,
+                    "pump_on": 0,
+                    "pump_pressure": 324,
+                    "water_setpoint": 7,
+                    "reheat_valve": 373
+                  }
+                },
+                "recovery": {
+                  "steps": 996,
+                  "changed": 571,
+                  "under_load": 571,
+                  "types_under_load": {
+                    "ahu_on": 0,
+                    "sat": 124,
+                    "static_pressure": 137,
+                    "recirculation": 46,
+                    "damper": 571,
+                    "pump_on": 0,
+                    "pump_pressure": 399,
+                    "water_setpoint": 3,
+                    "reheat_valve": 571
+                  }
+                }
+              }
+            },
+            "C-B": {
+              "tank_gap_k": 0.0,
+              "zone_air_end_max_k": 0.02679443359375,
+              "actions": {
+                "full": {
+                  "steps": 1728,
+                  "changed": 945,
+                  "under_load": 945,
+                  "types_under_load": {
+                    "ahu_on": 1,
+                    "sat": 172,
+                    "static_pressure": 273,
+                    "recirculation": 82,
+                    "damper": 945,
+                    "pump_on": 1,
+                    "pump_pressure": 724,
+                    "water_setpoint": 5,
+                    "reheat_valve": 945
+                  }
+                },
+                "treatment": {
+                  "steps": 732,
+                  "changed": 373,
+                  "under_load": 373,
+                  "types_under_load": {
+                    "ahu_on": 0,
+                    "sat": 64,
+                    "static_pressure": 131,
+                    "recirculation": 24,
+                    "damper": 373,
+                    "pump_on": 0,
+                    "pump_pressure": 324,
+                    "water_setpoint": 4,
+                    "reheat_valve": 373
+                  }
+                },
+                "recovery": {
+                  "steps": 996,
+                  "changed": 572,
+                  "under_load": 572,
+                  "types_under_load": {
+                    "ahu_on": 1,
+                    "sat": 108,
+                    "static_pressure": 142,
+                    "recirculation": 58,
+                    "damper": 572,
+                    "pump_on": 1,
+                    "pump_pressure": 400,
+                    "water_setpoint": 1,
+                    "reheat_valve": 572
+                  }
+                }
+              }
+            }
+          }
+        },
+        "2016": {
+          "tank_k": {
+            "A": 339.95661854094766,
+            "B": 339.95661854094766,
+            "C": 339.95661854094766
+          },
+          "metrics": {
+            "full": {
+              "A": {
+                "steps": 2016,
+                "shift_steps": 780,
+                "occupied_steps": 775,
+                "comfort_in_shift": 0.0012536156582728627,
+                "comfort_occupied": 0.0012617035012294617,
+                "comfort_mean": 0.0005167857944925237,
+                "energy_mean": 0.008141272452366543,
+                "carbon_mean": 0.01877093977138776,
+                "score_mean": 0.027428998034549425,
+                "fan_kwh": 1368.2885143025717,
+                "cooling_kwh": 1.8068943028499682,
+                "pump_kwh": 259.3362687623898,
+                "gas_kwh": 45987.76775713857,
+                "reheat_kwh": 45908.292467340994,
+                "cost_currency": 1712.4267969697248,
+                "carbon_kg": 8492.453390285838,
+                "score_total": 55.29686003765164,
+                "preflush_steps": 0,
+                "preflush_ahu_steps": 0,
+                "tank_adjustment": {
+                  "gas_kwh": 0.0,
+                  "cost": 0.0,
+                  "carbon_kg": 0.0,
+                  "score": 0.0
+                },
+                "score_adjusted_mean": 0.027428998034549425
+              },
+              "B": {
+                "steps": 2016,
+                "shift_steps": 780,
+                "occupied_steps": 775,
+                "comfort_in_shift": 0.0012524434697477843,
+                "comfort_occupied": 0.0012605237501977702,
+                "comfort_mean": 0.0005163073585088844,
+                "energy_mean": 0.00815906239077697,
+                "carbon_mean": 0.018813083522674415,
+                "score_mean": 0.027488453291730653,
+                "fan_kwh": 1371.5646403401693,
+                "cooling_kwh": 1.7492627027332783,
+                "pump_kwh": 259.0996065639655,
+                "gas_kwh": 46089.96204945628,
+                "reheat_kwh": 46010.52365073566,
+                "cost_currency": 1716.079977717949,
+                "carbon_kg": 8511.222408028785,
+                "score_total": 55.416721836129,
+                "preflush_steps": 0,
+                "preflush_ahu_steps": 0,
+                "tank_adjustment": {
+                  "gas_kwh": 0.0,
+                  "cost": 0.0,
+                  "carbon_kg": 0.0,
+                  "score": 0.0
+                },
+                "score_adjusted_mean": 0.027488453291730653
+              },
+              "C": {
+                "steps": 2016,
+                "shift_steps": 780,
+                "occupied_steps": 775,
+                "comfort_in_shift": 0.0012517732885663252,
+                "comfort_occupied": 0.0012598492452667533,
+                "comfort_mean": 0.0005160659680036533,
+                "energy_mean": 0.008158440565472798,
+                "carbon_mean": 0.01881732696108393,
+                "score_mean": 0.027491833483446096,
+                "fan_kwh": 1367.7476758422852,
+                "cooling_kwh": 1.5464383925894896,
+                "pump_kwh": 259.2949793134928,
+                "gas_kwh": 46101.70280564117,
+                "reheat_kwh": 46022.252513082465,
+                "cost_currency": 1715.6348099864554,
+                "carbon_kg": 8512.948619110975,
+                "score_total": 55.423536302627326,
+                "preflush_steps": 0,
+                "preflush_ahu_steps": 0,
+                "tank_adjustment": {
+                  "gas_kwh": 0.0,
+                  "cost": 0.0,
+                  "carbon_kg": 0.0,
+                  "score": 0.0
+                },
+                "score_adjusted_mean": 0.027491833483446096
+              }
+            },
+            "treatment": {
+              "A": {
+                "steps": 732,
+                "shift_steps": 312,
+                "occupied_steps": 310,
+                "comfort_in_shift": 0.00018264591949096378,
+                "comfort_occupied": 0.00018382428026187322,
+                "comfort_mean": 7.784908043877145e-05,
+                "energy_mean": 0.007519215262797589,
+                "carbon_mean": 0.017255698758606226,
+                "score_mean": 0.02485276312541788,
+                "fan_kwh": 466.49657843017576,
+                "cooling_kwh": 0.49332470891376334,
+                "pump_kwh": 78.40655336960157,
+                "gas_kwh": 15334.118222610474,
+                "reheat_kwh": 15311.577439668737,
+                "cost_currency": 569.8665631331969,
+                "carbon_kg": 2831.205931322649,
+                "score_total": 18.19222260780589,
+                "preflush_steps": 0,
+                "preflush_ahu_steps": 0
+              },
+              "B": {
+                "steps": 732,
+                "shift_steps": 312,
+                "occupied_steps": 310,
+                "comfort_in_shift": 0.00018094697089518028,
+                "comfort_occupied": 0.00018211437070740725,
+                "comfort_mean": 7.712493841433913e-05,
+                "energy_mean": 0.0075925818225748565,
+                "carbon_mean": 0.017423237337447103,
+                "score_mean": 0.025092944126891118,
+                "fan_kwh": 471.81716263834636,
+                "cooling_kwh": 0.6298660610914231,
+                "pump_kwh": 78.4892588587602,
+                "gas_kwh": 15481.749452428183,
+                "reheat_kwh": 15459.227429408387,
+                "cost_currency": 575.3635637939442,
+                "carbon_kg": 2858.449433879927,
+                "score_total": 18.3680351008843,
+                "preflush_steps": 0,
+                "preflush_ahu_steps": 0
+              },
+              "C": {
+                "steps": 732,
+                "shift_steps": 312,
+                "occupied_steps": 310,
+                "comfort_in_shift": 0.00017582122571079358,
+                "comfort_occupied": 0.0001769555561992503,
+                "comfort_mean": 7.494019456525628e-05,
+                "energy_mean": 0.007576806684103316,
+                "carbon_mean": 0.01739537852903436,
+                "score_mean": 0.02504712537116734,
+                "fan_kwh": 467.2799913736979,
+                "cooling_kwh": 0.6576620370969176,
+                "pump_kwh": 78.23829159267743,
+                "gas_kwh": 15457.119823196412,
+                "reheat_kwh": 15434.585285029958,
+                "cost_currency": 573.6358492255677,
+                "carbon_kg": 2853.502630488947,
+                "score_total": 18.334495771694492,
+                "preflush_steps": 0,
+                "preflush_ahu_steps": 0
+              }
+            },
+            "recovery": {
+              "A": {
+                "steps": 1284,
+                "shift_steps": 468,
+                "occupied_steps": 465,
+                "comfort_in_shift": 0.001967595484127462,
+                "comfort_occupied": 0.0019802896485411874,
+                "comfort_mean": 0.000767020743625971,
+                "energy_mean": 0.008495903186606788,
+                "carbon_mean": 0.019634768759982837,
+                "score_mean": 0.02889769270237208,
+                "fan_kwh": 901.7919358723958,
+                "cooling_kwh": 1.3135695939362049,
+                "pump_kwh": 180.92971539278824,
+                "gas_kwh": 30653.649534528096,
+                "reheat_kwh": 30596.71502767226,
+                "cost_currency": 1142.560233836528,
+                "carbon_kg": 5661.247458963189,
+                "score_total": 37.10463742984575,
+                "preflush_steps": 0,
+                "preflush_ahu_steps": 0
+              },
+              "B": {
+                "steps": 1284,
+                "shift_steps": 468,
+                "occupied_steps": 465,
+                "comfort_in_shift": 0.0019667744689828535,
+                "comfort_occupied": 0.0019794633365246782,
+                "comfort_mean": 0.0007666823830487653,
+                "energy_mean": 0.00848200925676135,
+                "carbon_mean": 0.019605425740420825,
+                "score_mean": 0.02885411739505039,
+                "fan_kwh": 899.747477701823,
+                "cooling_kwh": 1.1193966416418553,
+                "pump_kwh": 180.61034770520527,
+                "gas_kwh": 30608.212597028098,
+                "reheat_kwh": 30551.296221327284,
+                "cost_currency": 1140.7164139240049,
+                "carbon_kg": 5652.772974148858,
+                "score_total": 37.0486867352447,
+                "preflush_steps": 0,
+                "preflush_ahu_steps": 0
+              },
+              "C": {
+                "steps": 1284,
+                "shift_steps": 468,
+                "occupied_steps": 465,
+                "comfort_in_shift": 0.0019690746638033464,
+                "comfort_occupied": 0.0019817783713117552,
+                "comfort_mean": 0.0007675488855713377,
+                "energy_mean": 0.008490026236160072,
+                "carbon_mean": 0.019627970459729013,
+                "score_mean": 0.028885545584838655,
+                "fan_kwh": 900.4676844685872,
+                "cooling_kwh": 0.888776355492572,
+                "pump_kwh": 181.05668772081535,
+                "gas_kwh": 30644.582982444765,
+                "reheat_kwh": 30587.667228052513,
+                "cost_currency": 1141.9989607608877,
+                "carbon_kg": 5659.445988622028,
+                "score_total": 37.089040530932834,
+                "preflush_steps": 0,
+                "preflush_ahu_steps": 0
+              }
+            }
+          },
+          "pairs": {
+            "B-A": {
+              "tank_gap_k": 0.0,
+              "zone_air_end_max_k": 0.04559326171875,
+              "actions": {
+                "full": {
+                  "steps": 2016,
+                  "changed": 945,
+                  "under_load": 945,
+                  "types_under_load": {
+                    "ahu_on": 1,
+                    "sat": 236,
+                    "static_pressure": 316,
+                    "recirculation": 123,
+                    "damper": 945,
+                    "pump_on": 1,
+                    "pump_pressure": 724,
+                    "water_setpoint": 9,
+                    "reheat_valve": 945
+                  }
+                },
+                "treatment": {
+                  "steps": 732,
+                  "changed": 373,
+                  "under_load": 373,
+                  "types_under_load": {
+                    "ahu_on": 0,
+                    "sat": 113,
+                    "static_pressure": 157,
+                    "recirculation": 71,
+                    "damper": 373,
+                    "pump_on": 0,
+                    "pump_pressure": 324,
+                    "water_setpoint": 5,
+                    "reheat_valve": 373
+                  }
+                },
+                "recovery": {
+                  "steps": 1284,
+                  "changed": 572,
+                  "under_load": 572,
+                  "types_under_load": {
+                    "ahu_on": 1,
+                    "sat": 123,
+                    "static_pressure": 159,
+                    "recirculation": 52,
+                    "damper": 572,
+                    "pump_on": 1,
+                    "pump_pressure": 400,
+                    "water_setpoint": 4,
+                    "reheat_valve": 572
+                  }
+                }
+              }
+            },
+            "C-A": {
+              "tank_gap_k": 0.0,
+              "zone_air_end_max_k": 0.04559326171875,
+              "actions": {
+                "full": {
+                  "steps": 2016,
+                  "changed": 944,
+                  "under_load": 944,
+                  "types_under_load": {
+                    "ahu_on": 0,
+                    "sat": 247,
+                    "static_pressure": 323,
+                    "recirculation": 116,
+                    "damper": 944,
+                    "pump_on": 0,
+                    "pump_pressure": 723,
+                    "water_setpoint": 10,
+                    "reheat_valve": 944
+                  }
+                },
+                "treatment": {
+                  "steps": 732,
+                  "changed": 373,
+                  "under_load": 373,
+                  "types_under_load": {
+                    "ahu_on": 0,
+                    "sat": 123,
+                    "static_pressure": 186,
+                    "recirculation": 70,
+                    "damper": 373,
+                    "pump_on": 0,
+                    "pump_pressure": 324,
+                    "water_setpoint": 7,
+                    "reheat_valve": 373
+                  }
+                },
+                "recovery": {
+                  "steps": 1284,
+                  "changed": 571,
+                  "under_load": 571,
+                  "types_under_load": {
+                    "ahu_on": 0,
+                    "sat": 124,
+                    "static_pressure": 137,
+                    "recirculation": 46,
+                    "damper": 571,
+                    "pump_on": 0,
+                    "pump_pressure": 399,
+                    "water_setpoint": 3,
+                    "reheat_valve": 571
+                  }
+                }
+              }
+            },
+            "C-B": {
+              "tank_gap_k": 0.0,
+              "zone_air_end_max_k": 0.01495361328125,
+              "actions": {
+                "full": {
+                  "steps": 2016,
+                  "changed": 945,
+                  "under_load": 945,
+                  "types_under_load": {
+                    "ahu_on": 1,
+                    "sat": 172,
+                    "static_pressure": 273,
+                    "recirculation": 82,
+                    "damper": 945,
+                    "pump_on": 1,
+                    "pump_pressure": 724,
+                    "water_setpoint": 5,
+                    "reheat_valve": 945
+                  }
+                },
+                "treatment": {
+                  "steps": 732,
+                  "changed": 373,
+                  "under_load": 373,
+                  "types_under_load": {
+                    "ahu_on": 0,
+                    "sat": 64,
+                    "static_pressure": 131,
+                    "recirculation": 24,
+                    "damper": 373,
+                    "pump_on": 0,
+                    "pump_pressure": 324,
+                    "water_setpoint": 4,
+                    "reheat_valve": 373
+                  }
+                },
+                "recovery": {
+                  "steps": 1284,
+                  "changed": 572,
+                  "under_load": 572,
+                  "types_under_load": {
+                    "ahu_on": 1,
+                    "sat": 108,
+                    "static_pressure": 142,
+                    "recirculation": 58,
+                    "damper": 572,
+                    "pump_on": 1,
+                    "pump_pressure": 400,
+                    "water_setpoint": 1,
+                    "reheat_valve": 572
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}
