@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-10",
+  "start_commit": "33ca95007e82cca86ebb381778eeb23074b3a28f",
+  "starter_commit": "1fb75606d12e016463fbc63de704967c5b2bf9d5",
+  "phase3_commit": "b2598ab1393a0c5d476dbaf250dd0c52c183cce0",
+  "baseline": {
+    "submission": 59612289,
+    "version": 2,
+    "score": 0.00941,
+    "script_version_id": 380435058,
+    "kernel_version": "tantranmanh/smart-buildings-v6-rule/2",
+    "local_sha256": "e363c0397bc3c79a691bb448d46334f045ab13b8088e081fedcbdccc3ec1ed9b",
+    "downloaded_sha256": "f6c7c7c74ba01387f602e3dbc62d9081b693165bd34c26c189291ee9ef0c3ab0"
+  },
+  "seed": 72001,
+  "seed_numpy": 1701,
+  "global_seed": 1701,
+  "step_seconds": 300,
+  "treatment_steps": 732,
+  "endpoints": [
+    1152,
+    1440,
+    1728,
+    2016
+  ],
+  "cases": [
+    {
+      "name": "building_train_8/denver_6",
+      "start": "2023-08-13 06:00",
+      "selection": "Denver 6 đã có 81 bước preflush vòng kín trong pilot v6.",
+      "prior": "fold_building_train_8",
+      "inputs": {
+        "smart_buildings/training_scenarios/building_train_8/denver_6/config.gin": "e2770f988f64b10b90c9d3b0bdeac8cbb0109dda870b5fc05884786bd06e2f40",
+        "smart_buildings/training_scenarios/building_train_8/denver_6/floor_plan.npy": "dc67ea5deaf95f66e1c3515f7b667df99924b2933cdfb155d0231c6357969112",
+        "smart_buildings/training_scenarios/building_train_8/denver_6/zone_map.npy": "72a544a1216d39998df79930446868636262f0eeb8385de1483dd772b4a7a265",
+        "smart_buildings/weather/csv/denver.csv": "07cfd7c330d2121b6c91c863d5d62236e42834c2f0cd7443c5d7ec10093b3b86"
+      }
+    },
+    {
+      "name": "building_train_8/phoenix_4",
+      "start": "2023-06-04 06:00",
+      "selection": "Phoenix 4 là ca nóng đối chứng, không có preflush trong pilot v6.",
+      "prior": "fold_building_train_8",
+      "inputs": {
+        "smart_buildings/training_scenarios/building_train_8/phoenix_4/config.gin": "d418483137e2646bd45b235474cdf98d7043540d729b1c40fead2d227efb71c3",
+        "smart_buildings/training_scenarios/building_train_8/phoenix_4/floor_plan.npy": "dc67ea5deaf95f66e1c3515f7b667df99924b2933cdfb155d0231c6357969112",
+        "smart_buildings/training_scenarios/building_train_8/phoenix_4/zone_map.npy": "72a544a1216d39998df79930446868636262f0eeb8385de1483dd772b4a7a265",
+        "smart_buildings/weather/csv/phoenix.csv": "49823d1b405ee604cb84a3f158f8ef1d9e5b1107a27d7e2426a17f960ce36f79"
+      }
+    },
+    {
+      "name": "building_0500/minneapolis_1",
+      "start": "2023-01-08 06:00",
+      "selection": "Proxy công khai từ generator seed tòa 500, ngoài sáu tòa huấn luyện prior.",
+      "prior": "geometry_prior_v1",
+      "inputs": {
+        "smart_buildings/training_scenarios/building_0500/minneapolis_1/config.gin": "eabcce86de642f499647e4f8732f2b3bb6078dd4048aee5be93294c36c24dfa7",
+        "smart_buildings/training_scenarios/building_0500/minneapolis_1/floor_plan.npy": "0f14194e33fd678967da66b4901d25e5e87585a101d215c2ab91d8d468f48e79",
+        "smart_buildings/training_scenarios/building_0500/minneapolis_1/zone_map.npy": "b7d719a486a29f6e2db0d016cda54c9bc348320df62c6c5039f53b15515a7938",
+        "smart_buildings/weather/csv/minneapolis.csv": "d9bcee725631054802e075dca472833f65980fa511814c00cf1c7d87412834e0"
+      }
+    }
+  ],
+  "prior_training_buildings": [
+    "building_train_1",
+    "building_train_2",
+    "building_train_4",
+    "building_train_5",
+    "building_train_7",
+    "building_train_8"
+  ],
+  "thresholds": {
+    "score_mean": 1e-09,
+    "occupied_comfort_mean": 1e-09,
+    "relative_worst_case": 0.01,
+    "tank_k": 0.1,
+    "fan_w": 0.001,
+    "coil_w": 1.0,
+    "pump_w": 0.001,
+    "airflow_m3_s": 1e-06,
+    "continuous_action": 1e-06
+  },
+  "treatment": "Ba nhánh dùng preflush v6 suốt lượt. B/C dùng RLS 732 bước đầu, rồi trở lại bộ quan sát gốc được theo dõi song song trên chính cảm biến và lệnh đã áp dụng. Giữ trạng thái vật lý và bộ điều khiển.",
+  "recovery": "Chọn mốc chung sớm nhất có chênh max–min của bồn <0,10 K cho từng cặp ứng viên–A ở mọi ca, từ 1.152 đến 2.016 bước theo khối 288. Nếu một ứng viên chưa hồi phục ở 2.016 bước, loại ứng viên đó. Báo chênh và nạp bù nhiệt bằng hàm giá chính thức, cùng mốc nóng nhất giữa A/B/C theo ca.",
+  "activation": "Từng cặp ứng viên–A phải có ít nhất một bước can thiệp mà lệnh cuối hợp lệ đổi dưới tải simulator, trong ít nhất một ca. Denver A phải thực sự có preflush. So cả B−A, C−A, C−B.",
+  "comfort": "Phạt tiện nghi có trọng số trung bình theo bước có người trong giờ lịch 06:00–19:00; báo thêm toàn bộ giờ lịch. Ứng viên phải giữ cả hai chỉ số từng ca trong dung sai 1e-9 so với A qua hồi phục.",
+  "selection": "Điểm đo và điểm bù nhiệt trung bình đều phải giảm hơn 1e-9 so với A, trung bình đều theo ca. Từng ca cả hai điểm tăng tối đa 1%. Ưu tiên điểm bù thấp hơn; ưu tiên B khi chênh <=1e-9. Dev với ứng viên đã khóa và chính v6 Rule trên 14 ca theo development_cases, seed 71004, 8.640 bước, ứng viên bật suốt lượt. Ghi quyết định hình học bằng C−B.",
+  "load_measurement": "Đếm thay đổi liên tục trên mảng lệnh simulator >1e-6 đơn vị chuẩn hóa. Tải của AHU là quạt >0,001 W; damper có lưu lượng đo >1e-6 m³/s; lệnh nước/van có coil >1 W và bơm >0,001 W trên ít nhất một nhánh. Tính theo bước và nhóm lệnh."
+}
