@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-10",
+  "base_commit": "faf6273",
+  "starter_commit": "1fb75606d12e016463fbc63de704967c5b2bf9d5",
+  "baseline": {
+    "submission": 59612289,
+    "version": 2,
+    "score": 0.00941,
+    "script_version_id": 380435058,
+    "kernel_version": "tantranmanh/smart-buildings-v6-rule/2",
+    "local_sha256": "e363c0397bc3c79a691bb448d46334f045ab13b8088e081fedcbdccc3ec1ed9b",
+    "downloaded_sha256": "f6c7c7c74ba01387f602e3dbc62d9081b693165bd34c26c189291ee9ef0c3ab0",
+    "path": "kaggle_submission/v6_rule.ipynb"
+  },
+  "donor": {
+    "path": "kaggle_submission/v9_fan_pressure.ipynb",
+    "sha256": "098eedc841f399dd4123f4b9d3222099941b2809f86311628cc9283146cf53b6",
+    "submission": 59625098,
+    "version": 1,
+    "script_version_id": 380540428,
+    "parent": "v3 CMA",
+    "score": 0.00943
+  },
+  "selection": "Ba ca train công khai chọn theo vai trò và bằng chứng pilot trước, trước khi xem bất kỳ điểm B−A nào trên v6. Giữ nguyên cả ba ca và trọng số.",
+  "seed": 72001,
+  "seed_numpy": 1701,
+  "global_seed": 1701,
+  "step_seconds": 300,
+  "treatment_steps": 732,
+  "endpoints": [
+    1152,
+    1440,
+    1728,
+    2016
+  ],
+  "stable_steps": 12,
+  "cases": [
+    {
+      "name": "building_train_8/denver_6",
+      "start": "2023-08-13 06:00",
+      "role": "Ca có preflush đã quan sát trên v6 Rule (81 bước trong pilot trước).",
+      "weight": 0.3333333333333333,
+      "inputs": {
+        "smart_buildings/training_scenarios/building_train_8/denver_6/config.gin": "e2770f988f64b10b90c9d3b0bdeac8cbb0109dda870b5fc05884786bd06e2f40",
+        "smart_buildings/training_scenarios/building_train_8/denver_6/floor_plan.npy": "dc67ea5deaf95f66e1c3515f7b667df99924b2933cdfb155d0231c6357969112",
+        "smart_buildings/training_scenarios/building_train_8/denver_6/zone_map.npy": "72a544a1216d39998df79930446868636262f0eeb8385de1483dd772b4a7a265",
+        "smart_buildings/weather/csv/denver.csv": "07cfd7c330d2121b6c91c863d5d62236e42834c2f0cd7443c5d7ec10093b3b86"
+      }
+    },
+    {
+      "name": "building_train_8/fairbanks_8",
+      "start": "2023-10-22 06:00",
+      "role": "Ca tải quạt theo manifest v9, từng có nhiều cơ hội áp suất trung gian.",
+      "weight": 0.3333333333333333,
+      "inputs": {
+        "smart_buildings/training_scenarios/building_train_8/fairbanks_8/config.gin": "ac9922969ca960f9e6d2aceef16f7b1b80a1ebddad7f5dd5e234bd8d0307557b",
+        "smart_buildings/training_scenarios/building_train_8/fairbanks_8/floor_plan.npy": "dc67ea5deaf95f66e1c3515f7b667df99924b2933cdfb155d0231c6357969112",
+        "smart_buildings/training_scenarios/building_train_8/fairbanks_8/zone_map.npy": "72a544a1216d39998df79930446868636262f0eeb8385de1483dd772b4a7a265",
+        "smart_buildings/weather/csv/fairbanks.csv": "6afb9c6c2aabc35734e9399982699c4aa6e2db9a509fd8a274014cff84ec9d46"
+      }
+    },
+    {
+      "name": "building_train_8/phoenix_4",
+      "start": "2023-06-04 06:00",
+      "role": "Đối chứng nóng, không có preflush trong pilot v6. Kiểm tra hồi quy tiện nghi và chốt áp suất.",
+      "weight": 0.3333333333333333,
+      "inputs": {
+        "smart_buildings/training_scenarios/building_train_8/phoenix_4/config.gin": "d418483137e2646bd45b235474cdf98d7043540d729b1c40fead2d227efb71c3",
+        "smart_buildings/training_scenarios/building_train_8/phoenix_4/floor_plan.npy": "dc67ea5deaf95f66e1c3515f7b667df99924b2933cdfb155d0231c6357969112",
+        "smart_buildings/training_scenarios/building_train_8/phoenix_4/zone_map.npy": "72a544a1216d39998df79930446868636262f0eeb8385de1483dd772b4a7a265",
+        "smart_buildings/weather/csv/phoenix.csv": "49823d1b405ee604cb84a3f158f8ef1d9e5b1107a27d7e2426a17f960ce36f79"
+      }
+    }
+  ],
+  "thresholds": {
+    "pressure_pa": 0.001,
+    "fan_w": 0.001,
+    "fan_kwh": 1e-06,
+    "score_mean": 1e-09,
+    "comfort_mean": 1e-09,
+    "max_relative_case_score": 0.01,
+    "tank_k": 0.1,
+    "zone_max_k": 0.1,
+    "grid_max_k": 0.15
+  },
+  "treatment": "A dùng v6 Rule Version 2. B thử điểm giữa cùng nhiệt độ gió cấp và tỷ lệ hồi gió khi lưới gốc chọn mức trên nấc thấp nhất. Ưu tiên gốc khi hòa. Chốt Phoenix chạy trên quyết định mới và vẫn tìm mức cao trên lưới gốc. Preflush chạy bình thường suốt cả hai nhánh. B tắt điểm giữa từ bước 733, giữ trạng thái và mọi lịch sử, rồi dùng cùng chính sách hồi phục với A.",
+  "timing": "Ghi bước và bước–AHU có lệnh giữa tới thiết bị dưới tải; kiểm cùng AHU và khác AHU trong bước có preflush, cửa sổ 02:30–06:00, trong ca sau khi ca sáng đó đã preflush, trong ca không có preflush sáng đó, ngoài ca. Báo cả chênh áp A/B vòng kín và lệnh giữa trực tiếp; chỉ chỉ số trực tiếp dùng cho điều kiện can thiệp.",
+  "recovery": "Chọn mốc chung sớm nhất trong 1.152, 1.440, 1.728, 2.016 bước có mọi cặp cùng qua 12 bước cuối liên tiếp với chênh bồn <0,10 K, max chênh nhiệt các zone <0,10 K và max chênh lưới nhiệt vật lý <0,15 K. Kéo dài cùng chính sách chung theo khối 288 và báo từng ca chưa đạt ở giới hạn. Nếu thiếu hồi phục, dùng hạn chung để báo số đo, dừng trước khi nộp. Báo điểm bù bồn theo hàm điểm chính thức như kiểm tra độ nhạy.",
+  "scoring": "Điểm là âm reward chính thức, tổng và trung bình theo bước, gồm phạt tiện nghi, chi phí năng lượng và carbon với trọng số 0,6/0,2/0,2. Điện quạt kWh = tổng W × 300 / 3.600.000. Trung bình hiệu B−A với trọng số 1/3 mỗi ca. Báo riêng năng lượng thiết bị, chi phí tiền, carbon kg và điểm.",
+  "gate": [
+    "Denver A có lệnh preflush thật. B có ít nhất một lệnh giữa khác nấc lưới tới AHU với sai số tối đa 0,001 Pa và công suất quạt cùng AHU >0,001 W.",
+    "Khi tắt, B và A khớp byte trên quan sát của cả A và B, trước và sau reset. Lệnh hợp lệ, không dùng nhánh xử lý lỗi. Chốt Phoenix được xác minh trên trace hoặc kích hoạt bổ sung ngoài số liệu điểm.",
+    "Cả ba ca hồi phục theo định nghĩa đã khóa. Điện quạt trung bình B−A <−0,000001 kWh. Điểm chính thức trung bình B−A <−1e-9 điểm/bước, điểm bù nhiệt bồn cũng giảm hơn 1e-9.",
+    "Mỗi ca có điểm đo và điểm bù tăng tối đa 1%. Mỗi ca có phạt tiện nghi cả cửa sổ, trong giờ lịch 06:00–19:00, và trong giờ có người tăng tối đa 1e-9 điểm/bước, tính gộp đến mốc hồi phục.",
+    "Chỉ đóng gói nếu đạt tất cả điều kiện. Replay notebook trên toàn trace policy chấm với công tắc theo đúng lịch pilot, kiểm bật liên tục như chế độ Kaggle, kiểm reset và khóa SHA-256. Chỉ một lượt nộp Kaggle nếu mọi kiểm tra đạt."
+  ]
+}

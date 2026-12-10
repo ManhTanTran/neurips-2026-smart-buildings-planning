@@ -1,5 +1,9 @@
 # Dữ liệu bật/tắt preflush cho world model
 
+**Kết quả hiện tại.** Đã chấm đủ 12/12 cặp; 9 hồi phục trong hạn. Chưa đạt ngưỡng mở pilot world model. [Kết quả cuối và phần nối dài Atlanta](../../reports/energy/world_model_preflush.md)
+
+## Kiểm kê trước khi thu thêm
+
 Kiểm kê ngày 10/12/2026. Một mẫu là một buổi sáng có hai quỹ đạo cùng trạng thái trước quyết định, lệnh bật/tắt khác nhau và kết quả qua hồi phục.
 
 | Tòa và ca | Cặp đối chứng | Bằng chứng trong tệp đã lưu | Dùng được cho việc gì |
