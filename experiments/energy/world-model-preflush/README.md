@@ -60,3 +60,11 @@ $near = 'experiments/energy/world-model-preflush/traces-near'
 ```
 
 `screening.json` ghi cả buổi v6 bật trước và buổi chưa có đề xuất đổi lệnh. Đây là lượt phát lại tiền tố, nên chỉ các ID có hai nhánh đã chốt mới đóng góp nhãn ghép cặp. Đợt bổ sung được mô tả riêng. Quy tắc ngưỡng được chọn và kiểm định theo đợt chính.
+
+## Nối dài p05 sau hạn gốc (phân tích hậu nghiệm)
+
+Trace nguồn không bị thay đổi. Cặp p05 đã được replay từ reset ở môi trường khóa, với cùng seed, trạng thái và policy. Script xác minh từng phần tử trong cả hai trace tới bước 780 trước khi phân tích phần nối dài; chỉ dùng để báo cáo hồi phục p05, không dùng để chọn rule hoặc thay nhãn protocol. Kết quả và hash nằm ở `experiments/energy/world-model-preflush/extension-p05/result.json`; NPZ lớn được giữ cục bộ ở cùng thư mục.
+
+```powershell
+& $python -X utf8 -u -m research.energy.world_model_preflush.extend_p05
+```

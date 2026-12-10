@@ -151,7 +151,7 @@ def native_metrics(info, response, env, reward, zone_keys):
             -reward), (cold + hot, cold, hot), air, occupancy
 
 
-def simulate(starter, case, protocol, label, policy_type, selected=None):
+def simulate(starter, case, protocol, label, policy_type, selected=None, max_steps=None):
     timer = perf_counter()
     env, meta, spec = make_env(starter, case, protocol)
     policy = policy_type(meta, spec)
@@ -165,6 +165,8 @@ def simulate(starter, case, protocol, label, policy_type, selected=None):
     dt = timedelta(seconds=protocol["step_seconds"])
     begin, opening, close, earliest, end = [
         (morning + timedelta(hours=hours) - start) // dt for hours in (2.5, 6, 19, 30, 43)]
+    if max_steps is not None:
+        end = max_steps
     schedule = sim.hvac.schedule
     if (end != protocol["budget"]["max_steps_per_arm"] or sim.time_step_sec != dt.total_seconds()
             or not tank.energy_balance or env.building.current_timestamp != start

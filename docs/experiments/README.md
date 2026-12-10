@@ -48,3 +48,5 @@ Mỗi hướng có một phiếu ghi giả thuyết, đối chứng, kết quả
 Theo dõi riêng **v10 PW** so với v6 Rule (0.00941). Đây đã là bài ghép preflush + coil. Khi có điểm, ghi kèm chênh nhiệt bồn cuối pilot 6,156 K. Các phase 2–4 đang chờ theo điều kiện trong bảng.
 
 **Các hướng đã dừng.** Ridge trên v4 trượt đánh giá ngoại tuyến; trung bình động trên v4 tăng điểm dev 0,107%. CMA-ES lượt 2 trên v4 giảm điểm dev 0,195% nhưng phạt tiện nghi tăng bằng 78,71% phần tiết kiệm (trần 25%). Xem các phiếu phía trên cho P4.5, nhiệt độ gió cấp trên v3 và dừng preflush sớm trên v6.
+
+**Kết quả cuối 10/12/2026:** hoàn tất 12/12 trace. Chín cặp hồi phục theo hạn gốc, ba bị kiểm duyệt. `v6−min(ON,OFF)` sau hồi phục chỉ dương ở p10 validation/Phoenix (0,023607); tại hạn dương ở p05 train/Atlanta và p10 validation/Phoenix. Rule không chọn vì train hồi phục chỉ có dấu lợi, chưa đủ 24 cặp cho world model. p05 nối dài hậu nghiệm đạt hồi phục bước 918, Δ giảm +0,016560 → +0,015830; báo riêng, không đổi nhãn chính. [Báo cáo và bảng](../../reports/energy/world_model_preflush.md).

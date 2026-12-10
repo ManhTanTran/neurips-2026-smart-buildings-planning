@@ -1,0 +1,54 @@
+{
+  "case": "p05",
+  "kind": "posthoc_extension",
+  "selection_note": "Selected after seeing original deadline outcome; supplemental only.",
+  "original_deadline_step": 780,
+  "extended_steps": 138,
+  "decision_step": 294,
+  "recovered": true,
+  "recovery_step": 918,
+  "spread_k": {
+    "tank": 0.0,
+    "rooms": 0.081512451171875,
+    "mass": 0.11871337890625
+  },
+  "delta_on_minus_off_at_original_deadline": 0.01655999250942841,
+  "delta_on_minus_off_to_recovery": 0.015830162388738245,
+  "metrics": {
+    "off": {
+      "score_to_recovery": 0.41738565554260276,
+      "score_at_old_deadline": 0.3883757403527852,
+      "score_to_extended_end": 0.41738565554260276,
+      "comfort_occupied_to_recovery": 2.7058918203692883e-05,
+      "comfort_occupied_steps": 319,
+      "tank_end_k": 337.93023681640625,
+      "room_mean_end_k": 295.93448736728766,
+      "mass_mean_end_k": 296.0298156738281
+    },
+    "on": {
+      "score_to_recovery": 0.433215817931341,
+      "score_at_old_deadline": 0.4049357328622136,
+      "score_to_extended_end": 0.433215817931341,
+      "comfort_occupied_to_recovery": 0.0,
+      "comfort_occupied_steps": 319,
+      "tank_end_k": 337.93023681640625,
+      "room_mean_end_k": 295.90702154697516,
+      "mass_mean_end_k": 295.99615478515625
+    }
+  },
+  "trace_sha256": {
+    "off": "835125b697641153c40bb680c8a844e8e65108836ff0b457f65e16b413aae877",
+    "on": "b4247a613f4a84ac429413cad8f80e5db987db587341c56bc0a054d24c9c9486"
+  },
+  "max_simulated_step": 1500,
+  "extension_to_recovery_steps": 138,
+  "recovery_elapsed_steps": 624,
+  "runner_sha256": "4d8b249f0b4c18c8a685c83c24ea6c491f1ee54157f545a9f405bdebcecc2b78",
+  "extension_script_sha256": "baa4da282222b97a6e8452eabf00daa44e09496a82631275fc3b9b2faad9a2a7",
+  "matched_prefix_steps": 780,
+  "prefix_arrays_equal": true,
+  "original_trace_sha256": {
+    "off": "2fcc2ed42385ee64853b7b62eb758012ed2933fade18b9d85e7775255c74872b",
+    "on": "7d7eff8d75c2187aacd0ca2a4e59a91c0fe386e2a6e0c29e1b4fc2327a9d4210"
+  }
+}
