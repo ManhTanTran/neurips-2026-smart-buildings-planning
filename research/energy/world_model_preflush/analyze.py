@@ -303,21 +303,35 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--traces", type=Path, required=True, help="Thư mục trace đã thu")
     parser.add_argument("--output", type=Path, default=PUBLISHED, help="Nơi lưu bảng và thống kê")
+    parser.add_argument("--manifest", type=Path, default=PUBLISHED / "manifest.json",
+                        help="Manifest của đợt chính hoặc đợt bổ sung")
+    parser.add_argument("--screening", type=Path, help="Danh sách ca đã chốt từ bước sàng lọc bổ sung")
     parser.add_argument("--partial", action="store_true", help="Chỉ mô tả các ca đã chốt, chưa chọn quy tắc")
     args = parser.parse_args()
-    manifest = PUBLISHED / "manifest.json"
+    manifest = args.manifest
     manifest_hash = digest(manifest)
     if manifest_hash != manifest.with_suffix(".sha256").read_text(encoding="ascii").split()[0]:
         raise ValueError("Manifest lệch checksum.")
     protocol = read_json(manifest)
+    cases = protocol["cases"]
+    supplemental = args.screening is not None
+    if supplemental:
+        selection = read_json(args.screening)
+        if selection["manifest_sha256"] != manifest_hash:
+            raise ValueError("Danh sách bổ sung lệch manifest.")
+        cases = [case for case in cases if case["id"] in selection["selected"]]
+        if [case["id"] for case in cases] != selection["selected"]:
+            raise ValueError("Có ID ngoài thứ tự hoặc nằm ngoài manifest bổ sung.")
     seen = set()
     rows, missing = [], []
-    for case in protocol["cases"]:
+    for case in cases:
         folder = args.traces / case["id"]
         if not (folder / "pair.json").exists():
             missing.append(case["id"])
             continue
         row = collect_row(case, folder, protocol, manifest_hash)
+        if supplemental and row["provenance"]["screening_sha256"] != digest(args.screening):
+            raise ValueError("Trace bổ sung lệch danh sách sàng lọc đã chốt.")
         key = case["building"], case["morning"]
         row["duplicate"] = key in seen
         seen.add(key)
@@ -329,7 +343,8 @@ def main():
              for name in ("all", "train", "validation")}
     train = [row for row in usable if row["split"] == "train"]
     validation = [row for row in usable if row["split"] == "validation"]
-    rule = select_rule(train, validation, protocol, not missing)
+    rule = (dict(status="Đợt bổ sung dành cho mô tả các ca sát cổng ấm.") if supplemental
+            else select_rule(train, validation, protocol, not missing))
     by_climate = {climate: summarize_group([row for row in rows if row["climate"] == climate], protocol)
                   for climate in sorted({row["climate"] for row in rows})}
     args.output.mkdir(parents=True, exist_ok=True)
@@ -344,7 +359,7 @@ def main():
                ("id", "name", "morning", "decision", "trace_sha256", "checks", "provenance")} for row in rows])
     write_json(args.output / "summary.json", dict(manifest_sha256=manifest_hash, missing=missing,
                                                   stats=stats, by_climate=by_climate, rule=rule))
-    print(f"Đã chấm {len(rows)}/{len(protocol['cases'])} buổi · {len(usable)} cặp đổi lệnh đã hồi phục.")
+    print(f"Đã chấm {len(rows)}/{len(cases)} buổi · {len(usable)} cặp đổi lệnh đã hồi phục.")
     print(rule["status"])
 
 
