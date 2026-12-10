@@ -1,0 +1,1004 @@
+{
+  "manifest_sha256": "6145478c731fa536eb394b9103b8280119f96f95a5f6327be42d9b803d68a175",
+  "cases": [
+    {
+      "case": {
+        "id": "denver",
+        "name": "building_train_8/denver_6",
+        "start": "2023-08-13 06:00",
+        "role": "Ca v6 có preflush đã báo cáo",
+        "inputs": {
+          "smart_buildings/training_scenarios/building_train_8/denver_6/config.gin": "e2770f988f64b10b90c9d3b0bdeac8cbb0109dda870b5fc05884786bd06e2f40",
+          "smart_buildings/training_scenarios/building_train_8/denver_6/floor_plan.npy": "dc67ea5deaf95f66e1c3515f7b667df99924b2933cdfb155d0231c6357969112",
+          "smart_buildings/training_scenarios/building_train_8/denver_6/zone_map.npy": "72a544a1216d39998df79930446868636262f0eeb8385de1483dd772b4a7a265",
+          "smart_buildings/weather/csv/denver.csv": "07cfd7c330d2121b6c91c863d5d62236e42834c2f0cd7443c5d7ec10093b3b86"
+        }
+      },
+      "trace_sha256": "9a11c53789831ea1a04ff6d7c65b5e35c46d129827c675c1a1ae3a67b9b2078c",
+      "initial_hash": "0f8c3050772f8c1e641c7195c334c1d4eeea8a05f44f573be5469f9019a58528",
+      "ahus": [
+        "ahu_1",
+        "ahu_2",
+        "ahu_3"
+      ],
+      "zones": [
+        "room_1",
+        "room_10",
+        "room_11",
+        "room_12",
+        "room_13",
+        "room_14",
+        "room_15",
+        "room_16",
+        "room_17",
+        "room_18",
+        "room_19",
+        "room_2",
+        "room_20",
+        "room_21",
+        "room_22",
+        "room_23",
+        "room_24",
+        "room_25",
+        "room_26",
+        "room_27",
+        "room_28",
+        "room_29",
+        "room_3",
+        "room_30",
+        "room_4",
+        "room_5",
+        "room_6",
+        "room_7",
+        "room_8",
+        "room_9"
+      ],
+      "action_names": [
+        "ahs_ahu_1_supervisor_run_command",
+        "ahs_ahu_1_supply_air_temperature_setpoint",
+        "ahs_ahu_1_supply_air_static_pressure_setpoint",
+        "ahs_ahu_1_recirculation_percentage_command",
+        "ahs_ahu_2_supervisor_run_command",
+        "ahs_ahu_2_supply_air_temperature_setpoint",
+        "ahs_ahu_2_supply_air_static_pressure_setpoint",
+        "ahs_ahu_2_recirculation_percentage_command",
+        "ahs_ahu_3_supervisor_run_command",
+        "ahs_ahu_3_supply_air_temperature_setpoint",
+        "ahs_ahu_3_supply_air_static_pressure_setpoint",
+        "ahs_ahu_3_recirculation_percentage_command",
+        "hws_supervisor_run_command",
+        "hws_supply_water_temperature_setpoint",
+        "hws_differential_pressure_setpoint",
+        "VAV_1_supply_air_damper_percentage_command",
+        "VAV_1_reheat_valve_percentage_command",
+        "VAV_10_supply_air_damper_percentage_command",
+        "VAV_10_reheat_valve_percentage_command",
+        "VAV_11_supply_air_damper_percentage_command",
+        "VAV_11_reheat_valve_percentage_command",
+        "VAV_12_supply_air_damper_percentage_command",
+        "VAV_12_reheat_valve_percentage_command",
+        "VAV_13_supply_air_damper_percentage_command",
+        "VAV_13_reheat_valve_percentage_command",
+        "VAV_14_supply_air_damper_percentage_command",
+        "VAV_14_reheat_valve_percentage_command",
+        "VAV_15_supply_air_damper_percentage_command",
+        "VAV_15_reheat_valve_percentage_command",
+        "VAV_16_supply_air_damper_percentage_command",
+        "VAV_16_reheat_valve_percentage_command",
+        "VAV_17_supply_air_damper_percentage_command",
+        "VAV_17_reheat_valve_percentage_command",
+        "VAV_18_supply_air_damper_percentage_command",
+        "VAV_18_reheat_valve_percentage_command",
+        "VAV_19_supply_air_damper_percentage_command",
+        "VAV_19_reheat_valve_percentage_command",
+        "VAV_2_supply_air_damper_percentage_command",
+        "VAV_2_reheat_valve_percentage_command",
+        "VAV_20_supply_air_damper_percentage_command",
+        "VAV_20_reheat_valve_percentage_command",
+        "VAV_21_supply_air_damper_percentage_command",
+        "VAV_21_reheat_valve_percentage_command",
+        "VAV_22_supply_air_damper_percentage_command",
+        "VAV_22_reheat_valve_percentage_command",
+        "VAV_23_supply_air_damper_percentage_command",
+        "VAV_23_reheat_valve_percentage_command",
+        "VAV_24_supply_air_damper_percentage_command",
+        "VAV_24_reheat_valve_percentage_command",
+        "VAV_25_supply_air_damper_percentage_command",
+        "VAV_25_reheat_valve_percentage_command",
+        "VAV_26_supply_air_damper_percentage_command",
+        "VAV_26_reheat_valve_percentage_command",
+        "VAV_27_supply_air_damper_percentage_command",
+        "VAV_27_reheat_valve_percentage_command",
+        "VAV_28_supply_air_damper_percentage_command",
+        "VAV_28_reheat_valve_percentage_command",
+        "VAV_29_supply_air_damper_percentage_command",
+        "VAV_29_reheat_valve_percentage_command",
+        "VAV_3_supply_air_damper_percentage_command",
+        "VAV_3_reheat_valve_percentage_command",
+        "VAV_30_supply_air_damper_percentage_command",
+        "VAV_30_reheat_valve_percentage_command",
+        "VAV_4_supply_air_damper_percentage_command",
+        "VAV_4_reheat_valve_percentage_command",
+        "VAV_5_supply_air_damper_percentage_command",
+        "VAV_5_reheat_valve_percentage_command",
+        "VAV_6_supply_air_damper_percentage_command",
+        "VAV_6_reheat_valve_percentage_command",
+        "VAV_7_supply_air_damper_percentage_command",
+        "VAV_7_reheat_valve_percentage_command",
+        "VAV_8_supply_air_damper_percentage_command",
+        "VAV_8_reheat_valve_percentage_command",
+        "VAV_9_supply_air_damper_percentage_command",
+        "VAV_9_reheat_valve_percentage_command"
+      ],
+      "steps": {
+        "preflush": 81,
+        "window": 158,
+        "under_load": 44,
+        "changed": 67,
+        "changed_under_load": 43,
+        "sat_changed_under_load": 42,
+        "midpoint_under_load": 25
+      },
+      "by_ahu": {
+        "ahu_1": {
+          "preflush": 70,
+          "window": 128,
+          "under_load": 40,
+          "changed": 52,
+          "changed_under_load": 38,
+          "sat_changed_under_load": 38,
+          "midpoint_under_load": 8
+        },
+        "ahu_2": {
+          "preflush": 65,
+          "window": 133,
+          "under_load": 42,
+          "changed": 63,
+          "changed_under_load": 41,
+          "sat_changed_under_load": 38,
+          "midpoint_under_load": 11
+        },
+        "ahu_3": {
+          "preflush": 51,
+          "window": 147,
+          "under_load": 43,
+          "changed": 46,
+          "changed_under_load": 34,
+          "sat_changed_under_load": 13,
+          "midpoint_under_load": 9
+        }
+      },
+      "examples": {
+        "ahu_2": [
+          {
+            "step": 315,
+            "time": "2023-08-14 08:15:00",
+            "flow_m3_s": 1.322433452806614,
+            "cooling_w": 706.9955941581575,
+            "midpoint": true,
+            "A": {
+              "run": 1,
+              "sat_k": 294.0,
+              "pressure_pa": 199.99998474121094,
+              "recirc": 0.0,
+              "damper_norm": [
+                -0.800000011920929,
+                0.24141231179237366
+              ],
+              "valve_norm": [
+                -1.0,
+                -1.0
+              ]
+            },
+            "B": {
+              "run": 1,
+              "sat_k": 295.0,
+              "pressure_pa": 199.99998474121094,
+              "recirc": 0.0,
+              "damper_norm": [
+                -0.800000011920929,
+                0.8783437013626099
+              ],
+              "valve_norm": [
+                -1.0,
+                -1.0
+              ]
+            }
+          },
+          {
+            "step": 316,
+            "time": "2023-08-14 08:20:00",
+            "flow_m3_s": 1.349144205014981,
+            "cooling_w": 872.5108308718311,
+            "midpoint": true,
+            "A": {
+              "run": 1,
+              "sat_k": 294.0,
+              "pressure_pa": 199.99998474121094,
+              "recirc": 0.0,
+              "damper_norm": [
+                -0.800000011920929,
+                0.25769364833831787
+              ],
+              "valve_norm": [
+                -1.0,
+                -1.0
+              ]
+            },
+            "B": {
+              "run": 1,
+              "sat_k": 295.0,
+              "pressure_pa": 199.99998474121094,
+              "recirc": 0.0,
+              "damper_norm": [
+                -0.800000011920929,
+                0.9021530747413635
+              ],
+              "valve_norm": [
+                -1.0,
+                -1.0
+              ]
+            }
+          },
+          {
+            "step": 317,
+            "time": "2023-08-14 08:25:00",
+            "flow_m3_s": 1.4030450492886715,
+            "cooling_w": 1064.6466182008016,
+            "midpoint": true,
+            "A": {
+              "run": 1,
+              "sat_k": 294.0,
+              "pressure_pa": 199.99998474121094,
+              "recirc": 0.0,
+              "damper_norm": [
+                -0.800000011920929,
+                0.2697713375091553
+              ],
+              "valve_norm": [
+                -1.0,
+                -1.0
+              ]
+            },
+            "B": {
+              "run": 1,
+              "sat_k": 295.0,
+              "pressure_pa": 199.99998474121094,
+              "recirc": 0.0,
+              "damper_norm": [
+                -0.800000011920929,
+                0.9237608313560486
+              ],
+              "valve_norm": [
+                -1.0,
+                -1.0
+              ]
+            }
+          }
+        ],
+        "ahu_1": [
+          {
+            "step": 318,
+            "time": "2023-08-14 08:30:00",
+            "flow_m3_s": 0.9046651821609039,
+            "cooling_w": 805.0292764161987,
+            "midpoint": true,
+            "A": {
+              "run": 1,
+              "sat_k": 294.0,
+              "pressure_pa": 199.99998474121094,
+              "recirc": 0.699999988079071,
+              "damper_norm": [
+                -0.800000011920929,
+                -0.30646470189094543
+              ],
+              "valve_norm": [
+                -1.0,
+                -1.0
+              ]
+            },
+            "B": {
+              "run": 1,
+              "sat_k": 295.0,
+              "pressure_pa": 199.99998474121094,
+              "recirc": 0.699999988079071,
+              "damper_norm": [
+                -0.800000011920929,
+                0.05102844163775444
+              ],
+              "valve_norm": [
+                -1.0,
+                -1.0
+              ]
+            }
+          },
+          {
+            "step": 319,
+            "time": "2023-08-14 08:35:00",
+            "flow_m3_s": 0.9209981727475205,
+            "cooling_w": 851.4300163997563,
+            "midpoint": true,
+            "A": {
+              "run": 1,
+              "sat_k": 294.0,
+              "pressure_pa": 199.99998474121094,
+              "recirc": 0.699999988079071,
+              "damper_norm": [
+                -0.800000011920929,
+                -0.2950885593891144
+              ],
+              "valve_norm": [
+                -1.0,
+                -1.0
+              ]
+            },
+            "B": {
+              "run": 1,
+              "sat_k": 295.0,
+              "pressure_pa": 199.99998474121094,
+              "recirc": 0.699999988079071,
+              "damper_norm": [
+                -0.800000011920929,
+                0.06766542792320251
+              ],
+              "valve_norm": [
+                -1.0,
+                -1.0
+              ]
+            }
+          },
+          {
+            "step": 320,
+            "time": "2023-08-14 08:40:00",
+            "flow_m3_s": 0.9335507285722275,
+            "cooling_w": 896.8428136825302,
+            "midpoint": true,
+            "A": {
+              "run": 1,
+              "sat_k": 294.0,
+              "pressure_pa": 199.99998474121094,
+              "recirc": 0.699999988079071,
+              "damper_norm": [
+                -0.800000011920929,
+                -0.2846054434776306
+              ],
+              "valve_norm": [
+                -1.0,
+                -1.0
+              ]
+            },
+            "B": {
+              "run": 1,
+              "sat_k": 295.0,
+              "pressure_pa": 199.99998474121094,
+              "recirc": 0.699999988079071,
+              "damper_norm": [
+                -0.800000011920929,
+                0.0855788141489029
+              ],
+              "valve_norm": [
+                -1.0,
+                -1.0
+              ]
+            }
+          }
+        ],
+        "ahu_3": [
+          {
+            "step": 578,
+            "time": "2023-08-15 06:10:00",
+            "flow_m3_s": 1.0687787618543154,
+            "cooling_w": 506.87596194342234,
+            "midpoint": false,
+            "A": {
+              "run": 1,
+              "sat_k": 294.0,
+              "pressure_pa": 199.99998474121094,
+              "recirc": 0.0,
+              "damper_norm": [
+                -0.800000011920929,
+                0.5699782967567444
+              ],
+              "valve_norm": [
+                -1.0,
+                -1.0
+              ]
+            },
+            "B": {
+              "run": 1,
+              "sat_k": 294.0,
+              "pressure_pa": 199.99998474121094,
+              "recirc": 0.0,
+              "damper_norm": [
+                -0.800000011920929,
+                0.5714194774627686
+              ],
+              "valve_norm": [
+                -1.0,
+                -1.0
+              ]
+            }
+          },
+          {
+            "step": 579,
+            "time": "2023-08-15 06:15:00",
+            "flow_m3_s": 1.02124732664131,
+            "cooling_w": 616.4248863606947,
+            "midpoint": false,
+            "A": {
+              "run": 1,
+              "sat_k": 294.0,
+              "pressure_pa": 199.99998474121094,
+              "recirc": 0.0,
+              "damper_norm": [
+                -0.800000011920929,
+                0.37323328852653503
+              ],
+              "valve_norm": [
+                -1.0,
+                -1.0
+              ]
+            },
+            "B": {
+              "run": 1,
+              "sat_k": 294.0,
+              "pressure_pa": 199.99998474121094,
+              "recirc": 0.0,
+              "damper_norm": [
+                -0.800000011920929,
+                0.37201187014579773
+              ],
+              "valve_norm": [
+                -1.0,
+                -1.0
+              ]
+            }
+          },
+          {
+            "step": 580,
+            "time": "2023-08-15 06:20:00",
+            "flow_m3_s": 1.0466909938584443,
+            "cooling_w": 767.164687584305,
+            "midpoint": false,
+            "A": {
+              "run": 1,
+              "sat_k": 294.0,
+              "pressure_pa": 199.99998474121094,
+              "recirc": 0.0,
+              "damper_norm": [
+                -0.800000011920929,
+                0.4181922376155853
+              ],
+              "valve_norm": [
+                -1.0,
+                -1.0
+              ]
+            },
+            "B": {
+              "run": 1,
+              "sat_k": 294.0,
+              "pressure_pa": 199.99998474121094,
+              "recirc": 0.0,
+              "damper_norm": [
+                -0.800000011920929,
+                0.42067950963974
+              ],
+              "valve_norm": [
+                -1.0,
+                -1.0
+              ]
+            }
+          }
+        ]
+      },
+      "v6_byte_parity": true,
+      "disabled_byte_parity": true,
+      "reset_byte_parity": true,
+      "action_a_sha256": "8b76ec66d38bde68cd4200bc77968516903721655451f0ea7e6d42674ca36bfc",
+      "action_b_sha256": "7aac0813dec3cdc27c53f66f981f59ae8817c10298601002324ad06193871273"
+    },
+    {
+      "case": {
+        "id": "phoenix8",
+        "name": "building_train_4/phoenix_8",
+        "start": "2023-10-29 06:00",
+        "override_start": true,
+        "effective_config_sha256": "bf16744beed02fab09c806a5c8b49e91cdeed16d48d090485a21b561ecca6d37",
+        "role": "Ca v6 có preflush đã báo cáo trong pilot PW",
+        "inputs": {
+          "smart_buildings/training_scenarios/building_train_4/phoenix_8/config.gin": "52f2ce3b9f03ca66c806b78f3d2490c92214b15ff794891797d9d43ecc61f8f0",
+          "smart_buildings/training_scenarios/building_train_4/phoenix_8/floor_plan.npy": "be2f99a922c984593abdf502661c40216f6468f5fc6db81870a72b2355bc3b4d",
+          "smart_buildings/training_scenarios/building_train_4/phoenix_8/zone_map.npy": "04eab637a71db1241e199af4d567fcc544e753811e8118ba97eec3c1df6ed45c",
+          "smart_buildings/weather/csv/phoenix.csv": "49823d1b405ee604cb84a3f158f8ef1d9e5b1107a27d7e2426a17f960ce36f79"
+        }
+      },
+      "trace_sha256": "42fa7c4e97cc77ffca35e60f526b6907e76f85c48084dd4f5b8cb50cca1e9f4c",
+      "initial_hash": "72ee363d13b417771d0bc0dcf144c703f07289a9a12fd03d97f6519c882fec7a",
+      "ahus": [
+        "ahu_1",
+        "ahu_2",
+        "ahu_3",
+        "ahu_4",
+        "ahu_5",
+        "ahu_6"
+      ],
+      "zones": [
+        "room_1",
+        "room_10",
+        "room_11",
+        "room_12",
+        "room_13",
+        "room_14",
+        "room_15",
+        "room_16",
+        "room_17",
+        "room_18",
+        "room_19",
+        "room_2",
+        "room_20",
+        "room_21",
+        "room_22",
+        "room_23",
+        "room_24",
+        "room_25",
+        "room_26",
+        "room_27",
+        "room_28",
+        "room_29",
+        "room_3",
+        "room_30",
+        "room_31",
+        "room_32",
+        "room_33",
+        "room_34",
+        "room_35",
+        "room_36",
+        "room_37",
+        "room_38",
+        "room_39",
+        "room_4",
+        "room_40",
+        "room_41",
+        "room_42",
+        "room_43",
+        "room_44",
+        "room_45",
+        "room_46",
+        "room_47",
+        "room_48",
+        "room_49",
+        "room_5",
+        "room_50",
+        "room_51",
+        "room_52",
+        "room_53",
+        "room_54",
+        "room_6",
+        "room_7",
+        "room_8",
+        "room_9"
+      ],
+      "action_names": [
+        "ahs_ahu_1_supervisor_run_command",
+        "ahs_ahu_1_supply_air_temperature_setpoint",
+        "ahs_ahu_1_supply_air_static_pressure_setpoint",
+        "ahs_ahu_1_recirculation_percentage_command",
+        "ahs_ahu_2_supervisor_run_command",
+        "ahs_ahu_2_supply_air_temperature_setpoint",
+        "ahs_ahu_2_supply_air_static_pressure_setpoint",
+        "ahs_ahu_2_recirculation_percentage_command",
+        "ahs_ahu_3_supervisor_run_command",
+        "ahs_ahu_3_supply_air_temperature_setpoint",
+        "ahs_ahu_3_supply_air_static_pressure_setpoint",
+        "ahs_ahu_3_recirculation_percentage_command",
+        "ahs_ahu_4_supervisor_run_command",
+        "ahs_ahu_4_supply_air_temperature_setpoint",
+        "ahs_ahu_4_supply_air_static_pressure_setpoint",
+        "ahs_ahu_4_recirculation_percentage_command",
+        "ahs_ahu_5_supervisor_run_command",
+        "ahs_ahu_5_supply_air_temperature_setpoint",
+        "ahs_ahu_5_supply_air_static_pressure_setpoint",
+        "ahs_ahu_5_recirculation_percentage_command",
+        "ahs_ahu_6_supervisor_run_command",
+        "ahs_ahu_6_supply_air_temperature_setpoint",
+        "ahs_ahu_6_supply_air_static_pressure_setpoint",
+        "ahs_ahu_6_recirculation_percentage_command",
+        "hws_supervisor_run_command",
+        "hws_supply_water_temperature_setpoint",
+        "hws_differential_pressure_setpoint",
+        "VAV_1_supply_air_damper_percentage_command",
+        "VAV_1_reheat_valve_percentage_command",
+        "VAV_10_supply_air_damper_percentage_command",
+        "VAV_10_reheat_valve_percentage_command",
+        "VAV_11_supply_air_damper_percentage_command",
+        "VAV_11_reheat_valve_percentage_command",
+        "VAV_12_supply_air_damper_percentage_command",
+        "VAV_12_reheat_valve_percentage_command",
+        "VAV_13_supply_air_damper_percentage_command",
+        "VAV_13_reheat_valve_percentage_command",
+        "VAV_14_supply_air_damper_percentage_command",
+        "VAV_14_reheat_valve_percentage_command",
+        "VAV_15_supply_air_damper_percentage_command",
+        "VAV_15_reheat_valve_percentage_command",
+        "VAV_16_supply_air_damper_percentage_command",
+        "VAV_16_reheat_valve_percentage_command",
+        "VAV_17_supply_air_damper_percentage_command",
+        "VAV_17_reheat_valve_percentage_command",
+        "VAV_18_supply_air_damper_percentage_command",
+        "VAV_18_reheat_valve_percentage_command",
+        "VAV_19_supply_air_damper_percentage_command",
+        "VAV_19_reheat_valve_percentage_command",
+        "VAV_2_supply_air_damper_percentage_command",
+        "VAV_2_reheat_valve_percentage_command",
+        "VAV_20_supply_air_damper_percentage_command",
+        "VAV_20_reheat_valve_percentage_command",
+        "VAV_21_supply_air_damper_percentage_command",
+        "VAV_21_reheat_valve_percentage_command",
+        "VAV_22_supply_air_damper_percentage_command",
+        "VAV_22_reheat_valve_percentage_command",
+        "VAV_23_supply_air_damper_percentage_command",
+        "VAV_23_reheat_valve_percentage_command",
+        "VAV_24_supply_air_damper_percentage_command",
+        "VAV_24_reheat_valve_percentage_command",
+        "VAV_25_supply_air_damper_percentage_command",
+        "VAV_25_reheat_valve_percentage_command",
+        "VAV_26_supply_air_damper_percentage_command",
+        "VAV_26_reheat_valve_percentage_command",
+        "VAV_27_supply_air_damper_percentage_command",
+        "VAV_27_reheat_valve_percentage_command",
+        "VAV_28_supply_air_damper_percentage_command",
+        "VAV_28_reheat_valve_percentage_command",
+        "VAV_29_supply_air_damper_percentage_command",
+        "VAV_29_reheat_valve_percentage_command",
+        "VAV_3_supply_air_damper_percentage_command",
+        "VAV_3_reheat_valve_percentage_command",
+        "VAV_30_supply_air_damper_percentage_command",
+        "VAV_30_reheat_valve_percentage_command",
+        "VAV_31_supply_air_damper_percentage_command",
+        "VAV_31_reheat_valve_percentage_command",
+        "VAV_32_supply_air_damper_percentage_command",
+        "VAV_32_reheat_valve_percentage_command",
+        "VAV_33_supply_air_damper_percentage_command",
+        "VAV_33_reheat_valve_percentage_command",
+        "VAV_34_supply_air_damper_percentage_command",
+        "VAV_34_reheat_valve_percentage_command",
+        "VAV_35_supply_air_damper_percentage_command",
+        "VAV_35_reheat_valve_percentage_command",
+        "VAV_36_supply_air_damper_percentage_command",
+        "VAV_36_reheat_valve_percentage_command",
+        "VAV_37_supply_air_damper_percentage_command",
+        "VAV_37_reheat_valve_percentage_command",
+        "VAV_38_supply_air_damper_percentage_command",
+        "VAV_38_reheat_valve_percentage_command",
+        "VAV_39_supply_air_damper_percentage_command",
+        "VAV_39_reheat_valve_percentage_command",
+        "VAV_4_supply_air_damper_percentage_command",
+        "VAV_4_reheat_valve_percentage_command",
+        "VAV_40_supply_air_damper_percentage_command",
+        "VAV_40_reheat_valve_percentage_command",
+        "VAV_41_supply_air_damper_percentage_command",
+        "VAV_41_reheat_valve_percentage_command",
+        "VAV_42_supply_air_damper_percentage_command",
+        "VAV_42_reheat_valve_percentage_command",
+        "VAV_43_supply_air_damper_percentage_command",
+        "VAV_43_reheat_valve_percentage_command",
+        "VAV_44_supply_air_damper_percentage_command",
+        "VAV_44_reheat_valve_percentage_command",
+        "VAV_45_supply_air_damper_percentage_command",
+        "VAV_45_reheat_valve_percentage_command",
+        "VAV_46_supply_air_damper_percentage_command",
+        "VAV_46_reheat_valve_percentage_command",
+        "VAV_47_supply_air_damper_percentage_command",
+        "VAV_47_reheat_valve_percentage_command",
+        "VAV_48_supply_air_damper_percentage_command",
+        "VAV_48_reheat_valve_percentage_command",
+        "VAV_49_supply_air_damper_percentage_command",
+        "VAV_49_reheat_valve_percentage_command",
+        "VAV_5_supply_air_damper_percentage_command",
+        "VAV_5_reheat_valve_percentage_command",
+        "VAV_50_supply_air_damper_percentage_command",
+        "VAV_50_reheat_valve_percentage_command",
+        "VAV_51_supply_air_damper_percentage_command",
+        "VAV_51_reheat_valve_percentage_command",
+        "VAV_52_supply_air_damper_percentage_command",
+        "VAV_52_reheat_valve_percentage_command",
+        "VAV_53_supply_air_damper_percentage_command",
+        "VAV_53_reheat_valve_percentage_command",
+        "VAV_54_supply_air_damper_percentage_command",
+        "VAV_54_reheat_valve_percentage_command",
+        "VAV_6_supply_air_damper_percentage_command",
+        "VAV_6_reheat_valve_percentage_command",
+        "VAV_7_supply_air_damper_percentage_command",
+        "VAV_7_reheat_valve_percentage_command",
+        "VAV_8_supply_air_damper_percentage_command",
+        "VAV_8_reheat_valve_percentage_command",
+        "VAV_9_supply_air_damper_percentage_command",
+        "VAV_9_reheat_valve_percentage_command"
+      ],
+      "steps": {
+        "preflush": 66,
+        "window": 83,
+        "under_load": 5,
+        "changed": 4,
+        "changed_under_load": 1,
+        "sat_changed_under_load": 1,
+        "midpoint_under_load": 1
+      },
+      "by_ahu": {
+        "ahu_1": {
+          "preflush": 46,
+          "window": 74,
+          "under_load": 1,
+          "changed": 0,
+          "changed_under_load": 0,
+          "sat_changed_under_load": 0,
+          "midpoint_under_load": 0
+        },
+        "ahu_2": {
+          "preflush": 54,
+          "window": 66,
+          "under_load": 4,
+          "changed": 4,
+          "changed_under_load": 1,
+          "sat_changed_under_load": 1,
+          "midpoint_under_load": 1
+        },
+        "ahu_3": {
+          "preflush": 38,
+          "window": 82,
+          "under_load": 0,
+          "changed": 0,
+          "changed_under_load": 0,
+          "sat_changed_under_load": 0,
+          "midpoint_under_load": 0
+        },
+        "ahu_4": {
+          "preflush": 54,
+          "window": 66,
+          "under_load": 3,
+          "changed": 0,
+          "changed_under_load": 0,
+          "sat_changed_under_load": 0,
+          "midpoint_under_load": 0
+        },
+        "ahu_5": {
+          "preflush": 43,
+          "window": 77,
+          "under_load": 1,
+          "changed": 0,
+          "changed_under_load": 0,
+          "sat_changed_under_load": 0,
+          "midpoint_under_load": 0
+        },
+        "ahu_6": {
+          "preflush": 54,
+          "window": 66,
+          "under_load": 3,
+          "changed": 0,
+          "changed_under_load": 0,
+          "sat_changed_under_load": 0,
+          "midpoint_under_load": 0
+        }
+      },
+      "examples": {
+        "ahu_2": [
+          {
+            "step": 860,
+            "time": "2023-11-01 05:40:00",
+            "flow_m3_s": 1.6750838477702936,
+            "cooling_w": 866.640523297842,
+            "midpoint": true,
+            "A": {
+              "run": 1,
+              "sat_k": 292.0,
+              "pressure_pa": 199.99998474121094,
+              "recirc": 0.0,
+              "damper_norm": [
+                -0.800000011920929,
+                0.7799041271209717
+              ],
+              "valve_norm": [
+                -1.0,
+                -1.0
+              ]
+            },
+            "B": {
+              "run": 1,
+              "sat_k": 293.0,
+              "pressure_pa": 260.0,
+              "recirc": 0.0,
+              "damper_norm": [
+                -0.800000011920929,
+                0.9552245736122131
+              ],
+              "valve_norm": [
+                -1.0,
+                -1.0
+              ]
+            }
+          }
+        ]
+      },
+      "v6_byte_parity": true,
+      "disabled_byte_parity": true,
+      "reset_byte_parity": true,
+      "action_a_sha256": "1deeab2dd0718d6fe798b0d5915079213069d8df76191abff38549abb4ba571b",
+      "action_b_sha256": "e357efe6cd55e40d32cadf1a97daf7aa539bb7cc9e630e4b53ab5a60b43eaf4c"
+    },
+    {
+      "case": {
+        "id": "phoenix4",
+        "name": "building_train_8/phoenix_4",
+        "start": "2023-06-04 06:00",
+        "role": "Đối chứng nóng với v6 không kích hoạt trong báo cáo gốc",
+        "inputs": {
+          "smart_buildings/training_scenarios/building_train_8/phoenix_4/config.gin": "d418483137e2646bd45b235474cdf98d7043540d729b1c40fead2d227efb71c3",
+          "smart_buildings/training_scenarios/building_train_8/phoenix_4/floor_plan.npy": "dc67ea5deaf95f66e1c3515f7b667df99924b2933cdfb155d0231c6357969112",
+          "smart_buildings/training_scenarios/building_train_8/phoenix_4/zone_map.npy": "72a544a1216d39998df79930446868636262f0eeb8385de1483dd772b4a7a265",
+          "smart_buildings/weather/csv/phoenix.csv": "49823d1b405ee604cb84a3f158f8ef1d9e5b1107a27d7e2426a17f960ce36f79"
+        }
+      },
+      "trace_sha256": "092cea103d2d19323f4148616b74296211e7ebeabad171d353104527892269ad",
+      "initial_hash": "fa911710ca8d467232ed4309a2b59259654a8fc1b0ad80b6facf1622f4de6ada",
+      "ahus": [
+        "ahu_1",
+        "ahu_2",
+        "ahu_3"
+      ],
+      "zones": [
+        "room_1",
+        "room_10",
+        "room_11",
+        "room_12",
+        "room_13",
+        "room_14",
+        "room_15",
+        "room_16",
+        "room_17",
+        "room_18",
+        "room_19",
+        "room_2",
+        "room_20",
+        "room_21",
+        "room_22",
+        "room_23",
+        "room_24",
+        "room_25",
+        "room_26",
+        "room_27",
+        "room_28",
+        "room_29",
+        "room_3",
+        "room_30",
+        "room_4",
+        "room_5",
+        "room_6",
+        "room_7",
+        "room_8",
+        "room_9"
+      ],
+      "action_names": [
+        "ahs_ahu_1_supervisor_run_command",
+        "ahs_ahu_1_supply_air_temperature_setpoint",
+        "ahs_ahu_1_supply_air_static_pressure_setpoint",
+        "ahs_ahu_1_recirculation_percentage_command",
+        "ahs_ahu_2_supervisor_run_command",
+        "ahs_ahu_2_supply_air_temperature_setpoint",
+        "ahs_ahu_2_supply_air_static_pressure_setpoint",
+        "ahs_ahu_2_recirculation_percentage_command",
+        "ahs_ahu_3_supervisor_run_command",
+        "ahs_ahu_3_supply_air_temperature_setpoint",
+        "ahs_ahu_3_supply_air_static_pressure_setpoint",
+        "ahs_ahu_3_recirculation_percentage_command",
+        "hws_supervisor_run_command",
+        "hws_supply_water_temperature_setpoint",
+        "hws_differential_pressure_setpoint",
+        "VAV_1_supply_air_damper_percentage_command",
+        "VAV_1_reheat_valve_percentage_command",
+        "VAV_10_supply_air_damper_percentage_command",
+        "VAV_10_reheat_valve_percentage_command",
+        "VAV_11_supply_air_damper_percentage_command",
+        "VAV_11_reheat_valve_percentage_command",
+        "VAV_12_supply_air_damper_percentage_command",
+        "VAV_12_reheat_valve_percentage_command",
+        "VAV_13_supply_air_damper_percentage_command",
+        "VAV_13_reheat_valve_percentage_command",
+        "VAV_14_supply_air_damper_percentage_command",
+        "VAV_14_reheat_valve_percentage_command",
+        "VAV_15_supply_air_damper_percentage_command",
+        "VAV_15_reheat_valve_percentage_command",
+        "VAV_16_supply_air_damper_percentage_command",
+        "VAV_16_reheat_valve_percentage_command",
+        "VAV_17_supply_air_damper_percentage_command",
+        "VAV_17_reheat_valve_percentage_command",
+        "VAV_18_supply_air_damper_percentage_command",
+        "VAV_18_reheat_valve_percentage_command",
+        "VAV_19_supply_air_damper_percentage_command",
+        "VAV_19_reheat_valve_percentage_command",
+        "VAV_2_supply_air_damper_percentage_command",
+        "VAV_2_reheat_valve_percentage_command",
+        "VAV_20_supply_air_damper_percentage_command",
+        "VAV_20_reheat_valve_percentage_command",
+        "VAV_21_supply_air_damper_percentage_command",
+        "VAV_21_reheat_valve_percentage_command",
+        "VAV_22_supply_air_damper_percentage_command",
+        "VAV_22_reheat_valve_percentage_command",
+        "VAV_23_supply_air_damper_percentage_command",
+        "VAV_23_reheat_valve_percentage_command",
+        "VAV_24_supply_air_damper_percentage_command",
+        "VAV_24_reheat_valve_percentage_command",
+        "VAV_25_supply_air_damper_percentage_command",
+        "VAV_25_reheat_valve_percentage_command",
+        "VAV_26_supply_air_damper_percentage_command",
+        "VAV_26_reheat_valve_percentage_command",
+        "VAV_27_supply_air_damper_percentage_command",
+        "VAV_27_reheat_valve_percentage_command",
+        "VAV_28_supply_air_damper_percentage_command",
+        "VAV_28_reheat_valve_percentage_command",
+        "VAV_29_supply_air_damper_percentage_command",
+        "VAV_29_reheat_valve_percentage_command",
+        "VAV_3_supply_air_damper_percentage_command",
+        "VAV_3_reheat_valve_percentage_command",
+        "VAV_30_supply_air_damper_percentage_command",
+        "VAV_30_reheat_valve_percentage_command",
+        "VAV_4_supply_air_damper_percentage_command",
+        "VAV_4_reheat_valve_percentage_command",
+        "VAV_5_supply_air_damper_percentage_command",
+        "VAV_5_reheat_valve_percentage_command",
+        "VAV_6_supply_air_damper_percentage_command",
+        "VAV_6_reheat_valve_percentage_command",
+        "VAV_7_supply_air_damper_percentage_command",
+        "VAV_7_reheat_valve_percentage_command",
+        "VAV_8_supply_air_damper_percentage_command",
+        "VAV_8_reheat_valve_percentage_command",
+        "VAV_9_supply_air_damper_percentage_command",
+        "VAV_9_reheat_valve_percentage_command"
+      ],
+      "steps": {
+        "preflush": 0,
+        "window": 0,
+        "under_load": 0,
+        "changed": 0,
+        "changed_under_load": 0,
+        "sat_changed_under_load": 0,
+        "midpoint_under_load": 0
+      },
+      "by_ahu": {
+        "ahu_1": {
+          "preflush": 0,
+          "window": 0,
+          "under_load": 0,
+          "changed": 0,
+          "changed_under_load": 0,
+          "sat_changed_under_load": 0,
+          "midpoint_under_load": 0
+        },
+        "ahu_2": {
+          "preflush": 0,
+          "window": 0,
+          "under_load": 0,
+          "changed": 0,
+          "changed_under_load": 0,
+          "sat_changed_under_load": 0,
+          "midpoint_under_load": 0
+        },
+        "ahu_3": {
+          "preflush": 0,
+          "window": 0,
+          "under_load": 0,
+          "changed": 0,
+          "changed_under_load": 0,
+          "sat_changed_under_load": 0,
+          "midpoint_under_load": 0
+        }
+      },
+      "examples": {},
+      "v6_byte_parity": true,
+      "disabled_byte_parity": true,
+      "reset_byte_parity": true,
+      "action_a_sha256": "1694457ab5e2375379eb55c70c46bfaa0c359f6be39578e0d788c24312b43359",
+      "action_b_sha256": "1694457ab5e2375379eb55c70c46bfaa0c359f6be39578e0d788c24312b43359"
+    }
+  ],
+  "proceed": true
+}

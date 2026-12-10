@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-10",
+  "screen_manifest": "experiments/energy/v6-sat-midpoint/screen-manifest.json",
+  "cases": [
+    "denver",
+    "phoenix8",
+    "phoenix4"
+  ],
+  "treatment_steps": 864,
+  "recovery": {
+    "earliest_steps": 1152,
+    "deadline_steps": 2016,
+    "stable_steps": 12,
+    "tank_k": 0.1,
+    "zone_max_k": 0.1,
+    "mass_max_k": 0.15
+  },
+  "gates": {
+    "mean_score_decrease_per_step": 1e-9,
+    "mean_occupied_comfort_max_increase": 1e-9,
+    "mean_shift_comfort_max_increase": 1e-9,
+    "worst_case_max_relative_increase": 0.01
+  },
+  "assignment": "A: notebook v6 Rule nguyên gốc. B: cùng notebook, chỉ thêm SAT như manifest sàng lọc. Cả hai khởi tạo lại với cùng dữ liệu, giờ, seed và trạng thái. Giữ cả ba ca đã khóa trước kết quả sàng lọc. Phoenix 4 kiểm hồi quy khi không có preflush.",
+  "treatment": "B chỉ có thể thêm trung điểm trong cửa sổ đã khóa trong 864 bước đầu. Từ bước 864, A và B đều theo bộ chọn v6, giữ trạng thái thật và lịch sử lệnh đã tích lũy. Preflush v6 vẫn chạy ở cả hai khi điều kiện gốc thỏa.",
+  "endpoint": "Chọn một mốc chung sớm nhất sau ít nhất 1.152 bước đạt cả ba ngưỡng nhiệt trong 12 bước liên tiếp ở mọi ca. Chấm đến hết hạn chung 2.016 bước nếu chưa hồi phục và đánh dấu trượt; không kéo dài theo kết quả.",
+  "scoring": "Dùng âm reward chính thức từng bước. Báo tổng và trung bình, phạt tiện nghi trên các bước thực sự có người và trong ca lịch, điểm năng lượng/carbon, điện lạnh/quạt, gas/bơm và độ lệch nhiệt có người. Điện tích phân trên 300 giây. Chấm từ reset đến hết mốc chung, đồng thời báo riêng điều trị và hồi phục. Trung bình chênh lệch của ba cặp trọng số bằng nhau. Ngưỡng điểm, tiện nghi theo lịch và trần 1% kế thừa pilot PW; áp cùng dung sai tiện nghi cho các bước có người. Ngưỡng hồi phục từ world-model-preflush.",
+  "decision": "Đạt khi có ca tác động, Phoenix 4 giữ lệnh từng byte, mọi ca hồi phục, mọi ngưỡng tiện nghi và hồi quy đều đạt, và tổng điểm chính thức trung bình giảm tương ứng hơn 1e-9 điểm/bước. Điểm âm là cải thiện. Chỉ đóng gói và nộp khi đạt."
+}

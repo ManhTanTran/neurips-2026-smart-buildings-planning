@@ -18,6 +18,7 @@ Mỗi hướng có một phiếu ghi giả thuyết, đối chứng, kết quả
 | [v10 · Preflush + coil](preflush-coil-hot-water.md) | v6 Rule | Pilot 2 ca −0,057% so với Rule sau bù nhiệt; bồn Phoenix 8 lệch 6,156 K | **0.00941** | Hòa v6 Rule ở độ chính xác hiển thị; trượt tiêu chí hồi phục |
 | [Geometry Prior + RLS](v6-geometry-rls.md) | v6 Rule | Pilot 3 ca, điểm đã bù B−A +0,303%, C−A +0,165%, C−B -0,138% | — | Dừng vì phạt tiện nghi ở Denver |
 | [Áp suất quạt trung gian trên v6 Rule](v6-fan-pressure.md) | v6 Rule | Pilot 3 cặp −0,176408 kWh quạt/ca, −1,41098e−06 điểm/bước | — | Dừng vì vượt dung sai tiện nghi |
+| [SAT trung gian sau preflush](v6-sat-midpoint.md) | v6 Rule | Pilot 3 cặp hồi phục, +1,27804e−07 điểm/bước | — | Dừng vì tăng điểm và vượt dung sai tiện nghi Denver |
 <!-- methods:end -->
 
 ### Các thử nghiệm dừng trước khi nộp
@@ -37,7 +38,7 @@ Mỗi hướng có một phiếu ghi giả thuyết, đối chứng, kết quả
 |---|---|---|
 | Dự báo ngoại tuyến | Ridge sửa dự báo trên v4 | Trượt điều kiện mở vòng kín. Trung bình động được thử riêng và dừng ở dev. |
 | Phân tích các buổi bật/tắt | [World model / chọn buổi preflush](../../reports/energy/world_model_preflush.md) | Đủ 12/12 cặp, 9 hồi phục theo hạn gốc. Cả 6 buổi train hồi phục đều có lợi khi bật. Dư địa chỉ xuất hiện ở p10 trên validation (0,023607 điểm tích lũy). Chưa đạt điều kiện 24 cặp hồi phục để thử world model. |
-| Pilot trên v6 | [RLS và prior](v6-geometry-rls.md), [áp suất quạt](v6-fan-pressure.md) | Hai hướng đã đóng. RLS tăng điểm; áp suất quạt giảm điện nhưng trượt tiện nghi Fairbanks. |
+| Pilot trên v6 | [RLS và prior](v6-geometry-rls.md), [áp suất quạt](v6-fan-pressure.md), [SAT sau preflush](v6-sat-midpoint.md) | Cả ba hướng đã dừng. RLS tăng điểm. Áp suất quạt vượt dung sai tiện nghi Fairbanks. SAT tăng điểm trung bình và vượt dung sai tiện nghi Denver. |
 | Dev trên v4 | [v5 xả bồn](../../reports/versions/v5.md), trung bình động, CMA-ES lượt 2 | v5 gần hòa; trung bình động tăng điểm 0,107%; CMA lượt 2 giảm 0,195% nhưng phạt tiện nghi bằng 78,71% phần tiết kiệm, vượt trần 25%. |
 | Kaggle | v6 Rule, v6 ML, v10 PW | Cùng đạt 0.00941 ở độ chính xác hiển thị. Dùng Rule làm đối chứng cho mọi phép ghép mới. |
 
@@ -47,9 +48,8 @@ Mỗi hướng có một phiếu ghi giả thuyết, đối chứng, kết quả
 
 [Kế hoạch v6: Chat 1 kiểm tra trace và tạo nhãn ngắn/đủ → Chat 2 thử rule → Chat 3 thử ML nếu đủ dữ liệu](ke-hoach-cai-tien-v6.md)
 
-1. **Hoàn thành pilot nhiệt độ gió cấp trung gian trên v6.** Replay Denver đã ghi nhận 43 bước đổi lệnh khi AHU có lưu lượng và điện làm lạnh (cập nhật từ chat thực nghiệm, chờ báo cáo vòng kín). So điểm và tiện nghi qua hồi phục. Kết quả cũ trên v3 thuộc phép so riêng.
-2. **Đề xuất kế tiếp: thử thời lượng preflush trên các buổi v6 đã chọn bật.** Phép thử bật/tắt chỉ so hai đầu. Chưa đo liệu chạy ngắn hơn có giữ đủ lợi ích làm mát và tiết kiệm điện quạt hay không. Trên train mới, khóa trước một biến thể giới hạn số bước bật trên mỗi AHU ở mức 75% ngân sách thời gian danh định (xác định từ cấu hình/lịch tại lúc quyết định); nếu v6 không có ngân sách cố định thì dùng trần số bước cố định khóa trên train. Giữ thời điểm bắt đầu, các chốt và bộ điều khiển sau preflush. Trước hết kiểm tra replay có cắt được lệnh quạt thực. Chỉ khi có thì so vòng kín với v6, cùng seed, tính điện quạt, tải lạnh, gas, tiện nghi và tổng điểm qua hồi phục. Dùng tòa mới để xác nhận nếu train đạt.
-3. **Giữ p05/p10 làm ca chẩn đoán.** p05 Atlanta nối dài hậu nghiệm vẫn có lợi khi tắt (0,015830 điểm tích lũy) nhưng OFF tăng phạt tiện nghi; p10 Phoenix đã được xem trên validation. Hai ca giúp giải thích cơ chế, tránh dùng để chọn ngưỡng rồi báo lại như kiểm định độc lập. [Số liệu từng buổi](../../reports/energy/world_model_preflush.md)
+1. **Đề xuất kế tiếp: thử thời lượng preflush trên các buổi v6 đã chọn bật.** Phép thử bật/tắt chỉ so hai đầu. Chưa đo liệu chạy ngắn hơn có giữ đủ lợi ích làm mát và tiết kiệm điện quạt hay không. Trên train mới, khóa trước một biến thể giới hạn số bước bật trên mỗi AHU ở mức 75% ngân sách thời gian danh định (xác định từ cấu hình/lịch tại lúc quyết định); nếu v6 không có ngân sách cố định thì dùng trần số bước cố định khóa trên train. Giữ thời điểm bắt đầu, các chốt và bộ điều khiển sau preflush. Trước hết kiểm tra replay có cắt được lệnh quạt thực. Chỉ khi có thì so vòng kín với v6, cùng seed, tính điện quạt, tải lạnh, gas, tiện nghi và tổng điểm qua hồi phục. Dùng tòa mới để xác nhận nếu train đạt.
+2. **Giữ p05/p10 làm ca chẩn đoán.** p05 Atlanta nối dài hậu nghiệm vẫn có lợi khi tắt (0,015830 điểm tích lũy) nhưng OFF tăng phạt tiện nghi; p10 Phoenix đã được xem trên validation. Hai ca giúp giải thích cơ chế, tránh dùng để chọn ngưỡng rồi báo lại như kiểm định độc lập. [Số liệu từng buổi](../../reports/energy/world_model_preflush.md)
 
 ### Khi có kết quả
 
