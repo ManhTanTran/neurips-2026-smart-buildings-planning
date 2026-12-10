@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-10",
+  "source_main": "088af32d67c81bb7e7d48d2ee232e83a513e2958",
+  "baseline": {
+    "path": "kaggle_submission/v6_rule.ipynb",
+    "sha256": "e363c0397bc3c79a691bb448d46334f045ab13b8088e081fedcbdccc3ec1ed9b",
+    "submission": 59612289,
+    "kaggle_version": 2,
+    "script_version_id": 380435058,
+    "score": 0.00941,
+    "published_cell_parity": "experiments/energy/preflush-coil/manifest.json"
+  },
+  "starter_commit": "1fb75606d12e016463fbc63de704967c5b2bf9d5",
+  "seed": 72001,
+  "global_seed": 1701,
+  "seed_numpy": 1701,
+  "step_seconds": 300,
+  "screen_steps": 864,
+  "post_open_steps": 36,
+  "minimum_flow_m3_s": 0.001,
+  "minimum_cooling_w": 1,
+  "window": "Theo từng AHU. Chỉ ghi nhận preflush khi phương án gió ngoài của v6 có mặt trong lệnh cuối đã chuẩn hóa, qua các chốt v6. Cửa sổ bắt đầu ở bước sau và kết thúc trước 09:00 cùng ca 06:00. Lệnh preflush tiếp theo vẫn ưu tiên trong cửa sổ. Sau reset phải có preflush mới. 36 bước đầu ca kế thừa khung đo hồi phục đầu ca trong báo cáo v6_preflush.",
+  "grid": "Nối 9 trung điểm của các mức SAT liền kề vào cuối lưới gốc, tại mọi tổ hợp áp suất và hồi gió gốc. Giữ SETPOINTS, chốt áp suất hiện có, chi phí, ngưỡng thắng chế độ tắt và thứ tự ứng viên cũ. Không nhập thay đổi lưới áp suất từ thử nghiệm khác.",
+  "screen": "Chạy notebook v6 gốc vòng kín từ reset. Replay A, B và B tắt trên cùng chuỗi quan sát từ bước 0, giữ bộ nhớ riêng đầy đủ của mỗi nhánh. Kiểm cả reset B. Đếm bước, lượt AHU, lệnh cuối theo AHU sau chuẩn hóa, và SAT đổi riêng. Chỉ tính tải của đúng AHU ở bước simulator thực thi A, với run=1, lưu lượng >0,001 m³/s và điện lạnh >1 W. Telemetry chỉ chấm offline. Nếu không có khác lệnh dưới tải, dừng trước pilot.",
+  "cases": [
+    {"id": "denver", "name": "building_train_8/denver_6", "start": "2023-08-13 06:00", "role": "Ca v6 có preflush đã báo cáo"},
+    {"id": "phoenix8", "name": "building_train_4/phoenix_8", "start": "2023-10-29 06:00", "override_start": true, "effective_config_sha256": "bf16744beed02fab09c806a5c8b49e91cdeed16d48d090485a21b561ecca6d37", "role": "Ca v6 có preflush đã báo cáo trong pilot PW"},
+    {"id": "phoenix4", "name": "building_train_8/phoenix_4", "start": "2023-06-04 06:00", "role": "Đối chứng nóng với v6 không kích hoạt trong báo cáo gốc"}
+  ]
+}
