@@ -1,10 +1,12 @@
 """Chấm cặp buổi sáng và chọn quy tắc ngưỡng theo tòa giữ lại."""
 import argparse
 from collections import Counter, defaultdict
+from contextlib import ExitStack
 import csv
 from hashlib import file_digest
 import json
 from pathlib import Path
+from zipfile import ZipFile
 
 import numpy as np
 
@@ -41,24 +43,43 @@ def write_json(path, payload):
                     encoding="utf-8", newline="\n")
 
 
-def thermal_spread(handles, field):
-    first, *others = (trace[field] for trace in handles.values())
-    if not others:
-        raise ValueError("Thiếu nhánh ghép cặp.")
-    low, high = first.copy(), first
-    for data in others:
-        low = np.minimum(low, data)
-        high = np.maximum(high, data)
+def spread_arrays(arrays):
+    low, high = arrays[0], arrays[0]
+    for data in arrays[1:]:
+        low, high = np.minimum(low, data), np.maximum(high, data)
     width = high - low
     return width if width.ndim == 1 else width.max(axis=1)
 
 
-def recovery(handles, timing, thresholds, steps):
-    def spread_wrapper(field, key):
-        return thermal_spread(handles, field), thresholds[key]
+def mass_spread(filenames):
+    with ExitStack() as stack:
+        archives = [stack.enter_context(ZipFile(file)) for file in filenames]
+        entries = [stack.enter_context(archive.open("mass_k.npy")) for archive in archives]
+        specs = []
+        for entry in entries:
+            if np.lib.format.read_magic(entry) != (1, 0):
+                raise ValueError("Phiên bản mảng nhiệt khối không có trong schema.")
+            specs.append(np.lib.format.read_array_header_1_0(entry))
+        (count, width), fortran, dtype = specs[0]
+        if fortran or dtype != np.dtype("float32") or any(spec != specs[0] for spec in specs):
+            raise ValueError("Trace giữa nhánh có grid khối nhiệt lệch schema.")
+        # Mỗi nhánh giữ tối đa 8 MiB dữ liệu khối nhiệt một lúc.
+        stride = max(1, 8 * 2**20 // (width * dtype.itemsize))
+        spread = np.empty(count, dtype=np.float32)
+        for lo in range(0, count, stride):
+            hi = min(lo + stride, count)
+            arrays = [np.frombuffer(entry.read((hi - lo) * width * dtype.itemsize), dtype=dtype)
+                      .reshape((hi - lo, width)) for entry in entries]
+            spread[lo:hi] = spread_arrays(arrays)
+        return spread
 
-    limits = (spread_wrapper("tank_k", "tank_k"), spread_wrapper("zone_air_k", "zone_max_k"),
-              spread_wrapper("mass_k", "mass_max_k"))
+
+def recovery(handles, files, timing, thresholds, steps):
+    tank = spread_arrays([trace["tank_k"] for trace in handles.values()])
+    rooms = spread_arrays([trace["zone_air_k"] for trace in handles.values()])
+    mass = mass_spread(files)
+    limits = ((tank, thresholds["tank_k"]), (rooms, thresholds["zone_max_k"]),
+              (mass, thresholds["mass_max_k"]))
     stable = np.logical_and.reduce([data <= limit for data, limit in limits])
     streak = 0
     for index in range(timing["close"], timing["deadline"]):
@@ -90,7 +111,7 @@ def collect_row(case, path, protocol, manifest_hash):
     if pair["case"] != case or pair["provenance"]["manifest_sha256"] != manifest_hash:
         raise ValueError(f"Ca {case['id']} lệch manifest.")
     sidecars = {key: read_json(path / f"{key}.json") for key in labels}
-    handles = {}
+    handles, files = {}, []
     try:
         for label in labels:
             file = path / f"{label}.npz"
@@ -99,6 +120,7 @@ def collect_row(case, path, protocol, manifest_hash):
                     or sidecar["identity"]["provenance"] != pair["provenance"]
                     or sidecar["identity"]["case"] != case):
                 raise ValueError(f"Trace hoặc provenance sai checksum · {case['id']}/{label}.")
+            files.append(file)
             handles[label] = np.load(file, allow_pickle=False)
 
         timing = sidecars["off"]
@@ -107,14 +129,18 @@ def collect_row(case, path, protocol, manifest_hash):
         if bool(change) != bool(decision):
             raise ValueError(f"Cờ can thiệp và lệnh thực không nhất quán · {case['id']}.")
         start = decision["step"] if decision else timing["begin"]
-        end, spread, recovered = recovery(handles, timing, protocol["thresholds"],
+        end, spread, recovered = recovery(handles, files, timing, protocol["thresholds"],
                                           protocol["windows"]["stable_steps"])
+        active = {arm: np.any(trace["preflush_ahu"], axis=1) for arm, trace in handles.items()}
+        if active["off"][timing["begin"]:timing["opening"]].any() or (decision and not active["on"][start]):
+            raise ValueError(f"Chốt can thiệp sai ở ca {case['id']}.")
         arm_results = {}
         for arm, trace in handles.items():
             step = protocol["step_seconds"]
             arm_results[arm] = dict(
                 total=measures(trace, start, end, step),
-                dawn=measures(trace, start, timing["opening"], step),
+                dawn=dict(measures(trace, start, timing["opening"], step),
+                          preflush_steps=int(active[arm][start:timing["opening"]].sum())),
                 shift=measures(trace, timing["opening"], timing["close"], step),
                 recovery=measures(trace, timing["close"], end, step),
                 at_deadline=measures(trace, start, timing["deadline"], step),
