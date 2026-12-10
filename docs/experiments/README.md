@@ -45,7 +45,7 @@ Mỗi hướng có một phiếu ghi giả thuyết, đối chứng, kết quả
 
 ## Đang chạy và hướng tiếp theo
 
-[Kế hoạch cải tiến v6: thứ tự mở chat, điều kiện đi tiếp và prompt cho từng chat](ke-hoach-cai-tien-v6.md)
+[Kế hoạch v6: Chat 1 kiểm tra trace và tạo nhãn ngắn/đủ → Chat 2 thử rule → Chat 3 thử ML nếu đủ dữ liệu](ke-hoach-cai-tien-v6.md)
 
 1. **Hoàn thành pilot nhiệt độ gió cấp trung gian trên v6.** Replay Denver đã ghi nhận 43 bước đổi lệnh khi AHU có lưu lượng và điện làm lạnh (cập nhật từ chat thực nghiệm, chờ báo cáo vòng kín). So điểm và tiện nghi qua hồi phục. Kết quả cũ trên v3 thuộc phép so riêng.
 2. **Đề xuất kế tiếp: thử thời lượng preflush trên các buổi v6 đã chọn bật.** Phép thử bật/tắt chỉ so hai đầu. Chưa đo liệu chạy ngắn hơn có giữ đủ lợi ích làm mát và tiết kiệm điện quạt hay không. Trên train mới, khóa trước một biến thể giới hạn số bước bật trên mỗi AHU ở mức 75% ngân sách thời gian danh định (xác định từ cấu hình/lịch tại lúc quyết định); nếu v6 không có ngân sách cố định thì dùng trần số bước cố định khóa trên train. Giữ thời điểm bắt đầu, các chốt và bộ điều khiển sau preflush. Trước hết kiểm tra replay có cắt được lệnh quạt thực. Chỉ khi có thì so vòng kín với v6, cùng seed, tính điện quạt, tải lạnh, gas, tiện nghi và tổng điểm qua hồi phục. Dùng tòa mới để xác nhận nếu train đạt.
