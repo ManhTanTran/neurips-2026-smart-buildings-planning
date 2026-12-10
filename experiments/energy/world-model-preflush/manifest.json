@@ -1,0 +1,356 @@
+{
+  "protocol_version": 1,
+  "date": "2026-12-10",
+  "source_main": "d957fa1e7793c076995e16310964935290c061b3",
+  "starter_commit": "1fb75606d12e016463fbc63de704967c5b2bf9d5",
+  "v6": {
+    "submission": 59612289,
+    "score": 0.00941,
+    "kaggle_version": 2,
+    "script_version_id": 380435058,
+    "published_cells_verified_by": "experiments/energy/preflush-coil/manifest.json",
+    "notebook": "kaggle_submission/v6_rule.ipynb",
+    "sha256": "e363c0397bc3c79a691bb448d46334f045ab13b8088e081fedcbdccc3ec1ed9b"
+  },
+  "scope": "Các strip đóng gói trong training_set.yaml. Không dùng D5 hoặc seed 17321. Mỗi tòa chỉ ở một tập.",
+  "split": {
+    "train": [
+      1,
+      4,
+      7,
+      8
+    ],
+    "validation": [
+      2,
+      5
+    ]
+  },
+  "seed": 72101,
+  "global_seed": 1729,
+  "seed_numpy": 1729,
+  "step_seconds": 300,
+  "selection": "Chọn thủ công 12 buổi trong dải train, cân bằng hai buổi mỗi tòa, bốn trạm. Ngày trong tuần từ thứ Ba đến thứ Năm để có ca làm việc tiếp theo. Sàng lọc tại 03:00 theo nhiệt độ ngoài trời 7 °C đến dưới ngưỡng cao tiện nghi −1,5 K, trung bình 24 mốc giờ đã có lớn hơn ngưỡng thấp −2 K và max đã có lớn hơn ngưỡng cao. Ưu tiên ngày nóng trước đó cho tầng v6, chọn cả ngày mát hơn cho tầng sát ngưỡng. Khóa từng ngày và tầng ưu tiên trước vòng kín.",
+  "windows": {
+    "warmup_start": "02:00 ngày trước",
+    "eligible": "02:30–06:00 ngày mục tiêu",
+    "shift": "06:00–19:00 ngày mục tiêu",
+    "recovery_earliest": "06:00 ngày kế tiếp",
+    "recovery_deadline": "19:00 ngày kế tiếp",
+    "stable_steps": 12
+  },
+  "treatment": {
+    "near_gap_k": 0.5,
+    "options": "OFF chặn đúng kế hoạch gió preflush trong buổi mục tiêu, vẫn cập nhật lịch sử OAT và các điều khiển nền. ON trên tầng v6 giữ đúng v6; tầng sát ngưỡng nới cổng ấm 0,5 K từ bước đã chọn đến 06:00. Mọi chốt vật lý, lịch và điều khiển khác giữ nguyên. Trước rẽ nhánh và từ 06:00, cả hai dùng nguyên v6.",
+    "decision": "Tạo hai đề xuất trên quỹ đạo tiền tố chung, lấy bước đầu tiên có lệnh thực khác OFF và có flush_plans. Tầng v6 ưu tiên bước đầu v6 đổi lệnh, nếu thiếu mới xét sát ngưỡng. Tầng sát ngưỡng lấy sự kiện sớm hơn, ưu tiên v6 nếu cùng bước. Nhãn tầng thực dựa trên đề xuất tại bước đó. Nếu v6 không trùng một nhánh, thu thêm quỹ đạo v6 tự nhiên."
+  },
+  "thresholds": {
+    "tank_k": 0.1,
+    "zone_max_k": 0.1,
+    "mass_max_k": 0.15,
+    "near_tie_score_total": 0.005,
+    "comfort_gate_score_per_occupied_step": 1e-07
+  },
+  "analysis": {
+    "unit": "Một buổi sáng ghép cặp; cụm bất định là tòa. Một seed, mỗi buổi chạy độc lập từ reset.",
+    "primary": "Tổng âm reward từ quyết định đến mốc hồi phục chung cả ON/OFF/v6. Cặp đổi lệnh và đã hồi phục.",
+    "sensitivity": "Tất cả cặp đổi lệnh trên cùng mốc hạn 19:00 ngày sau, báo riêng cặp chưa hồi phục. Không bù nhiệt trong tiêu chí chính.",
+    "rules": "Một ngưỡng trên biến đã có lúc quyết định, áp dụng ON nếu x >= ngưỡng hoặc x <= ngưỡng, ngoài ra giữ v6. Giữ v6 luôn là ứng viên. Lưới ngưỡng khóa trong mã phân tích trước khi đọc kết quả. Chọn trung bình lợi ích theo tòa train với chốt tiện nghi, xem validation sau khi chọn. Cần ít nhất 4 ca hữu dụng trên ≥3 tòa train, 3 ca hữu dụng trên ≥2 tòa validation và đủ ca có lợi lẫn có hại trên train để chọn quy tắc.",
+    "bootstrap": {
+      "iterations": 10000,
+      "seed": 20612,
+      "unit": "building"
+    },
+    "world_model_gate": "Pilot dự báo đối chứng cần tối thiểu 24 cặp đổi lệnh hồi phục, ít nhất 12 train/8 validation, hơn một tòa và hơn một khí hậu ở mỗi phía lợi/hại, ít nhất 3 tòa train/2 tòa validation, 4 khí hậu phủ chung. Mốc khả thi thu thập, không phải kiểm định sức mạnh thống kê."
+  },
+  "budget": {
+    "cases": 12,
+    "max_steps_per_arm": 780,
+    "max_arms": 36,
+    "max_runs_parallel": 1,
+    "native_threads": 1,
+    "approximate_cpu_minutes": 80,
+    "trace_storage_mib": 200,
+    "minimum_available_ram_mib": 650,
+    "priority": "below_normal",
+    "resource_policy": "Một lượt CPU nền, ưu tiên thấp. Kiểm tra RAM trước khi nạp mỗi ca, dừng nhận ca mới nếu RAM khả dụng dưới ngưỡng. Chạy tiếp từ checkpoint; không can thiệp tiến trình khác."
+  },
+  "cases": [
+    {
+      "id": "p01",
+      "name": "building_train_8/denver_6",
+      "building": 8,
+      "split": "train",
+      "climate": "denver",
+      "morning": "2023-08-15",
+      "start": "2023-08-14 02:00",
+      "override_start": true,
+      "stratum_priority": "v6",
+      "past_weather_at_0300_c": [
+        17.8,
+        23.5958,
+        33.3
+      ],
+      "inputs": {
+        "smart_buildings/training_scenarios/building_train_8/denver_6/config.gin": "e2770f988f64b10b90c9d3b0bdeac8cbb0109dda870b5fc05884786bd06e2f40",
+        "smart_buildings/training_scenarios/building_train_8/denver_6/floor_plan.npy": "dc67ea5deaf95f66e1c3515f7b667df99924b2933cdfb155d0231c6357969112",
+        "smart_buildings/training_scenarios/building_train_8/denver_6/zone_map.npy": "72a544a1216d39998df79930446868636262f0eeb8385de1483dd772b4a7a265",
+        "smart_buildings/weather/csv/denver.csv": "07cfd7c330d2121b6c91c863d5d62236e42834c2f0cd7443c5d7ec10093b3b86"
+      },
+      "effective_config_sha256": "4d27d02642ee0809b7ef5c6d18f099b68c8aebe82a89fa79653494babcb19760"
+    },
+    {
+      "id": "p02",
+      "name": "building_train_2/atlanta_3",
+      "building": 2,
+      "split": "validation",
+      "climate": "atlanta",
+      "morning": "2023-05-03",
+      "start": "2023-05-02 02:00",
+      "override_start": true,
+      "stratum_priority": "v6",
+      "past_weather_at_0300_c": [
+        19.4,
+        24.0583,
+        28.9
+      ],
+      "inputs": {
+        "smart_buildings/training_scenarios/building_train_2/atlanta_3/config.gin": "96081ecff79c9d390fc51254d594de4964fed56b1f56574e5fc05106247e5429",
+        "smart_buildings/training_scenarios/building_train_2/atlanta_3/floor_plan.npy": "c5ad1d2e5add3675587481a45533de0b46ef51cf50f0230b483baea377786d3e",
+        "smart_buildings/training_scenarios/building_train_2/atlanta_3/zone_map.npy": "888a5cb6077bc048e1460565b33b25b7cc959aec30899930271845833b37f1c8",
+        "smart_buildings/weather/csv/atlanta.csv": "cc52b44e6748b16517cae805c040ff03827dce13530d22d5b55cb015c286a746"
+      },
+      "effective_config_sha256": "7279946600436f48bcc54184a7314fe3519c4c12b1cb983fb5dbb1eae63ea284"
+    },
+    {
+      "id": "p03",
+      "name": "building_train_7/phoenix_3",
+      "building": 7,
+      "split": "train",
+      "climate": "phoenix",
+      "morning": "2023-05-02",
+      "start": "2023-05-01 02:00",
+      "override_start": true,
+      "stratum_priority": "v6",
+      "past_weather_at_0300_c": [
+        21.1,
+        27.025,
+        32.8
+      ],
+      "inputs": {
+        "smart_buildings/training_scenarios/building_train_7/phoenix_3/config.gin": "622f101bf5831db2d055a4dc7f58c18541638db73f29dda0b238401a044900ef",
+        "smart_buildings/training_scenarios/building_train_7/phoenix_3/floor_plan.npy": "9c7fe4e658b4d441397531da7a27dfdcf2b7d134be3328700bf0535315f90e7f",
+        "smart_buildings/training_scenarios/building_train_7/phoenix_3/zone_map.npy": "adceed60263993cfabe4eb98b71c2647d1ec9ad3e7b759e9be0494c31b45266b",
+        "smart_buildings/weather/csv/phoenix.csv": "49823d1b405ee604cb84a3f158f8ef1d9e5b1107a27d7e2426a17f960ce36f79"
+      },
+      "effective_config_sha256": "b4cdc7105fbb5906d27e228a4c7777db94c4ff580d6d5e878164683ccb2de35d"
+    },
+    {
+      "id": "p04",
+      "name": "building_train_5/fairbanks_5",
+      "building": 5,
+      "split": "validation",
+      "climate": "fairbanks",
+      "morning": "2023-07-05",
+      "start": "2023-07-04 02:00",
+      "override_start": true,
+      "stratum_priority": "v6",
+      "past_weather_at_0300_c": [
+        16.7,
+        21.9875,
+        28.9
+      ],
+      "inputs": {
+        "smart_buildings/training_scenarios/building_train_5/fairbanks_5/config.gin": "1de1dbdb71bdc0c8dc7f16b1d8ae5608f1ea8b125a9d19c3f98fed585d1eaf5c",
+        "smart_buildings/training_scenarios/building_train_5/fairbanks_5/floor_plan.npy": "297ade0c0b0b2a80b553a9c5d1d35bf227736e3372ee913b554a0159e2377b4c",
+        "smart_buildings/training_scenarios/building_train_5/fairbanks_5/zone_map.npy": "e2657fa2996f974bd47b9a43af370efbc3aea07c281f6b64334ca6bde0d38a54",
+        "smart_buildings/weather/csv/fairbanks.csv": "6afb9c6c2aabc35734e9399982699c4aa6e2db9a509fd8a274014cff84ec9d46"
+      },
+      "effective_config_sha256": "0f293563f244399de567a332d9dc07d0808d7b2cab0484b347d7ed2cdfb57086"
+    },
+    {
+      "id": "p05",
+      "name": "building_train_1/atlanta_2",
+      "building": 1,
+      "split": "train",
+      "climate": "atlanta",
+      "morning": "2023-03-22",
+      "start": "2023-03-21 02:00",
+      "override_start": true,
+      "stratum_priority": "sat_nguong",
+      "past_weather_at_0300_c": [
+        14.4,
+        21.1875,
+        29.4
+      ],
+      "inputs": {
+        "smart_buildings/training_scenarios/building_train_1/atlanta_2/config.gin": "08533748557ba141464d86a8877823b5ea82616f2bfe60cb454dd46e4c3351a5",
+        "smart_buildings/training_scenarios/building_train_1/atlanta_2/floor_plan.npy": "ca7b71a758dc30e61f8034260106b0bb18965302427693249bde2bba376d01b3",
+        "smart_buildings/training_scenarios/building_train_1/atlanta_2/zone_map.npy": "985efc96044283a32c80af32580d4c3f0669eb279a4c8250bfc30b57cd6ec7e3",
+        "smart_buildings/weather/csv/atlanta.csv": "cc52b44e6748b16517cae805c040ff03827dce13530d22d5b55cb015c286a746"
+      },
+      "effective_config_sha256": "b0861c88db687d80ee4c6c4d439d3801bd68917916d95a90dbbb2bfe82aa6fd3"
+    },
+    {
+      "id": "p06",
+      "name": "building_train_4/phoenix_8",
+      "building": 4,
+      "split": "train",
+      "climate": "phoenix",
+      "morning": "2023-11-21",
+      "start": "2023-11-20 02:00",
+      "override_start": true,
+      "stratum_priority": "sat_nguong",
+      "past_weather_at_0300_c": [
+        18.3,
+        20.9167,
+        27.8
+      ],
+      "inputs": {
+        "smart_buildings/training_scenarios/building_train_4/phoenix_8/config.gin": "52f2ce3b9f03ca66c806b78f3d2490c92214b15ff794891797d9d43ecc61f8f0",
+        "smart_buildings/training_scenarios/building_train_4/phoenix_8/floor_plan.npy": "be2f99a922c984593abdf502661c40216f6468f5fc6db81870a72b2355bc3b4d",
+        "smart_buildings/training_scenarios/building_train_4/phoenix_8/zone_map.npy": "04eab637a71db1241e199af4d567fcc544e753811e8118ba97eec3c1df6ed45c",
+        "smart_buildings/weather/csv/phoenix.csv": "49823d1b405ee604cb84a3f158f8ef1d9e5b1107a27d7e2426a17f960ce36f79"
+      },
+      "effective_config_sha256": "4efc86fc0a477a2ad1d5684977ea52370394b4d115f35c35d83df0c9f4706de8"
+    },
+    {
+      "id": "p07",
+      "name": "building_train_8/denver_6",
+      "building": 8,
+      "split": "train",
+      "climate": "denver",
+      "morning": "2023-08-30",
+      "start": "2023-08-29 02:00",
+      "override_start": true,
+      "stratum_priority": "sat_nguong",
+      "past_weather_at_0300_c": [
+        15.0,
+        23.9542,
+        34.4
+      ],
+      "inputs": {
+        "smart_buildings/training_scenarios/building_train_8/denver_6/config.gin": "e2770f988f64b10b90c9d3b0bdeac8cbb0109dda870b5fc05884786bd06e2f40",
+        "smart_buildings/training_scenarios/building_train_8/denver_6/floor_plan.npy": "dc67ea5deaf95f66e1c3515f7b667df99924b2933cdfb155d0231c6357969112",
+        "smart_buildings/training_scenarios/building_train_8/denver_6/zone_map.npy": "72a544a1216d39998df79930446868636262f0eeb8385de1483dd772b4a7a265",
+        "smart_buildings/weather/csv/denver.csv": "07cfd7c330d2121b6c91c863d5d62236e42834c2f0cd7443c5d7ec10093b3b86"
+      },
+      "effective_config_sha256": "6d8126b35aaf89dde9179f7fadd6adce9e7f39a4a5b8e0d3563863f2191702d1"
+    },
+    {
+      "id": "p08",
+      "name": "building_train_2/atlanta_3",
+      "building": 2,
+      "split": "validation",
+      "climate": "atlanta",
+      "morning": "2023-04-26",
+      "start": "2023-04-25 02:00",
+      "override_start": true,
+      "stratum_priority": "sat_nguong",
+      "past_weather_at_0300_c": [
+        17.2,
+        20.7833,
+        26.1
+      ],
+      "inputs": {
+        "smart_buildings/training_scenarios/building_train_2/atlanta_3/config.gin": "96081ecff79c9d390fc51254d594de4964fed56b1f56574e5fc05106247e5429",
+        "smart_buildings/training_scenarios/building_train_2/atlanta_3/floor_plan.npy": "c5ad1d2e5add3675587481a45533de0b46ef51cf50f0230b483baea377786d3e",
+        "smart_buildings/training_scenarios/building_train_2/atlanta_3/zone_map.npy": "888a5cb6077bc048e1460565b33b25b7cc959aec30899930271845833b37f1c8",
+        "smart_buildings/weather/csv/atlanta.csv": "cc52b44e6748b16517cae805c040ff03827dce13530d22d5b55cb015c286a746"
+      },
+      "effective_config_sha256": "df9b13e615d8f3dc7e42348aa3d4e88ca82aa0e0da149cd486b52404ea4d2aa3"
+    },
+    {
+      "id": "p09",
+      "name": "building_train_7/phoenix_3",
+      "building": 7,
+      "split": "train",
+      "climate": "phoenix",
+      "morning": "2023-05-09",
+      "start": "2023-05-08 02:00",
+      "override_start": true,
+      "stratum_priority": "sat_nguong",
+      "past_weather_at_0300_c": [
+        19.4,
+        23.85,
+        28.3
+      ],
+      "inputs": {
+        "smart_buildings/training_scenarios/building_train_7/phoenix_3/config.gin": "622f101bf5831db2d055a4dc7f58c18541638db73f29dda0b238401a044900ef",
+        "smart_buildings/training_scenarios/building_train_7/phoenix_3/floor_plan.npy": "9c7fe4e658b4d441397531da7a27dfdcf2b7d134be3328700bf0535315f90e7f",
+        "smart_buildings/training_scenarios/building_train_7/phoenix_3/zone_map.npy": "adceed60263993cfabe4eb98b71c2647d1ec9ad3e7b759e9be0494c31b45266b",
+        "smart_buildings/weather/csv/phoenix.csv": "49823d1b405ee604cb84a3f158f8ef1d9e5b1107a27d7e2426a17f960ce36f79"
+      },
+      "effective_config_sha256": "c32f447446d8a48a3c0ca3feee9613c021b96cbfdb8e3db693bab2d940022923"
+    },
+    {
+      "id": "p10",
+      "name": "building_train_5/phoenix_1",
+      "building": 5,
+      "split": "validation",
+      "climate": "phoenix",
+      "morning": "2023-02-21",
+      "start": "2023-02-20 02:00",
+      "override_start": true,
+      "stratum_priority": "sat_nguong",
+      "past_weather_at_0300_c": [
+        17.2,
+        18.9833,
+        26.1
+      ],
+      "inputs": {
+        "smart_buildings/training_scenarios/building_train_5/phoenix_1/config.gin": "d819643c3624273d1ca0afe872a62a2252b83311e19fe786c4142514e45f5bed",
+        "smart_buildings/training_scenarios/building_train_5/phoenix_1/floor_plan.npy": "297ade0c0b0b2a80b553a9c5d1d35bf227736e3372ee913b554a0159e2377b4c",
+        "smart_buildings/training_scenarios/building_train_5/phoenix_1/zone_map.npy": "e2657fa2996f974bd47b9a43af370efbc3aea07c281f6b64334ca6bde0d38a54",
+        "smart_buildings/weather/csv/phoenix.csv": "49823d1b405ee604cb84a3f158f8ef1d9e5b1107a27d7e2426a17f960ce36f79"
+      },
+      "effective_config_sha256": "cd1e62d2630cf182d8b0cb2e6b39cf4eb73ce2ae6c3fcc0f01d8fec5b0ff1591"
+    },
+    {
+      "id": "p11",
+      "name": "building_train_1/atlanta_2",
+      "building": 1,
+      "split": "train",
+      "climate": "atlanta",
+      "morning": "2023-03-30",
+      "start": "2023-03-29 02:00",
+      "override_start": true,
+      "stratum_priority": "v6",
+      "past_weather_at_0300_c": [
+        17.8,
+        22.1333,
+        28.9
+      ],
+      "inputs": {
+        "smart_buildings/training_scenarios/building_train_1/atlanta_2/config.gin": "08533748557ba141464d86a8877823b5ea82616f2bfe60cb454dd46e4c3351a5",
+        "smart_buildings/training_scenarios/building_train_1/atlanta_2/floor_plan.npy": "ca7b71a758dc30e61f8034260106b0bb18965302427693249bde2bba376d01b3",
+        "smart_buildings/training_scenarios/building_train_1/atlanta_2/zone_map.npy": "985efc96044283a32c80af32580d4c3f0669eb279a4c8250bfc30b57cd6ec7e3",
+        "smart_buildings/weather/csv/atlanta.csv": "cc52b44e6748b16517cae805c040ff03827dce13530d22d5b55cb015c286a746"
+      },
+      "effective_config_sha256": "ca3823b389d745f0b9742101f5bd62b34f729e2ceaf8b54c65040c772f998ed2"
+    },
+    {
+      "id": "p12",
+      "name": "building_train_4/atlanta_5",
+      "building": 4,
+      "split": "train",
+      "climate": "atlanta",
+      "morning": "2023-07-13",
+      "start": "2023-07-12 02:00",
+      "override_start": true,
+      "stratum_priority": "v6",
+      "past_weather_at_0300_c": [
+        21.7,
+        27.5333,
+        32.8
+      ],
+      "inputs": {
+        "smart_buildings/training_scenarios/building_train_4/atlanta_5/config.gin": "358382cd58783af4f7d625c269431d6e30eda04ec0eef16793fa766dcfdbd28f",
+        "smart_buildings/training_scenarios/building_train_4/atlanta_5/floor_plan.npy": "be2f99a922c984593abdf502661c40216f6468f5fc6db81870a72b2355bc3b4d",
+        "smart_buildings/training_scenarios/building_train_4/atlanta_5/zone_map.npy": "04eab637a71db1241e199af4d567fcc544e753811e8118ba97eec3c1df6ed45c",
+        "smart_buildings/weather/csv/atlanta.csv": "cc52b44e6748b16517cae805c040ff03827dce13530d22d5b55cb015c286a746"
+      },
+      "effective_config_sha256": "05d0ceb7777ba4931fe47343b45e193182875c41e42764dc79118569e78c6164"
+    }
+  ],
+  "training_set_sha256": "2af1656ef29b062c52698e60afbd3baada1f26541840466153f32f8d706d8188"
+}
