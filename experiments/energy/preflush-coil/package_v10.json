@@ -1,0 +1,26 @@
+{
+  "notebook": "kaggle_submission/v10_preflush_coil_hot_water.ipynb",
+  "sha256": "bd26e74f78292708e0f818f25d70ac00ddfae43d4219bb53de20a825bcaa3520",
+  "version": "v10",
+  "manifest_sha256": "5ff1c04a88962ffa146a05fd247bf4b7f4cb365f4e252a9f66b54ae70823c80c",
+  "entry_point_checked": true,
+  "candidate": "PW đã khóa",
+  "cases": {
+    "building_train_4/phoenix_8": {
+      "steps": 2016,
+      "mean_ms": 1.299089236111111,
+      "p95_ms": 2.9257750000000002,
+      "p_steps": 30,
+      "w_steps": 143,
+      "trace_sha256": "b57c4da227ac90072cd0cb33c73bf02943c11a3e345dbe44b3fb751bda60402f"
+    },
+    "building_train_8/phoenix_4": {
+      "steps": 2016,
+      "mean_ms": 0.8361280753968254,
+      "p95_ms": 1.7101,
+      "p_steps": 0,
+      "w_steps": 0,
+      "trace_sha256": "716d7dc0be4df2b8da2a04bad25193187553ccbb4788608825d1ce21798890aa"
+    }
+  }
+}

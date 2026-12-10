@@ -1,6 +1,6 @@
 # Pilot v3 CMA ghép làm mát trước giờ và nước nóng theo tải coil
 
-**Dừng ở pilot.** Ở cuối cửa sổ hồi phục tối đa, PW có điểm đã bù nhiệt bồn thấp hơn P 0,057% và W 0,225%. Pilot trượt vì bồn Phoenix 8 vẫn chênh 6,156 K, vượt ngưỡng 0,10 K.
+**Pilot trượt tiêu chí hồi phục.** Ở cuối cửa sổ hồi phục tối đa, PW có điểm đã bù nhiệt bồn thấp hơn P 0,057% và W 0,225%. Pilot trượt vì bồn Phoenix 8 vẫn chênh 6,156 K, vượt ngưỡng 0,10 K.
 
 ## Cấu hình đã khóa
 
@@ -124,7 +124,13 @@ Trên 16.128 quan sát vòng kín, tắt cả hai khớp A, chỉ P khớp P và
 
 Lượt kéo dài tái lập từng mảng của tám trace trong 1.152 bước đầu.
 
-Dừng PW. Không có notebook phát hành hoặc bài nộp PW trên Kaggle.
+## Notebook và Kaggle
+
+Chủ dự án yêu cầu nộp nguyên policy PW đã khóa sau khi xem kết quả pilot. Notebook v10 bật cả hai công tắc suốt lượt thi. Trong pilot, cả hai được tắt ở ranh giới hồi phục.
+
+Notebook v10 có SHA-256 `bd26e74f78292708e0f818f25d70ac00ddfae43d4219bb53de20a825bcaa3520`. Lệnh khớp từng byte trên 4.032 quan sát của hai trace PW khi tái lập lịch công tắc pilot. Replay với hai công tắc luôn bật cũng khớp policy PW đã khóa trên cùng 4.032 quan sát. Thời gian suy luận P95 lần lượt là 2,926 ms ở Phoenix 8 và 1,710 ms ở Phoenix 4, gồm kiểm tra action spec. [Notebook v10](../../kaggle_submission/v10_preflush_coil_hot_water.ipynb) · [Kiểm tra notebook](../../experiments/energy/preflush-coil/package_v10.json)
+
+Đang chạy notebook CPU ngoại tuyến trên Kaggle. [Kaggle Version 1](https://www.kaggle.com/code/tantranmanh/smart-buildings-v10-preflush-coil-hot-water)
 
 ## Tái lập
 

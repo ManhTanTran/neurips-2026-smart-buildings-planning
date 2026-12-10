@@ -11,4 +11,8 @@ Làm mát trước giờ có thể đổi nhu cầu sưởi coil đầu ca. Pilo
 
 Chỉ nộp PW nếu cả hai cơ chế đổi lệnh trong cùng một chu kỳ, điểm sau hồi phục trung bình giảm so với cả ba đối chứng, tiện nghi nằm trong dung sai và từng ca không lùi quá 1% so với bản đơn tốt nhất. Manifest khóa mốc hồi phục, nhiệt bồn và cách tính điểm.
 
-**Quyết định.** Dừng ở pilot do chênh nhiệt bồn Phoenix 8 vẫn là 6,156 K tại mốc 2.016 bước, vượt ngưỡng 0,10 K. Không nộp PW lên Kaggle.
+**Kết luận pilot.** Chênh nhiệt bồn Phoenix 8 còn 6,156 K tại mốc 2.016 bước, vượt ngưỡng 0,10 K.
+
+## Bài nộp theo yêu cầu
+
+Ngày 10/12/2026, chủ dự án yêu cầu nộp nguyên policy PW đã chạy pilot sau khi xem kết quả nhiệt bồn. Đang chạy notebook CPU ngoại tuyến trên Kaggle. [Kaggle Version 1](https://www.kaggle.com/code/tantranmanh/smart-buildings-v10-preflush-coil-hot-water) [Notebook v10](../../kaggle_submission/v10_preflush_coil_hot_water.ipynb) · [Kiểm tra notebook](../../experiments/energy/preflush-coil/package_v10.json)
