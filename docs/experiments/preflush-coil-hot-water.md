@@ -15,4 +15,4 @@ Chỉ nộp PW nếu cả hai cơ chế đổi lệnh trong cùng một chu kỳ
 
 ## Bài nộp theo yêu cầu
 
-Ngày 10/12/2026, chủ dự án yêu cầu nộp nguyên policy PW đã chạy pilot sau khi xem kết quả nhiệt bồn. Đang chạy notebook CPU ngoại tuyến trên Kaggle. [Kaggle Version 1](https://www.kaggle.com/code/tantranmanh/smart-buildings-v10-preflush-coil-hot-water) [Notebook v10](../../kaggle_submission/v10_preflush_coil_hot_water.ipynb) · [Kiểm tra notebook](../../experiments/energy/preflush-coil/package_v10.json)
+Ngày 10/12/2026, chủ dự án yêu cầu nộp nguyên policy PW đã chạy pilot sau khi xem kết quả nhiệt bồn. Kaggle Version 1 · bài nộp [#59626850](https://www.kaggle.com/code/tantranmanh/smart-buildings-v10-preflush-coil-hot-water?scriptVersionId=380556444) · đang chờ chấm. Tiếp nhận lúc 07:29:54 ngày 10/12/2026 (UTC+7). [Notebook v10](../../kaggle_submission/v10_preflush_coil_hot_water.ipynb) · [Kiểm tra notebook](../../experiments/energy/preflush-coil/package_v10.json)
