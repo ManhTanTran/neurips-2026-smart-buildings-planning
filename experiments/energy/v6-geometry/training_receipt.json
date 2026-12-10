@@ -1,0 +1,94 @@
+{
+  "buildings": [
+    "building_train_1",
+    "building_train_2",
+    "building_train_4",
+    "building_train_5",
+    "building_train_7"
+  ],
+  "zones": 293,
+  "episodes": [
+    {
+      "building": "building_train_1",
+      "scenario": "fairbanks_1",
+      "nz": 39,
+      "n_trans": 576,
+      "guarded_steps": 0,
+      "elapsed_s": 32.47
+    },
+    {
+      "building": "building_train_1",
+      "scenario": "phoenix_5",
+      "nz": 39,
+      "n_trans": 576,
+      "guarded_steps": 0,
+      "elapsed_s": 32.8
+    },
+    {
+      "building": "building_train_2",
+      "scenario": "fairbanks_2",
+      "nz": 85,
+      "n_trans": 576,
+      "guarded_steps": 0,
+      "elapsed_s": 56.67
+    },
+    {
+      "building": "building_train_2",
+      "scenario": "phoenix_6",
+      "nz": 85,
+      "n_trans": 576,
+      "guarded_steps": 0,
+      "elapsed_s": 55.44
+    },
+    {
+      "building": "building_train_4",
+      "scenario": "fairbanks_4",
+      "nz": 54,
+      "n_trans": 576,
+      "guarded_steps": 0,
+      "elapsed_s": 42.47
+    },
+    {
+      "building": "building_train_4",
+      "scenario": "phoenix_8",
+      "nz": 54,
+      "n_trans": 576,
+      "guarded_steps": 0,
+      "elapsed_s": 42.31
+    },
+    {
+      "building": "building_train_5",
+      "scenario": "fairbanks_5",
+      "nz": 79,
+      "n_trans": 576,
+      "guarded_steps": 0,
+      "elapsed_s": 40.66
+    },
+    {
+      "building": "building_train_5",
+      "scenario": "phoenix_1",
+      "nz": 79,
+      "n_trans": 576,
+      "guarded_steps": 0,
+      "elapsed_s": 39.7
+    },
+    {
+      "building": "building_train_7",
+      "scenario": "fairbanks_7",
+      "nz": 36,
+      "n_trans": 576,
+      "guarded_steps": 0,
+      "elapsed_s": 17.82
+    },
+    {
+      "building": "building_train_7",
+      "scenario": "phoenix_3",
+      "nz": 36,
+      "n_trans": 576,
+      "guarded_steps": 0,
+      "elapsed_s": 16.03
+    }
+  ],
+  "steps_per_episode": 576,
+  "seed": 72001
+}
