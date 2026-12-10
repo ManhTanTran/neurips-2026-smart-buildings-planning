@@ -1,0 +1,32 @@
+# Kết quả nộp Kaggle ngày 10/12/2026
+
+Nguồn là danh sách bài nộp của tài khoản trên Kaggle. Giữ mô tả gốc để đối chiếu các notebook chưa xác định được policy. Điểm thấp hơn tốt hơn.
+
+| Submission ID | Mô tả bài nộp | Trạng thái | Điểm công khai |
+|---|---|---|---:|
+| 59626850 | v10 PW · bd26e74f7829 | PENDING | — |
+| 59625098 | v9 fan pressure · 098eedc841f3 | PENDING | — |
+| 59613608 | v8 coil hot water · 40decacc6cb3 | COMPLETE | 0.00944 |
+| 59612289 | Notebook Smart Buildings v6 rule · Version 2 | COMPLETE | 0.00941 |
+| 59612270 | Notebook Smart Buildings v6 ml · Version 2 | COMPLETE | 0.00941 |
+| 59611528 | Notebook v4_last_step · Version 1 | COMPLETE | 0.00953 |
+| 59594396 | Notebook notebookd0b4ac8ce1 · Version 7 | COMPLETE | 0.00952 |
+| 59547308 | Notebook energy-hbd-cma · Version 1 | COMPLETE | 0.00944 |
+| 59547304 | Notebook energy-hbd-cma · Version 1 | COMPLETE | 0.00944 |
+| 59536219 | — | COMPLETE | 0.00956 |
+| 59535133 | Notebook notebookd0b4ac8ce1 · Version 4 | COMPLETE | 0.00954 |
+| 59532363 | — | COMPLETE | 0.00956 |
+| 59504774 | Notebook notebookd0b4ac8ce1 · Version 2 | COMPLETE | 0.00952 |
+| 59496808 | Notebook HBD E4 · Version 2 | COMPLETE | 0.00955 |
+| 59496730 | Notebook notebook5d9ba5d2db · Version 1 | COMPLETE | 0.00953 |
+| 59496679 | Notebook notebookf0be14a14c · Version 1 | ERROR | — |
+| 59496605 | Notebook notebook23a8371d6e · Version 1 | COMPLETE | 0.00954 |
+| 59472635 | Occupancy P6 · 74aefed0fb82 | COMPLETE | 0.00980 |
+| 59401037 | — | COMPLETE | 0.00987 |
+| 59343387 | — | COMPLETE | 0.00986 |
+| 59310443 | Notebook Smart Buildings P0 · Version 1 | COMPLETE | 0.00984 |
+| 59298066 | Notebook notebook795cfd1571 · Version 2 | COMPLETE | 0.01002 |
+| 59260756 | — | COMPLETE | 0.01109 |
+| 59259014 | — | COMPLETE | 0.01001 |
+| 59258398 | Notebook Hot Loop · Version 1 | COMPLETE | 0.01001 |
+| 59212572 | Notebook Machine learning · Version 2 | COMPLETE | 0.05893 |

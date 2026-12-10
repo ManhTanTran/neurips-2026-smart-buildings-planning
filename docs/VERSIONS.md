@@ -25,4 +25,4 @@ Screen gồm 5 cặp, 1.440 bước mỗi lượt, seed 72001. Dev gồm 14 cặ
 | E4 · Biên tiện nghi thích nghi | Nộp thử trên Kaggle. | 0.00955 | [Chi tiết](../docs/score_improvement_plan.md) |
 | P6 · Nhận biết phòng trống | Nộp thử trên Kaggle. | 0.00954 | [Chi tiết](../docs/score_improvement_plan.md) |
 
-**Bản tốt nhất hiện tại** · `v3` đạt **0.00944** trên Kaggle.
+**Tốt nhất trong các policy đã đăng ký ở bảng trên** · `v3` đạt **0.00944** trên Kaggle.

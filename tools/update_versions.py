@@ -87,7 +87,7 @@ def table(history):
     for row in history["rejected"]:
         value = "—" if row["public"] is None else f"{row['public']:.5f}"
         lines.append(f"| {row['change']} | {row['result']} | {value} | [Chi tiết](../{row['source']}) |")
-    lines += ["", "**Bản tốt nhất hiện tại** · " + best_version(rows), ""]
+    lines += ["", "**Tốt nhất trong các policy đã đăng ký ở bảng trên** · " + best_version(rows), ""]
     return "\n".join(lines)
 
 
@@ -226,7 +226,9 @@ def render(history):
     write_managed_section(ROOT / "README.md", "hvac-versions", [
         "## Lịch sử phiên bản HVAC",
         "",
-        "Bản tốt nhất hiện tại · " + best_version(rows),
+        "Tốt nhất trong các policy đã đăng ký ở bảng dưới · " + best_version(rows),
+        "",
+        "[Điểm Kaggle của toàn bộ bài nộp, gồm hai bản v6](docs/experiments/kaggle-results.md) · [Bản nền và kế hoạch thử tiếp](docs/experiments/README.md)",
         "",
         *version_overview(rows, "Bản", lambda row: f"[`{row['id']}`]({row['report']})"),
         "",

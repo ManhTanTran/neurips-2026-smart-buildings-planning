@@ -7,7 +7,9 @@ Dự án xây bộ điều khiển HVAC để giữ tiện nghi trong khi giảm
 <!-- hvac-versions:start -->
 ## Lịch sử phiên bản HVAC
 
-Bản tốt nhất hiện tại · `v3` đạt **0.00944** trên Kaggle.
+Tốt nhất trong các policy đã đăng ký ở bảng dưới · `v3` đạt **0.00944** trên Kaggle.
+
+[Điểm Kaggle của toàn bộ bài nộp, gồm hai bản v6](docs/experiments/kaggle-results.md) · [Bản nền và kế hoạch thử tiếp](docs/experiments/README.md)
 
 | Bản | Thay đổi | Dev (14 cặp) | Kaggle | Quyết định |
 | --- | --- | ---: | ---: | --- |
