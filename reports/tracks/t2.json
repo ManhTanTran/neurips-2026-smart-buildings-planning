@@ -1,0 +1,72 @@
+{
+  "id": "v12",
+  "folder": "v12_per_ahu_preheat",
+  "parent": "v6",
+  "change": "Khởi động sáng theo từng AHU",
+  "description": "Tính thời gian khởi động theo độ lệch lớn nhất của nhóm phòng từng AHU, giữ công thức CMA và kế thừa v6_preflush.",
+  "parity": {
+    "against": "Mã v6 của worktree T0 trên chuỗi giả lập",
+    "steps": 2016,
+    "rooms": 2,
+    "ok": true,
+    "cases": [
+      {
+        "rooms": 2,
+        "ahus": 2,
+        "steps": 2016,
+        "feature_enabled": false
+      },
+      {
+        "rooms": 2,
+        "ahus": 1,
+        "steps": 2016,
+        "feature_enabled": true
+      }
+    ],
+    "source_sha256": "7020edf3e803b5cb01c282e213220af50dfcd0c3b8245c1bbc3a4b76bb259df0"
+  },
+  "screen": {
+    "cases": 6,
+    "steps": 1440,
+    "seed": 72001,
+    "against": "v6_preflush",
+    "mean": null,
+    "delta_vs_parent_pct": null,
+    "bootstrap_pct": null,
+    "per_climate_pct": null,
+    "component_delta": null,
+    "passed": null
+  },
+  "dev": {
+    "pairs": 14,
+    "steps": 8640,
+    "seed": 71004,
+    "against": "v6_preflush",
+    "mean": null,
+    "delta_vs_parent_pct": null,
+    "bootstrap_pct": null,
+    "per_climate_pct": null,
+    "component_delta": null,
+    "passed": null
+  },
+  "kaggle": null,
+  "decision": "dừng ở phân tích",
+  "report": "reports/tracks/t2.md",
+  "packaged": null,
+  "results_from": {
+    "screen": {
+      "status": "chờ v6_preflush trên main",
+      "measured_cases": 0,
+      "runner": "research/energy/t2_preheat.py",
+      "runner_sha256": "6b2ae4f78b068a11ffc4cf4f3c30f4d767c71fca0dab60e0e4bd34d7c78803c5",
+      "ceiling_pct": null,
+      "activation_steps": null,
+      "ms_per_step": null
+    },
+    "dev": {
+      "status": "chưa mở",
+      "measured_pairs": 0,
+      "locked_sha256": null
+    }
+  }
+}
