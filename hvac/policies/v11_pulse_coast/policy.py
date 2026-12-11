@@ -17,6 +17,7 @@ class PulseCoast:
         self.pulse_remaining = {}
         self.pulse_phase = {}
         self.pulse_allowed = False
+        self.pulse_steps_to_end = 0
 
     def _targets(self, obs, estimate, hour, day):
         targets = super()._targets(obs, estimate, hour, day)
@@ -27,8 +28,9 @@ class PulseCoast:
         self.pulse_allowed = (
             self.PULSE_ENABLED and targets[2] and targets[3]
             and np.isfinite(count) and count >= self.PULSE_MIN_OCC
-            and hour + (1 + self.PULSE_MAX_COAST) / 12 < 17.5
+            and hour < 17.5
         )
+        self.pulse_steps_to_end = round((17.5 - hour) * 12)
         if not self.pulse_allowed:
             self.pulse_remaining.clear()
         return targets
@@ -79,7 +81,9 @@ class PulseCoast:
                         "supply": np.full(group.size, outside), "coil": np.zeros(group.size)}
             return plan
 
-        if (not plan["run"] or plan["pressure"] >= self.PRESSURES[-1]
+        coast_limit = min(self.PULSE_MAX_COAST, self.pulse_steps_to_end - 1)
+        if (coast_limit < self.PULSE_MIN_COAST
+                or not plan["run"] or plan["pressure"] >= self.PRESSURES[-1]
                 or outside >= float(np.mean(self.comfort)) - self.PULSE_DT_TRIGGER
                 or not np.any(plan["coil"] > 0)):
             return plan
@@ -101,7 +105,7 @@ class PulseCoast:
             future = self._pulse_prediction(temp, gain, coupling, load, mass, pulse)
             thermal_mass = mass.copy()
             steps = 0
-            for _ in range(self.PULSE_MAX_COAST):
+            for _ in range(coast_limit):
                 thermal_mass += self.MASS_RATE * (future - thermal_mass)
                 future = self._pulse_prediction(future, gain, coupling, load, thermal_mass)
                 if not np.all((future > low_bound) & (future < high_bound)):
