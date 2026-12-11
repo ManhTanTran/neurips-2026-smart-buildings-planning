@@ -52,7 +52,47 @@
   "kaggle": null,
   "decision": "dừng ở phân tích",
   "report": "reports/tracks/t2.md",
-  "packaged": null,
+  "packaged": {
+    "notebook": "kaggle_submission/v12_per_ahu_preheat.ipynb",
+    "sha256": "b89d7f892c278c8a699ef5ceac39bd187b0bb3adb432876dba21e9c0413fc1b4",
+    "ok": true,
+    "steps": 2016,
+    "cases": [
+      {
+        "building": "building_0850",
+        "weather": "fairbanks_4",
+        "rooms": 43,
+        "ahus": 5,
+        "seed": 52176,
+        "steps": 2016,
+        "activation_steps": 14,
+        "published_v6_differing_steps": 0,
+        "observations_sha256": "1eebdee285a15fc6e5b9935d5e03c67a9f1cccc7683a55630b02161bcad481a0"
+      },
+      {
+        "building": "building_0850",
+        "weather": "denver_5",
+        "rooms": 43,
+        "ahus": 5,
+        "seed": 52169,
+        "steps": 2016,
+        "activation_steps": 11,
+        "published_v6_differing_steps": 0,
+        "observations_sha256": "e9fb953626d9d0902b2d294853749ec2e3927d9729c43268cbef37d27b686386"
+      }
+    ],
+    "label": "bản thử, chưa chấm fast_6 và dev_14",
+    "base": "ảnh chụp v6_preflush từ worktree T0",
+    "base_source_sha256": {
+      "mixin.py": "7c1faba54f0518b3505dfab4ac87915c5bd5ed5112897adb85792658d45c846b",
+      "policy.py": "c2e70b5918aa9ec9b932ada920fbdc112f6efb79b2fc40303d885c5316efb01f"
+    },
+    "template_sha256": "e363c0397bc3c79a691bb448d46334f045ab13b8088e081fedcbdccc3ec1ed9b",
+    "against": [
+      "Policy Python v12 khi bật tính năng",
+      "Policy Python v6_preflush và notebook v6_rule qua kiểm tra bắc cầu khi tắt tính năng"
+    ]
+  },
   "results_from": {
     "screen": {
       "status": "chờ v6_preflush trên main",
