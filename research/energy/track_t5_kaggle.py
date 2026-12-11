@@ -17,7 +17,7 @@ from tools import build_notebook, parity
 
 
 CASE = "building_train_8/fairbanks_8"
-STEPS = 288
+STEPS = 576
 SEED = 72001
 BASE_SHA = "e363c0397bc3c79a691bb448d46334f045ab13b8088e081fedcbdccc3ec1ed9b"
 VERSION = "v15d"

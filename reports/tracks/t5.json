@@ -374,7 +374,7 @@
     "base_kaggle_public": 0.00941,
     "cpu_case": {
       "case": "building_train_8/fairbanks_8",
-      "steps": 288,
+      "steps": 576,
       "seed": 72001
     },
     "cpu": null,
@@ -390,6 +390,22 @@
     "deferred": [
       "fast_6",
       "dev_14"
-    ]
+    ],
+    "archived_winter_baseline": {
+      "case": "building_train_8/fairbanks_8",
+      "steps": 576,
+      "seed": 72001,
+      "occupied_steps": 157,
+      "comfort": 1.1184769583394425e-06,
+      "energy": 0.002560415070987195,
+      "carbon": 0.0072572437316315115,
+      "energy_carbon_upper_bound": 0.009817658802618708
+    },
+    "synthetic_parity": {
+      "disabled_steps": 2016,
+      "notebook_steps": 2016,
+      "changed_steps": 1252,
+      "guarded_steps": 0
+    }
   }
 }
