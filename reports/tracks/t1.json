@@ -1,0 +1,39 @@
+{
+  "id": "v11",
+  "folder": "v11_pulse_coast",
+  "parent": "v6",
+  "change": "Xung sưởi hoặc làm mát rồi tắt theo từng AHU",
+  "description": "Đang đo tiền đề cho Pulse-coast trên nền v6_preflush. Thư mục policy chưa được tạo.",
+  "screen": {
+    "cases": 6,
+    "steps": 1440,
+    "seed": 72001,
+    "mean": null,
+    "delta_vs_parent_pct": null,
+    "bootstrap_pct": null,
+    "per_climate_pct": null,
+    "component_delta": null,
+    "passed": null,
+    "source": "reports/tracks/fast_6.md",
+    "status": "Đã sinh ca P2 Minneapolis. Chưa có điểm fast_6."
+  },
+  "dev": {
+    "pairs": 14,
+    "steps": 8640,
+    "seed": 71004,
+    "mean": null,
+    "delta_vs_parent_pct": null,
+    "bootstrap_pct": null,
+    "per_climate_pct": null,
+    "component_delta": null,
+    "passed": null,
+    "status": "Chưa chấm."
+  },
+  "parity": null,
+  "packaged": null,
+  "kaggle": null,
+  "decision": "tạm dừng ở phân tích",
+  "decision_reason": "Cần v6_preflush trên main và ít nhất 4 GiB RAM trống để đo trần. Chưa đủ căn cứ để nộp riêng.",
+  "report": "reports/tracks/t1.md",
+  "results_from": {}
+}
