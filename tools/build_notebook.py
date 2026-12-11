@@ -4,15 +4,10 @@ import argparse
 import ast
 from importlib.util import resolve_name
 import json
+from pathlib import Path
 from sys import stdlib_module_names
 
 from hvac.registry import ROOT, policy_type, version
-from research.energy import package
-from research.energy.study import file_sha
-from research.occupancy.benchmark_p0 import write_json
-
-from .parity import notebook_policy, p2_samples, verify_actions
-from .update_versions import update
 
 
 def notebook_path(version_id):
@@ -68,6 +63,8 @@ def validate_imports(source, allowed):
 
 
 def make_notebook(version_id):
+    from research.energy import package
+
     row = version(version_id)
     reference = policy_type(version_id)
     book = package.make_notebook("hbd", policy_type("v0"))
@@ -88,6 +85,12 @@ def make_notebook(version_id):
 
 
 def build(version_id):
+    from research.energy.study import file_sha
+    from research.occupancy.benchmark_p0 import write_json
+
+    from .parity import notebook_policy, p2_samples, verify_actions
+    from .update_versions import update
+
     book = make_notebook(version_id)
     reference = policy_type(version_id)
     sample = p2_samples()[1]
@@ -105,6 +108,31 @@ def build(version_id):
     update(version_id, {"packaged": checked})
     print(f"{version_id} khớp {checked['steps']} bước trên {checked['building']}/{checked['weather']} "
           f"({checked['rooms']} phòng). SHA-256 {checked['sha256']}", flush=True)
+
+
+def extend_notebook(base, policy_path, policy_name, heading):
+    """Nhúng một lớp Python lên notebook nền và giữ nguyên các ô chạy của nền."""
+    source = policy_path.read_text(encoding="utf-8")
+    lines = source.splitlines(keepends=True)
+    internal = [node for node in ast.parse(source).body if isinstance(node, ast.ImportFrom) and node.level]
+    if (len(internal) != 1 or len(internal[0].names) != 1 or internal[0].names[0].asname is not None):
+        raise ValueError("Lớp mở rộng phải có đúng một import nội bộ để nhận lớp nền.")
+    base_import = internal[0]
+    lines[base_import.lineno - 1:base_import.end_lineno] = [
+        f"{base_import.names[0].name} = SubmissionPolicy\n"
+    ]
+    extension = "".join(lines) + f"\n\nclass SubmissionPolicy({policy_name}):\n    pass\n"
+    compile(extension, str(policy_path), "exec")
+    intro, *cells = base["cells"]
+    serve_index = max(i for i, cell in enumerate(cells) if cell["cell_type"] == "code")
+    cell = dict(cell_type="code", source=extension.splitlines(keepends=True), execution_count=None,
+                metadata={}, outputs=[])
+    cells.insert(serve_index, cell)
+    intro = {**intro, "source": heading.splitlines(keepends=True)}
+    for cell in cells:
+        if cell["cell_type"] == "code":
+            validate_imports("".join(cell["source"]), stdlib_module_names | {"numpy", "kaggle_evaluation"})
+    return {**base, "cells": [intro, *cells]}
 
 
 def main():

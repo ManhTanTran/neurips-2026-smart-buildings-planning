@@ -49,8 +49,19 @@
     "component_delta": null,
     "passed": null
   },
-  "kaggle": null,
-  "decision": "dừng ở phân tích",
+  "kaggle": {
+    "public": null,
+    "baseline": "v6_rule",
+    "baseline_public": 0.00941,
+    "submitted": null,
+    "keep_at_or_below": 0.00939,
+    "tie_range": [
+      0.0094,
+      0.00942
+    ],
+    "drop_at_or_above": 0.00943
+  },
+  "decision": "chờ kiểm tra CPU",
   "report": "reports/tracks/t2.md",
   "packaged": {
     "notebook": "kaggle_submission/v12_per_ahu_preheat.ipynb",
@@ -95,7 +106,7 @@
   },
   "results_from": {
     "screen": {
-      "status": "chờ v6_preflush trên main",
+      "status": "thay bằng kiểm tra CPU ngắn theo Kaggle-first",
       "measured_cases": 0,
       "runner": "research/energy/t2_preheat.py",
       "runner_sha256": "6b2ae4f78b068a11ffc4cf4f3c30f4d767c71fca0dab60e0e4bd34d7c78803c5",
@@ -104,9 +115,84 @@
       "ms_per_step": null
     },
     "dev": {
-      "status": "chưa mở",
+      "status": "chỉ mở khi chủ dự án yêu cầu",
       "measured_pairs": 0,
       "locked_sha256": null
+    },
+    "ceiling": {
+      "status": "log chưa đủ để kết luận trần T2",
+      "threshold_pct": 0.5,
+      "ceiling_pct": null,
+      "window": "00:00–06:00 ngày trong tuần",
+      "existing_logs": [
+        {
+          "case": "building_train_8/fairbanks_8",
+          "sha256": "5c11f6edadb1bb18618ef56caa2473f50802454220984d0ff39b133cbcb0c64e",
+          "steps": 1440,
+          "seed": 72001,
+          "prework_score_pct": 33.3,
+          "fan_kwh": 21.734,
+          "cooling_kwh": 0.176,
+          "gas_kwh": 1614.708
+        },
+        {
+          "case": "building_train_8/atlanta_1",
+          "sha256": "8c7d9f11162dfa2243a7fab61221980510d5557278411f2f9c8d78b2fcf00eb7",
+          "steps": 1440,
+          "seed": 72001,
+          "prework_score_pct": 34.09,
+          "fan_kwh": 4.221,
+          "cooling_kwh": 0.036,
+          "gas_kwh": 278.847
+        },
+        {
+          "case": "building_train_8/denver_6",
+          "sha256": "4ac2bc4e583d8df976ff0ff2657d8c22665e1065fdf227163dcfb72f9977d03f",
+          "steps": 1440,
+          "seed": 72001,
+          "prework_score_pct": 4.46,
+          "fan_kwh": 27.862,
+          "cooling_kwh": 0.003,
+          "gas_kwh": 2.913
+        },
+        {
+          "case": "building_train_8/phoenix_4",
+          "sha256": "0a6628f7fe27c7aad838e727d5e0b1aeccef0f45ce63f0c97db83ea79000947c",
+          "steps": 1440,
+          "seed": 72001,
+          "prework_score_pct": 8.41,
+          "fan_kwh": 8.779,
+          "cooling_kwh": 122.495,
+          "gas_kwh": 0
+        },
+        {
+          "case": "building_train_8/singapore_7",
+          "sha256": "6a76f7052c3e36b72911ca2ccac8a65080d6e232685f667cce755de10ece21c2",
+          "steps": 1440,
+          "seed": 72001,
+          "prework_score_pct": 6.2,
+          "fan_kwh": 3.904,
+          "cooling_kwh": 59.529,
+          "gas_kwh": 0
+        },
+        {
+          "case": "building_0700/minneapolis_4",
+          "sha256": "edf27fc0b24ddee975fd31ea88d92f291c248f59c59c4f20b453b05c150185b6",
+          "steps": 8640,
+          "seed": 71004,
+          "prework_score_pct": 7.61,
+          "fan_kwh": 383.525,
+          "cooling_kwh": 141.624,
+          "gas_kwh": 1265.293
+        }
+      ]
+    },
+    "cpu": {
+      "status": "chờ RAM và suất mô phỏng",
+      "case": "building_train_8/fairbanks_8",
+      "steps": 576,
+      "seed": 72001,
+      "source": "research/energy/t2_kaggle_first.py"
     }
   }
 }
