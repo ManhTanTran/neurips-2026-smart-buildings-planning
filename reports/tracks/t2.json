@@ -120,7 +120,7 @@
       "locked_sha256": null
     },
     "ceiling": {
-      "status": "log chưa đủ để kết luận trần T2",
+      "status": "đo trần thô trên ba ca có trace, chưa đủ dữ liệu cho toàn tập",
       "threshold_pct": 0.5,
       "ceiling_pct": null,
       "window": "00:00–06:00 ngày trong tuần",
@@ -185,7 +185,449 @@
           "cooling_kwh": 141.624,
           "gas_kwh": 1265.293
         }
-      ]
+      ],
+      "detailed_replay": {
+        "seed": 72001,
+        "manifest_sha256": "117cce85be2c424b3e04e172b26fbd883f9af393f1973c71149be00c5c43c312",
+        "results": [
+          {
+            "case": "building_train_8/denver_6",
+            "steps": 1440,
+            "sha256": "a5a20d37b70e84bf144fabe2ec9d6a1cec92e50c9223ace8382a370c8a34bcbe",
+            "mornings": [
+              {
+                "date": "2023-08-14",
+                "ahus": [
+                  {
+                    "ahu": "ahu_1",
+                    "first_on": "02:30",
+                    "first_due": "05:30",
+                    "early_steps": 0
+                  },
+                  {
+                    "ahu": "ahu_2",
+                    "first_on": "02:30",
+                    "first_due": "05:30",
+                    "early_steps": 0
+                  },
+                  {
+                    "ahu": "ahu_3",
+                    "first_on": "02:30",
+                    "first_due": "05:30",
+                    "early_steps": 0
+                  }
+                ],
+                "gas_kwh": 2.9132924041748045,
+                "fan_kwh": 1.6849941253662108,
+                "cooling_kwh": 0.003045920689900716
+              },
+              {
+                "date": "2023-08-15",
+                "ahus": [
+                  {
+                    "ahu": "ahu_1",
+                    "first_on": "02:30",
+                    "first_due": "05:30",
+                    "early_steps": 0
+                  },
+                  {
+                    "ahu": "ahu_2",
+                    "first_on": "02:30",
+                    "first_due": "05:30",
+                    "early_steps": 0
+                  },
+                  {
+                    "ahu": "ahu_3",
+                    "first_on": "02:30",
+                    "first_due": "05:30",
+                    "early_steps": 0
+                  }
+                ],
+                "gas_kwh": 0,
+                "fan_kwh": 5.507594062805175,
+                "cooling_kwh": 0
+              },
+              {
+                "date": "2023-08-16",
+                "ahus": [
+                  {
+                    "ahu": "ahu_1",
+                    "first_on": "02:30",
+                    "first_due": "05:30",
+                    "early_steps": 0
+                  },
+                  {
+                    "ahu": "ahu_2",
+                    "first_on": "02:30",
+                    "first_due": "05:30",
+                    "early_steps": 0
+                  },
+                  {
+                    "ahu": "ahu_3",
+                    "first_on": "02:30",
+                    "first_due": "05:30",
+                    "early_steps": 0
+                  }
+                ],
+                "gas_kwh": 0,
+                "fan_kwh": 7.991775683085123,
+                "cooling_kwh": 0
+              },
+              {
+                "date": "2023-08-17",
+                "ahus": [
+                  {
+                    "ahu": "ahu_1",
+                    "first_on": "02:30",
+                    "first_due": "05:30",
+                    "early_steps": 0
+                  },
+                  {
+                    "ahu": "ahu_2",
+                    "first_on": "02:30",
+                    "first_due": "05:30",
+                    "early_steps": 0
+                  },
+                  {
+                    "ahu": "ahu_3",
+                    "first_on": "02:30",
+                    "first_due": "05:30",
+                    "early_steps": 0
+                  }
+                ],
+                "gas_kwh": 0,
+                "fan_kwh": 9.215695065816243,
+                "cooling_kwh": 0
+              },
+              {
+                "date": "2023-08-18",
+                "ahus": [
+                  {
+                    "ahu": "ahu_1",
+                    "first_on": "02:30",
+                    "first_due": "05:30",
+                    "early_steps": 0
+                  },
+                  {
+                    "ahu": "ahu_2",
+                    "first_on": "02:30",
+                    "first_due": "05:30",
+                    "early_steps": 0
+                  },
+                  {
+                    "ahu": "ahu_3",
+                    "first_on": "02:30",
+                    "first_due": "05:30",
+                    "early_steps": 0
+                  }
+                ],
+                "gas_kwh": 0,
+                "fan_kwh": 3.462103686014811,
+                "cooling_kwh": 0
+              }
+            ],
+            "early_steps": 0,
+            "early_ahu_steps": 0,
+            "early_fan_kwh": 0,
+            "shared_gas_kwh": 0,
+            "max_cooling_kwh": 0,
+            "ceiling_score_total": 0,
+            "baseline_score_total": 5.83474385937734,
+            "ceiling_pct": 0
+          },
+          {
+            "case": "building_train_8/fairbanks_8",
+            "steps": 1440,
+            "sha256": "ed44092c59de416adb64ca6fc0619987487ebde01c99110981416ff41f0e8a7a",
+            "mornings": [
+              {
+                "date": "2023-10-23",
+                "ahus": [
+                  {
+                    "ahu": "ahu_1",
+                    "first_on": "04:15",
+                    "first_due": "04:15",
+                    "early_steps": 0
+                  },
+                  {
+                    "ahu": "ahu_2",
+                    "first_on": "04:15",
+                    "first_due": "04:25",
+                    "early_steps": 2
+                  },
+                  {
+                    "ahu": "ahu_3",
+                    "first_on": "04:15",
+                    "first_due": "04:30",
+                    "early_steps": 3
+                  }
+                ],
+                "gas_kwh": 330.4465091145833,
+                "fan_kwh": 4.45823551940918,
+                "cooling_kwh": 0.05610216776529948
+              },
+              {
+                "date": "2023-10-24",
+                "ahus": [
+                  {
+                    "ahu": "ahu_1",
+                    "first_on": "04:35",
+                    "first_due": "04:35",
+                    "early_steps": 0
+                  },
+                  {
+                    "ahu": "ahu_2",
+                    "first_on": "04:35",
+                    "first_due": "04:45",
+                    "early_steps": 2
+                  },
+                  {
+                    "ahu": "ahu_3",
+                    "first_on": "04:35",
+                    "first_due": "04:55",
+                    "early_steps": 4
+                  }
+                ],
+                "gas_kwh": 242.6645380859375,
+                "fan_kwh": 2.788925572713216,
+                "cooling_kwh": 0.05288526916503906
+              },
+              {
+                "date": "2023-10-25",
+                "ahus": [
+                  {
+                    "ahu": "ahu_1",
+                    "first_on": "04:25",
+                    "first_due": "04:25",
+                    "early_steps": 0
+                  },
+                  {
+                    "ahu": "ahu_2",
+                    "first_on": "04:25",
+                    "first_due": "04:40",
+                    "early_steps": 3
+                  },
+                  {
+                    "ahu": "ahu_3",
+                    "first_on": "04:25",
+                    "first_due": "04:40",
+                    "early_steps": 3
+                  }
+                ],
+                "gas_kwh": 303.7322734375,
+                "fan_kwh": 3.8759118092854816,
+                "cooling_kwh": 0.02993134053548177
+              },
+              {
+                "date": "2023-10-26",
+                "ahus": [
+                  {
+                    "ahu": "ahu_1",
+                    "first_on": "04:20",
+                    "first_due": "04:20",
+                    "early_steps": 0
+                  },
+                  {
+                    "ahu": "ahu_2",
+                    "first_on": "04:20",
+                    "first_due": "04:45",
+                    "early_steps": 5
+                  },
+                  {
+                    "ahu": "ahu_3",
+                    "first_on": "04:20",
+                    "first_due": "04:50",
+                    "early_steps": 6
+                  }
+                ],
+                "gas_kwh": 339.452119140625,
+                "fan_kwh": 4.5254136657714845,
+                "cooling_kwh": 0.03742341868082682
+              },
+              {
+                "date": "2023-10-27",
+                "ahus": [
+                  {
+                    "ahu": "ahu_1",
+                    "first_on": "04:20",
+                    "first_due": "04:20",
+                    "early_steps": 0
+                  },
+                  {
+                    "ahu": "ahu_2",
+                    "first_on": "04:20",
+                    "first_due": "04:20",
+                    "early_steps": 0
+                  },
+                  {
+                    "ahu": "ahu_3",
+                    "first_on": "04:20",
+                    "first_due": "04:50",
+                    "early_steps": 6
+                  }
+                ],
+                "gas_kwh": 398.41276725260417,
+                "fan_kwh": 6.085754023234049,
+                "cooling_kwh": 0
+              }
+            ],
+            "early_steps": 22,
+            "early_ahu_steps": 34,
+            "early_fan_kwh": 0.6573448662077958,
+            "shared_gas_kwh": 145.10794010416666,
+            "max_cooling_kwh": 0,
+            "ceiling_score_total": 0.6476705592125654,
+            "baseline_score_total": 21.91694427312177,
+            "ceiling_pct": 2.9551134097048717
+          },
+          {
+            "case": "building_train_8/phoenix_4",
+            "steps": 1440,
+            "sha256": "7d057e7f5c831c601abdbad2d55b2f07ed89a563da87593645787f5518d54653",
+            "mornings": [
+              {
+                "date": "2023-06-05",
+                "ahus": [
+                  {
+                    "ahu": "ahu_1",
+                    "first_on": "04:50",
+                    "first_due": "04:50",
+                    "early_steps": 0
+                  },
+                  {
+                    "ahu": "ahu_2",
+                    "first_on": "04:50",
+                    "first_due": "04:50",
+                    "early_steps": 1
+                  },
+                  {
+                    "ahu": "ahu_3",
+                    "first_on": "04:50",
+                    "first_due": "04:50",
+                    "early_steps": 0
+                  }
+                ],
+                "gas_kwh": 0,
+                "fan_kwh": 2.5774950052897134,
+                "cooling_kwh": 35.94847005208333
+              },
+              {
+                "date": "2023-06-06",
+                "ahus": [
+                  {
+                    "ahu": "ahu_1",
+                    "first_on": "05:10",
+                    "first_due": "05:10",
+                    "early_steps": 0
+                  },
+                  {
+                    "ahu": "ahu_2",
+                    "first_on": "05:10",
+                    "first_due": "05:10",
+                    "early_steps": 0
+                  },
+                  {
+                    "ahu": "ahu_3",
+                    "first_on": "05:10",
+                    "first_due": "05:10",
+                    "early_steps": 0
+                  }
+                ],
+                "gas_kwh": 0,
+                "fan_kwh": 1.4141920216878254,
+                "cooling_kwh": 21.850901123046874
+              },
+              {
+                "date": "2023-06-07",
+                "ahus": [
+                  {
+                    "ahu": "ahu_1",
+                    "first_on": "05:10",
+                    "first_due": "05:20",
+                    "early_steps": 2
+                  },
+                  {
+                    "ahu": "ahu_2",
+                    "first_on": "05:10",
+                    "first_due": "05:25",
+                    "early_steps": 3
+                  },
+                  {
+                    "ahu": "ahu_3",
+                    "first_on": "05:10",
+                    "first_due": "05:10",
+                    "early_steps": 0
+                  }
+                ],
+                "gas_kwh": 0,
+                "fan_kwh": 1.567312744140625,
+                "cooling_kwh": 18.4974296875
+              },
+              {
+                "date": "2023-06-08",
+                "ahus": [
+                  {
+                    "ahu": "ahu_1",
+                    "first_on": "05:10",
+                    "first_due": "05:20",
+                    "early_steps": 2
+                  },
+                  {
+                    "ahu": "ahu_2",
+                    "first_on": "05:10",
+                    "first_due": "05:10",
+                    "early_steps": 0
+                  },
+                  {
+                    "ahu": "ahu_3",
+                    "first_on": "05:10",
+                    "first_due": "05:10",
+                    "early_steps": 0
+                  }
+                ],
+                "gas_kwh": 0,
+                "fan_kwh": 1.4668176981608072,
+                "cooling_kwh": 22.00087190755208
+              },
+              {
+                "date": "2023-06-09",
+                "ahus": [
+                  {
+                    "ahu": "ahu_1",
+                    "first_on": "05:10",
+                    "first_due": "05:10",
+                    "early_steps": 0
+                  },
+                  {
+                    "ahu": "ahu_2",
+                    "first_on": "05:10",
+                    "first_due": "05:10",
+                    "early_steps": 0
+                  },
+                  {
+                    "ahu": "ahu_3",
+                    "first_on": "05:10",
+                    "first_due": "05:10",
+                    "early_steps": 0
+                  }
+                ],
+                "gas_kwh": 0,
+                "fan_kwh": 1.7530268046061197,
+                "cooling_kwh": 24.19685636393229
+              }
+            ],
+            "early_steps": 6,
+            "early_ahu_steps": 8,
+            "early_fan_kwh": 0.38451484936242086,
+            "shared_gas_kwh": 0,
+            "max_cooling_kwh": 5.635816080729167,
+            "ceiling_score_total": 0.05735741592943668,
+            "baseline_score_total": 13.886372447013855,
+            "ceiling_pct": 0.41304823234646065
+          }
+        ],
+        "pooled_ceiling_pct": 1.6932296205191042
+      }
     },
     "cpu": {
       "status": "chờ RAM và suất mô phỏng",
