@@ -7,12 +7,6 @@ import json
 from sys import stdlib_module_names
 
 from hvac.registry import ROOT, policy_type, version
-from research.energy import package
-from research.energy.study import file_sha
-from research.occupancy.benchmark_p0 import write_json
-
-from .parity import notebook_policy, p2_samples, verify_actions
-from .update_versions import update
 
 
 def notebook_path(version_id):
@@ -68,6 +62,8 @@ def validate_imports(source, allowed):
 
 
 def make_notebook(version_id):
+    from research.energy import package
+
     row = version(version_id)
     reference = policy_type(version_id)
     book = package.make_notebook("hbd", policy_type("v0"))
@@ -87,7 +83,35 @@ def make_notebook(version_id):
     return book
 
 
+def extend_notebook(book, mixin_module, mixin_name, title, description):
+    """Thêm một lớp vào notebook nền, giữ nguyên các ô nguồn và giấy phép."""
+    from copy import deepcopy
+    from inspect import getsource
+
+    book = deepcopy(book)
+    attribution = "".join(book["cells"][0]["source"])
+    book["cells"][0]["source"] = (
+        f"# Smart Buildings 2026 · {title}\n\n{description}\n\n"
+        "## Notebook nền và nguồn gốc\n\n" + attribution
+    ).splitlines(keepends=True)
+    entry = f"\n\nclass SubmissionPolicy({mixin_name}, SubmissionPolicy):\n    pass\n"
+    source = getsource(mixin_module) + entry
+    validate_imports(source, stdlib_module_names | {"numpy", "kaggle_evaluation"})
+    serve = max(i for i, cell in enumerate(book["cells"]) if cell["cell_type"] == "code")
+    book["cells"].insert(serve, {"cell_type": "code", "source": source.splitlines(keepends=True),
+                                "execution_count": None, "metadata": {}, "outputs": []})
+    for cell in book["cells"]:
+        if cell["cell_type"] == "code":
+            validate_imports("".join(cell["source"]), stdlib_module_names | {"numpy", "kaggle_evaluation"})
+    return book
+
+
 def build(version_id):
+    from research.energy.study import file_sha
+    from research.occupancy.benchmark_p0 import write_json
+    from .parity import notebook_policy, p2_samples, verify_actions
+    from .update_versions import update
+
     book = make_notebook(version_id)
     reference = policy_type(version_id)
     sample = p2_samples()[1]

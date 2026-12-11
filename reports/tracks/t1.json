@@ -3,7 +3,7 @@
   "folder": "v11_pulse_coast",
   "parent": "v6",
   "change": "Xung sưởi hoặc làm mát rồi tắt theo từng AHU",
-  "description": "Đang đo tiền đề cho Pulse-coast trên nền v6_preflush. Thư mục policy chưa được tạo.",
+  "description": "Ứng viên Kaggle-first chỉ thêm xung sưởi theo từng AHU lên notebook v6_rule.",
   "screen": {
     "cases": 6,
     "steps": 1440,
@@ -15,7 +15,7 @@
     "component_delta": null,
     "passed": null,
     "source": "reports/tracks/fast_6.md",
-    "status": "Đã sinh ca P2 Minneapolis. Chưa có điểm fast_6."
+    "status": "Dùng trace sẵn có để phân tích trần. Trace v6 thiếu dữ liệu cấp AHU."
   },
   "dev": {
     "pairs": 14,
@@ -27,13 +27,18 @@
     "per_climate_pct": null,
     "component_delta": null,
     "passed": null,
-    "status": "Chưa chấm."
+    "status": "Không yêu cầu trong quy trình Kaggle-first."
   },
-  "parity": null,
+  "parity": {
+    "against": "Notebook v6_rule khi tắt lớp, cùng chuỗi quan sát P2 Fairbanks đã lưu",
+    "steps": 576,
+    "ok": true,
+    "source_sha256": "f255cb6bef1e88a34a27721a79fba91f498a7046056f5401457275a9f00660a9"
+  },
   "packaged": null,
   "kaggle": null,
-  "decision": "tạm dừng ở phân tích",
-  "decision_reason": "Cần v6_preflush trên main và ít nhất 4 GiB RAM trống để đo trần. Chưa đủ căn cứ để nộp riêng.",
+  "decision": "chờ kiểm tra CPU vòng kín",
+  "decision_reason": "Đã xác minh parity khi tắt lớp và bản đóng gói trong bộ nhớ. Cần một suất mô phỏng và ít nhất 1,5 GiB RAM trống trước lượt kiểm tra vòng kín.",
   "report": "reports/tracks/t1.md",
   "results_from": {}
 }
