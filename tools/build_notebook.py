@@ -46,7 +46,7 @@ def source_cells(entry):
                 visit(dependency)
                 lines[node.lineno - 1:node.end_lineno] = [""] * (node.end_lineno - node.lineno + 1)
         bundled = "".join(lines)
-        validate_imports(bundled, {"math", "re", "numpy"})
+        validate_imports(bundled, {"collections", "math", "re", "numpy"})
         cells[module] = bundled
         active.remove(module)
 
@@ -81,6 +81,30 @@ def make_notebook(version_id):
     modules = source_cells(reference.__module__)
     book["cells"] = [intro, setup, *(package.code_cell(source) for source in modules.values()),
                      package.code_cell(entry), serve, license_cell]
+    for cell in book["cells"]:
+        if cell["cell_type"] == "code":
+            validate_imports("".join(cell["source"]), stdlib_module_names | {"numpy", "kaggle_evaluation"})
+    return book
+
+
+def extend_notebook(base, component, version_id, description):
+    """Đóng gói một mixin bên trên lớp SubmissionPolicy của notebook nền."""
+    book = dict(base)
+    cells = base["cells"]
+    last_code = max(i for i, cell in enumerate(cells) if cell["cell_type"] == "code")
+    if cells[0]["cell_type"] != "markdown" or "InferenceServer(SubmissionPolicy)" not in "".join(cells[last_code]["source"]):
+        raise ValueError("Notebook nền thiếu phần giới thiệu hoặc điểm gọi SubmissionPolicy.")
+    intro = cells[0] | {"source": (
+        f"# Smart Buildings 2026 · {version_id}\n\n{description}\n\n"
+        + "".join(cells[0]["source"])
+    ).splitlines(keepends=True)}
+    entry = ("BaseV6RulePolicy = SubmissionPolicy\n\n\n"
+             f"class SubmissionPolicy({component.__name__}, BaseV6RulePolicy):\n"
+             "    pass\n")
+    modules = source_cells(component.__module__)
+    book["cells"] = [intro, *cells[1:last_code],
+                     *(package.code_cell(source) for source in modules.values()),
+                     package.code_cell(entry), *cells[last_code:]]
     for cell in book["cells"]:
         if cell["cell_type"] == "code":
             validate_imports("".join(cell["source"]), stdlib_module_names | {"numpy", "kaggle_evaluation"})
