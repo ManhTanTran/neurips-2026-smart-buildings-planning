@@ -1,0 +1,29 @@
+{
+  "id": "v16",
+  "folder": null,
+  "parent": null,
+  "change": "T6 · Tập tòa sinh thêm và CMA-ES lượt 3",
+  "description": "Đã chuẩn bị 27 tòa sinh và chương trình CMA-ES có ràng buộc tiện nghi. Giai đoạn B chờ chỉ định bản nền.",
+  "screen": null,
+  "dev": null,
+  "pilot": null,
+  "parity": null,
+  "packaged": null,
+  "kaggle": null,
+  "decision": "dừng ở phân tích",
+  "report": "reports/tracks/t6.md",
+  "decision_reason": "Chưa có ứng viên đã khóa hoặc điểm fast_6/dev_14. Chưa đáng nộp riêng.",
+  "results_from": {
+    "synthetic_manifest": "reports/tracks/t6_synthetic_manifest.json",
+    "synthetic_sha256": "826585a092ba65251d9dad412ba5a4b4c7b4ea8ce773d60e5b57a9cece487c2e",
+    "generated_buildings": 27,
+    "train_cases": 10,
+    "steps": 2304,
+    "occupancy_seeds": [
+      73001,
+      73002
+    ],
+    "baseline_winter_score_share": 0.4,
+    "comfort_limit": 0.25
+  }
+}
