@@ -1,0 +1,367 @@
+{
+  "track": "t5",
+  "as_of": "2026-12-12",
+  "base": {
+    "id": "v6",
+    "folder": "v6_preflush",
+    "main": "7dd910f",
+    "origin_main": "7dd910f",
+    "committed": false,
+    "dev_traces_at_check": 3
+  },
+  "decision": "dừng ở phân tích",
+  "worth_separate_submission": false,
+  "comparison": {
+    "id": "hbd_value_v3",
+    "commit": "b2598ab1393a0c5d476dbaf250dd0c52c183cce0",
+    "notebook_sha256": "f1fe68307f3fc3eb78c7d1f7a4088c375be312345f0b6bf493caea53b1f37147",
+    "checkpoint_sha256": {
+      "geometry_prior_v1": "65a010f2fa1483b922a6e542e62b78d643a1df45ce550bf44e6b2be1202c6938",
+      "value_model_v1": "4aa89347d7723b9f431118456f84f3f1a6431c2fa3fe2d98f0b6c2b41c15d036"
+    },
+    "official_30": {
+      "mean": 0.00664,
+      "cases": 30,
+      "steps": 8640,
+      "seed": 72001,
+      "mean_policy_ms": 6.3,
+      "max_policy_ms": 9.84,
+      "per_climate": {
+        "atlanta": {
+          "cases": 6,
+          "score": 0.004203,
+          "comfort": 3.4834490740740738e-06,
+          "energy": 0.002428325,
+          "carbon": 0.0017702445601851852,
+          "energy_carbon_upper_bound": 0.004198569560185185
+        },
+        "denver": {
+          "cases": 6,
+          "score": 0.003333,
+          "comfort": 1.0369097222222223e-05,
+          "energy": 0.0016194585648148148,
+          "carbon": 0.0017028337962962962,
+          "energy_carbon_upper_bound": 0.0033222923611111108
+        },
+        "fairbanks": {
+          "cases": 6,
+          "score": 0.013744,
+          "comfort": 0.0001230255787037037,
+          "energy": 0.003970153587962963,
+          "carbon": 0.009650550810185185,
+          "energy_carbon_upper_bound": 0.013620704398148147
+        },
+        "phoenix": {
+          "cases": 6,
+          "score": 0.00644,
+          "comfort": 8.232986111111111e-06,
+          "energy": 0.005048276851851852,
+          "carbon": 0.001383955787037037,
+          "energy_carbon_upper_bound": 0.006432232638888888
+        },
+        "singapore": {
+          "cases": 6,
+          "score": 0.005479,
+          "comfort": 2.283912037037037e-06,
+          "energy": 0.004427014930555555,
+          "carbon": 0.0010495989583333334,
+          "energy_carbon_upper_bound": 0.005476613888888889
+        }
+      }
+    },
+    "dev": {
+      "pairs": 14,
+      "completed": 0,
+      "buildings": 8,
+      "steps": 8640,
+      "seed": 71004,
+      "mean": null,
+      "mean_parent": null,
+      "bootstrap_pct": null,
+      "component_delta": null,
+      "climate_counts": {
+        "atlanta": 4,
+        "denver": 1,
+        "fairbanks": 2,
+        "minneapolis": 4,
+        "phoenix": 2,
+        "singapore": 1
+      },
+      "per_climate_pct": null,
+      "passed": null
+    }
+  },
+  "screen_blocker": "P2 thiếu kịch bản Minneapolis",
+  "versions": [
+    {
+      "id": "v15a",
+      "folder": "v15a_aligned_cost",
+      "parent": "v6",
+      "change": "4A · Chi phí biên điện, gas, carbon và tiện nghi",
+      "description": "Phase 4A và Phase 3 cùng làm tròn về 0,007602 trên năm ca cũ. Cần kiểm tra tác động của trọng số theo giờ khi ghép với tham số CMA.",
+      "parity": {
+        "against": "v6_preflush tạm của T0, tắt thành phần, chuỗi tổng hợp",
+        "steps": 2016,
+        "rooms": 2,
+        "ok": true,
+        "source_sha256": "27562de073cd399f245c374e929b499f0c7fcc9991ed76ddf77abd3fecf39394"
+      },
+      "screen": {
+        "cases": 6,
+        "completed": 0,
+        "steps": 1440,
+        "seed": 72001,
+        "mean": null,
+        "bootstrap_pct": null,
+        "per_climate_pct": null,
+        "component_delta": null,
+        "passed": null
+      },
+      "dev": {
+        "pairs": 14,
+        "completed": 0,
+        "steps": 8640,
+        "seed": 71004,
+        "mean": null,
+        "bootstrap_pct": null,
+        "per_climate_pct": null,
+        "component_delta": null,
+        "passed": null
+      },
+      "kaggle": null,
+      "packaged": null,
+      "decision": "dừng ở phân tích",
+      "worth_separate_submission": false,
+      "synthetic": {
+        "active_steps": 1147,
+        "median_ms_per_step": 0.921
+      },
+      "sources": {
+        "files": {
+          "hvac/policies/v15a_aligned_cost/cost.py": "b9c6cd93ff1a5d9830ac28015fb27bb356383fbb2a4999b54f10c56022587d8b",
+          "hvac/policies/v15a_aligned_cost/policy.py": "3301145237bab8bd77fff6a5c5485ee56cc21f44c71caf8147109c40fa9207a5"
+        },
+        "sha256": "27562de073cd399f245c374e929b499f0c7fcc9991ed76ddf77abd3fecf39394"
+      },
+      "checkpoint_sha256": {}
+    },
+    {
+      "id": "v15b",
+      "folder": "v15b_continuous_ahu",
+      "parent": "v6",
+      "change": "4B · Áp suất, SAT và hồi gió liên tục",
+      "description": "Kết quả 4AB cũ cùng làm tròn về 0,007602. Phép đo đó có 4A, nên chưa xác định được đóng góp của 4B riêng.",
+      "parity": {
+        "against": "v6_preflush tạm của T0, tắt thành phần, chuỗi tổng hợp",
+        "steps": 2016,
+        "rooms": 2,
+        "ok": true,
+        "source_sha256": "0255f0309f527d70fe8f36cfcb439fcb89ca374c6e357440d5d8306734be128f"
+      },
+      "screen": {
+        "cases": 6,
+        "completed": 0,
+        "steps": 1440,
+        "seed": 72001,
+        "mean": null,
+        "bootstrap_pct": null,
+        "per_climate_pct": null,
+        "component_delta": null,
+        "passed": null
+      },
+      "dev": {
+        "pairs": 14,
+        "completed": 0,
+        "steps": 8640,
+        "seed": 71004,
+        "mean": null,
+        "bootstrap_pct": null,
+        "per_climate_pct": null,
+        "component_delta": null,
+        "passed": null
+      },
+      "kaggle": null,
+      "packaged": null,
+      "decision": "dừng ở phân tích",
+      "worth_separate_submission": false,
+      "synthetic": {
+        "active_steps": 1146,
+        "median_ms_per_step": 1.631
+      },
+      "sources": {
+        "files": {
+          "hvac/policies/v15b_continuous_ahu/policy.py": "19665b403f676d3a94ea74bfed74f91ff5cd190c8464e4d429aaaac420bcf60a"
+        },
+        "sha256": "0255f0309f527d70fe8f36cfcb439fcb89ca374c6e357440d5d8306734be128f"
+      },
+      "checkpoint_sha256": {}
+    },
+    {
+      "id": "v15c",
+      "folder": "v15c_demand_hws",
+      "parent": "v6",
+      "change": "4C · Nhiệt độ bình theo nhu cầu coil",
+      "description": "4C có tín hiệu cũ trên năm ca, từ 0,007602 xuống 0,007577. Fairbanks cho thấy nguy cơ thiếu công suất hồi nhiệt khi hạ nhiệt bình. Giữ cổng OAT 273,15 K.",
+      "parity": {
+        "against": "v6_preflush tạm của T0, tắt thành phần, chuỗi tổng hợp",
+        "steps": 2016,
+        "rooms": 2,
+        "ok": true,
+        "source_sha256": "95d2112494d4ddd58bf99b4210e0b6795d8c6e96d421b9feda924ca9b53a9aab"
+      },
+      "screen": {
+        "cases": 6,
+        "completed": 0,
+        "steps": 1440,
+        "seed": 72001,
+        "mean": null,
+        "bootstrap_pct": null,
+        "per_climate_pct": null,
+        "component_delta": null,
+        "passed": null
+      },
+      "dev": {
+        "pairs": 14,
+        "completed": 0,
+        "steps": 8640,
+        "seed": 71004,
+        "mean": null,
+        "bootstrap_pct": null,
+        "per_climate_pct": null,
+        "component_delta": null,
+        "passed": null
+      },
+      "kaggle": null,
+      "packaged": null,
+      "decision": "dừng ở phân tích",
+      "worth_separate_submission": false,
+      "synthetic": {
+        "active_steps": 737,
+        "median_ms_per_step": 0.961
+      },
+      "sources": {
+        "files": {
+          "hvac/policies/v15c_demand_hws/policy.py": "a3990fe7a419fa31a7cd808b3168c7fa2844f4b740e5f204d8926eec8439e93c"
+        },
+        "sha256": "95d2112494d4ddd58bf99b4210e0b6795d8c6e96d421b9feda924ca9b53a9aab"
+      },
+      "checkpoint_sha256": {}
+    },
+    {
+      "id": "v15d",
+      "folder": "v15d_rls",
+      "parent": "v6",
+      "change": "D · RLS với prior hình học và biên RMS",
+      "description": "Biến thể D ở Phase 3 giảm khoảng 0,42% trên năm ca cũ, 8.640 bước/ca, từ 0,008419 xuống 0,008384. Cần đo lại với lịch và lệnh của v6.",
+      "parity": {
+        "against": "v6_preflush tạm của T0, tắt thành phần, chuỗi tổng hợp",
+        "steps": 2016,
+        "rooms": 2,
+        "ok": true,
+        "source_sha256": "9810572ed495c05a449a0621d464d182951aca2abe7f796de9bd6c8c8aaca866"
+      },
+      "screen": {
+        "cases": 6,
+        "completed": 0,
+        "steps": 1440,
+        "seed": 72001,
+        "mean": null,
+        "bootstrap_pct": null,
+        "per_climate_pct": null,
+        "component_delta": null,
+        "passed": null
+      },
+      "dev": {
+        "pairs": 14,
+        "completed": 0,
+        "steps": 8640,
+        "seed": 71004,
+        "mean": null,
+        "bootstrap_pct": null,
+        "per_climate_pct": null,
+        "component_delta": null,
+        "passed": null
+      },
+      "kaggle": null,
+      "packaged": null,
+      "decision": "dừng ở phân tích",
+      "worth_separate_submission": false,
+      "synthetic": {
+        "active_steps": 2016,
+        "median_ms_per_step": 1.059
+      },
+      "sources": {
+        "files": {
+          "hvac/policies/v15d_rls/geometry.py": "0dd2211b09601bc044bc46267a42531f22a9ce94d32c8ac19d97edce13aace66",
+          "hvac/policies/v15d_rls/observer.py": "b86027e4903c64721922edcc58858747bf3ceb6745b3613092d8795357054cd3",
+          "hvac/policies/v15d_rls/policy.py": "cb4baa82df3f8c061f25a6fae4e7115459c1e39364fd9808f307735eac0d6838",
+          "hvac/policies/v15d_rls/prior.py": "72b73e9fa77e9f74ab3f540a19e99084b56602c2537911e7445218d4b2af1358"
+        },
+        "sha256": "9810572ed495c05a449a0621d464d182951aca2abe7f796de9bd6c8c8aaca866"
+      },
+      "checkpoint_sha256": {
+        "geometry_prior_v1": "65a010f2fa1483b922a6e542e62b78d643a1df45ce550bf44e6b2be1202c6938"
+      }
+    },
+    {
+      "id": "v15e",
+      "folder": "v15e_value_preflush",
+      "parent": "v6",
+      "change": "5B · Cổng preflush theo giá trị R0",
+      "description": "Phase 5 cho thấy tín hiệu tập trung ở Denver. Pilot B/C cùng nền CMA cho thấy R0 kém quy tắc khoảng 0,30% ở Denver và hai bản bằng nhau ở Phoenix. Cần đo trên sáu khí hậu.",
+      "parity": {
+        "against": "v6_preflush tạm của T0, tắt thành phần, chuỗi tổng hợp",
+        "steps": 2016,
+        "rooms": 2,
+        "ok": true,
+        "source_sha256": "cc96cb79dc603588a72ce615cfd2389f9507138076af7a03869808889490648c"
+      },
+      "screen": {
+        "cases": 6,
+        "completed": 0,
+        "steps": 1440,
+        "seed": 72001,
+        "mean": null,
+        "bootstrap_pct": null,
+        "per_climate_pct": null,
+        "component_delta": null,
+        "passed": null
+      },
+      "dev": {
+        "pairs": 14,
+        "completed": 0,
+        "steps": 8640,
+        "seed": 71004,
+        "mean": null,
+        "bootstrap_pct": null,
+        "per_climate_pct": null,
+        "component_delta": null,
+        "passed": null
+      },
+      "kaggle": null,
+      "packaged": null,
+      "decision": "dừng ở phân tích",
+      "worth_separate_submission": false,
+      "synthetic": {
+        "active_steps": 0,
+        "median_ms_per_step": 1.154
+      },
+      "sources": {
+        "files": {
+          "hvac/policies/v15e_value_preflush/checkpoint.py": "d522d519f54aa87a4691b71b77521913b67e912128beaa7c57b6664819e33526",
+          "hvac/policies/v15e_value_preflush/features.py": "0963cb38838719b486fffa8606de05bb02aa3bb6971c1c5678572fe25b5b85ff",
+          "hvac/policies/v15e_value_preflush/policy.py": "937bc9a0be9ab7ae317876c9cf13c72b5476e2b6737a8772e3b03a15f3c152c9",
+          "hvac/policies/v15a_aligned_cost/cost.py": "b9c6cd93ff1a5d9830ac28015fb27bb356383fbb2a4999b54f10c56022587d8b",
+          "hvac/policies/v15d_rls/geometry.py": "0dd2211b09601bc044bc46267a42531f22a9ce94d32c8ac19d97edce13aace66",
+          "hvac/policies/v15d_rls/observer.py": "b86027e4903c64721922edcc58858747bf3ceb6745b3613092d8795357054cd3",
+          "hvac/policies/v15d_rls/prior.py": "72b73e9fa77e9f74ab3f540a19e99084b56602c2537911e7445218d4b2af1358"
+        },
+        "sha256": "cc96cb79dc603588a72ce615cfd2389f9507138076af7a03869808889490648c"
+      },
+      "checkpoint_sha256": {
+        "geometry_prior_v1": "65a010f2fa1483b922a6e542e62b78d643a1df45ce550bf44e6b2be1202c6938",
+        "value_model_v1": "4aa89347d7723b9f431118456f84f3f1a6431c2fa3fe2d98f0b6c2b41c15d036"
+      }
+    }
+  ]
+}
