@@ -37,9 +37,10 @@ Tốt nhất trong các policy đã đăng ký ở bảng dưới · `v6` đạt
 | [`v4`](reports/versions/v4.md) | Tắt AHU ở bước cuối ca tiện nghi | 0.00921402 | 0.00953 | giữ |
 | [`v5`](reports/versions/v5.md) | Hạ điểm đặt nước nóng trong giờ cuối khi van còn dư | 0.00921402 | — | loại |
 | [`v6`](reports/versions/v6.md) | Làm mát sớm theo quy tắc đã chấm Kaggle | 0.00904781 | 0.00941 | giữ |
-| [`v7`](reports/versions/v7.md) | Ghép bước cuối ca và làm mát sớm | 0.00903540 | — | đề xuất nộp |
+| [`v7`](reports/versions/v7.md) | Ghép bước cuối ca và làm mát sớm | 0.00903540 | 0.00950 | loại theo điểm Kaggle public |
 | [`v8`](reports/versions/v8.md) | Điểm đặt nước nóng 4C theo tải coil | — | 0.00944 | giữ làm đối chiếu |
 | [`v9`](reports/versions/v9.md) | Áp suất quạt trung gian | — | 0.00943 | giữ làm biến thể v3 |
+| [`v20`](reports/versions/v20.md) | Chốt v6_preflush làm nền cho CMA-ES lượt 3 | — | — | dùng làm nền T6 |
 
 Điểm v1 kế thừa v0 vì hai policy khớp lệnh từng byte trên hai tòa thử. Điểm Kaggle của v0 và v3 lấy từ các notebook đã nộp có lệnh tương đương.
 

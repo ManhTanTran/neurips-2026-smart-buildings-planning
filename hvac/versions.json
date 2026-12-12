@@ -1344,10 +1344,10 @@
         "observation": "Phạt tiện nghi tăng trên tiết kiệm năng lượng và carbon: 0.00%. Ca có Δ tương đối xấu nhất: building_0610/denver_1 (+0.000%). Ca có điểm cao nhất: building_0610/denver_1 (0.01834318). Số bước làm mát sớm / cuối ca / chồng nhau: 4528 / 294 / 0. Điểm ứng viên theo khí hậu: Atlanta 0.01115552 (-1.585%), Denver 0.01834318 (+0.000%), Fairbanks 0.00255900 (-4.325%), Minneapolis 0.00658838 (-4.507%), Phoenix 0.00693778 (-2.164%), Singapore 0.01818322 (+0.000%). Trace v4: fingerprint từ blob Git 9a8c40d2 hợp lệ cho 14 ca; SHA-256 của danh mục tệp theo tên ca b3da2f31a0fc770a17097f92ae50b62a71ec51d04eefb99eb503117efbe50d61. Trạng thái đầu và checksum người khớp từng cặp. So với v6: Δ -0.1372%, bootstrap ghép cặp 95% -0.1742% đến -0.0964%. Phạt tiện nghi tăng trên tiết kiệm năng lượng và carbon: 8.36%. Ca có Δ tương đối xấu nhất: building_0630/fairbanks_6 (+0.059%). Ca có điểm cao nhất: building_0610/denver_1 (0.01834318). Số bước làm mát sớm / cuối ca / chồng nhau: 4528 / 294 / 0. Điểm ứng viên theo khí hậu: Atlanta 0.01115552 (-0.126%), Denver 0.01834318 (-0.190%), Fairbanks 0.00255900 (+0.026%), Minneapolis 0.00658838 (-0.182%), Phoenix 0.00693778 (-0.222%), Singapore 0.01818322 (-0.028%)."
       },
       "kaggle": {
-        "public": null,
-        "notebook": null
+        "public": 0.00950,
+        "notebook": "kaggle_submission/v7_last_step_preflush.ipynb"
       },
-      "decision": "đề xuất nộp",
+      "decision": "loại theo điểm Kaggle public",
       "report": "reports/versions/v7.md",
       "extra_sources": [
         "hvac/policies/v6_preflush/mixin.py"
@@ -1567,7 +1567,7 @@
         ],
         "observation": "Phạt tiện nghi tăng trên tiết kiệm năng lượng và carbon: 8.36%. Ca có Δ tương đối xấu nhất: building_0630/fairbanks_6 (+0.059%). Ca có điểm cao nhất: building_0610/denver_1 (0.01834318). Số bước làm mát sớm / cuối ca / chồng nhau: 4528 / 294 / 0. Điểm ứng viên theo khí hậu: Atlanta 0.01115552 (-0.126%), Denver 0.01834318 (-0.190%), Fairbanks 0.00255900 (+0.026%), Minneapolis 0.00658838 (-0.182%), Phoenix 0.00693778 (-0.222%), Singapore 0.01818322 (-0.028%)."
       },
-      "decision_reason": "Chốt cuối ca chỉ xét khi comfort_mode_now bật. Làm mát sớm yêu cầu cờ này tắt, nên hai lớp có cửa sổ loại trừ nhau. Quyết định áp dụng cả ba điều kiện so với từng đối chứng. Bootstrap lấy lại mẫu 5.000 lần theo cặp. Chưa nộp Kaggle."
+      "decision_reason": "V7 đạt điều kiện chấm cục bộ. Điểm Kaggle public 0.00950 do chủ dự án báo, cao hơn v6_rule (0.00941) 0.00009. Loại lớp tắt cuối ca khỏi nền v20."
     },
     {
       "id": "v8",
@@ -1717,6 +1717,36 @@
       "report": "reports/versions/v9.md",
       "decision_reason": "Đạt pilot ba ca. Bài Kaggle #59625098, Version 1, đạt 0.00943, thấp hơn 0.00001 (0,106%) so với v3 CMA 0.00944.",
       "results_from": {}
+    },
+    {
+      "id": "v20",
+      "parent": "v6",
+      "folder": "v20_t6_base",
+      "change": "Chốt v6_preflush làm nền cho CMA-ES lượt 3",
+      "description": "Nền cố định cho T6 kế thừa nguyên policy v6_preflush. Kết quả Kaggle public của v7, v12 và v15d lần lượt là 0.00950, 0.00940 và 0.00946. V12 nằm trong dải hòa đã chốt. Bản v20 kế thừa lệnh và tham số của v6_preflush.",
+      "screen": {
+        "cases": 5,
+        "steps": 1440,
+        "seed": 72001,
+        "mean": null,
+        "delta_vs_parent_pct": null,
+        "status": "V20 dùng kết quả sàng lọc đã lưu của policy cha v6."
+      },
+      "dev": {
+        "pairs": 14,
+        "steps": 8640,
+        "seed": 71004,
+        "mean": null,
+        "delta_vs_parent_pct": null,
+        "status": "V20 dùng kết quả dev 0.00904781 đã lưu của policy cha v6."
+      },
+      "kaggle": {
+        "public": null,
+        "notebook": null
+      },
+      "decision": "dùng làm nền T6",
+      "decision_reason": "Dùng v6_preflush, tương đương v6_rule với điểm Kaggle public 0.00941. V20 là tên phiên bản nền cho bộ tối ưu T6.",
+      "report": "reports/versions/v20.md"
     }
   ],
   "rejected": [
