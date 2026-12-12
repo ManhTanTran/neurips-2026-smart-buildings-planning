@@ -16,7 +16,7 @@ def read_history():
 
 def version(version_id):
     for row in read_history()["versions"]:
-        if row["id"] == version_id:
+        if version_id in (row["id"], row["folder"]):
             return row
     raise ValueError(f"Không có phiên bản HVAC {version_id!r}.")
 
@@ -24,11 +24,13 @@ def version(version_id):
 def policy_type(version_id):
     row = version(version_id)
     module = import_module(f"hvac.policies.{row['folder']}.policy")
+    version_id = row["id"]
     entry = {"v0": "HeatBalanceDispatchPolicy", "v1": "ModularHbdPolicy"}.get(version_id, f"{version_id.upper()}Policy")
     return getattr(module, entry)
 
 def source_paths(version_id):
     rows = {row["id"]: row for row in read_history()["versions"]}
+    version_id = version(version_id)["id"]
     lineage = []
     while version_id is not None:
         if version_id in lineage:
@@ -39,6 +41,8 @@ def source_paths(version_id):
     yield from sorted(common.rglob("*.py"))
     for ancestor in reversed(lineage):
         folder = ROOT / "hvac/policies" / rows[ancestor]["folder"]
+        for dependency in rows[ancestor].get("extra_sources", []):
+            yield ROOT / dependency
         yield from sorted(folder.rglob("*.py"))
 
 

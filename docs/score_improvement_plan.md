@@ -122,3 +122,15 @@ CMA-ES trên HBD có chốt Phoenix đã hoàn tất 205 lượt huấn luyện.
 Notebook đã được đóng gói cục bộ. Lệnh điều khiển khớp từng byte qua 2.016 bước. [Notebook HBD CMA-ES](../kaggle_submission/energy-hbd-cma.ipynb)
 
 **Kaggle (09/12/2026): `energy-hbd-cma` đạt 0.00944**, giảm 0.94% so với HBD 0.00953. Đây là bản tốt nhất hiện có. Mức giảm trên Kaggle khoảng một nửa mức đo cục bộ (−1.594% so với HBD có chốt, khoảng −1.75% so với HBD gốc).
+
+## 8. Kế hoạch ML sau CMA-ES lượt 2
+
+Đối chứng cho thử nghiệm mới là `v4`, điểm dev **0,00921402**. Ứng viên `g05-10` giảm 0,195% trên dev, khoảng bootstrap ghép cặp 95% từ −0,539% đến +0,218%. Phạt tiện nghi tăng bằng 78,71% phần tiết kiệm năng lượng và carbon, vượt mốc 25%. Kết quả này ưu tiên việc sửa sai số nhiệt độ ở những bước dễ vi phạm dải tiện nghi. Điểm Kaggle đã biết của `v3` là 0,00944.
+
+| Ưu tiên | Thử nghiệm | Giả thuyết cần kiểm tra |
+|---|---|---|
+| 1 | Ridge sửa sai số dự báo nhiệt độ một bước | Giảm sai số khi phòng gần mép dải và giữ hoặc giảm phạt tiện nghi trong vòng kín. |
+| 2 | Chỉnh một nhóm nhỏ tham số theo nhiệt độ ngoài trời đo được | Bộ tham số theo ngữ cảnh cải thiện điểm trên nhiều tòa khi so với bộ chung của v4. Chỉ mở nhánh này khi hiệu quả lặp lại giữa các tòa trong cùng miền nhiệt độ. |
+| 3 | Hồi quy phân vị cho thời gian khởi động | Giảm năng lượng buổi sáng mà vẫn giữ nhiệt độ trong dải khi có người. Chỉ thử sau khi dữ liệu cho thấy khởi động chiếm phần lớn sai số còn lại. |
+
+Dev v7 đạt 0.00903540. Thứ tự theo trần ước tính: CMA-ES lượt 3, 7–10 ngày, Ridge sửa dự báo, Học nấc áp suất AHU. [Bảng phân rã 14 ca và các giả định](../reports/energy/score_budget_v7.md)

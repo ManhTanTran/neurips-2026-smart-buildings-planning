@@ -30,3 +30,13 @@ Nguồn là danh sách bài nộp của tài khoản trên Kaggle. Giữ mô t�
 | 59259014 | — | COMPLETE | 0.01001 |
 | 59258398 | Notebook Hot Loop · Version 1 | COMPLETE | 0.01001 |
 | 59212572 | Notebook Machine learning · Version 2 | COMPLETE | 0.05893 |
+
+## Kết quả do chủ dự án báo ngày 12/12/2026
+
+| Notebook | Điểm công khai | Quyết định cho v20 |
+|---|---:|---|
+| v7 · Tắt cuối ca và làm mát sớm | 0.00950 | Loại lớp tắt cuối ca |
+| v12 · Khởi động theo từng AHU | 0.00940 | Hòa theo ngưỡng đã chốt |
+| v15d · RLS với prior hình học | 0.00946 | Loại lớp RLS |
+
+[V20](../../reports/versions/v20.md) dùng `v6_preflush`, tương đương notebook `v6_rule` đạt 0.00941, làm nền cho T6.
