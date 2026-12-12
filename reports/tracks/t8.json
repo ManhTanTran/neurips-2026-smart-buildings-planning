@@ -1,0 +1,1272 @@
+{
+  "status": "dừng và chờ chủ dự án nộp",
+  "seed": 72001,
+  "steps": 2592,
+  "arms": {
+    "A": [
+      3.5,
+      1.0
+    ],
+    "B": [
+      7.0,
+      2.0
+    ],
+    "C": [
+      11.0,
+      2.0
+    ]
+  },
+  "parity": {
+    "steps": 576,
+    "action_sha": "a43d48f6b1892c85b8fdf2bfe180c4d5a179dfcdb83e2cc62db339827d17ab9a"
+  },
+  "baseline": {
+    "building_train_7/denver_5": {
+      "nights": [
+        {
+          "ngày": "2023-07-02",
+          "A": {
+            "start_hour": null,
+            "start_date": null,
+            "oat_k": null,
+            "mean_zone_k": null,
+            "min_zone_k": 291.6923828125,
+            "early_steps": 0,
+            "warm_block_steps": 0
+          },
+          "điểm_A": 0.004565809406358312,
+          "điều_kiện_1K": {
+            "cơ hội": 19,
+            "phòng còn xa biên trên": 71
+          },
+          "điều_kiện_2K": {
+            "cơ hội": 19,
+            "phòng còn xa biên trên": 71
+          },
+          "biên_ấm_là_điều_kiện_duy_nhất_1K": 67
+        },
+        {
+          "ngày": "2023-07-09",
+          "A": {
+            "start_hour": 2.5,
+            "start_date": "2023-07-10",
+            "oat_k": 288.1499938964844,
+            "mean_zone_k": 296.52101778304853,
+            "min_zone_k": 292.404541015625,
+            "early_steps": 0,
+            "warm_block_steps": 0
+          },
+          "điểm_A": 0.003982934229295804,
+          "điều_kiện_1K": {
+            "OAT vượt ngưỡng tuyệt đối": 17,
+            "cơ hội": 73
+          },
+          "điều_kiện_2K": {
+            "OAT vượt ngưỡng tuyệt đối": 17,
+            "cơ hội": 73
+          },
+          "biên_ấm_là_điều_kiện_duy_nhất_1K": 0
+        }
+      ],
+      "monday_steps": 576,
+      "other_weekday_steps": 1224,
+      "monday_share": 0.4676985463999826,
+      "monday_score": 0.004274371817827059,
+      "other_weekday_score": 0.002289312056056433,
+      "steps": 2592,
+      "action_sha": "65e75b58353fa86cfc24536f5be13b7e3a3b3517b4df55e60548bd4498cc5603",
+      "occupancy_sha": "55c4b45b07d605141c6f22aa41d5d4c9f1ca1f6eddc0b534c1b7f203d40cc17c"
+    },
+    "building_train_2/atlanta_3": {
+      "nights": [
+        {
+          "ngày": "2023-04-16",
+          "A": {
+            "start_hour": null,
+            "start_date": null,
+            "oat_k": null,
+            "mean_zone_k": null,
+            "min_zone_k": 290.9252014160156,
+            "early_steps": 0,
+            "warm_block_steps": 0
+          },
+          "điểm_A": 0.0012564966533924842,
+          "điều_kiện_1K": {
+            "OAT trung bình 24 giờ quá thấp": 90
+          },
+          "điều_kiện_2K": {
+            "OAT trung bình 24 giờ quá thấp": 90
+          },
+          "biên_ấm_là_điều_kiện_duy_nhất_1K": 0
+        },
+        {
+          "ngày": "2023-04-23",
+          "A": {
+            "start_hour": null,
+            "start_date": null,
+            "oat_k": null,
+            "mean_zone_k": null,
+            "min_zone_k": 292.5614013671875,
+            "early_steps": 0,
+            "warm_block_steps": 0
+          },
+          "điểm_A": 0.003041014373997718,
+          "điều_kiện_1K": {
+            "OAT trung bình 24 giờ quá thấp": 90
+          },
+          "điều_kiện_2K": {
+            "OAT trung bình 24 giờ quá thấp": 90
+          },
+          "biên_ấm_là_điều_kiện_duy_nhất_1K": 0
+        }
+      ],
+      "monday_steps": 576,
+      "other_weekday_steps": 1224,
+      "monday_share": 0.24865051567672322,
+      "monday_score": 0.002148755513695101,
+      "other_weekday_score": 0.0030554888140090805,
+      "steps": 2592,
+      "action_sha": "cd1d84aa3e09268c872de186567c0e0e709dae2737945412f83978277e2cf1e2",
+      "occupancy_sha": "2c4ee285b9de45ab52502849bc8ce9bbfbd0dc3391ac139b8045566c5f916eee"
+    },
+    "building_train_7/phoenix_3": {
+      "nights": [
+        {
+          "ngày": "2023-04-23",
+          "A": {
+            "start_hour": 3.4166666666666665,
+            "start_date": "2023-04-24",
+            "oat_k": 295.4916687011719,
+            "mean_zone_k": 298.2459665277671,
+            "min_zone_k": 295.35205078125,
+            "early_steps": 0,
+            "warm_block_steps": 0
+          },
+          "điểm_A": 0.007579482241756826,
+          "điều_kiện_1K": {
+            "OAT vượt ngưỡng tuyệt đối": 90
+          },
+          "điều_kiện_2K": {
+            "OAT vượt ngưỡng tuyệt đối": 90
+          },
+          "biên_ấm_là_điều_kiện_duy_nhất_1K": 0
+        },
+        {
+          "ngày": "2023-04-30",
+          "A": {
+            "start_hour": 2.5,
+            "start_date": "2023-05-01",
+            "oat_k": 294.8999938964844,
+            "mean_zone_k": 297.9403460234396,
+            "min_zone_k": 296.38092041015625,
+            "early_steps": 0,
+            "warm_block_steps": 0
+          },
+          "điểm_A": 0.006787703788076114,
+          "điều_kiện_1K": {
+            "OAT vượt ngưỡng tuyệt đối": 51,
+            "cơ hội": 39
+          },
+          "điều_kiện_2K": {
+            "OAT vượt ngưỡng tuyệt đối": 51,
+            "cơ hội": 39
+          },
+          "biên_ấm_là_điều_kiện_duy_nhất_1K": 0
+        }
+      ],
+      "monday_steps": 576,
+      "other_weekday_steps": 1224,
+      "monday_share": 0.3992061969910986,
+      "monday_score": 0.007183593014916469,
+      "other_weekday_score": 0.0050875765300113125,
+      "steps": 2592,
+      "action_sha": "e82525995f6356f4c44c03bec162244b16f44061965d287b5489bb40780a88ad",
+      "occupancy_sha": "eac967dfe7c0353b5c6e81142602a7a3731cf6ef175d9f66339d81c0ca1800b8"
+    },
+    "building_train_5/fairbanks_5": {
+      "nights": [
+        {
+          "ngày": "2023-06-18",
+          "A": {
+            "start_hour": null,
+            "start_date": null,
+            "oat_k": null,
+            "mean_zone_k": null,
+            "min_zone_k": 293.1132507324219,
+            "early_steps": 0,
+            "warm_block_steps": 0
+          },
+          "điểm_A": 0.0001049395985243488,
+          "điều_kiện_1K": {
+            "chênh nhiệt ngoài trời và phòng chưa đủ": 17,
+            "phòng còn xa biên trên": 73
+          },
+          "điều_kiện_2K": {
+            "chênh nhiệt ngoài trời và phòng chưa đủ": 21,
+            "phòng còn xa biên trên": 69
+          },
+          "biên_ấm_là_điều_kiện_duy_nhất_1K": 23
+        },
+        {
+          "ngày": "2023-06-25",
+          "A": {
+            "start_hour": 2.5,
+            "start_date": "2023-06-26",
+            "oat_k": 286.5,
+            "mean_zone_k": 296.7150130558288,
+            "min_zone_k": 294.0436096191406,
+            "early_steps": 0,
+            "warm_block_steps": 0
+          },
+          "điểm_A": 0.001477009275428524,
+          "điều_kiện_1K": {
+            "OAT vượt ngưỡng tuyệt đối": 14,
+            "cơ hội": 76
+          },
+          "điều_kiện_2K": {
+            "OAT vượt ngưỡng tuyệt đối": 14,
+            "cơ hội": 76
+          },
+          "biên_ấm_là_điều_kiện_duy_nhất_1K": 0
+        }
+      ],
+      "monday_steps": 576,
+      "other_weekday_steps": 1224,
+      "monday_share": 0.14588067872162458,
+      "monday_score": 0.0007909744369764363,
+      "other_weekday_score": 0.002179336460387894,
+      "steps": 2592,
+      "action_sha": "af3666b4ecc480ebd090a2874168f9754201f327021f52c62f18c6627c7466b6",
+      "occupancy_sha": "4732c6ce4f869a47c64bfc84fe646d82204659a55d7d71af0adece60658b2f11"
+    }
+  },
+  "opportunities": 207,
+  "screen": {
+    "B": {
+      "count": 4,
+      "rows": [
+        {
+          "case": "building_train_7/denver_5",
+          "base": 0.0020309244304326617,
+          "candidate_score": 0.002023166570807793,
+          "delta": {
+            "score": -7.757859624869099e-06,
+            "comfort": -1.2996626808175007e-07,
+            "energy": -7.2997794138054925e-06,
+            "carbon": -3.2811543254259194e-07
+          },
+          "relative": -0.0038198662188609297,
+          "occupancy_sha": "55c4b45b07d605141c6f22aa41d5d4c9f1ca1f6eddc0b534c1b7f203d40cc17c",
+          "initial_sha": "6503a0feedd8ef549adb783bdc143fd12f294ebf8f804d4e8e9bccd16c25d49c",
+          "fan_delta_kwh": 4.480370381673177,
+          "cooling_delta_kwh": -7.824677970151106,
+          "early_steps": 34,
+          "nights": [
+            {
+              "date": "2023-07-02",
+              "A": {
+                "start_hour": null,
+                "start_date": null,
+                "oat_k": null,
+                "mean_zone_k": null,
+                "min_zone_k": 291.6923828125,
+                "early_steps": 0,
+                "warm_block_steps": 0
+              },
+              "candidate": {
+                "start_hour": null,
+                "start_date": null,
+                "oat_k": null,
+                "mean_zone_k": null,
+                "min_zone_k": 291.6923828125,
+                "early_steps": 0,
+                "warm_block_steps": 42
+              },
+              "delta": {
+                "score": 0.0,
+                "comfort": 0.0,
+                "energy": 0.0,
+                "carbon": 0.0
+              },
+              "base": 0.004565809406358312,
+              "candidate_score": 0.004565809406358312,
+              "after_to_end": -9.361439547328074e-06,
+              "after_until_next_window": 0.0
+            },
+            {
+              "date": "2023-07-09",
+              "A": {
+                "start_hour": 2.5,
+                "start_date": "2023-07-10",
+                "oat_k": 288.1499938964844,
+                "mean_zone_k": 296.52101778304853,
+                "min_zone_k": 292.404541015625,
+                "early_steps": 0,
+                "warm_block_steps": 0
+              },
+              "candidate": {
+                "start_hour": 23.0,
+                "start_date": "2023-07-09",
+                "oat_k": 290.95001220703125,
+                "mean_zone_k": 297.2675636330481,
+                "min_zone_k": 292.2186584472656,
+                "early_steps": 34,
+                "warm_block_steps": 0
+              },
+              "delta": {
+                "score": -6.845835418466272e-05,
+                "comfort": -1.169696412735751e-06,
+                "energy": -6.496341375168414e-05,
+                "carbon": -2.325258477261119e-06
+              },
+              "base": 0.003982934229295804,
+              "candidate_score": 0.003914475875111141,
+              "after_to_end": -2.972470776347274e-06,
+              "after_until_next_window": -2.972470776347274e-06
+            }
+          ]
+        },
+        {
+          "case": "building_train_2/atlanta_3",
+          "base": 0.001920370942992088,
+          "candidate_score": 0.001920370942992088,
+          "delta": {
+            "score": 0.0,
+            "comfort": 0.0,
+            "energy": 0.0,
+            "carbon": 0.0
+          },
+          "relative": 0.0,
+          "occupancy_sha": "2c4ee285b9de45ab52502849bc8ce9bbfbd0dc3391ac139b8045566c5f916eee",
+          "initial_sha": "28bd5d6150cde5e6992aa699e617ed24b92307a5afc200033ed5bd92209da533",
+          "fan_delta_kwh": 0.0,
+          "cooling_delta_kwh": 0.0,
+          "early_steps": 0,
+          "nights": [
+            {
+              "date": "2023-04-16",
+              "A": {
+                "start_hour": null,
+                "start_date": null,
+                "oat_k": null,
+                "mean_zone_k": null,
+                "min_zone_k": 290.9252014160156,
+                "early_steps": 0,
+                "warm_block_steps": 0
+              },
+              "candidate": {
+                "start_hour": null,
+                "start_date": null,
+                "oat_k": null,
+                "mean_zone_k": null,
+                "min_zone_k": 290.9252014160156,
+                "early_steps": 0,
+                "warm_block_steps": 0
+              },
+              "delta": {
+                "score": 0.0,
+                "comfort": 0.0,
+                "energy": 0.0,
+                "carbon": 0.0
+              },
+              "base": 0.0012564966533924842,
+              "candidate_score": 0.0012564966533924842,
+              "after_to_end": 0.0,
+              "after_until_next_window": 0.0
+            },
+            {
+              "date": "2023-04-23",
+              "A": {
+                "start_hour": null,
+                "start_date": null,
+                "oat_k": null,
+                "mean_zone_k": null,
+                "min_zone_k": 292.5614013671875,
+                "early_steps": 0,
+                "warm_block_steps": 0
+              },
+              "candidate": {
+                "start_hour": null,
+                "start_date": null,
+                "oat_k": null,
+                "mean_zone_k": null,
+                "min_zone_k": 292.5614013671875,
+                "early_steps": 0,
+                "warm_block_steps": 0
+              },
+              "delta": {
+                "score": 0.0,
+                "comfort": 0.0,
+                "energy": 0.0,
+                "carbon": 0.0
+              },
+              "base": 0.003041014373997718,
+              "candidate_score": 0.003041014373997718,
+              "after_to_end": 0.0,
+              "after_until_next_window": 0.0
+            }
+          ]
+        },
+        {
+          "case": "building_train_7/phoenix_3",
+          "base": 0.003998820698042336,
+          "candidate_score": 0.00399315305137996,
+          "delta": {
+            "score": -5.6676466623752346e-06,
+            "comfort": 1.631825604683265e-08,
+            "energy": -4.479596742542389e-06,
+            "carbon": -1.2043697524073473e-06
+          },
+          "relative": -0.0014173295304662921,
+          "occupancy_sha": "eac967dfe7c0353b5c6e81142602a7a3731cf6ef175d9f66339d81c0ca1800b8",
+          "initial_sha": "891e073cfc35d1227de3315ecedc0d30c6a6b5b98b7d79ba71f706d40f20ae50",
+          "fan_delta_kwh": 10.238250282287598,
+          "cooling_delta_kwh": -11.888232126871745,
+          "early_steps": 38,
+          "nights": [
+            {
+              "date": "2023-04-23",
+              "A": {
+                "start_hour": 3.4166666666666665,
+                "start_date": "2023-04-24",
+                "oat_k": 295.4916687011719,
+                "mean_zone_k": 298.2459665277671,
+                "min_zone_k": 295.35205078125,
+                "early_steps": 0,
+                "warm_block_steps": 0
+              },
+              "candidate": {
+                "start_hour": 3.4166666666666665,
+                "start_date": "2023-04-24",
+                "oat_k": 295.4916687011719,
+                "mean_zone_k": 298.2459665277671,
+                "min_zone_k": 295.35205078125,
+                "early_steps": 0,
+                "warm_block_steps": 0
+              },
+              "delta": {
+                "score": 0.0,
+                "comfort": 0.0,
+                "energy": 0.0,
+                "carbon": 0.0
+              },
+              "base": 0.007579482241756826,
+              "candidate_score": 0.007579482241756826,
+              "after_to_end": -6.839171391469557e-06,
+              "after_until_next_window": 0.0
+            },
+            {
+              "date": "2023-04-30",
+              "A": {
+                "start_hour": 2.5,
+                "start_date": "2023-05-01",
+                "oat_k": 294.8999938964844,
+                "mean_zone_k": 297.9403460234396,
+                "min_zone_k": 296.38092041015625,
+                "early_steps": 0,
+                "warm_block_steps": 0
+              },
+              "candidate": {
+                "start_hour": 23.25,
+                "start_date": "2023-04-30",
+                "oat_k": 295.4750061035156,
+                "mean_zone_k": 298.1778781106205,
+                "min_zone_k": 296.1173095703125,
+                "early_steps": 38,
+                "warm_block_steps": 0
+              },
+              "delta": {
+                "score": -4.894091075079309e-05,
+                "comfort": 1.468643044214938e-07,
+                "energy": -3.861791208489902e-05,
+                "carbon": -1.0469877694655828e-05
+              },
+              "base": 0.006787703788076114,
+              "candidate_score": 0.006738762877325321,
+              "after_to_end": -4.511801914001505e-06,
+              "after_until_next_window": -4.511801914001505e-06
+            }
+          ]
+        },
+        {
+          "case": "building_train_5/fairbanks_5",
+          "base": 0.001204903203400158,
+          "candidate_score": 0.001197711166422845,
+          "delta": {
+            "score": -7.1920369773130165e-06,
+            "comfort": 3.0993799368969926e-08,
+            "energy": -5.840699830312387e-06,
+            "carbon": -1.3823302573273616e-06
+          },
+          "relative": -0.005968974899408981,
+          "occupancy_sha": "4732c6ce4f869a47c64bfc84fe646d82204659a55d7d71af0adece60658b2f11",
+          "initial_sha": "fecb558f5be75247d3160fe423b40a0a0edab4b3485a57b203a7eee395142257",
+          "fan_delta_kwh": -0.1373169453938802,
+          "cooling_delta_kwh": -5.062135973950227,
+          "early_steps": 28,
+          "nights": [
+            {
+              "date": "2023-06-18",
+              "A": {
+                "start_hour": null,
+                "start_date": null,
+                "oat_k": null,
+                "mean_zone_k": null,
+                "min_zone_k": 293.1132507324219,
+                "early_steps": 0,
+                "warm_block_steps": 0
+              },
+              "candidate": {
+                "start_hour": null,
+                "start_date": null,
+                "oat_k": null,
+                "mean_zone_k": null,
+                "min_zone_k": 293.1132507324219,
+                "early_steps": 0,
+                "warm_block_steps": 42
+              },
+              "delta": {
+                "score": 0.0,
+                "comfort": 0.0,
+                "energy": 0.0,
+                "carbon": 0.0
+              },
+              "base": 0.0001049395985243488,
+              "candidate_score": 0.0001049395985243488,
+              "after_to_end": -8.678659145807886e-06,
+              "after_until_next_window": 0.0
+            },
+            {
+              "date": "2023-06-25",
+              "A": {
+                "start_hour": 2.5,
+                "start_date": "2023-06-26",
+                "oat_k": 286.5,
+                "mean_zone_k": 296.7150130558288,
+                "min_zone_k": 294.0436096191406,
+                "early_steps": 0,
+                "warm_block_steps": 0
+              },
+              "candidate": {
+                "start_hour": 23.0,
+                "start_date": "2023-06-25",
+                "oat_k": 287.04998779296875,
+                "mean_zone_k": 297.1495345349148,
+                "min_zone_k": 293.958251953125,
+                "early_steps": 28,
+                "warm_block_steps": 0
+              },
+              "delta": {
+                "score": -6.366148540514082e-05,
+                "comfort": 2.789441943207293e-07,
+                "energy": -5.2226560567052965e-05,
+                "carbon": -1.1713864326641977e-05
+              },
+              "base": 0.001477009275428524,
+              "candidate_score": 0.0014133477900233832,
+              "after_to_end": -2.3276670342029044e-06,
+              "after_until_next_window": -2.3276670342029044e-06
+            }
+          ]
+        }
+      ],
+      "relative": -0.002252048045508492,
+      "delta": {
+        "score": -5.154385816139337e-06,
+        "comfort": -2.0663553166486872e-08,
+        "energy": -4.405018996665067e-06,
+        "carbon": -7.287038605693252e-07
+      },
+      "gates": {
+        "mean_score": true,
+        "per_case": true,
+        "comfort": true,
+        "second_monday": true
+      },
+      "second_monday_delta": -4.526518758514916e-05,
+      "passed": true
+    },
+    "C": {
+      "count": 4,
+      "rows": [
+        {
+          "case": "building_train_7/denver_5",
+          "base": 0.0020309244304326617,
+          "candidate_score": 0.0020139127938515835,
+          "delta": {
+            "score": -1.7011636581078222e-05,
+            "comfort": -1.7778548266488994e-08,
+            "energy": -1.3280071148691607e-05,
+            "carbon": -3.7137877011389957e-06
+          },
+          "relative": -0.00837630210467955,
+          "occupancy_sha": "55c4b45b07d605141c6f22aa41d5d4c9f1ca1f6eddc0b534c1b7f203d40cc17c",
+          "initial_sha": "6503a0feedd8ef549adb783bdc143fd12f294ebf8f804d4e8e9bccd16c25d49c",
+          "fan_delta_kwh": 11.51985072962443,
+          "cooling_delta_kwh": -16.914618097037078,
+          "early_steps": 71,
+          "nights": [
+            {
+              "date": "2023-07-02",
+              "A": {
+                "start_hour": null,
+                "start_date": null,
+                "oat_k": null,
+                "mean_zone_k": null,
+                "min_zone_k": 291.6923828125,
+                "early_steps": 0,
+                "warm_block_steps": 0
+              },
+              "candidate": {
+                "start_hour": 19.0,
+                "start_date": "2023-07-02",
+                "oat_k": 293.75,
+                "mean_zone_k": 296.3158928230411,
+                "min_zone_k": 291.6656188964844,
+                "early_steps": 10,
+                "warm_block_steps": 76
+              },
+              "delta": {
+                "score": 1.3271900065269114e-05,
+                "comfort": 5.060715996781558e-07,
+                "energy": 6.8699590681515245e-06,
+                "carbon": 5.8958608658738665e-06
+              },
+              "base": 0.004565809406358312,
+              "candidate_score": 0.004579081306423581,
+              "after_to_end": -2.230748102278969e-05,
+              "after_until_next_window": -3.1344131491129737e-07
+            },
+            {
+              "date": "2023-07-09",
+              "A": {
+                "start_hour": 2.5,
+                "start_date": "2023-07-10",
+                "oat_k": 288.1499938964844,
+                "mean_zone_k": 296.52101778304853,
+                "min_zone_k": 292.404541015625,
+                "early_steps": 0,
+                "warm_block_steps": 0
+              },
+              "candidate": {
+                "start_hour": 20.416666666666668,
+                "start_date": "2023-07-09",
+                "oat_k": 295.0083312988281,
+                "mean_zone_k": 298.2938088065517,
+                "min_zone_k": 292.0271301269531,
+                "early_steps": 61,
+                "warm_block_steps": 0
+              },
+              "delta": {
+                "score": -0.00010264988668495789,
+                "comfort": -6.408804011925895e-07,
+                "energy": -0.00010886994536526294,
+                "carbon": 6.860941498921928e-06
+              },
+              "base": 0.003982934229295804,
+              "candidate_score": 0.0038802843426108463,
+              "after_to_end": -0.00013493693393573983,
+              "after_until_next_window": -0.00013493693393573983
+            }
+          ]
+        },
+        {
+          "case": "building_train_2/atlanta_3",
+          "base": 0.001920370942992088,
+          "candidate_score": 0.001920370942992088,
+          "delta": {
+            "score": 0.0,
+            "comfort": 0.0,
+            "energy": 0.0,
+            "carbon": 0.0
+          },
+          "relative": 0.0,
+          "occupancy_sha": "2c4ee285b9de45ab52502849bc8ce9bbfbd0dc3391ac139b8045566c5f916eee",
+          "initial_sha": "28bd5d6150cde5e6992aa699e617ed24b92307a5afc200033ed5bd92209da533",
+          "fan_delta_kwh": 0.0,
+          "cooling_delta_kwh": 0.0,
+          "early_steps": 0,
+          "nights": [
+            {
+              "date": "2023-04-16",
+              "A": {
+                "start_hour": null,
+                "start_date": null,
+                "oat_k": null,
+                "mean_zone_k": null,
+                "min_zone_k": 290.9252014160156,
+                "early_steps": 0,
+                "warm_block_steps": 0
+              },
+              "candidate": {
+                "start_hour": null,
+                "start_date": null,
+                "oat_k": null,
+                "mean_zone_k": null,
+                "min_zone_k": 290.9252014160156,
+                "early_steps": 0,
+                "warm_block_steps": 0
+              },
+              "delta": {
+                "score": 0.0,
+                "comfort": 0.0,
+                "energy": 0.0,
+                "carbon": 0.0
+              },
+              "base": 0.0012564966533924842,
+              "candidate_score": 0.0012564966533924842,
+              "after_to_end": 0.0,
+              "after_until_next_window": 0.0
+            },
+            {
+              "date": "2023-04-23",
+              "A": {
+                "start_hour": null,
+                "start_date": null,
+                "oat_k": null,
+                "mean_zone_k": null,
+                "min_zone_k": 292.5614013671875,
+                "early_steps": 0,
+                "warm_block_steps": 0
+              },
+              "candidate": {
+                "start_hour": null,
+                "start_date": null,
+                "oat_k": null,
+                "mean_zone_k": null,
+                "min_zone_k": 292.5614013671875,
+                "early_steps": 0,
+                "warm_block_steps": 0
+              },
+              "delta": {
+                "score": 0.0,
+                "comfort": 0.0,
+                "energy": 0.0,
+                "carbon": 0.0
+              },
+              "base": 0.003041014373997718,
+              "candidate_score": 0.003041014373997718,
+              "after_to_end": 0.0,
+              "after_until_next_window": 0.0
+            }
+          ]
+        },
+        {
+          "case": "building_train_7/phoenix_3",
+          "base": 0.003998820698042336,
+          "candidate_score": 0.00399315305137996,
+          "delta": {
+            "score": -5.6676466623752346e-06,
+            "comfort": 1.631825604683265e-08,
+            "energy": -4.479596742542389e-06,
+            "carbon": -1.2043697524073473e-06
+          },
+          "relative": -0.0014173295304662921,
+          "occupancy_sha": "eac967dfe7c0353b5c6e81142602a7a3731cf6ef175d9f66339d81c0ca1800b8",
+          "initial_sha": "891e073cfc35d1227de3315ecedc0d30c6a6b5b98b7d79ba71f706d40f20ae50",
+          "fan_delta_kwh": 10.238250282287598,
+          "cooling_delta_kwh": -11.888232126871745,
+          "early_steps": 38,
+          "nights": [
+            {
+              "date": "2023-04-23",
+              "A": {
+                "start_hour": 3.4166666666666665,
+                "start_date": "2023-04-24",
+                "oat_k": 295.4916687011719,
+                "mean_zone_k": 298.2459665277671,
+                "min_zone_k": 295.35205078125,
+                "early_steps": 0,
+                "warm_block_steps": 0
+              },
+              "candidate": {
+                "start_hour": 3.4166666666666665,
+                "start_date": "2023-04-24",
+                "oat_k": 295.4916687011719,
+                "mean_zone_k": 298.2459665277671,
+                "min_zone_k": 295.35205078125,
+                "early_steps": 0,
+                "warm_block_steps": 0
+              },
+              "delta": {
+                "score": 0.0,
+                "comfort": 0.0,
+                "energy": 0.0,
+                "carbon": 0.0
+              },
+              "base": 0.007579482241756826,
+              "candidate_score": 0.007579482241756826,
+              "after_to_end": -6.839171391469557e-06,
+              "after_until_next_window": 0.0
+            },
+            {
+              "date": "2023-04-30",
+              "A": {
+                "start_hour": 2.5,
+                "start_date": "2023-05-01",
+                "oat_k": 294.8999938964844,
+                "mean_zone_k": 297.9403460234396,
+                "min_zone_k": 296.38092041015625,
+                "early_steps": 0,
+                "warm_block_steps": 0
+              },
+              "candidate": {
+                "start_hour": 23.25,
+                "start_date": "2023-04-30",
+                "oat_k": 295.4750061035156,
+                "mean_zone_k": 298.1778781106205,
+                "min_zone_k": 296.1173095703125,
+                "early_steps": 38,
+                "warm_block_steps": 0
+              },
+              "delta": {
+                "score": -4.894091075079309e-05,
+                "comfort": 1.468643044214938e-07,
+                "energy": -3.861791208489902e-05,
+                "carbon": -1.0469877694655828e-05
+              },
+              "base": 0.006787703788076114,
+              "candidate_score": 0.006738762877325321,
+              "after_to_end": -4.511801914001505e-06,
+              "after_until_next_window": -4.511801914001505e-06
+            }
+          ]
+        },
+        {
+          "case": "building_train_5/fairbanks_5",
+          "base": 0.001204903203400158,
+          "candidate_score": 0.001199850880268205,
+          "delta": {
+            "score": -5.052323131953197e-06,
+            "comfort": -2.196714974531831e-08,
+            "energy": -4.075127826244745e-06,
+            "carbon": -9.552279635376348e-07
+          },
+          "relative": -0.004193136110598654,
+          "occupancy_sha": "4732c6ce4f869a47c64bfc84fe646d82204659a55d7d71af0adece60658b2f11",
+          "initial_sha": "fecb558f5be75247d3160fe423b40a0a0edab4b3485a57b203a7eee395142257",
+          "fan_delta_kwh": 6.3865382232666015,
+          "cooling_delta_kwh": -9.479417927145958,
+          "early_steps": 47,
+          "nights": [
+            {
+              "date": "2023-06-18",
+              "A": {
+                "start_hour": null,
+                "start_date": null,
+                "oat_k": null,
+                "mean_zone_k": null,
+                "min_zone_k": 293.1132507324219,
+                "early_steps": 0,
+                "warm_block_steps": 0
+              },
+              "candidate": {
+                "start_hour": null,
+                "start_date": null,
+                "oat_k": null,
+                "mean_zone_k": null,
+                "min_zone_k": 293.1132507324219,
+                "early_steps": 0,
+                "warm_block_steps": 69
+              },
+              "delta": {
+                "score": 0.0,
+                "comfort": 0.0,
+                "energy": 0.0,
+                "carbon": 0.0
+              },
+              "base": 0.0001049395985243488,
+              "candidate_score": 0.0001049395985243488,
+              "after_to_end": -6.096658081016148e-06,
+              "after_until_next_window": 0.0
+            },
+            {
+              "date": "2023-06-25",
+              "A": {
+                "start_hour": 2.5,
+                "start_date": "2023-06-26",
+                "oat_k": 286.5,
+                "mean_zone_k": 296.7150130558288,
+                "min_zone_k": 294.0436096191406,
+                "early_steps": 0,
+                "warm_block_steps": 0
+              },
+              "candidate": {
+                "start_hour": 20.166666666666668,
+                "start_date": "2023-06-25",
+                "oat_k": 295.1166687011719,
+                "mean_zone_k": 297.34729492785834,
+                "min_zone_k": 293.7059631347656,
+                "early_steps": 47,
+                "warm_block_steps": 0
+              },
+              "delta": {
+                "score": -4.4370370081499764e-05,
+                "comfort": -1.9770434770786474e-07,
+                "energy": -3.688927794832535e-05,
+                "carbon": -7.283385043087427e-06
+              },
+              "base": 0.001477009275428524,
+              "candidate_score": 0.001432638905347024,
+              "after_to_end": -2.401174049626923e-06,
+              "after_until_next_window": -2.401174049626923e-06
+            }
+          ]
+        }
+      ],
+      "relative": -0.003029115017981083,
+      "delta": {
+        "score": -6.932901593851663e-06,
+        "comfort": -5.856860491243664e-09,
+        "energy": -5.458698929369685e-06,
+        "carbon": -1.4683463542709944e-06
+      },
+      "gates": {
+        "mean_score": true,
+        "per_case": true,
+        "comfort": true,
+        "second_monday": true
+      },
+      "second_monday_delta": -4.899029187931269e-05,
+      "passed": true
+    }
+  },
+  "chosen": "C",
+  "frozen": {
+    "arm": "C",
+    "parameters": {
+      "WEEKEND_WINDOW_HOURS": 11.0,
+      "WEEKEND_OAT_ADVANTAGE_K": 2.0
+    },
+    "sources": {
+      "hvac/common/__init__.py": "364a75d6eb4434a756b59b2e3c269b492c07ea26abcea7f0a48e86bf7d14c72d",
+      "hvac/policies/v0_baseline/policy.py": "afafa90509e34ed0876b5db23aba08a5cc3e60f777b680c617ff9c93fcdd3834",
+      "hvac/policies/v1_modular/constants.py": "4b56c2a06cf7b83e384d4a0b4c8c5765cf25c52bff18de3aa75a6d87300ba1de",
+      "hvac/policies/v1_modular/dispatch.py": "765967222ed9c8a31be53b4b5ace0d779e99e2e6ef6a70f4f6a5b06a4e94396c",
+      "hvac/policies/v1_modular/hot_water.py": "b94c19f0e8d2702a5398802fa0afe207cd20459815ff6c4ada145db690851086",
+      "hvac/policies/v1_modular/observer.py": "8bbb2b412e0fe18f70ebf4589c02b3779d8fae48af7d9c52026be5c96ff76f6e",
+      "hvac/policies/v1_modular/occupancy.py": "df459ca4f8a07b1d363b3ce8cd5ef33250da5fa40bbed34bcaf0c38b7965f38b",
+      "hvac/policies/v1_modular/policy.py": "b1d3ab9c455d3e43e8a74bf4db466ace649e554fa7476f328df8f8dcc3f754d8",
+      "hvac/policies/v1_modular/schedule.py": "fce899f60269d0a287acbfe6d030d95d7069ed1603cca5a87d3257a5fae6acab",
+      "hvac/policies/v2_hot_guard/policy.py": "e852972bcd5e8440df0109cfd4e70ed92504a628892b1d5e3678172c8d3ea722",
+      "hvac/policies/v3_cma/constants.py": "f34533c53b7352f8a2eb5d8d53db3e2501fc274a935ab598a5245d4ca087dcdf",
+      "hvac/policies/v3_cma/policy.py": "405c62850428d9f77341181c5ae61a26f4ac613c9651b3be5d66b3e050db8e8c",
+      "hvac/policies/v6_preflush/mixin.py": "7c1faba54f0518b3505dfab4ac87915c5bd5ed5112897adb85792658d45c846b",
+      "hvac/policies/v6_preflush/policy.py": "c2e70b5918aa9ec9b932ada920fbdc112f6efb79b2fc40303d885c5316efb01f",
+      "hvac/policies/v21_weekend_flush/__init__.py": "115c582547f2cb882d76b633a10cdbda140693c2d4586c70d06e5197d36335e7",
+      "hvac/policies/v21_weekend_flush/policy.py": "03056b19380e4d6ab98a05c2a0abd9d734aa42df60cf0fc1e5b0250dc4c94f5c"
+    },
+    "sha256": "9d45aa1508bbe9b29391d1948a721528e73a650eeb75b74da49bf65023292956"
+  },
+  "confirmation": {
+    "count": 3,
+    "rows": [
+      {
+        "case": "building_train_8/denver_6",
+        "base": 0.0032226749449027585,
+        "candidate_score": 0.0031978030809192586,
+        "delta": {
+          "score": -2.487186398349967e-05,
+          "comfort": -5.536715402203956e-07,
+          "energy": -2.0197631258472252e-05,
+          "carbon": -4.120561209079534e-06
+        },
+        "relative": -0.007717769991925188,
+        "occupancy_sha": "57ab70e97b37b4f679402a8be5c5f03e48d99202fce7393b434db8a9919b5700",
+        "initial_sha": "22c4f00e2ac7204c568616e6ff9fe0fddc6e4ca399d0aa3bc830014e45c11b7f",
+        "fan_delta_kwh": 12.12027760696411,
+        "cooling_delta_kwh": -18.509736708000304,
+        "early_steps": 98,
+        "nights": [
+          {
+            "date": "2023-08-13",
+            "A": {
+              "start_hour": 2.5,
+              "start_date": "2023-08-14",
+              "oat_k": 287.6000061035156,
+              "mean_zone_k": 296.39796120361336,
+              "min_zone_k": 294.0908203125,
+              "early_steps": 0,
+              "warm_block_steps": 0
+            },
+            "candidate": {
+              "start_hour": 19.0,
+              "start_date": "2023-08-13",
+              "oat_k": 293.1499938964844,
+              "mean_zone_k": 297.0290857951751,
+              "min_zone_k": 293.63311767578125,
+              "early_steps": 38,
+              "warm_block_steps": 52
+            },
+            "delta": {
+              "score": 2.9801890731404354e-05,
+              "comfort": -2.51443016926108e-07,
+              "energy": 1.9076944489724093e-05,
+              "carbon": 1.0976408116726404e-05
+            },
+            "base": 0.0047301895111660185,
+            "candidate_score": 0.004759991401897423,
+            "after_to_end": -3.400875976530521e-05,
+            "after_until_next_window": -3.267479954687318e-06
+          },
+          {
+            "date": "2023-08-20",
+            "A": {
+              "start_hour": 2.5,
+              "start_date": "2023-08-21",
+              "oat_k": 289.54998779296875,
+              "mean_zone_k": 301.36505653104655,
+              "min_zone_k": 294.2096862792969,
+              "early_steps": 0,
+              "warm_block_steps": 0
+            },
+            "candidate": {
+              "start_hour": 21.5,
+              "start_date": "2023-08-20",
+              "oat_k": 295.3500061035156,
+              "mean_zone_k": 302.2535440542651,
+              "min_zone_k": 294.0538024902344,
+              "early_steps": 60,
+              "warm_block_steps": 0
+            },
+            "delta": {
+              "score": -0.00022886106853547972,
+              "comfort": -2.3852914030915898e-06,
+              "energy": -0.00018224609674588363,
+              "carbon": -4.422965521371226e-05
+            },
+            "base": 0.004734241730653189,
+            "candidate_score": 0.004505380662117709,
+            "after_to_end": -1.1307749060285984e-05,
+            "after_until_next_window": -1.1307749060285984e-05
+          }
+        ]
+      },
+      {
+        "case": "building_train_8/phoenix_4",
+        "base": 0.008777538764987207,
+        "candidate_score": 0.008777538764987207,
+        "delta": {
+          "score": 0.0,
+          "comfort": 0.0,
+          "energy": 0.0,
+          "carbon": 0.0
+        },
+        "relative": 0.0,
+        "occupancy_sha": "57ab70e97b37b4f679402a8be5c5f03e48d99202fce7393b434db8a9919b5700",
+        "initial_sha": "91d2d00fdf6c0ec8bd3d465a9e483a1f160eaf35bb1b75a1a0d85b2d45926d62",
+        "fan_delta_kwh": 0.0,
+        "cooling_delta_kwh": 0.0,
+        "early_steps": 0,
+        "nights": [
+          {
+            "date": "2023-06-04",
+            "A": {
+              "start_hour": null,
+              "start_date": null,
+              "oat_k": null,
+              "mean_zone_k": null,
+              "min_zone_k": 296.725341796875,
+              "early_steps": 0,
+              "warm_block_steps": 0
+            },
+            "candidate": {
+              "start_hour": null,
+              "start_date": null,
+              "oat_k": null,
+              "mean_zone_k": null,
+              "min_zone_k": 296.725341796875,
+              "early_steps": 0,
+              "warm_block_steps": 0
+            },
+            "delta": {
+              "score": 0.0,
+              "comfort": 0.0,
+              "energy": 0.0,
+              "carbon": 0.0
+            },
+            "base": 0.013256619677930657,
+            "candidate_score": 0.013256619677930657,
+            "after_to_end": 0.0,
+            "after_until_next_window": 0.0
+          },
+          {
+            "date": "2023-06-11",
+            "A": {
+              "start_hour": null,
+              "start_date": null,
+              "oat_k": null,
+              "mean_zone_k": null,
+              "min_zone_k": 296.6752624511719,
+              "early_steps": 0,
+              "warm_block_steps": 0
+            },
+            "candidate": {
+              "start_hour": null,
+              "start_date": null,
+              "oat_k": null,
+              "mean_zone_k": null,
+              "min_zone_k": 296.6752624511719,
+              "early_steps": 0,
+              "warm_block_steps": 0
+            },
+            "delta": {
+              "score": 0.0,
+              "comfort": 0.0,
+              "energy": 0.0,
+              "carbon": 0.0
+            },
+            "base": 0.01791442822327048,
+            "candidate_score": 0.01791442822327048,
+            "after_to_end": 0.0,
+            "after_until_next_window": 0.0
+          }
+        ]
+      },
+      {
+        "case": "building_train_1/denver_7",
+        "base": 0.0017342929362611256,
+        "candidate_score": 0.0017342929362611256,
+        "delta": {
+          "score": 0.0,
+          "comfort": 0.0,
+          "energy": 0.0,
+          "carbon": 0.0
+        },
+        "relative": 0.0,
+        "occupancy_sha": "73bbf828c7292e1d2f09fd751f9a75faaf679753fc13533f8f333690be2c99e5",
+        "initial_sha": "f41f41cd4d08c4f69fdd924bce3de16a12f4d083308cde69394e84db7da8893f",
+        "fan_delta_kwh": 0.0,
+        "cooling_delta_kwh": 0.0,
+        "early_steps": 0,
+        "nights": [
+          {
+            "date": "2023-09-24",
+            "A": {
+              "start_hour": null,
+              "start_date": null,
+              "oat_k": null,
+              "mean_zone_k": null,
+              "min_zone_k": 292.8858337402344,
+              "early_steps": 0,
+              "warm_block_steps": 0
+            },
+            "candidate": {
+              "start_hour": null,
+              "start_date": null,
+              "oat_k": null,
+              "mean_zone_k": null,
+              "min_zone_k": 292.8858337402344,
+              "early_steps": 0,
+              "warm_block_steps": 73
+            },
+            "delta": {
+              "score": 0.0,
+              "comfort": 0.0,
+              "energy": 0.0,
+              "carbon": 0.0
+            },
+            "base": 0.000717175888490197,
+            "candidate_score": 0.000717175888490197,
+            "after_to_end": 0.0,
+            "after_until_next_window": 0.0
+          },
+          {
+            "date": "2023-10-01",
+            "A": {
+              "start_hour": null,
+              "start_date": null,
+              "oat_k": null,
+              "mean_zone_k": null,
+              "min_zone_k": 288.2442321777344,
+              "early_steps": 0,
+              "warm_block_steps": 0
+            },
+            "candidate": {
+              "start_hour": null,
+              "start_date": null,
+              "oat_k": null,
+              "mean_zone_k": null,
+              "min_zone_k": 288.2442321777344,
+              "early_steps": 0,
+              "warm_block_steps": 0
+            },
+            "delta": {
+              "score": 0.0,
+              "comfort": 0.0,
+              "energy": 0.0,
+              "carbon": 0.0
+            },
+            "base": 0.006048846357670199,
+            "candidate_score": 0.006048846357670199,
+            "after_to_end": 0.0,
+            "after_until_next_window": 0.0
+          }
+        ]
+      }
+    ],
+    "relative": -0.0018109033418007535,
+    "delta": {
+      "score": -8.290621327833224e-06,
+      "comfort": -1.845571800734652e-07,
+      "energy": -6.732543752824084e-06,
+      "carbon": -1.3735204030265113e-06
+    },
+    "gates": {
+      "mean_score": true,
+      "per_case": true,
+      "comfort": true
+    },
+    "second_monday_delta": -7.628702284515991e-05,
+    "passed": true
+  },
+  "package": {
+    "case": "building_train_7/denver_5",
+    "steps": 2592,
+    "seed": 72001,
+    "early_steps": 71,
+    "max_ms": 3.5595,
+    "p95_ms": 1.711445,
+    "guarded_steps": 0,
+    "max_step": 2428,
+    "cpu_ms_at_max": 0.0,
+    "over_limit_steps": 0,
+    "action_sha": "a1114f5bbdb3f06c39f788aa370bae8493b86122557eea98bb820bb85c529961",
+    "process_priority": "Above Normal",
+    "candidate_sha256": "9d45aa1508bbe9b29391d1948a721528e73a650eeb75b74da49bf65023292956",
+    "base_sha256": "e363c0397bc3c79a691bb448d46334f045ab13b8088e081fedcbdccc3ec1ed9b",
+    "sha256": "4a50485c0701fd99dcca79faaee9c9b63d4cd6ac1d1446b23c3e2267f9afacf1",
+    "notebook": "kaggle_submission/v21_weekend_flush.ipynb",
+    "hbd_source": "https://www.kaggle.com/code/nmindui/smartbuildingbynmindui",
+    "hbd_license": "Apache-2.0"
+  },
+  "notebook_timing": {
+    "initial": {
+      "case": "building_train_7/denver_5",
+      "steps": 2592,
+      "early_steps": 71,
+      "guarded_steps": 0,
+      "max_ms": 23.965,
+      "threshold_ms": 8,
+      "matched": true,
+      "accepted": false,
+      "source": "experiments/energy/t8/resume.err"
+    },
+    "retry": {
+      "case": "building_train_7/denver_5",
+      "steps": 2592,
+      "seed": 72001,
+      "early_steps": 71,
+      "max_ms": 3.5595,
+      "p95_ms": 1.711445,
+      "guarded_steps": 0,
+      "max_step": 2428,
+      "cpu_ms_at_max": 0.0,
+      "over_limit_steps": 0,
+      "action_sha": "a1114f5bbdb3f06c39f788aa370bae8493b86122557eea98bb820bb85c529961",
+      "process_priority": "Above Normal",
+      "candidate_sha256": "9d45aa1508bbe9b29391d1948a721528e73a650eeb75b74da49bf65023292956",
+      "base_sha256": "e363c0397bc3c79a691bb448d46334f045ab13b8088e081fedcbdccc3ec1ed9b"
+    }
+  }
+}
