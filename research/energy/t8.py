@@ -11,11 +11,10 @@ from hvac.policies.v6_preflush.policy import V6Policy
 from hvac.policies.v21_weekend_flush.policy import V21Policy
 from hvac.registry import source_paths
 from research.energy import breakdown
-from research.occupancy.make_dataset import wait_for_memory
 
 
 ROOT = breakdown.ROOT
-RUN = ROOT / "experiments/energy/t8"
+RUN = ROOT / "experiments/energy/t8-kaggle/runs"
 SEED = 72001
 STEPS = 2592
 SCREEN = ("building_train_7/denver_5", "building_train_2/atlanta_3",
@@ -115,7 +114,8 @@ def policy_manifest(arm):
     paths = [*source_paths("v6"), *sorted((ROOT / "hvac/policies/v21_weekend_flush").glob("*.py"))]
     payload = {"arm": arm, "parameters": dict(zip(
         ("WEEKEND_WINDOW_HOURS", "WEEKEND_OAT_ADVANTAGE_K"), ARMS[arm], strict=True)),
-        "sources": {p.relative_to(ROOT).as_posix(): digest(p) for p in paths}}
+        "sources": {p.relative_to(ROOT).as_posix(): hashlib.sha256(
+            p.read_text(encoding="utf8").encode("utf8")).hexdigest() for p in paths}}
     payload["sha256"] = fingerprint(payload)
     return payload
 
@@ -129,6 +129,8 @@ def trace_path(stage, arm, case):
 
 
 def rollout(stage, arm, case):
+    if not Path("/kaggle/working").is_dir():
+        raise RuntimeError("Chỉ chạy mô phỏng T8 trong notebook Kaggle.")
     config = config_for(case)
     steps = 576 if stage == "parity" else STEPS
     baseline = ScreenBaseline if stage == "screen" else V6Policy
@@ -143,11 +145,31 @@ def rollout(stage, arm, case):
                 raise ValueError(f"Lượt đã lưu có mã nguồn hoặc cấu hình khác. {path}")
         print(f"Dùng lại lượt đã lưu {stage} {arm} {case}.", flush=True)
         return
-    wait_for_memory(1_500_000_000)
+    replay = {}
+    observations, continuous, discrete = [], [], []
+    if stage == "screen" and arm in ("B", "C"):
+        class RecordingPolicy(policy):
+            def __init__(self, meta, spec):
+                super().__init__(meta, spec)
+                metadata = {k: v for k, v in meta.items() if k not in (
+                    "floor_plan", "zone_map", "time_zone", "holidays")}
+                replay["replay_metadata"] = json.dumps(metadata, default=lambda v: np.asarray(v).tolist())
+                replay["replay_zone_map"] = meta["zone_map"]
+
+            def get_action(self, obs):
+                observations.append(obs.copy())
+                action = super().get_action(obs)
+                continuous.append(action["continuous_action"].copy())
+                discrete.append(action["discrete_action"].copy())
+                return action
+
+        policy = RecordingPolicy
     print(f"Bắt đầu {stage} {arm} {case}, {steps} bước.", flush=True)
     rows = []
 
     def record(env, current, stamp, action, info, resp):
+        if current.stats.get("guarded_steps"):
+            raise ValueError(f"Dùng lệnh dự phòng ở {stage} {arm} {case}, bước {current.k}.")
         diag = current.flush_diagnostic
         actual = bool(current.flush_plans)
         early = bool(getattr(current, "_early_window", False))
@@ -166,6 +188,9 @@ def rollout(stage, arm, case):
     keys = ("date", "flush", "early", "oat_k", "estimated_mean_k", "min_zone_k",
             "reason", "opportunity_1k", "opportunity_2k", "v6_warm_block", "decision_min_zone_k")
     recorded = {name: np.asarray(values) for name, values in zip(keys, zip(*rows), strict=True)}
+    if observations and recorded["early"].any():
+        recorded.update(replay, replay_obs=np.stack(observations), replay_continuous=np.stack(continuous),
+                        replay_discrete=np.stack(discrete))
     path.parent.mkdir(parents=True, exist_ok=True)
     temporary = path.with_suffix(".tmp.npz")
     np.savez_compressed(temporary, fingerprint=key, **data, **scale, **recorded)

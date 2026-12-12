@@ -7,7 +7,7 @@ from statistics import mean
 import numpy as np
 
 from research.energy.t8 import ARMS, CONFIRM, ROOT, RUN, SCREEN, SEED, STEPS, policy_manifest, trace_path
-from research.occupancy.benchmark_p0 import write_atomic, write_json
+from research.energy.t8_io import write_atomic, write_json
 
 
 PARTS = ("score", "comfort", "energy", "carbon")
@@ -19,7 +19,7 @@ def load(stage, arm, case):
     path = trace_path(stage, arm, case)
     if path.is_file():
         with np.load(path) as trace:
-            return dict(trace)
+            return {key: trace[key] for key in trace.files if not key.startswith("replay_")}
     return None
 
 
@@ -216,7 +216,7 @@ def markdown(result):
         lines.extend([f'Đã khớp từng byte trên {parity["steps"]} bước ở `{CONFIRM[0]}`, '
                       f'seed {SEED}. SHA-256 của chuỗi lệnh đã xác thực là `{parity["action_sha"]}`.', ""])
     else:
-        lines.extend(["Kiểm tra từng byte đang chờ lượt mô phỏng hợp lệ. Lượt chỉ bắt đầu khi có ít nhất 1,5 GB RAM trống.", ""])
+        lines.extend(["Kiểm tra từng byte đang chờ lượt mô phỏng hợp lệ.", ""])
     lines.extend(["## Cơ hội trên v6", "",
                   "Cửa sổ đo từ 19:00 Chủ nhật đến trước 02:30 thứ Hai, 90 bước mỗi đêm. "
                   "Mỗi bước được gán theo chốt chặn đầu tiên. Cơ hội cần ít nhất một AHU có kế hoạch xả hợp lệ. "
@@ -239,6 +239,7 @@ def markdown(result):
     if any(row["count"] for row in result["screen"].values()):
         lines.extend(["", "## Kết quả sàng lọc", "",
                       "Δ điểm trong mỗi cửa sổ là thay đổi trung bình mỗi bước. "
+                      "Tỷ lệ của nhóm là chênh giữa hai điểm trung bình trên các ca chia cho điểm trung bình A. "
                       "Khoảng sau thứ Hai thứ nhất đến trước 19:00 Chủ nhật kế tiếp đo phần trả lại giữa hai đợt. "
                       "JSON cũng ghi phần sau mỗi thứ Hai đến hết lượt.", ""])
         groups = [*result["screen"].items()]
@@ -299,6 +300,9 @@ def markdown(result):
                 info = night["A"]
                 lines.append(f'| {case} | {night["ngày"]} | {when(info)} | {info["min_zone_k"]:.2f} | 0 | — | — |')
     lines.extend(["", "## Phạm vi", ""])
+    if result["frozen"]:
+        lines.append(f'Ứng viên {chosen} đã khóa trước khi chạy xác nhận. '
+                     f'SHA-256 mã và tham số `{result["frozen"]["sha256"]}`.')
     if not confirmation:
         lines.append("Chưa mở lượt chấm xác nhận. Ca Denver thuộc nhóm này chỉ được dùng cho kiểm tra khớp lệnh bắt buộc.")
     if confirmation and not confirmation["passed"]:
