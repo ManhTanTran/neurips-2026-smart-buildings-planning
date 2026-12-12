@@ -10,6 +10,8 @@
 | `v3` | Bộ tham số CMA-ES g04-06 (15 tham số) | 0.00759552 | — | 0.00922580 | -1.594% | 0.00944 | giữ | [Chi tiết](../reports/versions/v3.md) |
 | `v4` | Tắt AHU ở bước cuối ca tiện nghi | 0.00757927 | -0.214% | 0.00921402 | -0.128% | 0.00953 | giữ | [Chi tiết](../reports/versions/v4.md) |
 | `v5` | Hạ điểm đặt nước nóng trong giờ cuối khi van còn dư | 0.00757927 | +0.000% | 0.00921402 | +0.000014% | — | loại | [Chi tiết](../reports/versions/v5.md) |
+| `v6` | Làm mát sớm theo quy tắc đã chấm Kaggle | 0.00756952 | -0.129% | 0.00904781 | -1.804% | 0.00941 | giữ | [Chi tiết](../reports/versions/v6.md) |
+| `v7` | Ghép bước cuối ca và làm mát sớm | 0.00755255 | -0.352% | 0.00903540 | -1.939% | — | đề xuất nộp | [Chi tiết](../reports/versions/v7.md) |
 | `v8` | Điểm đặt nước nóng 4C theo tải coil | — | — | — | — | 0.00944 | giữ làm đối chiếu | [Chi tiết](../reports/versions/v8.md) |
 | `v9` | Áp suất quạt trung gian | — | — | — | — | 0.00943 | giữ làm biến thể v3 | [Chi tiết](../reports/versions/v9.md) |
 
@@ -25,4 +27,4 @@ Screen gồm 5 cặp, 1.440 bước mỗi lượt, seed 72001. Dev gồm 14 cặ
 | E4 · Biên tiện nghi thích nghi | Nộp thử trên Kaggle. | 0.00955 | [Chi tiết](../docs/score_improvement_plan.md) |
 | P6 · Nhận biết phòng trống | Nộp thử trên Kaggle. | 0.00954 | [Chi tiết](../docs/score_improvement_plan.md) |
 
-**Tốt nhất trong các policy đã đăng ký ở bảng trên** · `v3` đạt **0.00944** trên Kaggle.
+**Tốt nhất trong các policy đã đăng ký ở bảng trên** · `v6` đạt **0.00941** trên Kaggle.

@@ -46,7 +46,7 @@ def source_cells(entry):
                 visit(dependency)
                 lines[node.lineno - 1:node.end_lineno] = [""] * (node.end_lineno - node.lineno + 1)
         bundled = "".join(lines)
-        validate_imports(bundled, {"math", "re", "numpy"})
+        validate_imports(bundled, {"collections", "math", "re", "numpy"})
         cells[module] = bundled
         active.remove(module)
 

@@ -933,6 +933,643 @@
       }
     },
     {
+      "id": "v6",
+      "parent": "v3",
+      "folder": "v6_preflush",
+      "change": "Làm mát sớm theo quy tắc đã chấm Kaggle",
+      "description": "Làm mát sớm theo quy tắc đã chấm Kaggle.",
+      "screen": {
+        "cases": 5,
+        "steps": 1440,
+        "seed": 72001,
+        "mean": 0.007569522524368544,
+        "mean_parent": 0.007579265887577802,
+        "against": "v4",
+        "delta_vs_parent_pct": -0.1285528618969245,
+        "bootstrap_pct": [
+          -1.2965898787005936,
+          0.23440347063770073
+        ],
+        "per_climate_pct": {
+          "Atlanta": 0.03908689364675588,
+          "Denver": -2.7850785930577104,
+          "Fairbanks": 0.18509791919327778,
+          "Phoenix": 0.26811655615839314,
+          "Singapore": 0.19862334346405497
+        },
+        "climate_counts": {
+          "Atlanta": 1,
+          "Denver": 1,
+          "Fairbanks": 1,
+          "Phoenix": 1,
+          "Singapore": 1
+        },
+        "component_delta": {
+          "comfort": -1.0426090774965729e-07,
+          "energy": -1.183267666015563e-05,
+          "carbon": 2.1935776150882768e-06
+        },
+        "comfort_gate": true,
+        "passed": true,
+        "pairs_data": [
+          {
+            "case": "building_train_8/atlanta_1",
+            "parent": 0.0026678592633086534,
+            "candidate": 0.0026689020466215477,
+            "delta_pct": 0.03908689364675588
+          },
+          {
+            "case": "building_train_8/denver_6",
+            "parent": 0.004167987176515453,
+            "candidate": 0.0040519054579009305,
+            "delta_pct": -2.7850785930577104
+          },
+          {
+            "case": "building_train_8/fairbanks_8",
+            "parent": 0.015191980150525019,
+            "candidate": 0.015220100189667896,
+            "delta_pct": 0.18509791919327778
+          },
+          {
+            "case": "building_train_8/phoenix_4",
+            "parent": 0.009617528014415358,
+            "candidate": 0.009643314199315177,
+            "delta_pct": 0.26811655615839314
+          },
+          {
+            "case": "building_train_8/singapore_7",
+            "parent": 0.0062509748331245245,
+            "candidate": 0.0062633907283371724,
+            "delta_pct": 0.19862334346405497
+          }
+        ],
+        "observation": "Phạt tiện nghi tăng trên tiết kiệm năng lượng và carbon: 0.00%. Ca có Δ tương đối xấu nhất: building_train_8/phoenix_4 (+0.268%). Ca có điểm cao nhất: building_train_8/fairbanks_8 (0.01522010). Số bước làm mát sớm / cuối ca / chồng nhau: 140 / 0 / 0. Điểm ứng viên theo khí hậu: Atlanta 0.00266890 (+0.039%), Denver 0.00405191 (-2.785%), Fairbanks 0.01522010 (+0.185%), Phoenix 0.00964331 (+0.268%), Singapore 0.00626339 (+0.199%)."
+      },
+      "dev": {
+        "pairs": 14,
+        "steps": 8640,
+        "seed": 71004,
+        "mean": 0.00904781129546581,
+        "mean_parent": 0.009214023550142808,
+        "against": "v4",
+        "delta_vs_parent_pct": -1.803905251299498,
+        "bootstrap_pct": [
+          -2.978799343112887,
+          -0.9829620220411845
+        ],
+        "per_climate_pct": {
+          "Atlanta": -1.461461960964039,
+          "Denver": 0.18988022123505033,
+          "Fairbanks": -4.349467231412952,
+          "Minneapolis": -4.3325422832675375,
+          "Phoenix": -1.946152647891508,
+          "Singapore": 0.028487067256710574
+        },
+        "climate_counts": {
+          "Atlanta": 4,
+          "Denver": 1,
+          "Fairbanks": 2,
+          "Minneapolis": 4,
+          "Phoenix": 2,
+          "Singapore": 1
+        },
+        "component_delta": {
+          "comfort": -3.0722872939867842e-06,
+          "energy": -0.00013387217809779958,
+          "carbon": -2.926778526316048e-05
+        },
+        "comfort_gate": true,
+        "passed": true,
+        "pairs_data": [
+          {
+            "case": "building_0700/atlanta_4",
+            "parent": 0.016227737427948027,
+            "candidate": 0.01605406272968663,
+            "delta_pct": -1.070233598691872
+          },
+          {
+            "case": "building_0700/minneapolis_4",
+            "parent": 0.009663499602749181,
+            "candidate": 0.009298241033102554,
+            "delta_pct": -3.7797752849569544
+          },
+          {
+            "case": "building_0601/atlanta_4",
+            "parent": 0.013640679845487797,
+            "candidate": 0.013443284124361318,
+            "delta_pct": -1.4471105792558836
+          },
+          {
+            "case": "building_0601/minneapolis_4",
+            "parent": 0.008436506878293854,
+            "candidate": 0.008145581978934995,
+            "delta_pct": -3.448404695874485
+          },
+          {
+            "case": "building_0701/atlanta_4",
+            "parent": 0.006532945432812883,
+            "candidate": 0.006384748357504366,
+            "delta_pct": -2.2684572652967527
+          },
+          {
+            "case": "building_0701/minneapolis_4",
+            "parent": 0.003932154316132628,
+            "candidate": 0.003628398942436114,
+            "delta_pct": -7.72490978927971
+          },
+          {
+            "case": "building_0603/atlanta_4",
+            "parent": 0.008939521819022671,
+            "candidate": 0.008796149533617592,
+            "delta_pct": -1.603802622865047
+          },
+          {
+            "case": "building_0603/minneapolis_4",
+            "parent": 0.0055650598983483495,
+            "candidate": 0.005329337485410111,
+            "delta_pct": -4.235756977354333
+          },
+          {
+            "case": "building_0610/phoenix_7",
+            "parent": 0.009736969801502727,
+            "candidate": 0.009545550934235845,
+            "delta_pct": -1.9658977194048632
+          },
+          {
+            "case": "building_0611/phoenix_7",
+            "parent": 0.004445516591847451,
+            "candidate": 0.004360922624633295,
+            "delta_pct": -1.9029052184686757
+          },
+          {
+            "case": "building_0610/denver_1",
+            "parent": 0.01834317894791445,
+            "candidate": 0.01837800901668229,
+            "delta_pct": 0.18988022123505033
+          },
+          {
+            "case": "building_0630/fairbanks_6",
+            "parent": 0.003903765661147805,
+            "candidate": 0.003750052448476203,
+            "delta_pct": -3.9375624977039836
+          },
+          {
+            "case": "building_0631/fairbanks_6",
+            "parent": 0.0014455706725746715,
+            "candidate": 0.0013666162543129472,
+            "delta_pct": -5.461816551735965
+          },
+          {
+            "case": "building_0630/singapore_2",
+            "parent": 0.018183222806216818,
+            "candidate": 0.018188402673127064,
+            "delta_pct": 0.028487067256710574
+          }
+        ],
+        "observation": "Phạt tiện nghi tăng trên tiết kiệm năng lượng và carbon: 0.00%. Ca có Δ tương đối xấu nhất: building_0610/denver_1 (+0.190%). Ca có điểm cao nhất: building_0610/denver_1 (0.01837801). Số bước làm mát sớm / cuối ca / chồng nhau: 4520 / 0 / 0. Điểm ứng viên theo khí hậu: Atlanta 0.01116956 (-1.461%), Denver 0.01837801 (+0.190%), Fairbanks 0.00255833 (-4.349%), Minneapolis 0.00660039 (-4.333%), Phoenix 0.00695324 (-1.946%), Singapore 0.01818840 (+0.028%)."
+      },
+      "kaggle": {
+        "public": 0.00941,
+        "notebook": "kaggle_submission/v6_rule.ipynb"
+      },
+      "decision": "giữ",
+      "report": "reports/versions/v6.md",
+      "parity": {
+        "against": "notebook v6_rule đã khóa",
+        "cases": [
+          {
+            "building": "building_train_8",
+            "weather": "denver_6",
+            "rooms": 30,
+            "steps": 864,
+            "seed": 72001
+          }
+        ]
+      }
+    },
+    {
+      "id": "v7",
+      "parent": "v4",
+      "folder": "v7_last_step_preflush",
+      "change": "Ghép bước cuối ca và làm mát sớm",
+      "description": "Ghép bước cuối ca và làm mát sớm.",
+      "screen": {
+        "cases": 5,
+        "steps": 1440,
+        "seed": 72001,
+        "mean": 0.00755254963567293,
+        "mean_parent": 0.007579265887577802,
+        "against": "v4",
+        "delta_vs_parent_pct": -0.35249128743009006,
+        "bootstrap_pct": [
+          -1.6165966346625371,
+          0.0
+        ],
+        "per_climate_pct": {
+          "Atlanta": 0.0,
+          "Denver": -3.20493451316326,
+          "Fairbanks": 0.0,
+          "Phoenix": 0.0,
+          "Singapore": 0.0
+        },
+        "climate_counts": {
+          "Atlanta": 1,
+          "Denver": 1,
+          "Fairbanks": 1,
+          "Phoenix": 1,
+          "Singapore": 1
+        },
+        "component_delta": {
+          "comfort": -1.8510376897514419e-07,
+          "energy": -2.2556117410811507e-05,
+          "carbon": -3.975031188423965e-06
+        },
+        "comfort_gate": true,
+        "passed": true,
+        "pairs_data": [
+          {
+            "case": "building_train_8/atlanta_1",
+            "parent": 0.0026678592633086534,
+            "candidate": 0.0026678592633086534,
+            "delta_pct": 0.0
+          },
+          {
+            "case": "building_train_8/denver_6",
+            "parent": 0.004167987176515453,
+            "candidate": 0.00403440591699109,
+            "delta_pct": -3.20493451316326
+          },
+          {
+            "case": "building_train_8/fairbanks_8",
+            "parent": 0.015191980150525019,
+            "candidate": 0.015191980150525019,
+            "delta_pct": 0.0
+          },
+          {
+            "case": "building_train_8/phoenix_4",
+            "parent": 0.009617528014415358,
+            "candidate": 0.009617528014415358,
+            "delta_pct": 0.0
+          },
+          {
+            "case": "building_train_8/singapore_7",
+            "parent": 0.0062509748331245245,
+            "candidate": 0.0062509748331245245,
+            "delta_pct": 0.0
+          }
+        ],
+        "observation": "Phạt tiện nghi tăng trên tiết kiệm năng lượng và carbon: 0.00%. Ca có Δ tương đối xấu nhất: building_train_8/atlanta_1 (+0.000%). Ca có điểm cao nhất: building_train_8/fairbanks_8 (0.01519198). Số bước làm mát sớm / cuối ca / chồng nhau: 144 / 20 / 0. Điểm ứng viên theo khí hậu: Atlanta 0.00266786 (+0.000%), Denver 0.00403441 (-3.205%), Fairbanks 0.01519198 (+0.000%), Phoenix 0.00961753 (+0.000%), Singapore 0.00625097 (+0.000%). Trace v4: fingerprint từ blob Git 9a8c40d2 hợp lệ cho 5 ca; SHA-256 của danh mục tệp theo tên ca 985d83e22bdcffbae4c523eaff04222cd6b9516d523cd970f4493c8c2abc6261. Trạng thái đầu và checksum người khớp từng cặp. So với v6: Δ -0.2242%, bootstrap ghép cặp 95% -0.3133% đến -0.1664%. Phạt tiện nghi tăng trên tiết kiệm năng lượng và carbon: 0.00%. Ca có Δ tương đối xấu nhất: building_train_8/atlanta_1 (-0.039%). Ca có điểm cao nhất: building_train_8/fairbanks_8 (0.01519198). Số bước làm mát sớm / cuối ca / chồng nhau: 144 / 20 / 0. Điểm ứng viên theo khí hậu: Atlanta 0.00266786 (-0.039%), Denver 0.00403441 (-0.432%), Fairbanks 0.01519198 (-0.185%), Phoenix 0.00961753 (-0.267%), Singapore 0.00625097 (-0.198%)."
+      },
+      "dev": {
+        "pairs": 14,
+        "steps": 8640,
+        "seed": 71004,
+        "mean": 0.00903539769506754,
+        "mean_parent": 0.009214023550142808,
+        "against": "v4",
+        "delta_vs_parent_pct": -1.9386303291193507,
+        "bootstrap_pct": [
+          -3.1170028402188854,
+          -1.1125887254022426
+        ],
+        "per_climate_pct": {
+          "Atlanta": -1.5853669168644946,
+          "Denver": 0.0,
+          "Fairbanks": -4.3245599841975295,
+          "Minneapolis": -4.506554744804414,
+          "Phoenix": -2.1641019935945582,
+          "Singapore": 0.0
+        },
+        "climate_counts": {
+          "Atlanta": 4,
+          "Denver": 1,
+          "Fairbanks": 2,
+          "Minneapolis": 4,
+          "Phoenix": 2,
+          "Singapore": 1
+        },
+        "component_delta": {
+          "comfort": -1.939994842189851e-06,
+          "energy": -0.0001436958003253293,
+          "carbon": -3.299005972315165e-05
+        },
+        "comfort_gate": true,
+        "passed": true,
+        "pairs_data": [
+          {
+            "case": "building_0700/atlanta_4",
+            "parent": 0.016227737427948027,
+            "candidate": 0.016031039845981143,
+            "delta_pct": -1.212107250565464
+          },
+          {
+            "case": "building_0700/minneapolis_4",
+            "parent": 0.009663499602749181,
+            "candidate": 0.009280728353697096,
+            "delta_pct": -3.9610003082443335
+          },
+          {
+            "case": "building_0601/atlanta_4",
+            "parent": 0.013640679845487797,
+            "candidate": 0.01342517646152725,
+            "delta_pct": -1.5798580891980607
+          },
+          {
+            "case": "building_0601/minneapolis_4",
+            "parent": 0.008436506878293854,
+            "candidate": 0.008130131551182853,
+            "delta_pct": -3.6315424325590095
+          },
+          {
+            "case": "building_0701/atlanta_4",
+            "parent": 0.006532945432812883,
+            "candidate": 0.006379921593312359,
+            "delta_pct": -2.342340695698064
+          },
+          {
+            "case": "building_0701/minneapolis_4",
+            "parent": 0.003932154316132628,
+            "candidate": 0.003619552077651804,
+            "delta_pct": -7.94989752050922
+          },
+          {
+            "case": "building_0603/atlanta_4",
+            "parent": 0.008939521819022671,
+            "candidate": 0.008785927241373243,
+            "delta_pct": -1.7181520528602556
+          },
+          {
+            "case": "building_0603/minneapolis_4",
+            "parent": 0.0055650598983483495,
+            "candidate": 0.005323124854303977,
+            "delta_pct": -4.347393351798001
+          },
+          {
+            "case": "building_0610/phoenix_7",
+            "parent": 0.009736969801502727,
+            "candidate": 0.009526764608727313,
+            "delta_pct": -2.158835829427874
+          },
+          {
+            "case": "building_0611/phoenix_7",
+            "parent": 0.004445516591847451,
+            "candidate": 0.004348798313843097,
+            "delta_pct": -2.1756364194371436
+          },
+          {
+            "case": "building_0610/denver_1",
+            "parent": 0.01834317894791445,
+            "candidate": 0.01834317894791445,
+            "delta_pct": 0.0
+          },
+          {
+            "case": "building_0630/fairbanks_6",
+            "parent": 0.003903765661147805,
+            "candidate": 0.00375226372526535,
+            "delta_pct": -3.880917786389604
+          },
+          {
+            "case": "building_0631/fairbanks_6",
+            "parent": 0.0014455706725746715,
+            "candidate": 0.0013657373499488248,
+            "delta_pct": -5.5226163715439425
+          },
+          {
+            "case": "building_0630/singapore_2",
+            "parent": 0.018183222806216818,
+            "candidate": 0.018183222806216818,
+            "delta_pct": 0.0
+          }
+        ],
+        "observation": "Phạt tiện nghi tăng trên tiết kiệm năng lượng và carbon: 0.00%. Ca có Δ tương đối xấu nhất: building_0610/denver_1 (+0.000%). Ca có điểm cao nhất: building_0610/denver_1 (0.01834318). Số bước làm mát sớm / cuối ca / chồng nhau: 4528 / 294 / 0. Điểm ứng viên theo khí hậu: Atlanta 0.01115552 (-1.585%), Denver 0.01834318 (+0.000%), Fairbanks 0.00255900 (-4.325%), Minneapolis 0.00658838 (-4.507%), Phoenix 0.00693778 (-2.164%), Singapore 0.01818322 (+0.000%). Trace v4: fingerprint từ blob Git 9a8c40d2 hợp lệ cho 14 ca; SHA-256 của danh mục tệp theo tên ca b3da2f31a0fc770a17097f92ae50b62a71ec51d04eefb99eb503117efbe50d61. Trạng thái đầu và checksum người khớp từng cặp. So với v6: Δ -0.1372%, bootstrap ghép cặp 95% -0.1742% đến -0.0964%. Phạt tiện nghi tăng trên tiết kiệm năng lượng và carbon: 8.36%. Ca có Δ tương đối xấu nhất: building_0630/fairbanks_6 (+0.059%). Ca có điểm cao nhất: building_0610/denver_1 (0.01834318). Số bước làm mát sớm / cuối ca / chồng nhau: 4528 / 294 / 0. Điểm ứng viên theo khí hậu: Atlanta 0.01115552 (-0.126%), Denver 0.01834318 (-0.190%), Fairbanks 0.00255900 (+0.026%), Minneapolis 0.00658838 (-0.182%), Phoenix 0.00693778 (-0.222%), Singapore 0.01818322 (-0.028%)."
+      },
+      "kaggle": {
+        "public": null,
+        "notebook": null
+      },
+      "decision": "đề xuất nộp",
+      "report": "reports/versions/v7.md",
+      "extra_sources": [
+        "hvac/policies/v6_preflush/mixin.py"
+      ],
+      "packaged": {
+        "building": "building_0850",
+        "weather": "denver_5",
+        "rooms": 43,
+        "seed": 52169,
+        "steps": 2016,
+        "notebook": "kaggle_submission/v7_last_step_preflush.ipynb",
+        "sha256": "605c4d1c1f63a8d5927f14893c647078b90e6ed6ce4ec0c98fab346c88a32c1d",
+        "ok": true,
+        "against": [
+          "policy Python v7"
+        ]
+      },
+      "screen_vs_v6": {
+        "cases": 5,
+        "steps": 1440,
+        "seed": 72001,
+        "mean": 0.00755254963567293,
+        "mean_parent": 0.007569522524368544,
+        "against": "v6",
+        "delta_vs_parent_pct": -0.22422667534145457,
+        "bootstrap_pct": [
+          -0.31330059739593796,
+          -0.16635308742896093
+        ],
+        "per_climate_pct": {
+          "Atlanta": -0.03907162176349788,
+          "Denver": -0.4318842354951169,
+          "Fairbanks": -0.18475593979313532,
+          "Phoenix": -0.26739961352343355,
+          "Singapore": -0.1982296131786132
+        },
+        "climate_counts": {
+          "Atlanta": 1,
+          "Denver": 1,
+          "Fairbanks": 1,
+          "Phoenix": 1,
+          "Singapore": 1
+        },
+        "component_delta": {
+          "comfort": -8.08428612254869e-08,
+          "energy": -1.0723440750655877e-05,
+          "carbon": -6.168608803512241e-06
+        },
+        "comfort_gate": true,
+        "passed": true,
+        "pairs_data": [
+          {
+            "case": "building_train_8/atlanta_1",
+            "parent": 0.0026689020466215477,
+            "candidate": 0.0026678592633086534,
+            "delta_pct": -0.03907162176349788
+          },
+          {
+            "case": "building_train_8/denver_6",
+            "parent": 0.0040519054579009305,
+            "candidate": 0.00403440591699109,
+            "delta_pct": -0.4318842354951169
+          },
+          {
+            "case": "building_train_8/fairbanks_8",
+            "parent": 0.015220100189667896,
+            "candidate": 0.015191980150525019,
+            "delta_pct": -0.18475593979313532
+          },
+          {
+            "case": "building_train_8/phoenix_4",
+            "parent": 0.009643314199315177,
+            "candidate": 0.009617528014415358,
+            "delta_pct": -0.26739961352343355
+          },
+          {
+            "case": "building_train_8/singapore_7",
+            "parent": 0.0062633907283371724,
+            "candidate": 0.0062509748331245245,
+            "delta_pct": -0.1982296131786132
+          }
+        ],
+        "observation": "Phạt tiện nghi tăng trên tiết kiệm năng lượng và carbon: 0.00%. Ca có Δ tương đối xấu nhất: building_train_8/atlanta_1 (-0.039%). Ca có điểm cao nhất: building_train_8/fairbanks_8 (0.01519198). Số bước làm mát sớm / cuối ca / chồng nhau: 144 / 20 / 0. Điểm ứng viên theo khí hậu: Atlanta 0.00266786 (-0.039%), Denver 0.00403441 (-0.432%), Fairbanks 0.01519198 (-0.185%), Phoenix 0.00961753 (-0.267%), Singapore 0.00625097 (-0.198%)."
+      },
+      "parity": {
+        "against": "v4 khi tắt preflush và v6 khi tắt bước cuối. Replay có 85 bước preflush, 2 bước cuối và 0 bước chồng nhau",
+        "cases": [
+          {
+            "building": "building_train_8",
+            "weather": "denver_6",
+            "rooms": 30,
+            "steps": 864,
+            "seed": 72001
+          }
+        ]
+      },
+      "dev_vs_v6": {
+        "pairs": 14,
+        "steps": 8640,
+        "seed": 71004,
+        "mean": 0.00903539769506754,
+        "mean_parent": 0.00904781129546581,
+        "against": "v6",
+        "delta_vs_parent_pct": -0.13720003648274304,
+        "bootstrap_pct": [
+          -0.17415119032238802,
+          -0.09644117332581303
+        ],
+        "per_climate_pct": {
+          "Atlanta": -0.12574263670460661,
+          "Denver": -0.18952035955703828,
+          "Fairbanks": 0.026039841592595536,
+          "Minneapolis": -0.18189305505756925,
+          "Phoenix": -0.22227515960735467,
+          "Singapore": -0.028478954437816117
+        },
+        "climate_counts": {
+          "Atlanta": 4,
+          "Denver": 1,
+          "Fairbanks": 2,
+          "Minneapolis": 4,
+          "Phoenix": 2,
+          "Singapore": 1
+        },
+        "component_delta": {
+          "comfort": 1.132292451796933e-06,
+          "energy": -9.823622227529743e-06,
+          "carbon": -3.7222744599911756e-06
+        },
+        "comfort_gate": true,
+        "passed": true,
+        "pairs_data": [
+          {
+            "case": "building_0700/atlanta_4",
+            "parent": 0.01605406272968663,
+            "candidate": 0.016031039845981143,
+            "delta_pct": -0.1434084573677108
+          },
+          {
+            "case": "building_0700/minneapolis_4",
+            "parent": 0.009298241033102554,
+            "candidate": 0.009280728353697096,
+            "delta_pct": -0.18834400337774948
+          },
+          {
+            "case": "building_0601/atlanta_4",
+            "parent": 0.013443284124361318,
+            "candidate": 0.01342517646152725,
+            "delta_pct": -0.13469672043348035
+          },
+          {
+            "case": "building_0601/minneapolis_4",
+            "parent": 0.008145581978934995,
+            "candidate": 0.008130131551182853,
+            "delta_pct": -0.18967862323523432
+          },
+          {
+            "case": "building_0701/atlanta_4",
+            "parent": 0.006384748357504366,
+            "candidate": 0.006379921593312359,
+            "delta_pct": -0.07559834658690257
+          },
+          {
+            "case": "building_0701/minneapolis_4",
+            "parent": 0.003628398942436114,
+            "candidate": 0.003619552077651804,
+            "delta_pct": -0.24382282446511194
+          },
+          {
+            "case": "building_0603/atlanta_4",
+            "parent": 0.008796149533617592,
+            "candidate": 0.008785927241373243,
+            "delta_pct": -0.11621326132850163
+          },
+          {
+            "case": "building_0603/minneapolis_4",
+            "parent": 0.005329337485410111,
+            "candidate": 0.005323124854303977,
+            "delta_pct": -0.11657417311519147
+          },
+          {
+            "case": "building_0610/phoenix_7",
+            "parent": 0.009545550934235845,
+            "candidate": 0.009526764608727313,
+            "delta_pct": -0.19680713704174346
+          },
+          {
+            "case": "building_0611/phoenix_7",
+            "parent": 0.004360922624633295,
+            "candidate": 0.004348798313843097,
+            "delta_pct": -0.27802169022014267
+          },
+          {
+            "case": "building_0610/denver_1",
+            "parent": 0.01837800901668229,
+            "candidate": 0.01834317894791445,
+            "delta_pct": -0.18952035955703828
+          },
+          {
+            "case": "building_0630/fairbanks_6",
+            "parent": 0.003750052448476203,
+            "candidate": 0.00375226372526535,
+            "delta_pct": 0.05896655632231518
+          },
+          {
+            "case": "building_0631/fairbanks_6",
+            "parent": 0.0013666162543129472,
+            "candidate": 0.0013657373499488248,
+            "delta_pct": -0.06431244772251432
+          },
+          {
+            "case": "building_0630/singapore_2",
+            "parent": 0.018188402673127064,
+            "candidate": 0.018183222806216818,
+            "delta_pct": -0.028478954437816117
+          }
+        ],
+        "observation": "Phạt tiện nghi tăng trên tiết kiệm năng lượng và carbon: 8.36%. Ca có Δ tương đối xấu nhất: building_0630/fairbanks_6 (+0.059%). Ca có điểm cao nhất: building_0610/denver_1 (0.01834318). Số bước làm mát sớm / cuối ca / chồng nhau: 4528 / 294 / 0. Điểm ứng viên theo khí hậu: Atlanta 0.01115552 (-0.126%), Denver 0.01834318 (-0.190%), Fairbanks 0.00255900 (+0.026%), Minneapolis 0.00658838 (-0.182%), Phoenix 0.00693778 (-0.222%), Singapore 0.01818322 (-0.028%)."
+      },
+      "decision_reason": "Chốt cuối ca chỉ xét khi comfort_mode_now bật. Làm mát sớm yêu cầu cờ này tắt, nên hai lớp có cửa sổ loại trừ nhau. Quyết định áp dụng cả ba điều kiện so với từng đối chứng. Bootstrap lấy lại mẫu 5.000 lần theo cặp. Chưa nộp Kaggle."
+    },
+    {
       "id": "v8",
       "folder": "v8_coil_hot_water",
       "parent": "v3",

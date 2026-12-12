@@ -14,7 +14,7 @@ from research.occupancy.base_policy import ColdTankPolicy, ROOT, STARTER
 OUTPUT = ROOT / "experiments/energy/breakdown"
 
 
-def run(config, steps, seed, policy_type=ColdTankPolicy, observe=None):
+def run(config, steps, seed, policy_type=ColdTankPolicy, observe=None, record=None):
     from smart_buildings import evaluate
 
     if seed == 17321:
@@ -72,6 +72,8 @@ def run(config, steps, seed, policy_type=ColdTankPolicy, observe=None):
                          *parts, float(np.dot(dev, occ)), sum(occ),
                          float(np.mean([z.zone_air_temperature for z in zones])), -reward))
             occupancy.update(np.float64(resp.total_occupancy).tobytes())
+            if record:
+                record(env, policy, stamp, action, info, resp)
             if observe:
                 observe(env, policy, step)
     names = ("hour", "weekday", "fan_w", "cooling_w", "pump_w", "gas_w", "comfort", "energy", "carbon",

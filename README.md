@@ -24,7 +24,7 @@ Dự án xây bộ điều khiển HVAC để giữ tiện nghi trong khi giảm
 
 <details><summary>Lịch sử phiên bản đã đăng ký và điểm dev</summary>
 
-Tốt nhất trong các policy đã đăng ký ở bảng dưới · `v3` đạt **0.00944** trên Kaggle.
+Tốt nhất trong các policy đã đăng ký ở bảng dưới · `v6` đạt **0.00941** trên Kaggle.
 
 [Điểm Kaggle của toàn bộ bài nộp, gồm hai bản v6](docs/experiments/kaggle-results.md) · [Bản nền và kế hoạch thử tiếp](docs/experiments/README.md)
 
@@ -36,6 +36,8 @@ Tốt nhất trong các policy đã đăng ký ở bảng dưới · `v3` đạt
 | [`v3`](reports/versions/v3.md) | Bộ tham số CMA-ES g04-06 (15 tham số) | 0.00922580 | 0.00944 | giữ |
 | [`v4`](reports/versions/v4.md) | Tắt AHU ở bước cuối ca tiện nghi | 0.00921402 | 0.00953 | giữ |
 | [`v5`](reports/versions/v5.md) | Hạ điểm đặt nước nóng trong giờ cuối khi van còn dư | 0.00921402 | — | loại |
+| [`v6`](reports/versions/v6.md) | Làm mát sớm theo quy tắc đã chấm Kaggle | 0.00904781 | 0.00941 | giữ |
+| [`v7`](reports/versions/v7.md) | Ghép bước cuối ca và làm mát sớm | 0.00903540 | — | đề xuất nộp |
 | [`v8`](reports/versions/v8.md) | Điểm đặt nước nóng 4C theo tải coil | — | 0.00944 | giữ làm đối chiếu |
 | [`v9`](reports/versions/v9.md) | Áp suất quạt trung gian | — | 0.00943 | giữ làm biến thể v3 |
 
