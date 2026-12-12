@@ -940,7 +940,7 @@
     },
     "sources": {
       "hvac/common/__init__.py": "364a75d6eb4434a756b59b2e3c269b492c07ea26abcea7f0a48e86bf7d14c72d",
-      "hvac/policies/v0_baseline/policy.py": "afafa90509e34ed0876b5db23aba08a5cc3e60f777b680c617ff9c93fcdd3834",
+      "hvac/policies/v0_baseline/policy.py": "7b82032b172d4888e60c9c8104e2f62e6cc9d894067feb49f388fce63e5e69b9",
       "hvac/policies/v1_modular/constants.py": "4b56c2a06cf7b83e384d4a0b4c8c5765cf25c52bff18de3aa75a6d87300ba1de",
       "hvac/policies/v1_modular/dispatch.py": "765967222ed9c8a31be53b4b5ace0d779e99e2e6ef6a70f4f6a5b06a4e94396c",
       "hvac/policies/v1_modular/hot_water.py": "b94c19f0e8d2702a5398802fa0afe207cd20459815ff6c4ada145db690851086",
@@ -951,12 +951,12 @@
       "hvac/policies/v2_hot_guard/policy.py": "e852972bcd5e8440df0109cfd4e70ed92504a628892b1d5e3678172c8d3ea722",
       "hvac/policies/v3_cma/constants.py": "f34533c53b7352f8a2eb5d8d53db3e2501fc274a935ab598a5245d4ca087dcdf",
       "hvac/policies/v3_cma/policy.py": "405c62850428d9f77341181c5ae61a26f4ac613c9651b3be5d66b3e050db8e8c",
-      "hvac/policies/v6_preflush/mixin.py": "7c1faba54f0518b3505dfab4ac87915c5bd5ed5112897adb85792658d45c846b",
-      "hvac/policies/v6_preflush/policy.py": "c2e70b5918aa9ec9b932ada920fbdc112f6efb79b2fc40303d885c5316efb01f",
+      "hvac/policies/v6_preflush/mixin.py": "0cd5d2fa1b95bb9b563f3ce206ef6efa09b25b40aa7234b188b45be9a828a51e",
+      "hvac/policies/v6_preflush/policy.py": "99d7d7410563f8ff00b5ee3d7b3296b774cfd4e79a8d852dca4e6b6f69e88cc1",
       "hvac/policies/v21_weekend_flush/__init__.py": "115c582547f2cb882d76b633a10cdbda140693c2d4586c70d06e5197d36335e7",
       "hvac/policies/v21_weekend_flush/policy.py": "03056b19380e4d6ab98a05c2a0abd9d734aa42df60cf0fc1e5b0250dc4c94f5c"
     },
-    "sha256": "9d45aa1508bbe9b29391d1948a721528e73a650eeb75b74da49bf65023292956"
+    "sha256": "42c6b5940a7a2e62b331d14ee34db03f1c1e657be876d33711576f9aab89ec51"
   },
   "confirmation": {
     "count": 3,
@@ -1225,6 +1225,30 @@
     "steps": 2592,
     "seed": 72001,
     "early_steps": 71,
+    "max_ms": 2.2476,
+    "p95_ms": 1.60709,
+    "guarded_steps": 0,
+    "action_sha": "a1114f5bbdb3f06c39f788aa370bae8493b86122557eea98bb820bb85c529961",
+    "sha256": "6908f6e8a304ec6702291625c796dd700ae930b1c82b24571cd7263651e586b6",
+    "base_sha256": "e363c0397bc3c79a691bb448d46334f045ab13b8088e081fedcbdccc3ec1ed9b",
+    "candidate_sha256": "42c6b5940a7a2e62b331d14ee34db03f1c1e657be876d33711576f9aab89ec51",
+    "hbd_source": "https://www.kaggle.com/code/nmindui/smartbuildingbynmindui",
+    "hbd_license": "Apache-2.0",
+    "notebook": "kaggle_submission/v21_weekend_flush.ipynb"
+  },
+  "kaggle": {
+    "notebook": "https://www.kaggle.com/code/tantranmanh/t8-weekend-flush-cpu-43e3a643",
+    "version": 1,
+    "result_sha256": "87b35e8f580e37477d619abf8984e61c779f76db32814402cbbc1cfeef18d0b8",
+    "checkpoint_sha256": "1ee093987cd5bfffd01fe5e87e4a9152be3d586d23682f73fc2e66a04986a228",
+    "input_sha256": "43e3a643a06df05ccc42fdb9ce23de7667961de368dc6aa32cbfbb84f3965aaa",
+    "submission_sent": false
+  },
+  "previous_package": {
+    "case": "building_train_7/denver_5",
+    "steps": 2592,
+    "seed": 72001,
+    "early_steps": 71,
     "max_ms": 3.5595,
     "p95_ms": 1.711445,
     "guarded_steps": 0,
@@ -1239,34 +1263,5 @@
     "notebook": "kaggle_submission/v21_weekend_flush.ipynb",
     "hbd_source": "https://www.kaggle.com/code/nmindui/smartbuildingbynmindui",
     "hbd_license": "Apache-2.0"
-  },
-  "notebook_timing": {
-    "initial": {
-      "case": "building_train_7/denver_5",
-      "steps": 2592,
-      "early_steps": 71,
-      "guarded_steps": 0,
-      "max_ms": 23.965,
-      "threshold_ms": 8,
-      "matched": true,
-      "accepted": false,
-      "source": "experiments/energy/t8/resume.err"
-    },
-    "retry": {
-      "case": "building_train_7/denver_5",
-      "steps": 2592,
-      "seed": 72001,
-      "early_steps": 71,
-      "max_ms": 3.5595,
-      "p95_ms": 1.711445,
-      "guarded_steps": 0,
-      "max_step": 2428,
-      "cpu_ms_at_max": 0.0,
-      "over_limit_steps": 0,
-      "action_sha": "a1114f5bbdb3f06c39f788aa370bae8493b86122557eea98bb820bb85c529961",
-      "process_priority": "Above Normal",
-      "candidate_sha256": "9d45aa1508bbe9b29391d1948a721528e73a650eeb75b74da49bf65023292956",
-      "base_sha256": "e363c0397bc3c79a691bb448d46334f045ab13b8088e081fedcbdccc3ec1ed9b"
-    }
   }
 }
