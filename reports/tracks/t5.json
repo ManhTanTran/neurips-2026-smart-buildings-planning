@@ -9,7 +9,7 @@
     "committed": false,
     "dev_traces_at_check": 3
   },
-  "decision": "chờ điểm Kaggle",
+  "decision": "loại v15d theo điểm Kaggle public",
   "worth_separate_submission": false,
   "comparison": {
     "id": "hbd_value_v3",
@@ -283,13 +283,13 @@
         "passed": null
       },
       "kaggle": {
-        "public": null
+        "public": 0.00946
       },
       "packaged": {
         "notebook": "kaggle_submission/v15d.ipynb",
         "sha256": "bceafdd4e3afe44f5bfbe7c1fc98afb971b423e3ab6e18b4f1327899c857dacc"
       },
-      "decision": "chờ điểm Kaggle",
+      "decision": "loại v15d theo điểm Kaggle public",
       "worth_separate_submission": false,
       "synthetic": {
         "active_steps": 2016,
