@@ -50,10 +50,10 @@
     "passed": null
   },
   "kaggle": {
-    "public": null,
+    "public": 0.00940,
     "baseline": "v6_rule",
     "baseline_public": 0.00941,
-    "submitted": null,
+    "submitted": true,
     "keep_at_or_below": 0.00939,
     "tie_range": [
       0.0094,
@@ -63,7 +63,7 @@
     "notebook": "kaggle_submission/v12_per_ahu_preheat.ipynb",
     "sha256": "66cae9d8ee0b5f8333e25c3ea8e396b63f41887bc468a1ff4b9a848930d37b09"
   },
-  "decision": "qua kiểm tra CPU, chờ điểm Kaggle",
+  "decision": "hòa trên Kaggle public theo ngưỡng đã chốt",
   "report": "reports/tracks/t2.md",
   "packaged": {
     "building": "building_0850",
