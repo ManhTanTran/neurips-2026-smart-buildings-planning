@@ -210,7 +210,7 @@ def main():
             result["delta_score"] = sum(delta.values())
             result["passed"] = (
                 result["disabled_parity_steps"] >= STEPS and not (baseline["guarded"] or candidate["guarded"])
-                and candidate["active_steps"] > 0 and candidate["mean_ms"] <= 8
+                and candidate["active_steps"] > 0 and candidate["max_ms"] <= 8
                 and delta["comfort"] <= 0.25 * max(0, savings)
             )
             if result["passed"] and result["notebook_preview_parity_steps"] == 2016:
