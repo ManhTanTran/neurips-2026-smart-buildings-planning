@@ -9,7 +9,7 @@
     "committed": false,
     "dev_traces_at_check": 3
   },
-  "decision": "chờ phép kiểm tra CPU Kaggle-first",
+  "decision": "chờ điểm Kaggle",
   "worth_separate_submission": false,
   "comparison": {
     "id": "hbd_value_v3",
@@ -285,8 +285,11 @@
       "kaggle": {
         "public": null
       },
-      "packaged": null,
-      "decision": "chờ phép kiểm tra CPU Kaggle-first",
+      "packaged": {
+        "notebook": "kaggle_submission/v15d.ipynb",
+        "sha256": "bceafdd4e3afe44f5bfbe7c1fc98afb971b423e3ab6e18b4f1327899c857dacc"
+      },
+      "decision": "chờ điểm Kaggle",
       "worth_separate_submission": false,
       "synthetic": {
         "active_steps": 2016,
@@ -377,8 +380,79 @@
       "steps": 576,
       "seed": 72001
     },
-    "cpu": null,
-    "packaged": null,
+    "cpu": {
+      "case": "building_train_8/fairbanks_8",
+      "cases": 1,
+      "steps": 576,
+      "seed": 72001,
+      "base": {
+        "score": 0.009818777261090064,
+        "comfort": 1.1184769583394425e-06,
+        "energy": 0.002560415070987195,
+        "carbon": 0.0072572437316315115,
+        "initial_sha": "7965bc399c302eb2f0b495a43953d0ae001ad20eedacd82b6a15d78280ef770e",
+        "occupancy_sha": "ec0be02fe726c2979ccd8d6a2e90aec8995ccdbedd09ba5ce5fa09af5a242ee2",
+        "action_sha": "ce983950659e2c6c23ac7fdac908a924367536098002db1fe985d9faf666ac19",
+        "seconds": 30.490471099998103,
+        "active_steps": 0,
+        "guarded_steps": 0,
+        "ms_per_step": {
+          "mean": 1.721432638888889,
+          "p95": 3.6976999999999998,
+          "max": 7.5965
+        }
+      },
+      "candidate": {
+        "score": 0.009909421796995352,
+        "comfort": 7.308631628196356e-07,
+        "energy": 0.0025860354817622364,
+        "carbon": 0.007322655368908373,
+        "initial_sha": "7965bc399c302eb2f0b495a43953d0ae001ad20eedacd82b6a15d78280ef770e",
+        "occupancy_sha": "ec0be02fe726c2979ccd8d6a2e90aec8995ccdbedd09ba5ce5fa09af5a242ee2",
+        "action_sha": "7c7f95f8953ad7550bb3387fc0f26a6aca8ce7dea8eef8ba185076fdc06de38a",
+        "seconds": 27.44837550000375,
+        "active_steps": 576,
+        "guarded_steps": 0,
+        "ms_per_step": {
+          "mean": 1.9993812499999999,
+          "p95": 3.65945,
+          "max": 5.0761
+        }
+      },
+      "component_delta": {
+        "score": 9.0644535905288e-05,
+        "comfort": -3.8761379551980693e-07,
+        "energy": 2.5620410775041222e-05,
+        "carbon": 6.541163727686195e-05
+      },
+      "delta_pct": 0.9231753964365293,
+      "energy_carbon_savings": -9.103204805190317e-05,
+      "gates": {
+        "action_changes": true,
+        "active": true,
+        "comfort": true,
+        "runtime": true,
+        "no_fallback": true
+      },
+      "passed": true,
+      "base_notebook_sha256": "e363c0397bc3c79a691bb448d46334f045ab13b8088e081fedcbdccc3ec1ed9b",
+      "parity": {
+        "case": "building_train_8/fairbanks_8",
+        "seed": 52179,
+        "disabled_steps": 2016,
+        "notebook_steps": 2016,
+        "guarded_steps": 0,
+        "trace_sha256": "8fc8fb41c3c6e7090c09c8b84bc861301683a1ee2fcb04bc8d83ab559c8d6420"
+      },
+      "packaged": {
+        "notebook": "kaggle_submission/v15d.ipynb",
+        "sha256": "bceafdd4e3afe44f5bfbe7c1fc98afb971b423e3ab6e18b4f1327899c857dacc"
+      }
+    },
+    "packaged": {
+      "notebook": "kaggle_submission/v15d.ipynb",
+      "sha256": "bceafdd4e3afe44f5bfbe7c1fc98afb971b423e3ab6e18b4f1327899c857dacc"
+    },
     "score_thresholds": {
       "keep_max": 0.00939,
       "tie_range": [
