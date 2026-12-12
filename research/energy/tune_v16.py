@@ -12,6 +12,7 @@ import os
 from pathlib import Path
 import subprocess
 import sys
+import time
 
 from .generate_t6 import DATA, MANIFEST, ROOT, WINTER_STRIPS, file_sha, read_yaml, scenario_hashes, write_json
 
@@ -193,7 +194,12 @@ def run_one(job, base, params):
     from . import breakdown
     from research.occupancy.make_dataset import wait_for_memory
 
-    wait_for_memory(4 * 1024 ** 3)
+    while True:
+        wait_for_memory(4 * 1024 ** 3)
+        if other_simulators() < 3:
+            break
+        print("Chờ còn chỗ trong giới hạn ba tiến trình mô phỏng.", flush=True)
+        time.sleep(20)
     policy = type("V16Policy", (parent,), params) if params else parent
     breakdown.STARTER = starter_root()
     trace, metadata = breakdown.run(job.config, job.steps, job.seed, policy)
@@ -201,6 +207,22 @@ def run_one(job, base, params):
     return dict(case=job.case, climate=job.climate, steps=job.steps, seed=job.seed,
                 score=float(trace["score"].mean()), parts=parts,
                 **{key: metadata[key] for key in ("initial_sha", "action_sha", "occupancy_sha", "seconds")})
+
+
+def other_simulators():
+    # Đếm tiến trình Python thực thi, bỏ qua tiến trình chuyển tiếp của môi trường ảo.
+    script = r"""
+    $workers = @(Get-CimInstance Win32_Process | Where-Object {
+        $_.Name -match '^pythonw?([0-9.]*)\.exe$' -and $_.CommandLine -match '\S'
+    })
+    $workers | Where-Object {
+        $_.ProcessId -ne __PID__ -and $_.CommandLine -notmatch 'research\.energy\.tune_v16 (worker|fit)|research\.energy\.run_t6_train' -and
+        $_.CommandLine -match '(simulat|rollout|benchmark|evaluate|tune_|easy_split|research\.energy\.|research\.occupancy\.)' -and
+        $_.ProcessId -notin $workers.ParentProcessId
+    } | Measure-Object | Select-Object -ExpandProperty Count
+    """
+    command = script.replace("__PID__", str(os.getpid()))
+    return int(subprocess.check_output(["powershell.exe", "-NoProfile", "-Command", command], text=True).strip())
 
 
 def verify_cached(row, job, token):
