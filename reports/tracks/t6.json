@@ -3,7 +3,7 @@
   "folder": null,
   "parent": "v20",
   "change": "T6 · Tập tòa sinh thêm và CMA-ES lượt 3",
-  "description": "Đã chuẩn bị 27 tòa sinh và khởi động giai đoạn B trên hvac:v20. Lượt sàng đầu chờ đủ RAM.",
+  "description": "Đã hoàn tất 50 lượt sàng và khởi động CMA-ES trên hvac:v20 với hai thế hệ, bốn ứng viên mỗi thế hệ.",
   "screen": null,
   "dev": null,
   "pilot": null,
