@@ -40,3 +40,10 @@ Nguồn là danh sách bài nộp của tài khoản trên Kaggle. Giữ mô t�
 | v15d · RLS với prior hình học | 0.00946 | Loại lớp RLS |
 
 [V20](../../reports/versions/v20.md) dùng `v6_preflush`, tương đương notebook `v6_rule` đạt 0.00941, làm nền cho T6.
+
+## v21–v24: dò lại theo điểm thật trên simulator (13/12/2026)
+
+Simulator: seed 72001, 1440 bước mỗi ca. v23–v24 so với v22 trên 14 ca (8 ca dò + 6 ca giữ lại). Script ở `tools/sim_search/`.
+
+| Notebook | Thay đổi | Simulator | Điểm công khai |
+|---|---|---|---:|
