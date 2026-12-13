@@ -1,0 +1,279 @@
+{
+  "code_sha256": "a174beaed4a8be270cbde05ec30c641ce3e947b3b307faa806082116436a1ac8",
+  "groups": {
+    "cold": {
+      "anchor": {
+        "changes": [
+          -0.012724214400181899,
+          -0.013554449774757615,
+          -0.01001498615246832,
+          -0.004316100735052841
+        ],
+        "comfort_delta": 0.00010366961300142821,
+        "comfort_ratio": 0.10456107708763095,
+        "energy_carbon_saved": 0.0009914742262509824,
+        "label": "g01-02",
+        "objective": 0.023886251385410184,
+        "params": {
+          "BASE_MARGIN": 0.020360496932592592,
+          "DISTURBANCE_RATE": 0.8259445016524578,
+          "ELECTRIC_WEIGHT": 2.009121718601456,
+          "GAIN_RATE": 0.006650783533799746,
+          "HOT_WATER_ACTIVE": 337.9302208203466,
+          "LEAD_BASE_HOURS": 0.15637816981911082,
+          "LEAD_HOURS_PER_K": 0.10568562980518825,
+          "MARGIN_SIGMA": 2.3250934948652398,
+          "MASS_W_PER_M2K": 8.0
+        },
+        "qualified": true,
+        "score": 0.023886251385410184
+      },
+      "baseline": 0.02410820251478591,
+      "best": {
+        "changes": [
+          -0.018467316651282206,
+          -0.02336235015131105,
+          -0.023689136712111925,
+          -0.00828668143061817
+        ],
+        "comfort_delta": 0.00046482253217914097,
+        "comfort_ratio": 0.23095630714375828,
+        "energy_carbon_saved": 0.0020125994302888344,
+        "label": "cma-g03-10",
+        "objective": 0.02372125832881007,
+        "params": {
+          "BASE_MARGIN": 0.009434393476485295,
+          "DISTURBANCE_RATE": 0.9473527770852941,
+          "ELECTRIC_WEIGHT": 1.9418627872103407,
+          "GAIN_RATE": 0.008148271296275234,
+          "HOT_WATER_ACTIVE": 341.9885096871962,
+          "LEAD_BASE_HOURS": 0.06534876917561087,
+          "LEAD_HOURS_PER_K": 0.05444659886154676,
+          "MARGIN_SIGMA": 1.71140805599257,
+          "MASS_W_PER_M2K": 8.790778331053371
+        },
+        "qualified": true,
+        "score": 0.02372125832881007
+      },
+      "cases": [
+        "building_1014/fairbanks_1",
+        "building_1008/fairbanks_2",
+        "building_1021/fairbanks_2",
+        "building_1015/minneapolis_2"
+      ],
+      "checkpoint_sha256": "09a2319a02f2d0fb21395bf212d4f61af305f29944b875eb747d586d48e7b495",
+      "count": 54
+    },
+    "warm": {
+      "anchor": {
+        "changes": [
+          -0.02596487295250649,
+          -0.004007731694000816,
+          -0.03217884380935754,
+          -0.022227189287700733,
+          -0.0030942058326395294,
+          -0.009382717931423867,
+          -0.009391036516226858,
+          0.005978444090216639
+        ],
+        "comfort_delta": 0.00026010202847171875,
+        "comfort_ratio": 0.2860244774375867,
+        "energy_carbon_saved": 0.0009093698231770235,
+        "label": "MILD",
+        "objective": 0.00867382271810417,
+        "params": {
+          "BASE_MARGIN": 0.03352344075714655,
+          "DISTURBANCE_RATE": 0.9,
+          "ELECTRIC_WEIGHT": 2.166454871978498,
+          "EMPTY_CONFIRM_HOURS": 0.25,
+          "GAIN_RATE": 0.008392531360651647,
+          "LEAD_BASE_HOURS": 0.11728666154540417,
+          "LEAD_HOURS_PER_K": 0,
+          "MARGIN_SIGMA": 0,
+          "MASS_W_PER_M2K": 11.067091598692572
+        },
+        "qualified": true,
+        "score": 0.00867382271810417
+      },
+      "baseline": 0.008754981195822992,
+      "best": {
+        "changes": [
+          -0.05012114494622222,
+          -0.006852941177780236,
+          -0.03711515950394151,
+          -0.016463076652695308,
+          -0.007489794109467818,
+          -0.005790603981052689,
+          -0.007607255183700423,
+          -0.002182665398822281
+        ],
+        "comfort_delta": 8.329836698242477e-05,
+        "comfort_ratio": 0.08564179428813416,
+        "energy_carbon_saved": 0.0009726368728587687,
+        "label": "cma-g02-02",
+        "objective": 0.0086438138922146,
+        "params": {
+          "BASE_MARGIN": 0.026511129326726793,
+          "DISTURBANCE_RATE": 0.9721292610269775,
+          "ELECTRIC_WEIGHT": 1.75085608512819,
+          "EMPTY_CONFIRM_HOURS": 0.6103032670002781,
+          "GAIN_RATE": 0.007585060531330927,
+          "LEAD_BASE_HOURS": 0.059464389957423626,
+          "LEAD_HOURS_PER_K": 0.014207196533111251,
+          "MARGIN_SIGMA": 0.06399618456605909,
+          "MASS_W_PER_M2K": 8.975490602728518
+        },
+        "qualified": true,
+        "score": 0.0086438138922146
+      },
+      "cases": [
+        "building_1012/atlanta_3",
+        "building_1027/atlanta_6",
+        "building_1007/denver_3",
+        "building_1028/denver_7",
+        "building_1010/phoenix_3",
+        "building_1025/phoenix_5",
+        "building_1005/singapore_1",
+        "building_1018/singapore_4"
+      ],
+      "checkpoint_sha256": "79ba3605d8ab454ad3e0e2f7a274c910c6141c666198811e79343850675b2432",
+      "count": 44
+    }
+  },
+  "hashes": {
+    "T10": "dcc1b9a890eb266e0aabc4fb69a2a212f8e74d488feda08826b6f9c04ef4fc8a",
+    "T10+A": "22af9381d18f65ef62dacd1a7a1ff29dc9c954b301ed01e239bad0090d0680e9",
+    "v23a": "90a2219448aed6b928f701cded9af84ee320421e5c6daa21fbd50792e6a84d38"
+  },
+  "v23a_notebook_sha256": "c9ccdac6bf2820c5c60090684661b548231643944c6c503047f1e66bcb024d6c",
+  "variants": {
+    "T10": {
+      "cold": {
+        "BASE_MARGIN": 0.009434393476485295,
+        "DISTURBANCE_RATE": 0.9473527770852941,
+        "ELECTRIC_WEIGHT": 1.9418627872103407,
+        "GAIN_RATE": 0.008148271296275234,
+        "HOT_WATER_ACTIVE": 341.9885096871962,
+        "LEAD_BASE_HOURS": 0.06534876917561087,
+        "LEAD_HOURS_PER_K": 0.05444659886154676,
+        "MARGIN_SIGMA": 1.71140805599257,
+        "MASS_W_PER_M2K": 8.790778331053371
+      },
+      "warm": {
+        "BASE_MARGIN": 0.026511129326726793,
+        "DISTURBANCE_RATE": 0.9721292610269775,
+        "ELECTRIC_WEIGHT": 1.75085608512819,
+        "EMPTY_CONFIRM_HOURS": 0.6103032670002781,
+        "GAIN_RATE": 0.007585060531330927,
+        "LEAD_BASE_HOURS": 0.059464389957423626,
+        "LEAD_HOURS_PER_K": 0.014207196533111251,
+        "MARGIN_SIGMA": 0.06399618456605909,
+        "MASS_W_PER_M2K": 8.975490602728518
+      }
+    },
+    "T10+A": {
+      "cold": {
+        "BASE_MARGIN": 0.009434393476485295,
+        "COMFORT_W_PER_K": 34146.45207138393,
+        "DISTURBANCE_RATE": 0.9473527770852941,
+        "ELECTRIC_WEIGHT": 1.9418627872103407,
+        "EMPTY_CONFIRM_HOURS": 0.25,
+        "GAIN_RATE": 0.008148271296275234,
+        "GAIN_STEP_W_PER_M2": 6.289992966766509,
+        "HOT_WATER_ACTIVE": 341.9885096871962,
+        "HOT_WATER_BOOST": 350.0,
+        "HOT_WATER_IDLE": 313.5136189691242,
+        "LEAD_BASE_HOURS": 0.06534876917561087,
+        "LEAD_HOURS_PER_K": 0.05444659886154676,
+        "LEAD_MAX_HOURS": 3.0,
+        "LEAD_MIN_HOURS": 0.5,
+        "MARGIN_SIGMA": 1.71140805599257,
+        "MASS_RATE": 0.025952373733113678,
+        "MASS_W_PER_M2K": 8.790778331053371,
+        "MAX_MARGIN": 0.36608535682345944,
+        "OCC_RELEASE_COLD": 7.1495120412468705,
+        "OCC_RELEASE_WARM": 10.46399271245116,
+        "SETBACK_COLD": 13.196069061652349,
+        "SETBACK_WARM": 12.41439924287902,
+        "ZONE_J_PER_M2K": 3892.270160151098
+      },
+      "warm": {
+        "BASE_MARGIN": 0.026511129326726793,
+        "COMFORT_W_PER_K": 22267.832256011687,
+        "DISTURBANCE_RATE": 0.9721292610269775,
+        "ELECTRIC_WEIGHT": 1.75085608512819,
+        "EMPTY_CONFIRM_HOURS": 0.6103032670002781,
+        "GAIN_RATE": 0.007585060531330927,
+        "GAIN_STEP_W_PER_M2": 8.315128089838183,
+        "HOT_WATER_ACTIVE": 320.29590406739175,
+        "HOT_WATER_BOOST": 350.0,
+        "HOT_WATER_IDLE": 314.0788008954194,
+        "LEAD_BASE_HOURS": 0.059464389957423626,
+        "LEAD_HOURS_PER_K": 0.014207196533111251,
+        "LEAD_MAX_HOURS": 5.155940450426034,
+        "LEAD_MIN_HOURS": 0.8295463262533156,
+        "MARGIN_SIGMA": 0.06399618456605909,
+        "MASS_RATE": 0.023169262990708716,
+        "MASS_W_PER_M2K": 8.975490602728518,
+        "MAX_MARGIN": 0.491238045042086,
+        "OCC_RELEASE_COLD": 6.635192342922891,
+        "OCC_RELEASE_WARM": 9.460884594589265,
+        "SETBACK_COLD": 15.119873286803367,
+        "SETBACK_WARM": 11.084937298057588,
+        "ZONE_J_PER_M2K": 3703.086442223085
+      }
+    },
+    "v23a": {
+      "cold": {
+        "BASE_MARGIN": 0.0,
+        "COMFORT_W_PER_K": 34146.45207138393,
+        "DISTURBANCE_RATE": 0.8470960704817884,
+        "ELECTRIC_WEIGHT": 2.2324403158352517,
+        "EMPTY_CONFIRM_HOURS": 0.25,
+        "GAIN_RATE": 0.043431718316063114,
+        "GAIN_STEP_W_PER_M2": 6.289992966766509,
+        "HOT_WATER_ACTIVE": 319.85197276668424,
+        "HOT_WATER_BOOST": 350.0,
+        "HOT_WATER_IDLE": 313.5136189691242,
+        "LEAD_BASE_HOURS": 0.2,
+        "LEAD_HOURS_PER_K": 0.11,
+        "LEAD_MAX_HOURS": 3.0,
+        "LEAD_MIN_HOURS": 0.5,
+        "MARGIN_SIGMA": 1.3727398620470603,
+        "MASS_RATE": 0.025952373733113678,
+        "MASS_W_PER_M2K": 12.469445627915878,
+        "MAX_MARGIN": 0.36608535682345944,
+        "OCC_RELEASE_COLD": 7.1495120412468705,
+        "OCC_RELEASE_WARM": 10.46399271245116,
+        "SETBACK_COLD": 13.196069061652349,
+        "SETBACK_WARM": 12.41439924287902,
+        "ZONE_J_PER_M2K": 3892.270160151098
+      },
+      "warm": {
+        "BASE_MARGIN": 0.03352344075714655,
+        "COMFORT_W_PER_K": 22267.832256011687,
+        "DISTURBANCE_RATE": 0.9,
+        "ELECTRIC_WEIGHT": 2.166454871978498,
+        "EMPTY_CONFIRM_HOURS": 0.25,
+        "GAIN_RATE": 0.008392531360651647,
+        "GAIN_STEP_W_PER_M2": 8.315128089838183,
+        "HOT_WATER_ACTIVE": 320.29590406739175,
+        "HOT_WATER_BOOST": 350.0,
+        "HOT_WATER_IDLE": 314.0788008954194,
+        "LEAD_BASE_HOURS": 0.11728666154540417,
+        "LEAD_HOURS_PER_K": 0.0,
+        "LEAD_MAX_HOURS": 5.155940450426034,
+        "LEAD_MIN_HOURS": 0.8295463262533156,
+        "MARGIN_SIGMA": 0.0,
+        "MASS_RATE": 0.023169262990708716,
+        "MASS_W_PER_M2K": 11.067091598692572,
+        "MAX_MARGIN": 0.491238045042086,
+        "OCC_RELEASE_COLD": 6.635192342922891,
+        "OCC_RELEASE_WARM": 9.460884594589265,
+        "SETBACK_COLD": 15.119873286803367,
+        "SETBACK_WARM": 11.084937298057588,
+        "ZONE_J_PER_M2K": 3703.086442223085
+      }
+    }
+  }
+}
