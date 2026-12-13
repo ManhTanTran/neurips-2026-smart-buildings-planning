@@ -1,8 +1,8 @@
 {
-  "trang_thai": "Phiên 2 chạy lại K1 sau khi bổ sung trạng thái RNG đối lưu Numba",
-  "tran_giam_pct": null,
-  "muc_dat_duoc_pct": null,
-  "so_ca_da_do": 0,
+  "trang_thai": "K1 hoàn tất, đi tiếp bước 4 để kiểm tra bộ lập kế hoạch",
+  "tran_giam_pct": 0.7841765812565209,
+  "muc_dat_duoc_pct": 0.0,
+  "so_ca_da_do": 12,
   "so_ca_k1": 12,
   "so_toa_k1": 4,
   "so_dem_du_kien": 72,
@@ -16,8 +16,8 @@
   "notebook_sha256": "0c1121a04e8b0acd0d150d6afc4d4c198605df9fcd8b812ce52042f00c3b3132",
   "manifest_sha256": "8ab3636995433605d8545f5898251b7e2155d06c59e9e5e725b0de699483ae46",
   "gioi_han": [
-    "Chưa có đêm ghép cặp hợp lệ",
-    "Chưa chạy K2",
+    "Trần một đêm từ quỹ đạo M0",
+    "Chưa đo bộ lập kế hoạch hoặc vòng kín K2",
     "Thiếu Minneapolis",
     "Một seed người"
   ],
@@ -37,5 +37,57 @@
     "seed": 72001,
     "manifest_sha256": "20edbfaf062085c85207749817f7c76a679b56ae93c57f918c35b330de254c9e",
     "checkpoint_sha256": "eef8e065125237a01fa547c2c7a1f7f1ffbae212560388f82010f550df20ade1"
+  },
+  "k1": {
+    "status": "hoàn tất",
+    "rows": 432,
+    "completed_cases": 12,
+    "checks": {
+      "smoke": {
+        "steps": 4
+      },
+      "parity": {
+        "steps": 576
+      },
+      "fork_check": {
+        "action_sha": "3a2c17ecd31144218e207997ffce0942a2824aab88f44c4c14eea02957d4e004",
+        "score_sha": "2c95c0f633c5be3ab3519ea84ce125cfb7513f907ccc236a530cf8c045468683",
+        "occupancy_sha": "6e3514752bd16dcd2b0ab5215ea4087eb2fc5a617360d42ca1247ca8a2ae750b"
+      }
+    },
+    "seed": 72001,
+    "manifest_sha256": "8ab3636995433605d8545f5898251b7e2155d06c59e9e5e725b0de699483ae46",
+    "checkpoint_sha256": "67365e9ea5dd716896572ccfb265c23558afeef88a8b7d641ffe1322e6960cb4"
+  },
+  "phan_tich_24h": {
+    "ceiling_pct": 0.7841765812565209,
+    "fixed_level": 0,
+    "fixed_gain_pct": 0.0,
+    "gap_pp": 0.7841765812565209,
+    "recovery_oracle_pct": 0.33729118087099225,
+    "recovery_fixed_pct": 0.0,
+    "fixed_share": 0.0,
+    "all_fixed_pct": [
+      0.0,
+      -0.2405832429995209,
+      -0.17175897000909665,
+      -0.27431304087587755,
+      -1.5025670136176568,
+      -3.955949273926408
+    ],
+    "mix": [
+      57,
+      1,
+      1,
+      1,
+      7,
+      5
+    ]
+  },
+  "dau_ra_sha256": {
+    "t9_k1_checkpoint.zip": "67365e9ea5dd716896572ccfb265c23558afeef88a8b7d641ffe1322e6960cb4",
+    "t9_k1_result.json": "79c0020ef652592fd6b7d47bb6f187c6cdb1a2f08c967b8831b7ecddd929f764",
+    "t9_k1_traces.npz": "91c66f6993545f2debc066265bce131f19ae14fe4d527aa86bc46e2d90308ddb",
+    "t9_nights.csv": "34eaebad9679a92c48a7230e04e2f64f7b2823aea1fb69658c0d62f6f59140ff"
   }
 }
