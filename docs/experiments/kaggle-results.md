@@ -47,3 +47,4 @@ Simulator: seed 72001, 1440 bước mỗi ca. v23–v24 so với v22 trên 14 ca
 
 | Notebook | Thay đổi | Simulator | Điểm công khai |
 |---|---|---|---:|
+| `v21_submission.ipynb` | v12 + lưới áp suất quạt 17 mức + trọng số điện/gas theo giờ | −0.065% so với v12 (6 ca) | chưa nộp |
