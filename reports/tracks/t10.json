@@ -1,0 +1,393 @@
+{
+  "conclusion": "Đi tiếp K1 trên Kaggle. Chưa có mức giảm đo được trên 12 ca dò và 11 ca để dành.",
+  "k1_improvement": null,
+  "k2_improvement": null,
+  "selected": null,
+  "limits": "Nhóm lạnh dò trên ba dải thời tiết. Hai dải lặp ở tòa để dành khác, chỉ minneapolis_3 mới. T6 từng chọn g01-02 với building_1017 và building_1011, nên hai ca đó không độc lập cho điểm neo này.",
+  "files": {
+    "t10_input.zip": "10189cb6da7ea25d249761b38000ed54fcc9a299d6ab456245f1e950a4cc1f11",
+    "t10_cold.ipynb": "9374e47b3c63a2af820449ac5a3261f2e8010e2ed0e11d2082572783d3b06984",
+    "t10_warm.ipynb": "7cdd1906552b372c4cd83cc34ecc9b21c5a573d5c6ae84c57b94cb480ec4bab5"
+  },
+  "weather": [
+    {
+      "case": "building_1012/atlanta_3",
+      "stage": "K1",
+      "group": "warm",
+      "cold_steps": 0,
+      "steps": 2016
+    },
+    {
+      "case": "building_1027/atlanta_6",
+      "stage": "K1",
+      "group": "warm",
+      "cold_steps": 0,
+      "steps": 2016
+    },
+    {
+      "case": "building_1007/denver_3",
+      "stage": "K1",
+      "group": "warm",
+      "cold_steps": 0,
+      "steps": 2016
+    },
+    {
+      "case": "building_1028/denver_7",
+      "stage": "K1",
+      "group": "warm",
+      "cold_steps": 0,
+      "steps": 2016
+    },
+    {
+      "case": "building_1010/phoenix_3",
+      "stage": "K1",
+      "group": "warm",
+      "cold_steps": 0,
+      "steps": 2016
+    },
+    {
+      "case": "building_1025/phoenix_5",
+      "stage": "K1",
+      "group": "warm",
+      "cold_steps": 0,
+      "steps": 2016
+    },
+    {
+      "case": "building_1005/singapore_1",
+      "stage": "K1",
+      "group": "warm",
+      "cold_steps": 0,
+      "steps": 2016
+    },
+    {
+      "case": "building_1018/singapore_4",
+      "stage": "K1",
+      "group": "warm",
+      "cold_steps": 0,
+      "steps": 2016
+    },
+    {
+      "case": "building_1000/atlanta_1",
+      "stage": "K2",
+      "group": "warm",
+      "cold_steps": 0,
+      "steps": 2016
+    },
+    {
+      "case": "building_1019/atlanta_5",
+      "stage": "K2",
+      "group": "warm",
+      "cold_steps": 0,
+      "steps": 2016
+    },
+    {
+      "case": "building_1001/denver_2",
+      "stage": "K2",
+      "group": "warm",
+      "cold_steps": 0,
+      "steps": 2016
+    },
+    {
+      "case": "building_1020/denver_6",
+      "stage": "K2",
+      "group": "warm",
+      "cold_steps": 0,
+      "steps": 2016
+    },
+    {
+      "case": "building_1004/phoenix_1",
+      "stage": "K2",
+      "group": "warm",
+      "cold_steps": 0,
+      "steps": 2016
+    },
+    {
+      "case": "building_1017/phoenix_4",
+      "stage": "K2",
+      "group": "warm",
+      "cold_steps": 0,
+      "steps": 2016
+    },
+    {
+      "case": "building_1011/singapore_3",
+      "stage": "K2",
+      "group": "warm",
+      "cold_steps": 0,
+      "steps": 2016
+    },
+    {
+      "case": "building_1026/singapore_6",
+      "stage": "K2",
+      "group": "warm",
+      "cold_steps": 0,
+      "steps": 2016
+    },
+    {
+      "case": "building_1014/fairbanks_1",
+      "stage": "K1",
+      "group": "cold",
+      "cold_steps": 1470,
+      "steps": 2016
+    },
+    {
+      "case": "building_1008/fairbanks_2",
+      "stage": "K1",
+      "group": "cold",
+      "cold_steps": 2016,
+      "steps": 2016
+    },
+    {
+      "case": "building_1021/fairbanks_2",
+      "stage": "K1",
+      "group": "cold",
+      "cold_steps": 2016,
+      "steps": 2016
+    },
+    {
+      "case": "building_1015/minneapolis_2",
+      "stage": "K1",
+      "group": "cold",
+      "cold_steps": 1437,
+      "steps": 2016
+    },
+    {
+      "case": "building_1002/fairbanks_1",
+      "stage": "K2",
+      "group": "cold",
+      "cold_steps": 1470,
+      "steps": 2016
+    },
+    {
+      "case": "building_1003/minneapolis_2",
+      "stage": "K2",
+      "group": "cold",
+      "cold_steps": 1437,
+      "steps": 2016
+    },
+    {
+      "case": "building_1009/minneapolis_3",
+      "stage": "K2",
+      "group": "cold",
+      "cold_steps": 0,
+      "steps": 2016
+    }
+  ],
+  "constants": {
+    "BASE_MARGIN": {
+      "v6": 0.03749675050178289,
+      "g01-02": 0.020360496932592592,
+      "MILD": 0.03352344075714655,
+      "COLD": 0.0
+    },
+    "COMFORT_W_PER_K": {
+      "v6": 42786.81528636031,
+      "g01-02": 35237.090026117505,
+      "MILD": 22267.832256011687,
+      "COLD": 34146.45207138393
+    },
+    "DISTURBANCE_RATE": {
+      "v6": 0.780503415229358,
+      "g01-02": 0.8259445016524578,
+      "MILD": 0.9,
+      "COLD": 0.8470960704817884
+    },
+    "ELECTRIC_WEIGHT": {
+      "v6": 1.5825768612478515,
+      "g01-02": 2.009121718601456,
+      "MILD": 2.166454871978498,
+      "COLD": 2.2324403158352517
+    },
+    "EMPTY_CONFIRM_HOURS": {
+      "v6": 1.2083442896826972,
+      "g01-02": 1.2083442896826972,
+      "MILD": 0.25,
+      "COLD": 0.25
+    },
+    "GAIN_RATE": {
+      "v6": 0.015020269854333,
+      "g01-02": 0.006650783533799746,
+      "MILD": 0.008392531360651647,
+      "COLD": 0.043431718316063114
+    },
+    "GAIN_STEP_W_PER_M2": {
+      "v6": 8.0,
+      "g01-02": 8.0,
+      "MILD": 8.315128089838183,
+      "COLD": 6.289992966766509
+    },
+    "HOT_WATER_ACTIVE": {
+      "v6": 337.9302208203466,
+      "g01-02": 337.9302208203466,
+      "MILD": 320.29590406739175,
+      "COLD": 319.85197276668424
+    },
+    "HOT_WATER_BOOST": {
+      "v6": 349.96748274161683,
+      "g01-02": 349.96748274161683,
+      "MILD": 350.0,
+      "COLD": 350.0
+    },
+    "HOT_WATER_IDLE": {
+      "v6": 310.9484454248185,
+      "g01-02": 310.9484454248185,
+      "MILD": 314.0788008954194,
+      "COLD": 313.5136189691242
+    },
+    "LEAD_BASE_HOURS": {
+      "v6": 0.29223509357598043,
+      "g01-02": 0.15637816981911082,
+      "MILD": 0.11728666154540417,
+      "COLD": 0.2
+    },
+    "LEAD_HOURS_PER_K": {
+      "v6": 0.1311468286247353,
+      "g01-02": 0.10568562980518825,
+      "MILD": 0.0,
+      "COLD": 0.11
+    },
+    "LEAD_MAX_HOURS": {
+      "v6": 2.994886050601983,
+      "g01-02": 2.994886050601983,
+      "MILD": 5.155940450426034,
+      "COLD": 3.0
+    },
+    "LEAD_MIN_HOURS": {
+      "v6": 0.5,
+      "g01-02": 0.5,
+      "MILD": 0.8295463262533156,
+      "COLD": 0.5
+    },
+    "MARGIN_SIGMA": {
+      "v6": 2.362352914002523,
+      "g01-02": 2.3250934948652398,
+      "MILD": 0.0,
+      "COLD": 1.3727398620470603
+    },
+    "MASS_RATE": {
+      "v6": 0.022,
+      "g01-02": 0.022,
+      "MILD": 0.023169262990708716,
+      "COLD": 0.025952373733113678
+    },
+    "MASS_W_PER_M2K": {
+      "v6": 8.0,
+      "g01-02": 8.0,
+      "MILD": 11.067091598692572,
+      "COLD": 12.469445627915878
+    },
+    "MAX_MARGIN": {
+      "v6": 0.5,
+      "g01-02": 0.5,
+      "MILD": 0.491238045042086,
+      "COLD": 0.36608535682345944
+    },
+    "OCC_RELEASE_COLD": {
+      "v6": 2.972220937637796,
+      "g01-02": 2.972220937637796,
+      "MILD": 6.635192342922891,
+      "COLD": 7.1495120412468705
+    },
+    "OCC_RELEASE_WARM": {
+      "v6": 11.998952267858238,
+      "g01-02": 11.998952267858238,
+      "MILD": 9.460884594589265,
+      "COLD": 10.46399271245116
+    },
+    "SETBACK_COLD": {
+      "v6": 12.0,
+      "g01-02": 12.0,
+      "MILD": 15.119873286803367,
+      "COLD": 13.196069061652349
+    },
+    "SETBACK_WARM": {
+      "v6": 10.0,
+      "g01-02": 10.0,
+      "MILD": 11.084937298057588,
+      "COLD": 12.41439924287902
+    },
+    "ZONE_J_PER_M2K": {
+      "v6": 3620.0,
+      "g01-02": 3620.0,
+      "MILD": 3703.086442223085,
+      "COLD": 3892.270160151098
+    }
+  },
+  "bounds": {
+    "warm": {
+      "BASE_MARGIN": [
+        0,
+        0.1
+      ],
+      "MARGIN_SIGMA": [
+        0,
+        4
+      ],
+      "ELECTRIC_WEIGHT": [
+        1,
+        3.5
+      ],
+      "GAIN_RATE": [
+        0.003,
+        0.06
+      ],
+      "DISTURBANCE_RATE": [
+        0.5,
+        0.98
+      ],
+      "LEAD_BASE_HOURS": [
+        0.05,
+        0.75
+      ],
+      "LEAD_HOURS_PER_K": [
+        0,
+        0.22
+      ],
+      "MASS_W_PER_M2K": [
+        5,
+        18
+      ],
+      "EMPTY_CONFIRM_HOURS": [
+        0.25,
+        1.5
+      ]
+    },
+    "cold": {
+      "BASE_MARGIN": [
+        0,
+        0.1
+      ],
+      "MARGIN_SIGMA": [
+        0,
+        4
+      ],
+      "ELECTRIC_WEIGHT": [
+        1,
+        3.5
+      ],
+      "GAIN_RATE": [
+        0.003,
+        0.06
+      ],
+      "DISTURBANCE_RATE": [
+        0.5,
+        0.98
+      ],
+      "LEAD_BASE_HOURS": [
+        0.05,
+        0.75
+      ],
+      "LEAD_HOURS_PER_K": [
+        0,
+        0.22
+      ],
+      "MASS_W_PER_M2K": [
+        5,
+        18
+      ],
+      "HOT_WATER_ACTIVE": [
+        312,
+        342
+      ]
+    }
+  }
+}
