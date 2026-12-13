@@ -1,0 +1,23 @@
+{
+  "trang_thai": "Đã đóng gói K1, chờ kết quả Kaggle",
+  "tran_giam_pct": null,
+  "muc_dat_duoc_pct": null,
+  "so_ca_da_do": 0,
+  "so_ca_k1": 12,
+  "so_toa_k1": 4,
+  "so_dem_du_kien": 72,
+  "so_dong_du_kien": 432,
+  "seed": 72001,
+  "baseline": "v6_preflush",
+  "kaggle_v6": 0.00941,
+  "base_commit": "da778c9",
+  "kiem_thu_gia_dat": 13,
+  "zip_sha256": "000b2c9197a42fefbdca89d05ddcd35d58cc2587e251915cef32a6acd191494f",
+  "notebook_sha256": "5d66b50fb64ee22e8332cecb43d41e665bcd904e1a5512a14e375c902351b0b7",
+  "manifest_sha256": "e45f35230b51bd4a07171feee5818e896604cb7b8f41cd147b4bf78bef141ea2",
+  "gioi_han": [
+    "Chưa đo simulator K1 hoặc K2",
+    "Thiếu Minneapolis",
+    "Một seed người"
+  ]
+}
