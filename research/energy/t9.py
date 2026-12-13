@@ -182,11 +182,16 @@ class Window:
 
 
 def fork_window(sim, level, path):
+    # Đối lưu dùng np.random bên trong @njit. Numba khởi tạo lại RNG của
+    # luồng con sau fork, độc lập với cả random và np.random của Python.
+    from numba import _helperlib
     state = random.getstate()
+    convection_state = _helperlib.rnd_get_state(_helperlib.rnd_get_np_state_ptr())
     pid = os.fork()
     if pid == 0:
         try:
             random.setstate(state)
+            _helperlib.rnd_set_state(_helperlib.rnd_get_np_state_ptr(), convection_state)
             window = Window()
             for i in range(420):
                 sim.policy.level = level if i < 132 else 0
@@ -240,7 +245,8 @@ def run_case(case, check=False):
                 raise ValueError(f"occupancy_sha khác ở {case}, bước {start}.")
             if check:
                 if any(base[k] != branches["0"][k] for k in ("action_sha", "score_sha")):
-                    raise ValueError("Nhánh M0 khác quỹ đạo chính.")
+                    different = [k for k in ("action_sha", "score_sha") if base[k] != branches["0"][k]]
+                    raise ValueError(f"Nhánh M0 khác quỹ đạo chính ở {case}, bước {start}: {different}.")
                 save(RUN / "fork_check.json", {k: base[k] for k in ("action_sha", "score_sha", "occupancy_sha")})
             else:
                 branches["0"] = base

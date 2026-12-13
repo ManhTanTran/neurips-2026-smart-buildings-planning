@@ -1,5 +1,5 @@
 {
-  "trang_thai": "Dừng K1 tại kiểm tra fork M0 trên Kaggle",
+  "trang_thai": "Phiên 2 chạy lại K1 sau khi bổ sung trạng thái RNG đối lưu Numba",
   "tran_giam_pct": null,
   "muc_dat_duoc_pct": null,
   "so_ca_da_do": 0,
@@ -12,17 +12,17 @@
   "kaggle_v6": 0.00941,
   "base_commit": "da778c9",
   "kiem_thu_gia_dat": 13,
-  "zip_sha256": "098e65cd61f18d9e453961ea413680632b982cc661ca4d8f948d10fa64f3c957",
-  "notebook_sha256": "e2edddc8899451d05ab01987be4d1d6ee787ab231ca25be825f4bd96f7a5f599",
-  "manifest_sha256": "20edbfaf062085c85207749817f7c76a679b56ae93c57f918c35b330de254c9e",
+  "zip_sha256": "a6e136dab3fe766e420023f850e8b7603d08eef611e46a5f39a9ac9622e3e8c1",
+  "notebook_sha256": "0c1121a04e8b0acd0d150d6afc4d4c198605df9fcd8b812ce52042f00c3b3132",
+  "manifest_sha256": "8ab3636995433605d8545f5898251b7e2155d06c59e9e5e725b0de699483ae46",
   "gioi_han": [
     "Chưa có đêm ghép cặp hợp lệ",
     "Chưa chạy K2",
     "Thiếu Minneapolis",
     "Một seed người"
   ],
-  "kaggle_run": "https://www.kaggle.com/code/tantranmanh/t9-night-storage-k1/versions/1",
-  "k1": {
+  "kaggle_run": "https://www.kaggle.com/code/tantranmanh/t9-night-storage-k1/versions/2",
+  "k1_v1": {
     "status": "lỗi: Lượt ('fork', 'building_train_1/atlanta_2') thất bại: {\"reason\": \"Nhánh M0 khác quỹ đạo chính.\", \"task\": [\"fork\", \"building_train_1/atlanta_2\"]}",
     "rows": 0,
     "completed_cases": 0,
