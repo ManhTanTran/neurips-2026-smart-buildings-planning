@@ -3,22 +3,47 @@
   "folder": null,
   "parent": "v20",
   "change": "T6 · Tập tòa sinh thêm và CMA-ES lượt 3",
-  "description": "Đã hoàn tất 50 lượt sàng và khởi động CMA-ES trên hvac:v20 với hai thế hệ, bốn ứng viên mỗi thế hệ.",
+  "description": "Đã hoàn tất 50 lượt sàng và dừng CMA-ES trên hvac:v20 ở 166/180 lượt train theo yêu cầu.",
   "screen": null,
   "dev": null,
   "pilot": null,
   "parity": null,
   "packaged": null,
-  "kaggle": null,
-  "decision": "đang chạy giai đoạn B",
+  "kaggle": {
+    "public": 0.00936,
+    "candidate": "g01-02",
+    "source": "Điểm bài đã nộp do chủ dự án cung cấp",
+    "comparison": {
+      "candidate": "v23a",
+      "public": 0.00931,
+      "delta": 0.00005
+    }
+  },
+  "decision": "dừng T6",
   "report": "reports/tracks/t6.md",
-  "decision_reason": "Đã xác minh 14 biên nhận dev của v6_preflush. Chưa có ứng viên khóa hoặc điểm fast_6/dev_14.",
+  "decision_reason": "Dừng theo yêu cầu. g01-02 có điểm train thấp nhất trong các cấu hình chấm đủ nhưng vi phạm tiện nghi 4/20 lượt. Điểm Kaggle do chủ dự án cung cấp kém v23a. Chưa khóa ứng viên cục bộ, chưa chấm fast_6 hoặc dev_14.",
   "results_from": {
     "synthetic_manifest": "reports/tracks/t6_synthetic_manifest.json",
     "synthetic_sha256": "826585a092ba65251d9dad412ba5a4b4c7b4ea8ce773d60e5b57a9cece487c2e",
     "generated_buildings": 27,
     "train_cases": 10,
     "steps": 2304,
+    "completed_train_steps_per_run": 2016,
+    "completed_train_runs": 166,
+    "planned_train_runs": 180,
+    "completed_candidates": 7,
+    "interrupted_candidate": {
+      "label": "g02-04",
+      "completed_runs": 6,
+      "planned_runs": 20
+    },
+    "best_complete_raw_train_candidate": {
+      "label": "g01-02",
+      "score": 0.0145785855,
+      "baseline_score": 0.0146894057,
+      "delta_pct": -0.754423,
+      "comfort_violations": 4
+    },
     "occupancy_seeds": [
       73001,
       73002
