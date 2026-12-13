@@ -12,9 +12,9 @@
   "kaggle_v6": 0.00941,
   "base_commit": "da778c9",
   "kiem_thu_gia_dat": 13,
-  "zip_sha256": "000b2c9197a42fefbdca89d05ddcd35d58cc2587e251915cef32a6acd191494f",
-  "notebook_sha256": "5d66b50fb64ee22e8332cecb43d41e665bcd904e1a5512a14e375c902351b0b7",
-  "manifest_sha256": "e45f35230b51bd4a07171feee5818e896604cb7b8f41cd147b4bf78bef141ea2",
+  "zip_sha256": "098e65cd61f18d9e453961ea413680632b982cc661ca4d8f948d10fa64f3c957",
+  "notebook_sha256": "e2edddc8899451d05ab01987be4d1d6ee787ab231ca25be825f4bd96f7a5f599",
+  "manifest_sha256": "20edbfaf062085c85207749817f7c76a679b56ae93c57f918c35b330de254c9e",
   "gioi_han": [
     "Chưa đo simulator K1 hoặc K2",
     "Thiếu Minneapolis",
