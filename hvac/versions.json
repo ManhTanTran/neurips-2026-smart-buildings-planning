@@ -1900,8 +1900,8 @@
       },
       "kaggle": {
         "submission_id": 59853340,
-        "status": "PENDING",
-        "public": null,
+        "status": "COMPLETE",
+        "public": 0.00935,
         "notebook": null,
         "sha256": null,
         "source": "reports/refactor/dot1.md",
@@ -2403,8 +2403,8 @@
       "change": "A",
       "kaggle": {
         "submission_id": 59854779,
-        "status": "PENDING",
-        "public": null,
+        "status": "COMPLETE",
+        "public": 0.00934,
         "notebook": "kaggle_submission/v23c/A.ipynb",
         "sha256": "5bc25e01178105ea6bf28f8c4229785af083080090899c6a63f260f0d4421890",
         "source": "reports/v23c/kaggle.csv"

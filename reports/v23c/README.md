@@ -9,11 +9,11 @@ Mốc [v23c g01-02](../../docs/FLOW.md) có điểm public **0,00936**. Điểm 
 <!-- scores:start -->
 | Bản | Mã bài nộp | Trạng thái | Điểm public | Δ so với v23c |
 |---|---|---|---:|---:|
-| [A](https://www.kaggle.com/code/tantranmanh/v23c-a-dev14/versions/1) | 59854779 | PENDING | — | — |
+| [A](https://www.kaggle.com/code/tantranmanh/v23c-a-dev14/versions/1) | 59854779 | COMPLETE | 0,00934 | -0,2137% |
 | [D1](https://www.kaggle.com/code/tantranmanh/v23c-d1-dev14/versions/1) | 59847507 | COMPLETE | 0,00935 | -0,1068% |
 <!-- scores:end -->
 
-**D1** đạt 0,00935 trên Kaggle, thấp hơn 0,00001 (0,1068%) so với v23c theo điểm public hiển thị. Trên dev_14, D1 giảm 0,0660% so với cùng bản nền. Hai tập chấm khác nhau nên chỉ có thể kết luận mức thay đổi cùng chiều.
+**A đạt 0,00934**, bằng điểm public hiển thị của v23c + T11. So với v23c, A giảm 0,2137% và D1 giảm 0,1068% trên Kaggle. Trên dev_14, mức giảm tương ứng là 1,3878% và 0,0660%. A dẫn trước D1 trên cả hai tập, nhưng khoảng cách trên Kaggle chỉ là 0,00001.
 
 [Danh sách bài nộp](https://www.kaggle.com/competitions/neurips-2026-smart-buildings/submissions) · [Dữ liệu đối chiếu](kaggle.csv) · [Notebook A](../../kaggle_submission/v23c/A.ipynb) · [Notebook D1](../../kaggle_submission/v23c/D1.ipynb)
 

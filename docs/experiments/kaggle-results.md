@@ -21,7 +21,7 @@ Kế thừa nghĩa là dùng lại điểm của nền đã đối chiếu. Mộ
 | `v9` | v3 | HVAC | Áp suất quạt trung gian | 59625098 | COMPLETE | 0.00943 | Bảng gốc bên dưới |
 | `v20` | v6 | HVAC | Chốt v6_preflush làm nền cho CMA-ES lượt 3 | — | Chưa có điểm | — | [Nguồn](../../reports/versions/v20.md) |
 | `v23c` | v6 | T6 | v23c · 8 hằng số g01-02 | — | COMPLETE | 0.00936 | [Nguồn](../../reports/tracks/t6.json) |
-| `v23d` | v6 | T10 | v23d H2 · ngưỡng −5 °C, trễ 4 K | 59853340 | PENDING | — | [Nguồn](../../reports/refactor/dot1.md) |
+| `v23d` | v6 | T10 | v23d H2 · ngưỡng −5 °C, trễ 4 K | 59853340 | COMPLETE | 0.00935 | [Nguồn](../../reports/refactor/dot1.md) |
 | `v6_t11` | v6 | T11 | v6 + T11 1,5 K · hồi phục | — | Chưa có điểm | — | [Nguồn](../../reports/tracks/t11_recovery.md) |
 | `v23c_t11` | v23c | T11 | v23c + T11 1,5 K | 59840485 | COMPLETE | 0.00934 | [Nguồn](../../reports/refactor/dot1.md) |
 | `v23d_t11` | v23d | T10 + T11 | v23d + T11 1,5 K | — | PENDING | — | [Nguồn](../../reports/tracks/t10_k2p2t11.json) |
@@ -36,7 +36,7 @@ Kế thừa nghĩa là dùng lại điểm của nền đã đối chiếu. Mộ
 | `v22` | v6 | T9 | Chọn mức trữ lạnh ban đêm | — | Nghiên cứu | — | [Nguồn](../../reports/tracks/t9.md) |
 | `v24` | v6 | T10 | Khung đổi bộ, cần truyền tham số khi dò | — | Nghiên cứu | — | [Nguồn](../../reports/tracks/t10.md) |
 | `t11_occupancy` | v6 | T11 | Thử nới biên nóng 0,5 K | — | Nghiên cứu | — | [Nguồn](../../reports/tracks/t11_occupancy.md) |
-| `v23c_A` | v23c | dev14 | A | 59854779 | PENDING | — | [Nguồn](../../reports/v23c/kaggle.csv) |
+| `v23c_A` | v23c | dev14 | A | 59854779 | COMPLETE | 0.00934 | [Nguồn](../../reports/v23c/kaggle.csv) |
 | `v23c_D1` | v23c | dev14 | D1 | 59847507 | COMPLETE | 0.00935 | [Nguồn](../../reports/v23c/kaggle.csv) |
 | `early15` | v23c | T14.1 | Early15 | 59849789 | PENDING | — | [Nguồn](../../reports/t14/README.md) |
 | `v6ML` | v3 | Pilot | Học thời điểm xả gió | 59612270 | COMPLETE | 0.00941 | Bảng gốc bên dưới |

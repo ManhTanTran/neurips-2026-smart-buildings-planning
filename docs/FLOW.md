@@ -9,7 +9,7 @@ Cập nhật 14/12/2026. Điểm Kaggle càng thấp càng tốt.
 - **Bản chính là v23c + T11 1,5 K.** Với bài 59840485, **0.00934** là điểm tốt nhất trong các bản dùng hằng số do nhóm dò.
 - Các bài thử với hằng số bên ngoài không nằm trong sổ này.
 - Điểm thay đổi −6,7% so với Hot Loop (0.01001).
-- Trong 40 thử nghiệm, có 20 đã kết luận hòa, loại hoặc dừng, 3 bài chờ điểm có mã nộp.
+- Trong 40 thử nghiệm, có 20 đã kết luận hòa, loại hoặc dừng, 1 bài chờ điểm có mã nộp.
 - PENDING khi chưa có mã bài chỉ ghi nhận thiếu điểm công khai. K2 là phép đo nội bộ.
 - [Đối chiếu tập chấm và SHA-256](VERSIONS.md) · [Báo cáo T1–T15](../reports/tracks/README.md)
 
@@ -62,11 +62,11 @@ flowchart LR
   T11["<b>T11</b> · Đo trần tính trước 1–3 giờ"]:::thieu
   v6_t11["<b>v6_t11</b> · v6 + T11 1,5 K"]:::dung
   v23c_t11["<b>v23c_t11</b> · v23c + T11 1,5 K<br/>0.00934"]:::nen
-  v23d["<b>v23d</b> · H2 · v23c ấm và T10 lạnh<br/>PENDING"]:::cho_diem
+  v23d["<b>v23d</b> · H2 · v23c ấm và T10 lạnh<br/>0.00935"]:::moc
   v23d_t11["<b>v23d_t11</b> · v23d + T11 1,5 K<br/>PENDING"]:::thieu_diem
   t12_p1["<b>t12_p1</b> · T12 · Dự phòng hồi nhiệt"]:::dung
   v23c_t13_n2["<b>v23c_t13_n2</b> · T13 · N2 theo phòng<br/>0.00937"]:::dung
-  v23c_A["<b>v23c_A</b> · A · Làm mát sớm<br/>PENDING"]:::cho_diem
+  v23c_A["<b>v23c_A</b> · A · Làm mát sớm<br/>0.00934"]:::moc
   v23c_D1["<b>v23c_D1</b> · D1 · Biên theo giờ<br/>0.00935"]:::moc
   early15["<b>early15</b> · Early15 · T14.1<br/>PENDING"]:::cho_diem
   T14["<b>T14</b> · T14 · Lịch khởi động"]:::dung
@@ -207,7 +207,7 @@ Các mốc theo thứ tự trình bày, chỉ lấy điểm công khai đã xác
 | **T6** · CMA-ES lượt 3 | Dò 8 tham số trên 10 kịch bản, 2 seed | v6 | — | — | — | Mốc cũ | Dừng sau 166/180 lượt, dùng g01-02 cho v23c | [Báo cáo](../reports/tracks/t6.md) |
 | **v23c** · Bộ g01-02 của T6 | Thay 8 hằng số của v6 | T6 | Train có trọng số −0.754% so với v20 · Dev 0.009040629 (mốc) | 0.00936 | — | Mốc cũ | Bộ ấm của H2 và nền của T11. Vượt ngưỡng tiện nghi 4/20 lượt train | [Báo cáo](../reports/tracks/t6.md) |
 | **T10** · Dò riêng bộ ấm và bộ lạnh | CMA-ES song song, mỗi nhóm thời tiết 9 tham số | v6 | — | — | — | Mốc cũ | Chỉ bộ lạnh từ T10 đi vào H2 | [Báo cáo](../reports/tracks/t10.md) |
-| **v23d** · H2 · v23c ấm và T10 lạnh | Đổi bộ quanh −5 °C, vùng trễ 4 K | T10 | K2 · 11 ca × 7 ngày, 0.01023318, −0.983% so với v6, đạt 5/5 | PENDING | 59853340 | Chờ điểm Kaggle | Bộ lạnh T10 và bộ ấm g01-02. Tệp nộp chưa xác định | [Báo cáo](../reports/tracks/t10_k2p2.md) |
+| **v23d** · H2 · v23c ấm và T10 lạnh | Đổi bộ quanh −5 °C, vùng trễ 4 K | T10 | K2 · 11 ca × 7 ngày, 0.01023318, −0.983% so với v6, đạt 5/5 | 0.00935 | 59853340 | Mốc cũ | Bộ lạnh T10 và bộ ấm g01-02. Tệp nộp chưa xác định | [Báo cáo](../reports/tracks/t10_k2p2.md) |
 
 ### Hồi nhiệt
 
@@ -219,7 +219,7 @@ Các mốc theo thứ tự trình bày, chỉ lấy điểm công khai đã xác
 
 | Bản | Ý tưởng | Nhánh gốc | Kết quả nội bộ | Kaggle public | Mã bài | Trạng thái | Kết luận | Nguồn |
 |---|---|---|---|---:|---|---|---|---|
-| **v23c_A** · A · Làm mát sớm | Thích ứng với tốc độ hạ nhiệt | v23c | Train −0.046% so với v23c · Dev −1.388% so với v23c | PENDING | 59854779 | Chờ điểm Kaggle | Dẫn đầu dev_14, một ca vượt ngưỡng tiện nghi | [Báo cáo](../reports/v23c/README.md) |
+| **v23c_A** · A · Làm mát sớm | Thích ứng với tốc độ hạ nhiệt | v23c | Train −0.046% so với v23c · Dev −1.388% so với v23c | 0.00934 | 59854779 | Mốc cũ | Dẫn đầu dev_14, một ca vượt ngưỡng tiện nghi | [Báo cáo](../reports/v23c/README.md) |
 | **v23c_D1** · D1 · Biên theo giờ | Đổi biên làm mát theo giờ | v23c | Train −0.062% so với v23c · Dev −0.066% so với v23c | 0.00935 | 59847507 | Mốc cũ | Qua ngưỡng tiện nghi trên 14 ca dev | [Báo cáo](../reports/v23c/README.md) |
 | **early15** · Early15 · T14.1 | Khởi động sớm 15 phút | v23c | Train −0.021% so với v23c | PENDING | 59849789 | Chờ điểm Kaggle | Đo riêng với phiên học lịch T14.2 | [Báo cáo](../reports/tracks/t14_1.md) |
 

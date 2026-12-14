@@ -19,6 +19,8 @@ Dự án xây bộ điều khiển HVAC để giữ tiện nghi trong khi giảm
 | Phiên bản | Điểm public ↓ | Δ so với v6 | Bản nền | Mã bài |
 |:---|---:|---:|:---|---:|
 | **[v23c + T11 1,5 K](kaggle_submission/t11_v23c_1p5k.ipynb)** | **0.00934** | −0.744% | v23c | 59840485 |
+| **[v23c + A](kaggle_submission/v23c/A.ipynb)** | **0.00934** | −0.744% | v23c | 59854779 |
+| v23d H2 | 0.00935 | −0.638% | v6 | 59853340 |
 | [v23c + D1](kaggle_submission/v23c/D1.ipynb) | 0.00935 | −0.638% | v23c | 59847507 |
 | [v23c · g01-02](kaggle_submission/v23c_t6_g01_02.ipynb) | 0.00936 | −0.531% | v6 | — |
 | [v23c + T13-N2](kaggle_submission/v23c_t13_n2.ipynb) | 0.00937 | −0.425% | v23c | 59833911 |
@@ -28,13 +30,11 @@ Dự án xây bộ điều khiển HVAC để giữ tiện nghi trong khi giảm
 Tên phiên bản dẫn đến notebook. [Biên nhận Kaggle](docs/experiments/kaggle-results.md) ghi nguồn xác nhận điểm. Bảng chỉ gồm các bản dùng hằng số do nhóm hiệu chỉnh.
 
 <details>
-<summary><strong>Chưa có điểm công khai (4)</strong></summary>
+<summary><strong>Chưa có điểm công khai (2)</strong></summary>
 
 | Phiên bản | Nhánh | Mã bài | Trạng thái |
 |:---|:---|---:|:---|
-| v23d H2 | T10 | 59853340 | Chờ điểm |
 | v23d + T11 1,5 K | T10 + T11 | — | Chưa xác nhận mã bài |
-| [v23c + A](kaggle_submission/v23c/A.ipynb) | dev14 | 59854779 | Chờ điểm |
 | [Early15](kaggle_submission/t14_1_v23c_early15.ipynb) | T14.1 | 59849789 | Chờ điểm |
 
 </details>

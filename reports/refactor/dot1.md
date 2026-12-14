@@ -63,6 +63,7 @@ Hai notebook H2 được so trực tiếp trong cùng lượt với policy. H2 c
 ## Truy vết điểm
 
 - Chủ dự án xác nhận bài 59840485 đạt 0.00934, trạng thái COMPLETE, bằng ảnh Kaggle. Bài A và D1 theo [sổ dev14](../v23c/kaggle.csv) và biên nhận cục bộ. Early15 theo [T14](https://github.com/ManhTanTran/neurips-2026-smart-buildings-planning/blob/4fd342c/reports/t14/README.md).
+- Ngày 14/12/2026, [Kaggle](https://www.kaggle.com/competitions/neurips-2026-smart-buildings/submissions) xác nhận bài **59853340** (v23d H2, phiên bản 1) có trạng thái **COMPLETE** và điểm public **0.00935**.
 - **Bài 59853340 dùng tệp nào vẫn chưa xác định.** Đã tìm theo mã bài trong báo cáo, sổ điểm, biên nhận Git và tệp kết quả cục bộ. Không có biên nhận gắn mã này với tên tệp, SHA-256 hay phiên notebook cụ thể. Khớp lệnh không cho phép suy ra tệp đã nộp.
 - Đối chiếu [K2](https://github.com/ManhTanTran/neurips-2026-smart-buildings-planning/blob/db53c1a/reports/tracks/t10_k2p2t11.json) và [phép đo hồi phục](https://github.com/ManhTanTran/neurips-2026-smart-buildings-planning/blob/05769d6/reports/tracks/t11_recovery.md). Hai tòa 1017, 1011 từng tham gia chọn bộ ấm T6. Mốc 10 ngày chỉ áp dụng cho nền v6.
 - Chưa chạy bộ P2, dựng lại notebook qua môi trường P2 hoặc đo điểm mô phỏng. Công cụ dựng cũ còn cần notebook Hot Loop bên ngoài kho. Chỉ kiểm tra đường dẫn đích và khả năng ghép, biên dịch, nạp các mô-đun policy. Chưa truy vấn tài khoản hay nộp Kaggle.
