@@ -6,6 +6,12 @@ Dự án xây bộ điều khiển HVAC để giữ tiện nghi trong khi giảm
 
 [Kết quả T1–T15](reports/tracks/README.md) · [Luồng thử nghiệm](docs/FLOW.md) · [Sổ phiên bản](docs/VERSIONS.md) · [Notebook](kaggle_submission/README.md) · [A–H](reports/v23c/README.md) · [Lịch sử các pha](docs/PHASE_HISTORY.md)
 
+## Thử nghiệm học tăng cường với Residual PPO
+
+Nhóm thử dùng Proximal Policy Optimization (PPO) để tinh chỉnh lệnh của Hybrid P5 qua ba lần huấn luyện. Trên hai ca D3, seed 11 giảm điểm 0,50%, seed 23 giảm 0,66% và seed 47 tăng 1,08%. **Nhóm dừng trước D4** vì mức giảm tốt nhất chưa đạt ngưỡng 5% và kết quả thiếu nhất quán giữa các seed.
+
+[Thí nghiệm, sơ đồ và kết quả D3](research/rl/README.md) · [Mã PPO](research/rl/ppo_numpy.py) · [Bảng điểm CSV](reports/research_iteration_2/r7_4/d3_scores.csv) · [Kiểm tra lại điểm](research/rl/report_d3.py)
+
 <!-- hvac-versions:start -->
 ## Kết quả chính
 
