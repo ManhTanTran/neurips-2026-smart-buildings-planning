@@ -15,4 +15,4 @@ Tại Minneapolis trên `building_train_7`, P5 đạt 0.09896 so với PID Water
 Chỉ số degree-hours dùng band từ config và timestamp ghi trong log, với trọng số bằng nhau theo zone trong các bước có comfort mode và occupancy tổng dương. Đây là chỉ số nhiệt độ chẩn đoán. Thành phần comfort chính thức vẫn dùng reward log có trọng số occupancy của simulator. Mixed-zone steps chỉ đánh dấu đồng thời có zone nóng và zone lạnh ở cấp tòa nhà. Trace thiếu command VAV/reheat và áp suất HWS để quy kết saturation. Số lượt mô phỏng mới là 0.
 
 - [Bảng chỉ số](case_metrics.csv)
-- [Timeline 5 phút](step_metrics.csv.gz)
+- Timeline 5 phút (ngoài kho, `reports/research_iteration_2/r1_2/step_metrics.csv.gz`)

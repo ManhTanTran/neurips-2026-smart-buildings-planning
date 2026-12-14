@@ -1,0 +1,148 @@
+{
+  "schema_version": 1,
+  "validated_at_utc": "2026-12-01T14:59:55+00:00",
+  "notebook": "kaggle_submission\\neurips_2026_smart_buildings_hybrid_p5.ipynb",
+  "notebook_sha256": "ad9f5db3a38a827db56eaa9869895e36ddb48f4942566a2074711a645a8cb3fd",
+  "code_cells_compiled": 3,
+  "inference_server": "local Policy stub for constructor contract; action_spec and official simulator used",
+  "embedded_source_sha256": {
+    "policy_features.py": "ab4b32213c735f4a16905376108ff1be1a9d61bff144d06644afe4354cca7060",
+    "hybrid_policy.py": "d1b1791da2d17c6aaa1aadf94df12f8d8b0b5331277e7981d77ae49f194dd54f"
+  },
+  "scenario_count": 8,
+  "results": [
+    {
+      "scenario": "building_train_1/atlanta_2",
+      "zone_count": 39,
+      "ahu_count": 4,
+      "continuous_shape": [
+        92
+      ],
+      "discrete_shape": [
+        5
+      ],
+      "continuous_min": -1.0,
+      "continuous_max": 1.0,
+      "discrete_min": 0,
+      "discrete_max": 0,
+      "first_action_valid": true
+    },
+    {
+      "scenario": "building_train_2/atlanta_3",
+      "zone_count": 85,
+      "ahu_count": 9,
+      "continuous_shape": [
+        199
+      ],
+      "discrete_shape": [
+        10
+      ],
+      "continuous_min": -1.0,
+      "continuous_max": 1.0,
+      "discrete_min": 0,
+      "discrete_max": 0,
+      "first_action_valid": true
+    },
+    {
+      "scenario": "building_train_4/atlanta_5",
+      "zone_count": 54,
+      "ahu_count": 6,
+      "continuous_shape": [
+        128
+      ],
+      "discrete_shape": [
+        7
+      ],
+      "continuous_min": -1.0,
+      "continuous_max": 1.0,
+      "discrete_min": 0,
+      "discrete_max": 0,
+      "first_action_valid": true
+    },
+    {
+      "scenario": "building_train_5/atlanta_6",
+      "zone_count": 79,
+      "ahu_count": 8,
+      "continuous_shape": [
+        184
+      ],
+      "discrete_shape": [
+        9
+      ],
+      "continuous_min": -1.0,
+      "continuous_max": 1.0,
+      "discrete_min": 0,
+      "discrete_max": 0,
+      "first_action_valid": true
+    },
+    {
+      "scenario": "building_train_7/atlanta_8",
+      "zone_count": 36,
+      "ahu_count": 4,
+      "continuous_shape": [
+        86
+      ],
+      "discrete_shape": [
+        5
+      ],
+      "continuous_min": -1.0,
+      "continuous_max": 1.0,
+      "discrete_min": 0,
+      "discrete_max": 0,
+      "first_action_valid": true
+    },
+    {
+      "scenario": "building_train_8/atlanta_1",
+      "zone_count": 30,
+      "ahu_count": 3,
+      "continuous_shape": [
+        71
+      ],
+      "discrete_shape": [
+        4
+      ],
+      "continuous_min": -1.0,
+      "continuous_max": 1.0,
+      "discrete_min": 0,
+      "discrete_max": 0,
+      "first_action_valid": true
+    },
+    {
+      "scenario": "building_train_1/fairbanks_1",
+      "zone_count": 39,
+      "ahu_count": 4,
+      "continuous_shape": [
+        92
+      ],
+      "discrete_shape": [
+        5
+      ],
+      "continuous_min": -1.0,
+      "continuous_max": 1.0,
+      "discrete_min": 0,
+      "discrete_max": 0,
+      "first_action_valid": true
+    },
+    {
+      "scenario": "building_train_1/phoenix_5",
+      "zone_count": 39,
+      "ahu_count": 4,
+      "continuous_shape": [
+        92
+      ],
+      "discrete_shape": [
+        5
+      ],
+      "continuous_min": -1.0,
+      "continuous_max": 1.0,
+      "discrete_min": 0,
+      "discrete_max": 0,
+      "first_action_valid": true
+    }
+  ],
+  "all_passed": true,
+  "limitations": [
+    "Kaggle inference server package and its hidden evaluation scenarios are not present locally; the notebook's public server call is validated by source/contract inspection, while policy construction and actions are exercised with the official local simulator.",
+    "This is one-step interface validation per scenario, not a full rollout; full 8,640-step validation is the locked P5 official local scorer run reported separately."
+  ]
+}

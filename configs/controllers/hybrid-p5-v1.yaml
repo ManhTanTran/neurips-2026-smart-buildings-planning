@@ -1,0 +1,70 @@
+schema_version: 1
+run_id: hybrid-p5-v1
+created_on: 2026-11-30
+starter_kit_commit: 1fb75606d12e016463fbc63de704967c5b2bf9d5
+
+# Giá trị mặc định chính là policy P4 đã được benchmark đủ 30 scenario.
+base_config:
+  kp: 0.5
+  ki: 0.02
+  kd: 0.1
+  integral_limit: 10.0
+  zone_damper_full_k: 2.0
+  reheat_full_k: 2.0
+  water_reset_full_k: 4.0
+  aggregation: mean
+  reheat_mode: proportional
+  hysteresis_enabled: true
+  hysteresis_on_k: 0.25
+  hysteresis_off_k: 0.1
+  mode_switch_margin_k: 0.25
+  predictive_enabled: false
+  prediction_horizon_steps: 6
+
+search:
+  strategy: seeded_one_factor_random
+  seed: 123
+  candidate_count: 9
+  candidate_fields:
+    - kp
+    - ki
+    - kd
+    - zone_damper_full_k
+    - reheat_full_k
+    - water_reset_full_k
+    - aggregation
+    - reheat_mode
+    - hysteresis_on_k
+  parameter_space:
+    kp: [0.35, 0.65]
+    ki: [0.01, 0.03]
+    kd: [0.05, 0.15]
+    zone_damper_full_k: [1.5, 2.5]
+    reheat_full_k: [1.5, 2.5]
+    water_reset_full_k: [3.0, 5.0]
+    aggregation: [p90, max]
+    reheat_mode: [binary]
+    hysteresis_on_k: [0.2, 0.3]
+  screening_scenarios:
+    - building_train_1/fairbanks_1
+    - building_train_2/phoenix_6
+  screening_steps: 8640
+  finalist_steps: 8640
+  finalist_scope: all_30_public_training_pairs
+  max_finalists: 2
+
+selection:
+  metric: mean(abs(total_reward / 8640))
+  lower_is_better: true
+  require_improvement_vs_p4_default: true
+  grouped_diagnostics:
+    - building
+    - weather_station
+    - worst_scenario
+
+final_transfer_check:
+  use_in_search: false
+  building_seed: 500
+  weather: minneapolis_1
+  steps: 8640
+  note: "Chỉ chạy sau khi khóa config; proxy độc lập, không dùng để tiếp tục tuning."

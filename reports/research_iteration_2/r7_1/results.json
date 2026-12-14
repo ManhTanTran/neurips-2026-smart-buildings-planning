@@ -1,0 +1,60 @@
+{
+  "status": "PASS",
+  "policy_id": "hybrid_p5_selected",
+  "comparison_manifest_sha256": "68a97c1686068b5b87538648ed435268f9f4870bd6c4b8968b8972a702623e9a",
+  "locked_base_sha256": "b868a1bbd6a904c3b6cdb83c744147a1d19078fbbead9aba63037f26e3989a7f",
+  "wrapper_sha256": "df7ca42879958a5493c85ff6fab643db186727d1b22a5a768ac952302a01d0df",
+  "validator_sha256": "c214f27116bde1825c5e3a7a8a026dea2e1ed43c7c82f0e941086487b4be0d61",
+  "scenarios": [
+    "building_0613/phoenix_7",
+    "building_0611/denver_1"
+  ],
+  "cases": [
+    {
+      "scenario": "building_0613/phoenix_7",
+      "status": "PASS",
+      "steps": 8640,
+      "zones": 27,
+      "ahus": 3,
+      "action_sha256": "665ae27cef7fd28ec708e78b30bda7fc8fa6eaee1a8137f9140b3c6bfe689b7b",
+      "baseline_trace_sha256": "13354d93a2915c9ea0a54138992488bd9f258a10c3f67ce32da93115b19b3508",
+      "replayed_trace_sha256": "13354d93a2915c9ea0a54138992488bd9f258a10c3f67ce32da93115b19b3508",
+      "max_trace_delta": 0.0,
+      "total_reward_delta": 0.0,
+      "wall_seconds": 1018.3128249000001,
+      "inputs": {
+        "comparison_manifest_sha256": "68a97c1686068b5b87538648ed435268f9f4870bd6c4b8968b8972a702623e9a",
+        "locked_base_sha256": "b868a1bbd6a904c3b6cdb83c744147a1d19078fbbead9aba63037f26e3989a7f",
+        "wrapper_sha256": "df7ca42879958a5493c85ff6fab643db186727d1b22a5a768ac952302a01d0df",
+        "validator_sha256": "c214f27116bde1825c5e3a7a8a026dea2e1ed43c7c82f0e941086487b4be0d61",
+        "scenarios": [
+          "building_0613/phoenix_7",
+          "building_0611/denver_1"
+        ]
+      }
+    },
+    {
+      "scenario": "building_0611/denver_1",
+      "status": "PASS",
+      "steps": 8640,
+      "zones": 179,
+      "ahus": 18,
+      "action_sha256": "26782849308bcf4f495e864de01f29445c3915b21c2376651a2e4db7d6aefb8e",
+      "baseline_trace_sha256": "72ee2439fe564cada4bdaa761002919071eead23509c6ba593544449f4ebe505",
+      "replayed_trace_sha256": "72ee2439fe564cada4bdaa761002919071eead23509c6ba593544449f4ebe505",
+      "max_trace_delta": 0.0,
+      "total_reward_delta": 0.0,
+      "wall_seconds": 3573.6961263999983,
+      "inputs": {
+        "comparison_manifest_sha256": "68a97c1686068b5b87538648ed435268f9f4870bd6c4b8968b8972a702623e9a",
+        "locked_base_sha256": "b868a1bbd6a904c3b6cdb83c744147a1d19078fbbead9aba63037f26e3989a7f",
+        "wrapper_sha256": "df7ca42879958a5493c85ff6fab643db186727d1b22a5a768ac952302a01d0df",
+        "validator_sha256": "c214f27116bde1825c5e3a7a8a026dea2e1ed43c7c82f0e941086487b4be0d61",
+        "scenarios": [
+          "building_0613/phoenix_7",
+          "building_0611/denver_1"
+        ]
+      }
+    }
+  ]
+}

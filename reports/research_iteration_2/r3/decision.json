@@ -1,0 +1,1216 @@
+{
+  "phase": "R3",
+  "selected_policy": "incumbent",
+  "selected_definition": {
+    "family": "hybrid",
+    "recipe": {
+      "base": {
+        "kp": 0.5,
+        "ki": 0.02,
+        "kd": 0.1,
+        "integral_limit": 10.0,
+        "zone_damper_full_k": 2.0,
+        "reheat_full_k": 2.0,
+        "water_reset_full_k": 4.0,
+        "aggregation": "mean",
+        "reheat_mode": "binary",
+        "hysteresis_enabled": true,
+        "hysteresis_on_k": 0.25,
+        "hysteresis_off_k": 0.1,
+        "mode_switch_margin_k": 0.25,
+        "predictive_enabled": false,
+        "prediction_horizon_steps": 6
+      }
+    }
+  },
+  "prior_definition": {
+    "family": "hybrid",
+    "recipe": {
+      "base": {
+        "kp": 0.5,
+        "ki": 0.02,
+        "kd": 0.1,
+        "integral_limit": 10.0,
+        "zone_damper_full_k": 2.0,
+        "reheat_full_k": 2.0,
+        "water_reset_full_k": 4.0,
+        "aggregation": "mean",
+        "reheat_mode": "binary",
+        "hysteresis_enabled": true,
+        "hysteresis_on_k": 0.25,
+        "hysteresis_off_k": 0.1,
+        "mode_switch_margin_k": 0.25,
+        "predictive_enabled": false,
+        "prediction_horizon_steps": 6
+      }
+    }
+  },
+  "policy_definitions": {
+    "zone_p_only": {
+      "family": "hybrid",
+      "recipe": {
+        "base": {
+          "kp": 0.5,
+          "ki": 0.02,
+          "kd": 0.1,
+          "integral_limit": 10.0,
+          "zone_damper_full_k": 2.0,
+          "reheat_full_k": 2.0,
+          "water_reset_full_k": 4.0,
+          "aggregation": "mean",
+          "reheat_mode": "binary",
+          "hysteresis_enabled": true,
+          "hysteresis_on_k": 0.25,
+          "hysteresis_off_k": 0.1,
+          "mode_switch_margin_k": 0.25,
+          "predictive_enabled": false,
+          "prediction_horizon_steps": 6
+        },
+        "r3": {
+          "kind": "zone_p_only",
+          "parameters": {}
+        }
+      }
+    },
+    "zone_pi_antiwindup": {
+      "family": "hybrid",
+      "recipe": {
+        "base": {
+          "kp": 0.5,
+          "ki": 0.02,
+          "kd": 0.1,
+          "integral_limit": 10.0,
+          "zone_damper_full_k": 2.0,
+          "reheat_full_k": 2.0,
+          "water_reset_full_k": 4.0,
+          "aggregation": "mean",
+          "reheat_mode": "binary",
+          "hysteresis_enabled": true,
+          "hysteresis_on_k": 0.25,
+          "hysteresis_off_k": 0.1,
+          "mode_switch_margin_k": 0.25,
+          "predictive_enabled": false,
+          "prediction_horizon_steps": 6
+        },
+        "r3": {
+          "kind": "zone_pi_antiwindup",
+          "parameters": {
+            "ki_per_step": 0.04
+          }
+        }
+      }
+    },
+    "mixed_demand_coord": {
+      "family": "hybrid",
+      "recipe": {
+        "base": {
+          "kp": 0.5,
+          "ki": 0.02,
+          "kd": 0.1,
+          "integral_limit": 10.0,
+          "zone_damper_full_k": 2.0,
+          "reheat_full_k": 2.0,
+          "water_reset_full_k": 4.0,
+          "aggregation": "mean",
+          "reheat_mode": "binary",
+          "hysteresis_enabled": true,
+          "hysteresis_on_k": 0.25,
+          "hysteresis_off_k": 0.1,
+          "mode_switch_margin_k": 0.25,
+          "predictive_enabled": false,
+          "prediction_horizon_steps": 6
+        },
+        "r3": {
+          "kind": "mixed_demand_coord",
+          "parameters": {
+            "heating_threshold_k": 0.5
+          }
+        }
+      }
+    },
+    "adaptive_damper": {
+      "family": "hybrid",
+      "recipe": {
+        "base": {
+          "kp": 0.5,
+          "ki": 0.02,
+          "kd": 0.1,
+          "integral_limit": 10.0,
+          "zone_damper_full_k": 2.0,
+          "reheat_full_k": 2.0,
+          "water_reset_full_k": 4.0,
+          "aggregation": "mean",
+          "reheat_mode": "binary",
+          "hysteresis_enabled": true,
+          "hysteresis_on_k": 0.25,
+          "hysteresis_off_k": 0.1,
+          "mode_switch_margin_k": 0.25,
+          "predictive_enabled": false,
+          "prediction_horizon_steps": 6
+        },
+        "r3": {
+          "kind": "adaptive_damper",
+          "parameters": {
+            "min_retained_fraction": 0.15
+          }
+        }
+      }
+    },
+    "hybrid_agg_max": {
+      "family": "hybrid",
+      "recipe": {
+        "base": {
+          "kp": 0.5,
+          "ki": 0.02,
+          "kd": 0.1,
+          "integral_limit": 10.0,
+          "zone_damper_full_k": 2.0,
+          "reheat_full_k": 2.0,
+          "water_reset_full_k": 4.0,
+          "aggregation": "mean",
+          "reheat_mode": "binary",
+          "hysteresis_enabled": true,
+          "hysteresis_on_k": 0.25,
+          "hysteresis_off_k": 0.1,
+          "mode_switch_margin_k": 0.25,
+          "predictive_enabled": false,
+          "prediction_horizon_steps": 6
+        },
+        "r3": {
+          "kind": "tail_ahu",
+          "parameters": {
+            "method": "max"
+          }
+        }
+      }
+    },
+    "hybrid_agg_p90": {
+      "family": "hybrid",
+      "recipe": {
+        "base": {
+          "kp": 0.5,
+          "ki": 0.02,
+          "kd": 0.1,
+          "integral_limit": 10.0,
+          "zone_damper_full_k": 2.0,
+          "reheat_full_k": 2.0,
+          "water_reset_full_k": 4.0,
+          "aggregation": "mean",
+          "reheat_mode": "binary",
+          "hysteresis_enabled": true,
+          "hysteresis_on_k": 0.25,
+          "hysteresis_off_k": 0.1,
+          "mode_switch_margin_k": 0.25,
+          "predictive_enabled": false,
+          "prediction_horizon_steps": 6
+        },
+        "r3": {
+          "kind": "tail_ahu",
+          "parameters": {
+            "method": "p90"
+          }
+        }
+      }
+    },
+    "hybrid_agg_top_quartile": {
+      "family": "hybrid",
+      "recipe": {
+        "base": {
+          "kp": 0.5,
+          "ki": 0.02,
+          "kd": 0.1,
+          "integral_limit": 10.0,
+          "zone_damper_full_k": 2.0,
+          "reheat_full_k": 2.0,
+          "water_reset_full_k": 4.0,
+          "aggregation": "mean",
+          "reheat_mode": "binary",
+          "hysteresis_enabled": true,
+          "hysteresis_on_k": 0.25,
+          "hysteresis_off_k": 0.1,
+          "mode_switch_margin_k": 0.25,
+          "predictive_enabled": false,
+          "prediction_horizon_steps": 6
+        },
+        "r3": {
+          "kind": "tail_ahu",
+          "parameters": {
+            "method": "top_quartile"
+          }
+        }
+      }
+    },
+    "hybrid_agg_mean_p90_blend": {
+      "family": "hybrid",
+      "recipe": {
+        "base": {
+          "kp": 0.5,
+          "ki": 0.02,
+          "kd": 0.1,
+          "integral_limit": 10.0,
+          "zone_damper_full_k": 2.0,
+          "reheat_full_k": 2.0,
+          "water_reset_full_k": 4.0,
+          "aggregation": "mean",
+          "reheat_mode": "binary",
+          "hysteresis_enabled": true,
+          "hysteresis_on_k": 0.25,
+          "hysteresis_off_k": 0.1,
+          "mode_switch_margin_k": 0.25,
+          "predictive_enabled": false,
+          "prediction_horizon_steps": 6
+        },
+        "r3": {
+          "kind": "tail_ahu",
+          "parameters": {
+            "method": "mean_p90_blend"
+          }
+        }
+      }
+    }
+  },
+  "ablation_definitions": {},
+  "stopped_before_d2": {
+    "hybrid_agg_capacity_weighted": {
+      "status": "STOP",
+      "reason": "uniform_vav_capacity_in_every_d2_ahu",
+      "scenario_receipt_sha256": "3ced5f93666175b67e0fd0e3d4e0b71b0fc33d9aa3527b8adc572b6e1d0aa155",
+      "scenarios": {
+        "building_0700/atlanta_4": {
+          "shared_vav_airflow": 2.0,
+          "config_sha256": "b8862fa5bba0c1ac448c4881484974cb76bb76d8caaf3bad73b66c03d38a6bdf"
+        },
+        "building_0700/minneapolis_4": {
+          "shared_vav_airflow": 2.0,
+          "config_sha256": "f41b1e5bc75d99cf37d955a5902ae9f5cfa095d6e950fc4a7051471e4e9dac1d"
+        },
+        "building_0601/atlanta_4": {
+          "shared_vav_airflow": 2.0,
+          "config_sha256": "d438f13c52b5e5c5ed2c01222634a46cce3f53ebef2ee18867f286c3b60b96a0"
+        },
+        "building_0601/minneapolis_4": {
+          "shared_vav_airflow": 2.0,
+          "config_sha256": "e9b32f97e32a1750091ffdcbe92a2cbd059aca0ddd6c9e6b523ceecebc464524"
+        },
+        "building_0701/atlanta_4": {
+          "shared_vav_airflow": 2.0,
+          "config_sha256": "ea90e9143751ade536524974d3125a15bff7f04dd85afc8245b5deb479412e6d"
+        },
+        "building_0701/minneapolis_4": {
+          "shared_vav_airflow": 2.0,
+          "config_sha256": "7ec42e0ddb2c9fde24b45ae3ce741faa30498a5267dd1c5723200442723265b1"
+        },
+        "building_0603/atlanta_4": {
+          "shared_vav_airflow": 2.0,
+          "config_sha256": "b93cb7fc1316af0b4ca144d96a336960ce5daed38598bec41da38d01a5d08fe3"
+        },
+        "building_0603/minneapolis_4": {
+          "shared_vav_airflow": 2.0,
+          "config_sha256": "3e9591205580af2b64921edaf4ac253bd651cf05132f357b893da5ecfbd6aed9"
+        }
+      },
+      "starter_source_sha256": {
+        "vav.py": "e3dc3bb576fcd483bc58e954ea21cdfb008292092f204a1ee165a0e7922f9310",
+        "hvac_floorplan_based.py": "3a6ed4e95c1e635e850eea78d25fba76bda6c5ef5f578c321bfc7a10fc610755"
+      }
+    }
+  },
+  "screen": {
+    "finalists": [
+      "zone_pi_antiwindup"
+    ],
+    "deep_policies": [
+      "zone_pi_antiwindup",
+      "zone_p_only"
+    ],
+    "comparisons": {
+      "zone_p_only": {
+        "incumbent": {
+          "group": "D2",
+          "candidate": {
+            "mean": 0.05204388685265991,
+            "median": 0.051352158412941856,
+            "p90": 0.07063705633892833,
+            "worst": 0.07723409080046224
+          },
+          "reference": {
+            "mean": 0.052024867307854675,
+            "median": 0.05134429761116974,
+            "p90": 0.07063705633892833,
+            "worst": 0.07723409080046224
+          },
+          "gates": {
+            "mean": false,
+            "p90": true,
+            "worst": true
+          },
+          "paired": {
+            "deltas": {
+              "building_0601/atlanta_4": 0.0,
+              "building_0601/minneapolis_4": 1.5721603544231744e-05,
+              "building_0603/atlanta_4": 0.0,
+              "building_0603/minneapolis_4": 2.7898647044825864e-05,
+              "building_0700/atlanta_4": 0.0,
+              "building_0700/minneapolis_4": 8.672208856649877e-05,
+              "building_0701/atlanta_4": 0.0,
+              "building_0701/minneapolis_4": 2.1814019286303665e-05
+            },
+            "mean_delta": 1.9019544805232505e-05,
+            "building_cluster_bootstrap_95": [
+              9.382932209690137e-06,
+              3.5247535623224996e-05
+            ]
+          },
+          "pass": false
+        },
+        "ablation": {
+          "group": "D2",
+          "candidate": {
+            "mean": 0.05204388685265991,
+            "median": 0.051352158412941856,
+            "p90": 0.07063705633892833,
+            "worst": 0.07723409080046224
+          },
+          "reference": {
+            "mean": 0.052024867307854675,
+            "median": 0.05134429761116974,
+            "p90": 0.07063705633892833,
+            "worst": 0.07723409080046224
+          },
+          "gates": {
+            "mean": false,
+            "p90": true,
+            "worst": true
+          },
+          "paired": {
+            "deltas": {
+              "building_0601/atlanta_4": 0.0,
+              "building_0601/minneapolis_4": 1.5721603544231744e-05,
+              "building_0603/atlanta_4": 0.0,
+              "building_0603/minneapolis_4": 2.7898647044825864e-05,
+              "building_0700/atlanta_4": 0.0,
+              "building_0700/minneapolis_4": 8.672208856649877e-05,
+              "building_0701/atlanta_4": 0.0,
+              "building_0701/minneapolis_4": 2.1814019286303665e-05
+            },
+            "mean_delta": 1.9019544805232505e-05,
+            "building_cluster_bootstrap_95": [
+              9.382932209690137e-06,
+              3.5247535623224996e-05
+            ]
+          },
+          "pass": false
+        },
+        "ablation_reference": "incumbent"
+      },
+      "zone_pi_antiwindup": {
+        "incumbent": {
+          "group": "D2",
+          "candidate": {
+            "mean": 0.041207692196540385,
+            "median": 0.04079137596297234,
+            "p90": 0.05372502486594577,
+            "worst": 0.06043637877124523
+          },
+          "reference": {
+            "mean": 0.052024867307854675,
+            "median": 0.05134429761116974,
+            "p90": 0.07063705633892833,
+            "worst": 0.07723409080046224
+          },
+          "gates": {
+            "mean": true,
+            "p90": true,
+            "worst": true
+          },
+          "paired": {
+            "deltas": {
+              "building_0601/atlanta_4": -0.016961025520310646,
+              "building_0601/minneapolis_4": -0.015139748126965086,
+              "building_0603/atlanta_4": -0.010527325084124718,
+              "building_0603/minneapolis_4": -0.012389626774668306,
+              "building_0700/atlanta_4": -0.01679771202921701,
+              "building_0700/minneapolis_4": -0.014491663079000142,
+              "building_0701/atlanta_4": 0.0006816822522085694,
+              "building_0701/minneapolis_4": -0.0009119825284369838
+            },
+            "mean_delta": -0.010817175111314291,
+            "building_cluster_bootstrap_95": [
+              -0.01584753718887322,
+              -0.0039975344921128
+            ]
+          },
+          "pass": true
+        },
+        "ablation": {
+          "group": "D2",
+          "candidate": {
+            "mean": 0.041207692196540385,
+            "median": 0.04079137596297234,
+            "p90": 0.05372502486594577,
+            "worst": 0.06043637877124523
+          },
+          "reference": {
+            "mean": 0.05204388685265991,
+            "median": 0.051352158412941856,
+            "p90": 0.07063705633892833,
+            "worst": 0.07723409080046224
+          },
+          "gates": {
+            "mean": true,
+            "p90": true,
+            "worst": true
+          },
+          "paired": {
+            "deltas": {
+              "building_0601/atlanta_4": -0.016961025520310646,
+              "building_0601/minneapolis_4": -0.015155469730509318,
+              "building_0603/atlanta_4": -0.010527325084124718,
+              "building_0603/minneapolis_4": -0.012417525421713132,
+              "building_0700/atlanta_4": -0.01679771202921701,
+              "building_0700/minneapolis_4": -0.01457838516756664,
+              "building_0701/atlanta_4": 0.0006816822522085694,
+              "building_0701/minneapolis_4": -0.0009337965477232875
+            },
+            "mean_delta": -0.010836194656119524,
+            "building_cluster_bootstrap_95": [
+              -0.015873148111900902,
+              -0.004016555010415976
+            ]
+          },
+          "pass": true
+        },
+        "ablation_reference": "zone_p_only"
+      },
+      "mixed_demand_coord": {
+        "incumbent": {
+          "group": "D2",
+          "candidate": {
+            "mean": 0.051818307457075885,
+            "median": 0.0511428492461257,
+            "p90": 0.07063705633892833,
+            "worst": 0.07723409080046224
+          },
+          "reference": {
+            "mean": 0.052024867307854675,
+            "median": 0.05134429761116974,
+            "p90": 0.07063705633892833,
+            "worst": 0.07723409080046224
+          },
+          "gates": {
+            "mean": false,
+            "p90": true,
+            "worst": true
+          },
+          "paired": {
+            "deltas": {
+              "building_0601/atlanta_4": 0.0,
+              "building_0601/minneapolis_4": -0.00040289673008807314,
+              "building_0603/atlanta_4": 0.0,
+              "building_0603/minneapolis_4": -0.0007218240161060291,
+              "building_0700/atlanta_4": 0.0,
+              "building_0700/minneapolis_4": -0.00042892157074658765,
+              "building_0701/atlanta_4": 0.0,
+              "building_0701/minneapolis_4": -9.883648928968314e-05
+            },
+            "mean_delta": -0.00020655985077879663,
+            "building_cluster_bootstrap_95": [
+              -0.00032104609730077005,
+              -9.067887982695463e-05
+            ]
+          },
+          "pass": false
+        },
+        "ablation": {
+          "group": "D2",
+          "candidate": {
+            "mean": 0.051818307457075885,
+            "median": 0.0511428492461257,
+            "p90": 0.07063705633892833,
+            "worst": 0.07723409080046224
+          },
+          "reference": {
+            "mean": 0.052024867307854675,
+            "median": 0.05134429761116974,
+            "p90": 0.07063705633892833,
+            "worst": 0.07723409080046224
+          },
+          "gates": {
+            "mean": false,
+            "p90": true,
+            "worst": true
+          },
+          "paired": {
+            "deltas": {
+              "building_0601/atlanta_4": 0.0,
+              "building_0601/minneapolis_4": -0.00040289673008807314,
+              "building_0603/atlanta_4": 0.0,
+              "building_0603/minneapolis_4": -0.0007218240161060291,
+              "building_0700/atlanta_4": 0.0,
+              "building_0700/minneapolis_4": -0.00042892157074658765,
+              "building_0701/atlanta_4": 0.0,
+              "building_0701/minneapolis_4": -9.883648928968314e-05
+            },
+            "mean_delta": -0.00020655985077879663,
+            "building_cluster_bootstrap_95": [
+              -0.00032104609730077005,
+              -9.067887982695463e-05
+            ]
+          },
+          "pass": false
+        },
+        "ablation_reference": "incumbent"
+      },
+      "adaptive_damper": {
+        "incumbent": {
+          "group": "D2",
+          "candidate": {
+            "mean": 0.05180396069469165,
+            "median": 0.0511413196833789,
+            "p90": 0.07037588053905848,
+            "worst": 0.07699362415695732
+          },
+          "reference": {
+            "mean": 0.052024867307854675,
+            "median": 0.05134429761116974,
+            "p90": 0.07063705633892833,
+            "worst": 0.07723409080046224
+          },
+          "gates": {
+            "mean": false,
+            "p90": true,
+            "worst": true
+          },
+          "paired": {
+            "deltas": {
+              "building_0601/atlanta_4": -0.00027005115259767787,
+              "building_0601/minneapolis_4": -0.00017605171061611108,
+              "building_0603/atlanta_4": -0.00022990414496556338,
+              "building_0603/minneapolis_4": -3.896256315213953e-05,
+              "building_0700/atlanta_4": -0.00024046664350492464,
+              "building_0700/minneapolis_4": -0.0001287421926947363,
+              "building_0701/atlanta_4": -0.00046664870640063943,
+              "building_0701/minneapolis_4": -0.00021642579137250845
+            },
+            "mean_delta": -0.00022090661316303759,
+            "building_cluster_bootstrap_95": [
+              -0.0003023040411898881,
+              -0.0001565878734458622
+            ]
+          },
+          "pass": false
+        },
+        "ablation": {
+          "group": "D2",
+          "candidate": {
+            "mean": 0.05180396069469165,
+            "median": 0.0511413196833789,
+            "p90": 0.07037588053905848,
+            "worst": 0.07699362415695732
+          },
+          "reference": {
+            "mean": 0.052024867307854675,
+            "median": 0.05134429761116974,
+            "p90": 0.07063705633892833,
+            "worst": 0.07723409080046224
+          },
+          "gates": {
+            "mean": false,
+            "p90": true,
+            "worst": true
+          },
+          "paired": {
+            "deltas": {
+              "building_0601/atlanta_4": -0.00027005115259767787,
+              "building_0601/minneapolis_4": -0.00017605171061611108,
+              "building_0603/atlanta_4": -0.00022990414496556338,
+              "building_0603/minneapolis_4": -3.896256315213953e-05,
+              "building_0700/atlanta_4": -0.00024046664350492464,
+              "building_0700/minneapolis_4": -0.0001287421926947363,
+              "building_0701/atlanta_4": -0.00046664870640063943,
+              "building_0701/minneapolis_4": -0.00021642579137250845
+            },
+            "mean_delta": -0.00022090661316303759,
+            "building_cluster_bootstrap_95": [
+              -0.0003023040411898881,
+              -0.0001565878734458622
+            ]
+          },
+          "pass": false
+        },
+        "ablation_reference": "incumbent"
+      },
+      "hybrid_agg_max": {
+        "incumbent": {
+          "group": "D2",
+          "candidate": {
+            "mean": 0.04975074706446113,
+            "median": 0.04884242332205865,
+            "p90": 0.07025322301729688,
+            "worst": 0.07701489049816646
+          },
+          "reference": {
+            "mean": 0.052024867307854675,
+            "median": 0.05134429761116974,
+            "p90": 0.07063705633892833,
+            "worst": 0.07723409080046224
+          },
+          "gates": {
+            "mean": false,
+            "p90": true,
+            "worst": true
+          },
+          "paired": {
+            "deltas": {
+              "building_0601/atlanta_4": -0.0004543903299181612,
+              "building_0601/minneapolis_4": -0.002147267297719413,
+              "building_0603/atlanta_4": -0.002856481280502761,
+              "building_0603/minneapolis_4": -0.0036046429568201074,
+              "building_0700/atlanta_4": -0.00021920030229578835,
+              "building_0700/minneapolis_4": -0.002510794120390382,
+              "building_0701/atlanta_4": -0.0034107311497177384,
+              "building_0701/minneapolis_4": -0.002989454509784068
+            },
+            "mean_delta": -0.0022741202433935524,
+            "building_cluster_bootstrap_95": [
+              -0.0032153274742061687,
+              -0.001332913012580936
+            ]
+          },
+          "pass": false
+        },
+        "ablation": {
+          "group": "D2",
+          "candidate": {
+            "mean": 0.04975074706446113,
+            "median": 0.04884242332205865,
+            "p90": 0.07025322301729688,
+            "worst": 0.07701489049816646
+          },
+          "reference": {
+            "mean": 0.052024867307854675,
+            "median": 0.05134429761116974,
+            "p90": 0.07063705633892833,
+            "worst": 0.07723409080046224
+          },
+          "gates": {
+            "mean": false,
+            "p90": true,
+            "worst": true
+          },
+          "paired": {
+            "deltas": {
+              "building_0601/atlanta_4": -0.0004543903299181612,
+              "building_0601/minneapolis_4": -0.002147267297719413,
+              "building_0603/atlanta_4": -0.002856481280502761,
+              "building_0603/minneapolis_4": -0.0036046429568201074,
+              "building_0700/atlanta_4": -0.00021920030229578835,
+              "building_0700/minneapolis_4": -0.002510794120390382,
+              "building_0701/atlanta_4": -0.0034107311497177384,
+              "building_0701/minneapolis_4": -0.002989454509784068
+            },
+            "mean_delta": -0.0022741202433935524,
+            "building_cluster_bootstrap_95": [
+              -0.0032153274742061687,
+              -0.001332913012580936
+            ]
+          },
+          "pass": false
+        },
+        "ablation_reference": "incumbent"
+      },
+      "hybrid_agg_p90": {
+        "incumbent": {
+          "group": "D2",
+          "candidate": {
+            "mean": 0.05034580118419506,
+            "median": 0.04952043185438579,
+            "p90": 0.0702098569358376,
+            "worst": 0.0766549699509347
+          },
+          "reference": {
+            "mean": 0.052024867307854675,
+            "median": 0.05134429761116974,
+            "p90": 0.07063705633892833,
+            "worst": 0.07723409080046224
+          },
+          "gates": {
+            "mean": false,
+            "p90": true,
+            "worst": true
+          },
+          "paired": {
+            "deltas": {
+              "building_0601/atlanta_4": -0.00036209021176066003,
+              "building_0601/minneapolis_4": -0.0017245939602608604,
+              "building_0603/atlanta_4": -0.0019231375533070444,
+              "building_0603/minneapolis_4": -0.0024331720475769467,
+              "building_0700/atlanta_4": -0.0005791208495275479,
+              "building_0700/minneapolis_4": -0.0019961657885815,
+              "building_0701/atlanta_4": -0.002289577783223036,
+              "building_0701/minneapolis_4": -0.0021246707950393455
+            },
+            "mean_delta": -0.0016790661236596176,
+            "building_cluster_bootstrap_95": [
+              -0.002192639544786593,
+              -0.001165492702532642
+            ]
+          },
+          "pass": false
+        },
+        "ablation": {
+          "group": "D2",
+          "candidate": {
+            "mean": 0.05034580118419506,
+            "median": 0.04952043185438579,
+            "p90": 0.0702098569358376,
+            "worst": 0.0766549699509347
+          },
+          "reference": {
+            "mean": 0.052024867307854675,
+            "median": 0.05134429761116974,
+            "p90": 0.07063705633892833,
+            "worst": 0.07723409080046224
+          },
+          "gates": {
+            "mean": false,
+            "p90": true,
+            "worst": true
+          },
+          "paired": {
+            "deltas": {
+              "building_0601/atlanta_4": -0.00036209021176066003,
+              "building_0601/minneapolis_4": -0.0017245939602608604,
+              "building_0603/atlanta_4": -0.0019231375533070444,
+              "building_0603/minneapolis_4": -0.0024331720475769467,
+              "building_0700/atlanta_4": -0.0005791208495275479,
+              "building_0700/minneapolis_4": -0.0019961657885815,
+              "building_0701/atlanta_4": -0.002289577783223036,
+              "building_0701/minneapolis_4": -0.0021246707950393455
+            },
+            "mean_delta": -0.0016790661236596176,
+            "building_cluster_bootstrap_95": [
+              -0.002192639544786593,
+              -0.001165492702532642
+            ]
+          },
+          "pass": false
+        },
+        "ablation_reference": "incumbent"
+      },
+      "hybrid_agg_top_quartile": {
+        "incumbent": {
+          "group": "D2",
+          "candidate": {
+            "mean": 0.05029714334985552,
+            "median": 0.04948058854902697,
+            "p90": 0.07020323615754452,
+            "worst": 0.07677496676763153
+          },
+          "reference": {
+            "mean": 0.052024867307854675,
+            "median": 0.05134429761116974,
+            "p90": 0.07063705633892833,
+            "worst": 0.07723409080046224
+          },
+          "gates": {
+            "mean": false,
+            "p90": true,
+            "worst": true
+          },
+          "paired": {
+            "deltas": {
+              "building_0601/atlanta_4": -0.00042297567362084565,
+              "building_0601/minneapolis_4": -0.0017484490509020734,
+              "building_0603/atlanta_4": -0.001978969073383456,
+              "building_0603/minneapolis_4": -0.002610051933155187,
+              "building_0700/atlanta_4": -0.00045912403283071557,
+              "building_0700/minneapolis_4": -0.002094013471791549,
+              "building_0701/atlanta_4": -0.0023084148163716872,
+              "building_0701/minneapolis_4": -0.0021997936119377524
+            },
+            "mean_delta": -0.0017277239579991583,
+            "building_cluster_bootstrap_95": [
+              -0.0022743073587120207,
+              -0.001181140557286296
+            ]
+          },
+          "pass": false
+        },
+        "ablation": {
+          "group": "D2",
+          "candidate": {
+            "mean": 0.05029714334985552,
+            "median": 0.04948058854902697,
+            "p90": 0.07020323615754452,
+            "worst": 0.07677496676763153
+          },
+          "reference": {
+            "mean": 0.052024867307854675,
+            "median": 0.05134429761116974,
+            "p90": 0.07063705633892833,
+            "worst": 0.07723409080046224
+          },
+          "gates": {
+            "mean": false,
+            "p90": true,
+            "worst": true
+          },
+          "paired": {
+            "deltas": {
+              "building_0601/atlanta_4": -0.00042297567362084565,
+              "building_0601/minneapolis_4": -0.0017484490509020734,
+              "building_0603/atlanta_4": -0.001978969073383456,
+              "building_0603/minneapolis_4": -0.002610051933155187,
+              "building_0700/atlanta_4": -0.00045912403283071557,
+              "building_0700/minneapolis_4": -0.002094013471791549,
+              "building_0701/atlanta_4": -0.0023084148163716872,
+              "building_0701/minneapolis_4": -0.0021997936119377524
+            },
+            "mean_delta": -0.0017277239579991583,
+            "building_cluster_bootstrap_95": [
+              -0.0022743073587120207,
+              -0.001181140557286296
+            ]
+          },
+          "pass": false
+        },
+        "ablation_reference": "incumbent"
+      },
+      "hybrid_agg_mean_p90_blend": {
+        "incumbent": {
+          "group": "D2",
+          "candidate": {
+            "mean": 0.050778830159824054,
+            "median": 0.049988694549455176,
+            "p90": 0.07018463823892722,
+            "worst": 0.07662880983024031
+          },
+          "reference": {
+            "mean": 0.052024867307854675,
+            "median": 0.05134429761116974,
+            "p90": 0.07063705633892833,
+            "worst": 0.07723409080046224
+          },
+          "gates": {
+            "mean": false,
+            "p90": true,
+            "worst": true
+          },
+          "paired": {
+            "deltas": {
+              "building_0601/atlanta_4": -0.0003869054413350448,
+              "building_0601/minneapolis_4": -0.0013979001880618028,
+              "building_0603/atlanta_4": -0.001313305935367312,
+              "building_0603/minneapolis_4": -0.0018085362242499237,
+              "building_0700/atlanta_4": -0.0006052809702219303,
+              "building_0700/minneapolis_4": -0.001766710077431656,
+              "building_0701/atlanta_4": -0.0013249598512780278,
+              "building_0701/minneapolis_4": -0.0013646984962993186
+            },
+            "mean_delta": -0.001246037148030627,
+            "building_cluster_bootstrap_95": [
+              -0.0014671896908131617,
+              -0.0010055094044709861
+            ]
+          },
+          "pass": false
+        },
+        "ablation": {
+          "group": "D2",
+          "candidate": {
+            "mean": 0.050778830159824054,
+            "median": 0.049988694549455176,
+            "p90": 0.07018463823892722,
+            "worst": 0.07662880983024031
+          },
+          "reference": {
+            "mean": 0.052024867307854675,
+            "median": 0.05134429761116974,
+            "p90": 0.07063705633892833,
+            "worst": 0.07723409080046224
+          },
+          "gates": {
+            "mean": false,
+            "p90": true,
+            "worst": true
+          },
+          "paired": {
+            "deltas": {
+              "building_0601/atlanta_4": -0.0003869054413350448,
+              "building_0601/minneapolis_4": -0.0013979001880618028,
+              "building_0603/atlanta_4": -0.001313305935367312,
+              "building_0603/minneapolis_4": -0.0018085362242499237,
+              "building_0700/atlanta_4": -0.0006052809702219303,
+              "building_0700/minneapolis_4": -0.001766710077431656,
+              "building_0701/atlanta_4": -0.0013249598512780278,
+              "building_0701/minneapolis_4": -0.0013646984962993186
+            },
+            "mean_delta": -0.001246037148030627,
+            "building_cluster_bootstrap_95": [
+              -0.0014671896908131617,
+              -0.0010055094044709861
+            ]
+          },
+          "pass": false
+        },
+        "ablation_reference": "incumbent"
+      }
+    }
+  },
+  "d3": {
+    "zone_pi_antiwindup": {
+      "group": "D3",
+      "candidate": {
+        "mean": 0.04566423142655018,
+        "median": 0.03946624974403053,
+        "p90": 0.06888160676513373,
+        "worst": 0.1143311931352434
+      },
+      "reference": {
+        "mean": 0.05126469981906264,
+        "median": 0.05080215649086639,
+        "p90": 0.06261833790295496,
+        "worst": 0.10429648467347002
+      },
+      "gates": {
+        "mean": true,
+        "p90": false,
+        "worst": true
+      },
+      "paired": {
+        "deltas": {
+          "building_0610/denver_1": 0.0065147147027796865,
+          "building_0610/minneapolis_5": -0.014266158143522244,
+          "building_0610/phoenix_7": -0.014468306022284758,
+          "building_0611/denver_1": 0.0064736308558247385,
+          "building_0611/minneapolis_5": -0.001211205962723172,
+          "building_0611/phoenix_7": -0.001357913800248467,
+          "building_0613/denver_1": 0.0018592564174401485,
+          "building_0613/minneapolis_5": -0.01558323377993552,
+          "building_0613/phoenix_7": -0.015357202866676675,
+          "building_0615/denver_1": 0.0020128252636124194,
+          "building_0615/minneapolis_5": -0.015283616650495546,
+          "building_0615/phoenix_7": -0.015442928906205848,
+          "building_0616/denver_1": 0.008285606633876341,
+          "building_0616/minneapolis_5": -0.014531378145811819,
+          "building_0616/phoenix_7": -0.01424506382431364,
+          "building_0617/denver_1": 0.00039916791334328183,
+          "building_0617/minneapolis_5": -0.015671224464504183,
+          "building_0617/phoenix_7": -0.01568118470205701,
+          "building_0720/denver_1": 0.008482982623853441,
+          "building_0720/minneapolis_5": -0.010718634805061786,
+          "building_0720/phoenix_7": -0.011327234114740271,
+          "building_0721/denver_1": -9.53029076674293e-05,
+          "building_0721/minneapolis_5": -0.0020187286579784885,
+          "building_0721/phoenix_7": -0.0019499107486997472,
+          "building_0722/denver_1": 0.010034708461773373,
+          "building_0722/minneapolis_5": -0.01328400998504612,
+          "building_0722/phoenix_7": -0.012816942183972231,
+          "building_0723/denver_1": 0.0034049203505160386,
+          "building_0723/minneapolis_5": -0.004966327896949577,
+          "building_0723/phoenix_7": -0.005205356429498632
+        },
+        "mean_delta": -0.005600468392512456,
+        "building_cluster_bootstrap_95": [
+          -0.007837712065956076,
+          -0.0032976049972337634
+        ]
+      },
+      "pass": false,
+      "ablation_reference": "zone_p_only",
+      "ablation": {
+        "group": "D3",
+        "candidate": {
+          "mean": 0.04566423142655018,
+          "median": 0.03946624974403053,
+          "p90": 0.06888160676513373,
+          "worst": 0.1143311931352434
+        },
+        "reference": {
+          "mean": 0.05338166903085766,
+          "median": 0.051881157154956115,
+          "p90": 0.07069590156444909,
+          "worst": 0.11576953811925418
+        },
+        "gates": {
+          "mean": true,
+          "p90": true,
+          "worst": true
+        },
+        "paired": {
+          "deltas": {
+            "building_0610/denver_1": -0.0019636841679913364,
+            "building_0610/minneapolis_5": -0.014265084976852062,
+            "building_0610/phoenix_7": -0.014468306022284758,
+            "building_0611/denver_1": -3.7329328461052635e-05,
+            "building_0611/minneapolis_5": -0.0011995093266894963,
+            "building_0611/phoenix_7": -0.001352363825784332,
+            "building_0613/denver_1": -0.0031027953786178855,
+            "building_0613/minneapolis_5": -0.01557597242660072,
+            "building_0613/phoenix_7": -0.015357202866676675,
+            "building_0615/denver_1": -0.0025818476925981784,
+            "building_0615/minneapolis_5": -0.015278657475555603,
+            "building_0615/phoenix_7": -0.015442928906205848,
+            "building_0616/denver_1": -0.0005457243838531273,
+            "building_0616/minneapolis_5": -0.01452500016766236,
+            "building_0616/phoenix_7": -0.01424197125670585,
+            "building_0617/denver_1": -0.0033133634493171665,
+            "building_0617/minneapolis_5": -0.015673301694360896,
+            "building_0617/phoenix_7": -0.01568118470205701,
+            "building_0720/denver_1": -0.0004697904812316078,
+            "building_0720/minneapolis_5": -0.01070476910849505,
+            "building_0720/phoenix_7": -0.0113295701564112,
+            "building_0721/denver_1": -0.001399447160507928,
+            "building_0721/minneapolis_5": -0.0020187286579784885,
+            "building_0721/phoenix_7": -0.0019499107486997472,
+            "building_0722/denver_1": -0.0014383449840107837,
+            "building_0722/minneapolis_5": -0.013278920616578468,
+            "building_0722/phoenix_7": -0.012820761136787984,
+            "building_0723/denver_1": -0.0013450233203773018,
+            "building_0723/minneapolis_5": -0.0049562772803731225,
+            "building_0723/phoenix_7": -0.005205356429498632
+          },
+          "mean_delta": -0.00771743760430749,
+          "building_cluster_bootstrap_95": [
+            -0.009992880820953119,
+            -0.0052938040645728246
+          ]
+        },
+        "pass": true
+      }
+    }
+  },
+  "d4": {
+    "zone_pi_antiwindup": {
+      "group": "D4",
+      "candidate": {
+        "mean": 0.03923347090240752,
+        "median": 0.03501225302028683,
+        "p90": 0.05639638601240094,
+        "worst": 0.07886206131548003
+      },
+      "reference": {
+        "mean": 0.050133715553485225,
+        "median": 0.04672502289587879,
+        "p90": 0.07233343929212185,
+        "worst": 0.09674838604385574
+      },
+      "gates": {
+        "mean": true,
+        "p90": true,
+        "worst": true
+      },
+      "paired": {
+        "deltas": {
+          "building_0630/fairbanks_6": -0.014452285443680539,
+          "building_0630/minneapolis_6": -0.016062056251148725,
+          "building_0630/singapore_2": -0.017610814939333586,
+          "building_0631/fairbanks_6": -0.005383335051094892,
+          "building_0631/minneapolis_6": -0.003248019051573618,
+          "building_0631/singapore_2": -0.002638570709322184,
+          "building_0632/fairbanks_6": -0.002909214600302322,
+          "building_0632/minneapolis_6": -0.0010940790312143692,
+          "building_0632/singapore_2": -0.001474719855544565,
+          "building_0633/fairbanks_6": -0.010366154768101304,
+          "building_0633/minneapolis_6": -0.01604300347543141,
+          "building_0633/singapore_2": -0.01734063939987901,
+          "building_0635/fairbanks_6": -0.012626429879316677,
+          "building_0635/minneapolis_6": -0.01567712733917772,
+          "building_0635/singapore_2": -0.01582757503823997,
+          "building_0740/fairbanks_6": -0.010371872697621878,
+          "building_0740/minneapolis_6": -0.015192181460039936,
+          "building_0740/singapore_2": -0.017886324728375716
+        },
+        "mean_delta": -0.010900244651077688,
+        "building_cluster_bootstrap_95": [
+          -0.015111787392700991,
+          -0.0063048660815803
+        ]
+      },
+      "pass": true,
+      "ablation_reference": "zone_p_only",
+      "ablation": {
+        "group": "D4",
+        "candidate": {
+          "mean": 0.03923347090240752,
+          "median": 0.03501225302028683,
+          "p90": 0.05639638601240094,
+          "worst": 0.07886206131548003
+        },
+        "reference": {
+          "mean": 0.05013242869994756,
+          "median": 0.04672502289587879,
+          "p90": 0.07233343929212185,
+          "worst": 0.09674838604385574
+        },
+        "gates": {
+          "mean": true,
+          "p90": true,
+          "worst": true
+        },
+        "paired": {
+          "deltas": {
+            "building_0630/fairbanks_6": -0.014452285443680539,
+            "building_0630/minneapolis_6": -0.016062056251148725,
+            "building_0630/singapore_2": -0.017610814939333586,
+            "building_0631/fairbanks_6": -0.005382683357543081,
+            "building_0631/minneapolis_6": -0.003248019051573618,
+            "building_0631/singapore_2": -0.002638570709322184,
+            "building_0632/fairbanks_6": -0.0029063286721656735,
+            "building_0632/minneapolis_6": -0.0010940790312143692,
+            "building_0632/singapore_2": -0.001474719855544565,
+            "building_0633/fairbanks_6": -0.010352155438300033,
+            "building_0633/minneapolis_6": -0.016042766912213076,
+            "building_0633/singapore_2": -0.01734063939987901,
+            "building_0635/fairbanks_6": -0.012622090745725928,
+            "building_0635/minneapolis_6": -0.01567712733917772,
+            "building_0635/singapore_2": -0.01582757503823997,
+            "building_0740/fairbanks_6": -0.010370821982242737,
+            "building_0740/minneapolis_6": -0.015192181460039936,
+            "building_0740/singapore_2": -0.017886324728375716
+          },
+          "mean_delta": -0.010898957797540024,
+          "building_cluster_bootstrap_95": [
+            -0.015109723500855396,
+            -0.0063041663911399815
+          ]
+        },
+        "pass": true
+      }
+    }
+  },
+  "joint_interaction_by_pair": null,
+  "candidate_count_d2": 8,
+  "finalist_count": 1,
+  "evidence": {
+    "D2": {
+      "run_directory": "./experiments/research-iteration-2/r3/d2",
+      "manifest_sha256": "6e9e65cb162afc27ad0aec9b005989e5631adb6b1593753d6dafd5b7af3f6fba",
+      "results_sha256": "ba2ac5ca3f64c79d4e2afc6fe04f60ef42eaabffe7146f16760e03f2d5ba9e2e",
+      "smoke": {
+        "count": 18,
+        "manifest_sha256": "db3e868ec20bec7b75efd4cf88a00c1b6aaf2a1357bc267a1e6989fcf1355a41",
+        "results_sha256": "04c1f0a7722f638efa4b56a7f45c477a0b2b771594abf3a8e1d5428252f62da0"
+      }
+    },
+    "D3": {
+      "run_directory": "./experiments/research-iteration-2/r3/d3",
+      "manifest_sha256": "10cdeb45b7dcf3839c8b5aa9b2c2f27b9c4f49332dab921f1e2c49480aab98d1",
+      "results_sha256": "1d7e4fca564b61b3245f9020a0c9c9a767d39224dc59a3c94acb1f730935b0ea",
+      "smoke": null
+    },
+    "D4": {
+      "run_directory": "./experiments/research-iteration-2/r3/d4",
+      "manifest_sha256": "683e31020f90f4b373b118268822a0c4d375c28c12f4aaf7a9e05d1726a6ec43",
+      "results_sha256": "767d4ac39db44b1bbd06452beccf4bd67282618d450998389a3a4a9ee698c08f",
+      "smoke": null
+    }
+  },
+  "split_sha256": "12bdf4e66048d4077c9b1f713e2da9688d347d8e2bfda206b69a2fef3c838b21",
+  "prior_lock_sha256": "b868a1bbd6a904c3b6cdb83c744147a1d19078fbbead9aba63037f26e3989a7f",
+  "gate_source_sha256": {
+    "run_structural_phases.py": "ca4f1b0b3e2575ea58cda1855d6e4e244bfb81022a166e211d55cfa1a43366d8",
+    "structural_policy_gate.py": "8e0dc3279236af69c06174ace68af34fe81eeaef48fdc6cc3219173a8157e826"
+  }
+}

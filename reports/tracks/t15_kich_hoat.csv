@@ -1,0 +1,9 @@
+﻿case,arm,steps,changes,eligible,reasons,mean_W,max_W,mean_pct,max_pct
+building_1015/phoenix_5,M1,576,100,102,"{'bật sớm': 136, 'hết công suất': 118, 'chờ được': 301, 'cần sưởi': 57}",,,,
+building_1013/phoenix_3,M1,576,0,61,{'chờ được': 549},,,,
+building_1028/singapore_4,M1,576,80,102,"{'bật sớm': 78, 'chờ được': 512, 'hết công suất': 66, 'cần sưởi': 58}",,,,
+building_1007/singapore_1,M1,576,2,102,"{'chờ được': 406, 'bật sớm': 2}",,,,
+building_1015/phoenix_5,M3,576,18,143,"{'chưa giảm 2%': 818, 'trùng lệnh đầu': 22, 'đổi lệnh': 18}",2417.55250097,58235.3204202,0.31590364281,5.43597050923
+building_1013/phoenix_3,M3,576,0,143,{'chưa giảm 2%': 1287},55.8145217233,1604.02748639,0.0366443185876,1.05411521022
+building_1028/singapore_4,M3,576,16,143,"{'chưa giảm 2%': 981, 'đổi lệnh': 16, 'trùng lệnh đầu': 4}",1651.67573871,49044.8265935,0.223234891455,6.11266494149
+building_1007/singapore_1,M3,576,10,142,"{'chưa giảm 2%': 556, 'đổi lệnh': 12}",149.76931679,28068.5076132,0.121249271087,9.97457432387

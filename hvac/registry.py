@@ -16,17 +16,18 @@ def read_history():
 
 def version(version_id):
     for row in read_history()["versions"]:
-        if version_id in (row["id"], row["folder"]):
+        if version_id in (row["id"], row["folder"], *row.get("aliases", [])):
             return row
     raise ValueError(f"Không có phiên bản HVAC {version_id!r}.")
 
 
 def policy_type(version_id):
     row = version(version_id)
-    module = import_module(f"hvac.policies.{row['folder']}.policy")
+    module = import_module(f"hvac.policies.{row['folder']}.{row.get('module', 'policy')}")
     version_id = row["id"]
     entry = {"v0": "HeatBalanceDispatchPolicy", "v1": "ModularHbdPolicy"}.get(version_id, f"{version_id.upper()}Policy")
-    return getattr(module, entry)
+    return getattr(module, row.get("entry", entry))
+
 
 def source_paths(version_id):
     rows = {row["id"]: row for row in read_history()["versions"]}

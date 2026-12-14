@@ -1,0 +1,19 @@
+schema_version: 1
+seeds: [11, 23, 47]
+max_transitions: 100000
+training_split: D2
+development_subset: D3/r7_subset
+validation_subset: D4/r7_subset
+hidden: 16
+residual_limit: 0.1
+latent_std: 0.35
+rollout_batch: 512
+minibatch: 64
+epochs: 3
+gamma: 0.99
+gae_lambda: 0.95
+clip_epsilon: 0.2
+value_weight: 0.5
+reward_scale: 10.0
+learning_rate: 0.0003
+max_grad_norm: 0.5

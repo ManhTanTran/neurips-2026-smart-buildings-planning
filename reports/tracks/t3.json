@@ -1,0 +1,210 @@
+{
+  "id": "v13",
+  "folder": "v13_setback",
+  "parent": "v6",
+  "change": "Thử hạ sàn nhiệt đêm và cuối tuần",
+  "description": "Trong đường điều khiển đã kiểm tra, sàn nghỉ chỉ ảnh hưởng chẩn đoán. Trần năng lượng tiết kiệm bằng cách hạ sàn là 0%.",
+  "parity": null,
+  "screen": {
+    "cases": 6,
+    "steps": 1440,
+    "seed": 72001,
+    "mean": null,
+    "mean_parent": null,
+    "delta_vs_parent_pct": null,
+    "bootstrap_pct": null,
+    "against": "v6",
+    "passed": null,
+    "comfort_gate": null,
+    "component_delta": null,
+    "scored_cases": 0,
+    "baseline_cases_available": 5,
+    "baseline_distinct_buildings": 1,
+    "partial_mean_parent": 0.007569522524368544,
+    "missing_climates": [
+      "Minneapolis"
+    ],
+    "pairs_data": [
+      {
+        "case": "building_train_8/atlanta_1",
+        "climate": "Atlanta",
+        "parent": 0.0026689020466215477,
+        "components": {
+          "comfort": 5.574399655946157e-7,
+          "energy": 0.0009330757437560856,
+          "carbon": 0.0017352688721237223
+        },
+        "night": {
+          "steps": 524,
+          "observed_kwh": 64.70295032723142,
+          "holding_kwh": 0,
+          "preflush_steps": 0
+        },
+        "weekend": {
+          "steps": 287,
+          "observed_kwh": 192.2027117507259,
+          "holding_kwh": 0,
+          "preflush_steps": 0
+        },
+        "monday_0600_0900": {
+          "steps": 36,
+          "comfort": 0
+        },
+        "trace_sha256": "8c7d9f11162dfa2243a7fab61221980510d5557278411f2f9c8d78b2fcf00eb7",
+        "fingerprint": "605671287c1366f7bd61b1735ea9e8720e95421c5435e9beb3bb13682ba56bc7"
+      },
+      {
+        "case": "building_train_8/denver_6",
+        "climate": "Denver",
+        "parent": 0.0040519054579009305,
+        "components": {
+          "comfort": 0.0000015733529676253964,
+          "energy": 0.0032812190042507917,
+          "carbon": 0.00076911309826149
+        },
+        "night": {
+          "steps": 524,
+          "observed_kwh": 26.062844767252603,
+          "holding_kwh": 0,
+          "preflush_steps": 126
+        },
+        "weekend": {
+          "steps": 287,
+          "observed_kwh": 4.530607250723977,
+          "holding_kwh": 0,
+          "preflush_steps": 14
+        },
+        "monday_0600_0900": {
+          "steps": 36,
+          "comfort": 0
+        },
+        "trace_sha256": "4ac2bc4e583d8df976ff0ff2657d8c22665e1065fdf227163dcfb72f9977d03f",
+        "fingerprint": "72fa53274bed876d57451aa65a06f43bf158e910763bd3fd4a60fd102a9da414"
+      },
+      {
+        "case": "building_train_8/fairbanks_8",
+        "climate": "Fairbanks",
+        "parent": 0.015220100189667896,
+        "components": {
+          "comfort": 0.000003120875450501141,
+          "energy": 0.003929631074208575,
+          "carbon": 0.01128734824727063
+        },
+        "night": {
+          "steps": 524,
+          "observed_kwh": 1208.2867651976148,
+          "holding_kwh": 0,
+          "preflush_steps": 0
+        },
+        "weekend": {
+          "steps": 287,
+          "observed_kwh": 313.5706014768879,
+          "holding_kwh": 0,
+          "preflush_steps": 0
+        },
+        "monday_0600_0900": {
+          "steps": 36,
+          "comfort": 0
+        },
+        "trace_sha256": "5c11f6edadb1bb18618ef56caa2473f50802454220984d0ff39b133cbcb0c64e",
+        "fingerprint": "25d9bce3720c27d863ada5e951a77d57a00a555d21d056d7e86746dc5ad41695"
+      },
+      {
+        "case": "building_train_8/phoenix_4",
+        "climate": "Phoenix",
+        "parent": 0.009643314199315177,
+        "components": {
+          "comfort": 0.0000011305214407641983,
+          "energy": 0.007836428839299414,
+          "carbon": 0.001805754806328979
+        },
+        "night": {
+          "steps": 524,
+          "observed_kwh": 81.5015870513916,
+          "holding_kwh": 0,
+          "preflush_steps": 0
+        },
+        "weekend": {
+          "steps": 287,
+          "observed_kwh": 34.878779673258464,
+          "holding_kwh": 0,
+          "preflush_steps": 0
+        },
+        "monday_0600_0900": {
+          "steps": 36,
+          "comfort": 0
+        },
+        "trace_sha256": "0a6628f7fe27c7aad838e727d5e0b1aeccef0f45ce63f0c97db83ea79000947c",
+        "fingerprint": "620bf51cbdf3a38c9345dbec5935150b654e1840db53252f7cdd853e84d062ce"
+      },
+      {
+        "case": "building_train_8/singapore_7",
+        "climate": "Singapore",
+        "parent": 0.0062633907283371724,
+        "components": {
+          "comfort": 0.0000013210068425451027,
+          "energy": 0.00507589631403486,
+          "carbon": 0.0011861734093529068
+        },
+        "night": {
+          "steps": 524,
+          "observed_kwh": 40.00427089436849,
+          "holding_kwh": 0,
+          "preflush_steps": 0
+        },
+        "weekend": {
+          "steps": 287,
+          "observed_kwh": 14.171086100260416,
+          "holding_kwh": 0,
+          "preflush_steps": 0
+        },
+        "monday_0600_0900": {
+          "steps": 36,
+          "comfort": 0
+        },
+        "trace_sha256": "6a76f7052c3e36b72911ca2ccac8a65080d6e232685f667cce755de10ece21c2",
+        "fingerprint": "3e4793f8aea11a55b15a3d5769e9c2d42c2d071a37b8fe90b711879e430d463b"
+      }
+    ]
+  },
+  "dev": {
+    "pairs": 14,
+    "steps": 8640,
+    "seed": 71004,
+    "mean": null,
+    "delta_vs_parent_pct": null,
+    "bootstrap_pct": null,
+    "passed": null,
+    "comfort_gate": null,
+    "component_delta": null,
+    "scored_pairs": 0
+  },
+  "kaggle": null,
+  "packaged": null,
+  "decision": "dừng ở phân tích",
+  "decision_reason": "Trần 0% thấp hơn cổng 0,5%.",
+  "submit_separately": false,
+  "report": "reports/tracks/t3.md",
+  "analysis": {
+    "main_commit": "7dd910f",
+    "baseline_source_sha256": "0182f24fcbf223aa731ad355c157d21b35c33db04ebf956926184c8ca4d41c8c",
+    "baseline_trace_dir": "experiments/hvac/study/screen/v6/",
+    "idle_heating_k": 282,
+    "idle_cooling_k": 307,
+    "proposed_heating_levels_k": [
+      279,
+      276,
+      275
+    ],
+    "min_allowed_k": 274,
+    "ceiling_threshold_pct": 0.5,
+    "ceiling_pct": 0,
+    "night_holding_kwh": 0,
+    "weekend_holding_kwh": 0,
+    "baseline_floor_heating_steps": 0,
+    "candidate_activation_steps": null,
+    "candidate_ms_per_step": null,
+    "candidate_sha256": null,
+    "simulation_runs_t3": 0
+  }
+}

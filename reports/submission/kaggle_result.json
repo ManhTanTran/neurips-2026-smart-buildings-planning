@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "evidence_source": "User-provided Kaggle submissions screenshot and submitted notebook file",
+  "submission_title": "Machine learning - Version 2",
+  "submission_status": "Succeeded",
+  "score_shown": 0.05893,
+  "relative_time_shown": "11h ago",
+  "submitted_notebook_filename": "machine-learning.ipynb",
+  "submitted_notebook_sha256": "de057b5c64d1d9cddf72b2570f2d0e49f4ca0a4f68a38cf3865deffbca45a893",
+  "embedded_policy_source_sha256": {
+    "policy_features.py": "ab4b32213c735f4a16905376108ff1be1a9d61bff144d06644afe4354cca7060",
+    "hybrid_policy.py": "d1b1791da2d17c6aaa1aadf94df12f8d8b0b5331277e7981d77ae49f194dd54f"
+  },
+  "matches_locked_p5_policy_sources": true,
+  "controller_config": {
+    "selected_trial_id": "trial-01-reheat_mode-binary",
+    "reheat_mode": "binary",
+    "kp": 0.5,
+    "ki": 0.02,
+    "kd": 0.1,
+    "predictive_enabled": false
+  },
+  "verification_limitations": [
+    "The score and success state were read from the screenshot supplied by the user; no Kaggle API response or submission logs were available.",
+    "The submitted notebook contains no saved cell outputs; the Kaggle submissions page is the evidence for the successful run and score.",
+    "There is no matched pid_water Kaggle submission in the project evidence, so the Kaggle score cannot be compared directly with the local pid_water result."
+  ]
+}

@@ -78,3 +78,9 @@ experiments/model/dynamics-p6-v1/execution/*
 /kaggle_submission/smart_buildings_kaggle_cpu_benchmark.ipynb
 /kaggle_submission/iteration2_pid_water/neurips_2026_smart_buildings_pid_water.ipynb
 /kaggle_submission/smooth-two-hour-v1.ipynb
+
+# Đầu ra dựng lại, gói đo nội bộ và ảnh EDA có thể sinh từ dữ liệu gốc.
+/reports/eda/figures/*.svg
+/research/ml_hbd/experiments/
+/t10*_input.zip
+/research/t15/results/**/*.npz

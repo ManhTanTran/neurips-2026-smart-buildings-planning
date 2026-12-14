@@ -1,6 +1,6 @@
 # Giới hạn thời lượng preflush trên v6 Rule
 
-**Giả thuyết** Giữ lần bật đầu rồi dừng ở 31 bước mỗi AHU có thể giảm điện quạt và điểm tích lũy của buổi qua hồi phục. **Đối chứng** v6 Rule Version 2 (#59612289, Kaggle 0,00941). **Phạm vi** bốn tòa train, tòa 2 và 5 giữ cho xác nhận. [Kế hoạch](ke-hoach-cai-tien-v6.md) · [Manifest](../../experiments/energy/v6-preflush-duration/manifest.json).
+**Giả thuyết** Giữ lần bật đầu rồi dừng ở 31 bước mỗi AHU có thể giảm điện quạt và điểm tích lũy của buổi qua hồi phục. **Đối chứng** v6 Rule Version 2 (#59612289, Kaggle 0,00941). **Phạm vi** bốn tòa train, tòa 2 và 5 giữ cho xác nhận. [Kế hoạch](../archive/ke-hoach-cai-tien-v6.md) · [Manifest](../../experiments/energy/v6-preflush-duration/manifest.json).
 
 | Ngày | Kiểm tra | Kết quả |
 |---|---|---|

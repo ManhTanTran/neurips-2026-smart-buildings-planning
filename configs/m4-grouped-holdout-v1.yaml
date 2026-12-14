@@ -1,0 +1,59 @@
+schema_version: 1
+run_id: hybrid-m4-grouped-holdout-v1
+frozen_on: 2026-12-01
+purpose: "Đóng M4 grouped-holdout gate sau Phase 5 mà không dùng lại cặp đã tham gia chọn P5."
+
+provenance:
+  starter_kit_commit: 1fb75606d12e016463fbc63de704967c5b2bf9d5
+  training_set_sha256: 2af1656ef29b062c52698e60afbd3baada1f26541840466153f32f8d706d8188
+  p4_manifest_sha256: 451c1c9cbedf0f987c4bfa1c5a942349a2a59d8ae39de765ca77ab32b79ae9ed
+  p5_selected_config_sha256: ed0e8b1cbe2de1bc166f91fbc377bf0fbbee6fe0480cd66a72b04668a9cfb010
+
+simulation:
+  steps_per_episode: 8640
+  metric: "mean(abs(total_reward / 8640))"
+  lower_is_better: true
+  workers: 2
+
+cohorts:
+  leave_building_group_out:
+    description: "Building IDs generated after all P4/P5 public-pair runs; two unused weather strips span cold and hot conditions."
+    building_seeds: [501, 502, 504]
+    weather_strips: [fairbanks_3, phoenix_2]
+    expected_pairs: 6
+    exclude_building_seeds: [500, 503]
+    seed_503_note: "Generator bỏ seed 503 vì có zone 14.44 m² dưới ngưỡng 20 m²; thay bằng seed 504 trước khi chạy episode nào."
+  leave_weather_station_group_out:
+    description: "Minneapolis station is absent from the training manifest; strips 2/3 were not used by P5. Strip 1 was seen only in the locked P5 transfer check and is excluded."
+    buildings:
+      - building_train_1
+      - building_train_2
+      - building_train_4
+      - building_train_5
+      - building_train_7
+      - building_train_8
+    weather_strips: [minneapolis_2, minneapolis_3]
+    expected_pairs: 12
+
+policies:
+  - policy_id: hybrid_p4_default
+    policy_key: hybrid
+    config_source: experiments/controllers/hybrid-p4-v1/manifest.json
+    config_key: policy.config
+  - policy_id: hybrid_p5_selected
+    policy_key: hybrid
+    config_source: configs/controllers/hybrid-p5-v1-selected.yaml
+    config_key: controller
+  - policy_id: pid_water
+    policy_key: pid_water
+    config_source: starter-kit/smart_buildings/baselines/pid_plus.py
+
+acceptance:
+  primary_gate: "P4 default score must be lower than pid_water in each of the two holdout cohorts."
+  secondary_comparison: "Report P5 selected versus P4 default in each cohort; this does not replace the P4-versus-reference gate."
+  all_episodes_must_validate: true
+  no_parameter_changes_after_results: true
+
+prior_exposure:
+  excluded_scenario: building_0500/minneapolis_1
+  note: "This pair was evaluated once after P5 config lock and was not used for tuning; it is excluded from this frozen holdout. Minneapolis strips 2/3 remain unevaluated before this run."

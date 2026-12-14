@@ -1,0 +1,1383 @@
+{
+  "manifest_sha256": "593eec60fb5aa8ddf51c283cc761156ced342a10cb5b5b3f963b4fa479adf542",
+  "model_config_sha256": "96cb12f1b9fda05982a61fdae58e3ad2d5080ef3a1db939919905e5400c63c74",
+  "episode_count": 30,
+  "policy_counts": {
+    "hybrid_p5_selected": 15,
+    "pid_water": 15
+  },
+  "episodes": [
+    {
+      "scenario": "building_train_1/atlanta_2",
+      "building": "building_train_1",
+      "station": "atlanta",
+      "policy": "hybrid_p5_selected",
+      "steps": 8640,
+      "paths": [
+        "./experiments/model/dynamics-p6-v1/transitions/building_train_1/atlanta_2.npz",
+        "./experiments/model/dynamics-p6-v1/transitions/building_train_1/atlanta_2.json"
+      ],
+      "dataset_sha256": "9dfc3cc119889d96ef2f87882d0830cbb6201b6c20b0e83a21a55f96a9cd86ad",
+      "metadata_sha256": "f3b0a65438afc56b290a547ee237bb6bbdb0e05570908b49ab58162a9d532089",
+      "design_gram": [
+        [
+          2818765.9305021456,
+          1654.3833338045586,
+          -16220.862688798605,
+          -225705.17337036133
+        ],
+        [
+          1654.3833338045586,
+          1240.603981944424,
+          2501.9339546637216,
+          -1167.3213421786293
+        ],
+        [
+          -16220.862688798605,
+          2501.9339546637216,
+          9758.73344451438,
+          1110.8489273855055
+        ],
+        [
+          -225705.17337036133,
+          -1167.3213421786293,
+          1110.8489273855055,
+          28080.0
+        ]
+      ],
+      "design_rows": 28080,
+      "sampled_supply_heating_terms": 274,
+      "sampled_supply_cooling_terms": 4752,
+      "sampled_reheat_terms": 274
+    },
+    {
+      "scenario": "building_train_1/denver_7",
+      "building": "building_train_1",
+      "station": "denver",
+      "policy": "pid_water",
+      "steps": 8640,
+      "paths": [
+        "./experiments/model/dynamics-p6-v1/transitions/building_train_1/denver_7.npz",
+        "./experiments/model/dynamics-p6-v1/transitions/building_train_1/denver_7.json"
+      ],
+      "dataset_sha256": "c3fbb2239748c99d86902592d91c613923bb3d4827842b65c0e8f5328bf82525",
+      "metadata_sha256": "a0ee6231adb80d0e3108a581c844b37f4a63344691a910b3664292acff898009",
+      "design_gram": [
+        [
+          3464303.6613807986,
+          873.3665283228152,
+          -1363.9631257845222,
+          -262399.2253112793
+        ],
+        [
+          873.3665283228152,
+          254.25343317720993,
+          181.2872873646741,
+          -196.57657658127908
+        ],
+        [
+          -1363.9631257845222,
+          181.2872873646741,
+          703.0116882510622,
+          119.99675881029462
+        ],
+        [
+          -262399.2253112793,
+          -196.57657658127908,
+          119.99675881029462,
+          28080.0
+        ]
+      ],
+      "design_rows": 28080,
+      "sampled_supply_heating_terms": 39,
+      "sampled_supply_cooling_terms": 440,
+      "sampled_reheat_terms": 39
+    },
+    {
+      "scenario": "building_train_1/fairbanks_1",
+      "building": "building_train_1",
+      "station": "fairbanks",
+      "policy": "hybrid_p5_selected",
+      "steps": 8640,
+      "paths": [
+        "./experiments/model/dynamics-p6-v1/transitions/building_train_1/fairbanks_1.npz",
+        "./experiments/model/dynamics-p6-v1/transitions/building_train_1/fairbanks_1.json"
+      ],
+      "dataset_sha256": "165269dcc37ee08a1c80f670485015ae8175e00d928f7a8fd0bbce9ee753900a",
+      "metadata_sha256": "d88ae4ded11c0aaa9accd1d4a56887558e10aba39637aa529b9693321aee674e",
+      "design_gram": [
+        [
+          44832269.22476915,
+          -3181485.5289964364,
+          -10208066.256145388,
+          -1090781.4875488281
+        ],
+        [
+          -3181485.5289964364,
+          585336.8364427872,
+          1753862.782717189,
+          72892.09226997918
+        ],
+        [
+          -10208066.256145388,
+          1753862.782717189,
+          5616953.841825914,
+          230228.51993684025
+        ],
+        [
+          -1090781.4875488281,
+          72892.09226997918,
+          230228.51993684025,
+          28080.0
+        ]
+      ],
+      "design_rows": 28080,
+      "sampled_supply_heating_terms": 12915,
+      "sampled_supply_cooling_terms": 0,
+      "sampled_reheat_terms": 12915
+    },
+    {
+      "scenario": "building_train_1/phoenix_5",
+      "building": "building_train_1",
+      "station": "phoenix",
+      "policy": "pid_water",
+      "steps": 8640,
+      "paths": [
+        "./experiments/model/dynamics-p6-v1/transitions/building_train_1/phoenix_5.npz",
+        "./experiments/model/dynamics-p6-v1/transitions/building_train_1/phoenix_5.json"
+      ],
+      "dataset_sha256": "cc23b98a73b590a4378fd5f02c83580efab455ff92aaa356756484d65789dac1",
+      "metadata_sha256": "cb0c0d4363e91d4c05465f1781120800b34b13e9886a8b46fef39cb120689c9b",
+      "design_gram": [
+        [
+          5191090.054666746,
+          -193807.84162111956,
+          319752.5988730962,
+          354759.1728515625
+        ],
+        [
+          -193807.84162111956,
+          106517.17567916767,
+          -40761.15589767258,
+          -15313.80907764804
+        ],
+        [
+          319752.5988730962,
+          -40761.15589767258,
+          237489.3361677011,
+          15766.089812219761
+        ],
+        [
+          354759.1728515625,
+          -15313.80907764804,
+          15766.089812219761,
+          28080.0
+        ]
+      ],
+      "design_rows": 28080,
+      "sampled_supply_heating_terms": 1140,
+      "sampled_supply_cooling_terms": 8454,
+      "sampled_reheat_terms": 1807
+    },
+    {
+      "scenario": "building_train_1/singapore_8",
+      "building": "building_train_1",
+      "station": "singapore",
+      "policy": "hybrid_p5_selected",
+      "steps": 8640,
+      "paths": [
+        "./experiments/model/dynamics-p6-v1/transitions/building_train_1/singapore_8.npz",
+        "./experiments/model/dynamics-p6-v1/transitions/building_train_1/singapore_8.json"
+      ],
+      "dataset_sha256": "455eae16b6dbe39219fec5ca1d1e997fabe446a3798abf83c26186ea2ecc2ca9",
+      "metadata_sha256": "f581342470c1d281e729fd4549b4b77d719dac69a3f122eb5330accfb23f0cd7",
+      "design_gram": [
+        [
+          302192.8009913638,
+          -16854.820224312378,
+          0.0,
+          61462.58728027344
+        ],
+        [
+          -16854.820224312378,
+          4936.312756485261,
+          0.0,
+          -5724.259127910864
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          61462.58728027344,
+          -5724.259127910864,
+          0.0,
+          28080.0
+        ]
+      ],
+      "design_rows": 28080,
+      "sampled_supply_heating_terms": 0,
+      "sampled_supply_cooling_terms": 12114,
+      "sampled_reheat_terms": 0
+    },
+    {
+      "scenario": "building_train_2/atlanta_3",
+      "building": "building_train_2",
+      "station": "atlanta",
+      "policy": "pid_water",
+      "steps": 8640,
+      "paths": [
+        "./experiments/model/dynamics-p6-v1/transitions/building_train_2/atlanta_3.npz",
+        "./experiments/model/dynamics-p6-v1/transitions/building_train_2/atlanta_3.json"
+      ],
+      "dataset_sha256": "a4f19f6cc5de2951045cf6ab5f96aff152a8acff4e300f0b5539e042eb148f99",
+      "metadata_sha256": "ce5c108c665b10358c48d4adedc4f4372d3ce2be199cc10835de48aa234d4e08",
+      "design_gram": [
+        [
+          1883382.7493834542,
+          596.3269174980909,
+          -1.4992617581497758,
+          -192932.05935668945
+        ],
+        [
+          596.3269174980909,
+          5306.326794325796,
+          0.018539388598694206,
+          -4657.797808381571
+        ],
+        [
+          -1.4992617581497758,
+          0.018539388598694206,
+          0.058876710988006814,
+          0.43024206697706735
+        ],
+        [
+          -192932.05935668945,
+          -4657.797808381571,
+          0.43024206697706735,
+          61200.0
+        ]
+      ],
+      "design_rows": 61200,
+      "sampled_supply_heating_terms": 4,
+      "sampled_supply_cooling_terms": 9579,
+      "sampled_reheat_terms": 4
+    },
+    {
+      "scenario": "building_train_2/denver_8",
+      "building": "building_train_2",
+      "station": "denver",
+      "policy": "hybrid_p5_selected",
+      "steps": 8640,
+      "paths": [
+        "./experiments/model/dynamics-p6-v1/transitions/building_train_2/denver_8.npz",
+        "./experiments/model/dynamics-p6-v1/transitions/building_train_2/denver_8.json"
+      ],
+      "dataset_sha256": "39834c310e1384b78c5641fceddf8a75c0faa60dd3dc6befabe2ccb2e9c3a44d",
+      "metadata_sha256": "bb947333d5f6aee757a526847a2fdcc483effcf1c8ba4c4927a43397941b2855",
+      "design_gram": [
+        [
+          16896563.457136758,
+          -30656.78755704643,
+          -168014.96566912282,
+          -925447.2797546387
+        ],
+        [
+          -30656.78755704643,
+          12773.129457903147,
+          30881.725501517172,
+          758.898010761902
+        ],
+        [
+          -168014.96566912282,
+          30881.725501517172,
+          92510.19857203648,
+          8748.008623842976
+        ],
+        [
+          -925447.2797546387,
+          758.898010761902,
+          8748.008623842976,
+          61200.0
+        ]
+      ],
+      "design_rows": 61200,
+      "sampled_supply_heating_terms": 1786,
+      "sampled_supply_cooling_terms": 4336,
+      "sampled_reheat_terms": 1782
+    },
+    {
+      "scenario": "building_train_2/fairbanks_2",
+      "building": "building_train_2",
+      "station": "fairbanks",
+      "policy": "pid_water",
+      "steps": 8640,
+      "paths": [
+        "./experiments/model/dynamics-p6-v1/transitions/building_train_2/fairbanks_2.npz",
+        "./experiments/model/dynamics-p6-v1/transitions/building_train_2/fairbanks_2.json"
+      ],
+      "dataset_sha256": "b5d38c3d1a6584238451c100621f3366fa4ccd4127bac7d08729d91fae23889d",
+      "metadata_sha256": "438d19d2850687e6f2d106b7c26ab4efe4a94aa8c489d2ef403baf65879df826",
+      "design_gram": [
+        [
+          51429576.79472846,
+          -507881.6765912698,
+          -1240560.0073700238,
+          -1716458.9689788818
+        ],
+        [
+          -507881.6765912698,
+          93366.96418616571,
+          221055.6179416138,
+          16292.404536353497
+        ],
+        [
+          -1240560.0073700238,
+          221055.6179416138,
+          570617.69008923,
+          39312.46306701352
+        ],
+        [
+          -1716458.9689788818,
+          16292.404536353497,
+          39312.46306701352,
+          61200.0
+        ]
+      ],
+      "design_rows": 61200,
+      "sampled_supply_heating_terms": 6231,
+      "sampled_supply_cooling_terms": 711,
+      "sampled_reheat_terms": 6229
+    },
+    {
+      "scenario": "building_train_2/phoenix_6",
+      "building": "building_train_2",
+      "station": "phoenix",
+      "policy": "hybrid_p5_selected",
+      "steps": 8640,
+      "paths": [
+        "./experiments/model/dynamics-p6-v1/transitions/building_train_2/phoenix_6.npz",
+        "./experiments/model/dynamics-p6-v1/transitions/building_train_2/phoenix_6.json"
+      ],
+      "dataset_sha256": "6df813af142ff2c42211d4e0f62ba9ee978d855d1103422020237c46fee7f35d",
+      "metadata_sha256": "b28afdf4daf7c4c1d1a13bd023f515e647076466e0619b6a7606c5fae90a1a41",
+      "design_gram": [
+        [
+          5775827.703538327,
+          -129879.83768622387,
+          0.0,
+          521942.3167114258
+        ],
+        [
+          -129879.83768622387,
+          16931.564383811965,
+          0.0,
+          -13251.032549086325
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          521942.3167114258,
+          -13251.032549086325,
+          0.0,
+          61200.0
+        ]
+      ],
+      "design_rows": 61200,
+      "sampled_supply_heating_terms": 0,
+      "sampled_supply_cooling_terms": 20523,
+      "sampled_reheat_terms": 0
+    },
+    {
+      "scenario": "building_train_2/singapore_1",
+      "building": "building_train_2",
+      "station": "singapore",
+      "policy": "pid_water",
+      "steps": 8640,
+      "paths": [
+        "./experiments/model/dynamics-p6-v1/transitions/building_train_2/singapore_1.npz",
+        "./experiments/model/dynamics-p6-v1/transitions/building_train_2/singapore_1.json"
+      ],
+      "dataset_sha256": "4389ebc71850d1b57473ddcf3cc2d035fa1d95baf224fd8fe75b9cdb6aaa43f9",
+      "metadata_sha256": "5c9e58ae0517bb69ba5db775f56d7a006cdcd3c832cf02c0d49f07734f407454",
+      "design_gram": [
+        [
+          871582.277323192,
+          -20610.976967474217,
+          34724.255213205426,
+          180539.6954345703
+        ],
+        [
+          -20610.976967474217,
+          23414.339905826957,
+          7294.822381517462,
+          -7860.328893134481
+        ],
+        [
+          34724.255213205426,
+          7294.822381517462,
+          32684.99580848312,
+          2972.827140630779
+        ],
+        [
+          180539.6954345703,
+          -7860.328893134481,
+          2972.827140630779,
+          61200.0
+        ]
+      ],
+      "design_rows": 61200,
+      "sampled_supply_heating_terms": 113,
+      "sampled_supply_cooling_terms": 18543,
+      "sampled_reheat_terms": 283
+    },
+    {
+      "scenario": "building_train_4/atlanta_5",
+      "building": "building_train_4",
+      "station": "atlanta",
+      "policy": "hybrid_p5_selected",
+      "steps": 8640,
+      "paths": [
+        "./experiments/model/dynamics-p6-v1/transitions/building_train_4/atlanta_5.npz",
+        "./experiments/model/dynamics-p6-v1/transitions/building_train_4/atlanta_5.json"
+      ],
+      "dataset_sha256": "6130a7153a864683ac1bbe243839b6f1092e83ba187f888eec16b4056856e865",
+      "metadata_sha256": "f20e1030f58e3704810b3788f1940cdf2b83f613f2700a174ef79850312bc53a",
+      "design_gram": [
+        [
+          720848.8972033756,
+          -34903.76443641027,
+          0.0,
+          89677.56356811523
+        ],
+        [
+          -34903.76443641027,
+          6517.229847865997,
+          0.0,
+          -7596.734664197593
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          89677.56356811523,
+          -7596.734664197593,
+          0.0,
+          38880.0
+        ]
+      ],
+      "design_rows": 38880,
+      "sampled_supply_heating_terms": 0,
+      "sampled_supply_cooling_terms": 15617,
+      "sampled_reheat_terms": 0
+    },
+    {
+      "scenario": "building_train_4/denver_2",
+      "building": "building_train_4",
+      "station": "denver",
+      "policy": "pid_water",
+      "steps": 8640,
+      "paths": [
+        "./experiments/model/dynamics-p6-v1/transitions/building_train_4/denver_2.npz",
+        "./experiments/model/dynamics-p6-v1/transitions/building_train_4/denver_2.json"
+      ],
+      "dataset_sha256": "150c8084ab81384c453a606473e1ed68827ed3362154713c3492a738320aca60",
+      "metadata_sha256": "0e3926e46321927c60d76de3fcf8d00e83edfdebe5c09060e50276dc4aa2775f",
+      "design_gram": [
+        [
+          10977238.992656788,
+          -26371.724223314373,
+          -70065.48431864174,
+          -603825.3374328613
+        ],
+        [
+          -26371.724223314373,
+          6192.6633821510495,
+          15436.167643734674,
+          1297.3807704412247
+        ],
+        [
+          -70065.48431864174,
+          15436.167643734674,
+          43045.633479774624,
+          3813.3202183822686
+        ],
+        [
+          -603825.3374328613,
+          1297.3807704412247,
+          3813.3202183822686,
+          38880.0
+        ]
+      ],
+      "design_rows": 38880,
+      "sampled_supply_heating_terms": 861,
+      "sampled_supply_cooling_terms": 260,
+      "sampled_reheat_terms": 859
+    },
+    {
+      "scenario": "building_train_4/fairbanks_4",
+      "building": "building_train_4",
+      "station": "fairbanks",
+      "policy": "hybrid_p5_selected",
+      "steps": 8640,
+      "paths": [
+        "./experiments/model/dynamics-p6-v1/transitions/building_train_4/fairbanks_4.npz",
+        "./experiments/model/dynamics-p6-v1/transitions/building_train_4/fairbanks_4.json"
+      ],
+      "dataset_sha256": "0d9d8c6fb0e3e57b9231618454cb852d49a8e8a918a039c069b9619d10c3733b",
+      "metadata_sha256": "0c74177f5cfa9a1190a225fbc695ac4e34d929a2a171e107df273878e4e5e0d0",
+      "design_gram": [
+        [
+          4722448.575416677,
+          15335.319016368252,
+          -5479.142785821444,
+          -390858.7640991211
+        ],
+        [
+          15335.319016368252,
+          1047.3288188150518,
+          680.8501603771518,
+          -1967.5336850691945
+        ],
+        [
+          -5479.142785821444,
+          680.8501603771518,
+          3310.718834829862,
+          551.5150490403907
+        ],
+        [
+          -390858.7640991211,
+          -1967.5336850691945,
+          551.5150490403907,
+          38880.0
+        ]
+      ],
+      "design_rows": 38880,
+      "sampled_supply_heating_terms": 142,
+      "sampled_supply_cooling_terms": 6328,
+      "sampled_reheat_terms": 140
+    },
+    {
+      "scenario": "building_train_4/phoenix_8",
+      "building": "building_train_4",
+      "station": "phoenix",
+      "policy": "pid_water",
+      "steps": 8640,
+      "paths": [
+        "./experiments/model/dynamics-p6-v1/transitions/building_train_4/phoenix_8.npz",
+        "./experiments/model/dynamics-p6-v1/transitions/building_train_4/phoenix_8.json"
+      ],
+      "dataset_sha256": "d7b67694799f65306614233d70f08057aabc3cd278274607a35d73d42d5a4854",
+      "metadata_sha256": "52f26ceb07d322df4a6dbeb007a0d641f068181b7afa9d3c658a7d45a48c2894",
+      "design_gram": [
+        [
+          3962366.647828808,
+          10641.13046697917,
+          -52.303356832363754,
+          -334602.2196044922
+        ],
+        [
+          10641.13046697917,
+          1913.7448051247686,
+          2.763533609788979,
+          -1768.3001963479428
+        ],
+        [
+          -52.303356832363754,
+          2.763533609788979,
+          15.283999676064047,
+          14.156624586598866
+        ],
+        [
+          -334602.2196044922,
+          -1768.3001963479428,
+          14.156624586598866,
+          38880.0
+        ]
+      ],
+      "design_rows": 38880,
+      "sampled_supply_heating_terms": 53,
+      "sampled_supply_cooling_terms": 2665,
+      "sampled_reheat_terms": 60
+    },
+    {
+      "scenario": "building_train_4/singapore_3",
+      "building": "building_train_4",
+      "station": "singapore",
+      "policy": "hybrid_p5_selected",
+      "steps": 8640,
+      "paths": [
+        "./experiments/model/dynamics-p6-v1/transitions/building_train_4/singapore_3.npz",
+        "./experiments/model/dynamics-p6-v1/transitions/building_train_4/singapore_3.json"
+      ],
+      "dataset_sha256": "0cb1ed6fba176b1899c821778fa9c47d8640bb44a481226242e484867a2a256e",
+      "metadata_sha256": "0775beca366beb87efc22af3ed18282165d34e50087d5453e3a933596ab3094f",
+      "design_gram": [
+        [
+          764969.7501169145,
+          -38741.06419315491,
+          0.0,
+          151063.0347290039
+        ],
+        [
+          -38741.06419315491,
+          7335.634497692814,
+          0.0,
+          -8474.719017192714
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          151063.0347290039,
+          -8474.719017192714,
+          0.0,
+          38880.0
+        ]
+      ],
+      "design_rows": 38880,
+      "sampled_supply_heating_terms": 0,
+      "sampled_supply_cooling_terms": 17588,
+      "sampled_reheat_terms": 0
+    },
+    {
+      "scenario": "building_train_5/atlanta_6",
+      "building": "building_train_5",
+      "station": "atlanta",
+      "policy": "pid_water",
+      "steps": 8640,
+      "paths": [
+        "./experiments/model/dynamics-p6-v1/transitions/building_train_5/atlanta_6.npz",
+        "./experiments/model/dynamics-p6-v1/transitions/building_train_5/atlanta_6.json"
+      ],
+      "dataset_sha256": "db17cb2cb89acde6b5cf57b971533669eb7a18045eeeb50611de804fcce46b8b",
+      "metadata_sha256": "8627e55754db4c3162151a4d28a8d8c07bb766b16023bbdbe61e3bd3df3069cc",
+      "design_gram": [
+        [
+          998039.9006779883,
+          -20630.9915108423,
+          71893.97199071375,
+          75706.55438232422
+        ],
+        [
+          -20630.9915108423,
+          32549.59558513098,
+          9324.967971621194,
+          -7291.92381717626
+        ],
+        [
+          71893.97199071375,
+          9324.967971621194,
+          70368.83895475659,
+          5125.574325850303
+        ],
+        [
+          75706.55438232422,
+          -7291.92381717626,
+          5125.574325850303,
+          56880.0
+        ]
+      ],
+      "design_rows": 56880,
+      "sampled_supply_heating_terms": 256,
+      "sampled_supply_cooling_terms": 9793,
+      "sampled_reheat_terms": 422
+    },
+    {
+      "scenario": "building_train_5/denver_3",
+      "building": "building_train_5",
+      "station": "denver",
+      "policy": "hybrid_p5_selected",
+      "steps": 8640,
+      "paths": [
+        "./experiments/model/dynamics-p6-v1/transitions/building_train_5/denver_3.npz",
+        "./experiments/model/dynamics-p6-v1/transitions/building_train_5/denver_3.json"
+      ],
+      "dataset_sha256": "21f1fa29a9821521a7c6d160384dc96750fe34ec3c8b444f9de279d2559be9b9",
+      "metadata_sha256": "81560b51d69e92be3de3a95dd8d4b3d7637b4ae0df59b39f609d077647b9a8c8",
+      "design_gram": [
+        [
+          7932243.185461355,
+          -20476.333485814448,
+          -101129.87816438872,
+          -553141.1826782227
+        ],
+        [
+          -20476.333485814448,
+          8024.2782402081075,
+          23801.856866289592,
+          1339.9094330990883
+        ],
+        [
+          -101129.87816438872,
+          23801.856866289592,
+          83837.88362034515,
+          7912.288419085459
+        ],
+        [
+          -553141.1826782227,
+          1339.9094330990883,
+          7912.288419085459,
+          56880.0
+        ]
+      ],
+      "design_rows": 56880,
+      "sampled_supply_heating_terms": 1523,
+      "sampled_supply_cooling_terms": 1161,
+      "sampled_reheat_terms": 1503
+    },
+    {
+      "scenario": "building_train_5/fairbanks_5",
+      "building": "building_train_5",
+      "station": "fairbanks",
+      "policy": "pid_water",
+      "steps": 8640,
+      "paths": [
+        "./experiments/model/dynamics-p6-v1/transitions/building_train_5/fairbanks_5.npz",
+        "./experiments/model/dynamics-p6-v1/transitions/building_train_5/fairbanks_5.json"
+      ],
+      "dataset_sha256": "88b4d7032fd2b8864994f7417f203f4f4d8e01023595ce8538a88624da3f6520",
+      "metadata_sha256": "9bf95c2d9a29e09f5b3fc56378c1e81e8cdbe02afd83e4745ccb417593b1021d",
+      "design_gram": [
+        [
+          2129072.689805028,
+          2042.3680932459226,
+          -0.00015073680602659215,
+          -255607.70584106445
+        ],
+        [
+          2042.3680932459226,
+          2305.388339403807,
+          1.6836666304607577e-06,
+          -2382.8124782490695
+        ],
+        [
+          -0.00015073680602659215,
+          1.6836666304607577e-06,
+          4.6287662102601037e-07,
+          0.0006803503663745691
+        ],
+        [
+          -255607.70584106445,
+          -2382.8124782490695,
+          0.0006803503663745691,
+          56880.0
+        ]
+      ],
+      "design_rows": 56880,
+      "sampled_supply_heating_terms": 1,
+      "sampled_supply_cooling_terms": 4291,
+      "sampled_reheat_terms": 1
+    },
+    {
+      "scenario": "building_train_5/phoenix_1",
+      "building": "building_train_5",
+      "station": "phoenix",
+      "policy": "hybrid_p5_selected",
+      "steps": 8640,
+      "paths": [
+        "./experiments/model/dynamics-p6-v1/transitions/building_train_5/phoenix_1.npz",
+        "./experiments/model/dynamics-p6-v1/transitions/building_train_5/phoenix_1.json"
+      ],
+      "dataset_sha256": "f6b4bff7142c5b5a8ae6aa3de5581b1256d1ae220d8b433fb63f38617cf07fa8",
+      "metadata_sha256": "d2957165ca19eca38ef5e886b20ecfae3c3662132aea69f384f2bf18a3ee9bee",
+      "design_gram": [
+        [
+          5170030.397276382,
+          -5178.633246620313,
+          -51773.15256614056,
+          -449812.66720581055
+        ],
+        [
+          -5178.633246620313,
+          3604.030103610204,
+          10029.99183392297,
+          -168.88552839604674
+        ],
+        [
+          -51773.15256614056,
+          10029.99183392297,
+          39334.56918074395,
+          4078.602645157559
+        ],
+        [
+          -449812.66720581055,
+          -168.88552839604674,
+          4078.602645157559,
+          56880.0
+        ]
+      ],
+      "design_rows": 56880,
+      "sampled_supply_heating_terms": 814,
+      "sampled_supply_cooling_terms": 2187,
+      "sampled_reheat_terms": 806
+    },
+    {
+      "scenario": "building_train_5/singapore_4",
+      "building": "building_train_5",
+      "station": "singapore",
+      "policy": "pid_water",
+      "steps": 8640,
+      "paths": [
+        "./experiments/model/dynamics-p6-v1/transitions/building_train_5/singapore_4.npz",
+        "./experiments/model/dynamics-p6-v1/transitions/building_train_5/singapore_4.json"
+      ],
+      "dataset_sha256": "af471551c3569a53d876b18e447c233caf23940662b0c2549192f1bcb1fa512f",
+      "metadata_sha256": "17898cc864448b8a0ae934ec46fa5a728a4392fd36035b915b1932b62138df24",
+      "design_gram": [
+        [
+          1733116.3868577098,
+          33318.746314295844,
+          480572.8272696408,
+          269533.2195739746
+        ],
+        [
+          33318.746314295844,
+          171197.99340894877,
+          93034.59821572363,
+          -7892.05808512321
+        ],
+        [
+          480572.8272696408,
+          93034.59821572363,
+          522999.53963729774,
+          37902.149476340666
+        ],
+        [
+          269533.2195739746,
+          -7892.05808512321,
+          37902.149476340666,
+          56880.0
+        ]
+      ],
+      "design_rows": 56880,
+      "sampled_supply_heating_terms": 1801,
+      "sampled_supply_cooling_terms": 12314,
+      "sampled_reheat_terms": 3079
+    },
+    {
+      "scenario": "building_train_7/atlanta_8",
+      "building": "building_train_7",
+      "station": "atlanta",
+      "policy": "hybrid_p5_selected",
+      "steps": 8640,
+      "paths": [
+        "./experiments/model/dynamics-p6-v1/transitions/building_train_7/atlanta_8.npz",
+        "./experiments/model/dynamics-p6-v1/transitions/building_train_7/atlanta_8.json"
+      ],
+      "dataset_sha256": "52a4354d9ec5bf3ce1b029a4b3696643fd638836749a1deb60b9af1adb35ad80",
+      "metadata_sha256": "28a62394e52aac2aec5733db273f002ce277f6dcfd873e32e3abf3871e03a35b",
+      "design_gram": [
+        [
+          3451375.4439619593,
+          -23123.7746698557,
+          -88398.50682036718,
+          -273891.1376953125
+        ],
+        [
+          -23123.7746698557,
+          7429.380795707394,
+          22328.016161734122,
+          1798.676392305905
+        ],
+        [
+          -88398.50682036718,
+          22328.016161734122,
+          73398.2752679507,
+          7456.299200655219
+        ],
+        [
+          -273891.1376953125,
+          1798.676392305905,
+          7456.299200655219,
+          25920.0
+        ]
+      ],
+      "design_rows": 25920,
+      "sampled_supply_heating_terms": 1564,
+      "sampled_supply_cooling_terms": 413,
+      "sampled_reheat_terms": 1564
+    },
+    {
+      "scenario": "building_train_7/denver_5",
+      "building": "building_train_7",
+      "station": "denver",
+      "policy": "pid_water",
+      "steps": 8640,
+      "paths": [
+        "./experiments/model/dynamics-p6-v1/transitions/building_train_7/denver_5.npz",
+        "./experiments/model/dynamics-p6-v1/transitions/building_train_7/denver_5.json"
+      ],
+      "dataset_sha256": "fff10039f3e6f222d99346a8f2dc5319dd583e1ef956c5f806fb59026fe8280e",
+      "metadata_sha256": "366e4b68375d37596fa9994f3efc14dc9ee62b6fe6fcbdf4fb9e27199f46648e",
+      "design_gram": [
+        [
+          835319.2923535276,
+          -17759.13929175445,
+          39405.75356301396,
+          13077.541320800781
+        ],
+        [
+          -17759.13929175445,
+          18815.786702997022,
+          -481.77454620066436,
+          -3348.9804850828627
+        ],
+        [
+          39405.75356301396,
+          -481.77454620066436,
+          38280.590641008646,
+          2704.4310586841516
+        ],
+        [
+          13077.541320800781,
+          -3348.9804850828627,
+          2704.4310586841516,
+          25920.0
+        ]
+      ],
+      "design_rows": 25920,
+      "sampled_supply_heating_terms": 191,
+      "sampled_supply_cooling_terms": 3390,
+      "sampled_reheat_terms": 264
+    },
+    {
+      "scenario": "building_train_7/fairbanks_7",
+      "building": "building_train_7",
+      "station": "fairbanks",
+      "policy": "hybrid_p5_selected",
+      "steps": 8640,
+      "paths": [
+        "./experiments/model/dynamics-p6-v1/transitions/building_train_7/fairbanks_7.npz",
+        "./experiments/model/dynamics-p6-v1/transitions/building_train_7/fairbanks_7.json"
+      ],
+      "dataset_sha256": "41041453e36fd1bcf44f8fb6f26bd020782a0b750c71593ce3b37c1687af30f6",
+      "metadata_sha256": "0b8246c806f94c4329278ea15a9f9faaa7163e33f814e04b69a206d75be2514b",
+      "design_gram": [
+        [
+          5228693.15666,
+          -26318.503142145386,
+          -113713.8240576562,
+          -351352.32037353516
+        ],
+        [
+          -26318.503142145386,
+          5674.918180810242,
+          19838.33949785286,
+          1872.4508589053903
+        ],
+        [
+          -113713.8240576562,
+          19838.33949785286,
+          75370.56325695607,
+          8112.637098713205
+        ],
+        [
+          -351352.32037353516,
+          1872.4508589053903,
+          8112.637098713205,
+          25920.0
+        ]
+      ],
+      "design_rows": 25920,
+      "sampled_supply_heating_terms": 1786,
+      "sampled_supply_cooling_terms": 189,
+      "sampled_reheat_terms": 1786
+    },
+    {
+      "scenario": "building_train_7/phoenix_3",
+      "building": "building_train_7",
+      "station": "phoenix",
+      "policy": "pid_water",
+      "steps": 8640,
+      "paths": [
+        "./experiments/model/dynamics-p6-v1/transitions/building_train_7/phoenix_3.npz",
+        "./experiments/model/dynamics-p6-v1/transitions/building_train_7/phoenix_3.json"
+      ],
+      "dataset_sha256": "656f2f68e8f9d110d36032dc35ffe593282105986bc75abd06d7f7d464477e77",
+      "metadata_sha256": "3d3e8f2507e9a559aeae30b8b96999663bf3daa139477e0768afe9fe8a60ddb3",
+      "design_gram": [
+        [
+          985615.1237424174,
+          -26386.914362692267,
+          53132.31566048247,
+          72928.87063598633
+        ],
+        [
+          -26386.914362692267,
+          22387.1058898221,
+          -1685.9958466850442,
+          -4335.862137473841
+        ],
+        [
+          53132.31566048247,
+          -1685.9958466850442,
+          44514.99206291568,
+          2896.3921990499507
+        ],
+        [
+          72928.87063598633,
+          -4335.862137473841,
+          2896.3921990499507,
+          25920.0
+        ]
+      ],
+      "design_rows": 25920,
+      "sampled_supply_heating_terms": 194,
+      "sampled_supply_cooling_terms": 4188,
+      "sampled_reheat_terms": 258
+    },
+    {
+      "scenario": "building_train_7/singapore_6",
+      "building": "building_train_7",
+      "station": "singapore",
+      "policy": "hybrid_p5_selected",
+      "steps": 8640,
+      "paths": [
+        "./experiments/model/dynamics-p6-v1/transitions/building_train_7/singapore_6.npz",
+        "./experiments/model/dynamics-p6-v1/transitions/building_train_7/singapore_6.json"
+      ],
+      "dataset_sha256": "ac0ef84060e8cf4503057e1367850a1d3541326b051340b32e860163e606f3e9",
+      "metadata_sha256": "bf744879ca2bedad699783d0dda28fbd865de9e1386d493c856d9a7409a5800d",
+      "design_gram": [
+        [
+          429681.82126655895,
+          -18619.257971591498,
+          0.0,
+          90767.2649230957
+        ],
+        [
+          -18619.257971591498,
+          4859.881325393258,
+          0.0,
+          -4475.054051490729
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          90767.2649230957,
+          -4475.054051490729,
+          0.0,
+          25920.0
+        ]
+      ],
+      "design_rows": 25920,
+      "sampled_supply_heating_terms": 0,
+      "sampled_supply_cooling_terms": 6578,
+      "sampled_reheat_terms": 0
+    },
+    {
+      "scenario": "building_train_8/atlanta_1",
+      "building": "building_train_8",
+      "station": "atlanta",
+      "policy": "pid_water",
+      "steps": 8640,
+      "paths": [
+        "./experiments/model/dynamics-p6-v1/transitions/building_train_8/atlanta_1.npz",
+        "./experiments/model/dynamics-p6-v1/transitions/building_train_8/atlanta_1.json"
+      ],
+      "dataset_sha256": "7dadbfb6c5d611e74f677cf14e0fd824c440ba24bb22d76fe4ee57b0603bb7d8",
+      "metadata_sha256": "a703119db7ebe91dc63a38eb893d3e79fde4aa5f88b8d6a1aa74b293c5d135a9",
+      "design_gram": [
+        [
+          3049514.5861749602,
+          -8065.044800198162,
+          -22315.01583782057,
+          -233570.02645874023
+        ],
+        [
+          -8065.044800198162,
+          1595.627214320365,
+          3711.8979623216333,
+          406.615968443917
+        ],
+        [
+          -22315.01583782057,
+          3711.8979623216333,
+          11187.177163566748,
+          1442.6482424634366
+        ],
+        [
+          -233570.02645874023,
+          406.615968443917,
+          1442.6482424634366,
+          21600.0
+        ]
+      ],
+      "design_rows": 21600,
+      "sampled_supply_heating_terms": 578,
+      "sampled_supply_cooling_terms": 294,
+      "sampled_reheat_terms": 577
+    },
+    {
+      "scenario": "building_train_8/denver_6",
+      "building": "building_train_8",
+      "station": "denver",
+      "policy": "hybrid_p5_selected",
+      "steps": 8640,
+      "paths": [
+        "./experiments/model/dynamics-p6-v1/transitions/building_train_8/denver_6.npz",
+        "./experiments/model/dynamics-p6-v1/transitions/building_train_8/denver_6.json"
+      ],
+      "dataset_sha256": "964c5639224581be80ccc7476f534c33054b09d267d66532f024056cc2ddfc4d",
+      "metadata_sha256": "f371832d7ee0db315b84132390c6c75a7ea708a71fd540e20f24e5c0ba6a5d10",
+      "design_gram": [
+        [
+          851838.3005025098,
+          -5705.257781929829,
+          0.0,
+          -42083.475494384766
+        ],
+        [
+          -5705.257781929829,
+          1422.842121960253,
+          0.0,
+          -1947.6748215278467
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -42083.475494384766,
+          -1947.6748215278467,
+          0.0,
+          21600.0
+        ]
+      ],
+      "design_rows": 21600,
+      "sampled_supply_heating_terms": 0,
+      "sampled_supply_cooling_terms": 4492,
+      "sampled_reheat_terms": 0
+    },
+    {
+      "scenario": "building_train_8/fairbanks_8",
+      "building": "building_train_8",
+      "station": "fairbanks",
+      "policy": "pid_water",
+      "steps": 8640,
+      "paths": [
+        "./experiments/model/dynamics-p6-v1/transitions/building_train_8/fairbanks_8.npz",
+        "./experiments/model/dynamics-p6-v1/transitions/building_train_8/fairbanks_8.json"
+      ],
+      "dataset_sha256": "0f158761bb45ad6b9cd980295a9748096d5666175c43f2809ec6c9c9a235bfc5",
+      "metadata_sha256": "b25aa89272951bb3248bca06c99472b99d9f4f20a92fb8df6b8a46b0449608e9",
+      "design_gram": [
+        [
+          18376601.174825065,
+          -460991.29321734165,
+          -1130830.4303971105,
+          -619151.2415161133
+        ],
+        [
+          -460991.29321734165,
+          75041.22517383123,
+          191053.92057995062,
+          14788.637503334367
+        ],
+        [
+          -1130830.4303971105,
+          191053.92057995062,
+          530419.8265143341,
+          36240.26742429376
+        ],
+        [
+          -619151.2415161133,
+          14788.637503334367,
+          36240.26742429376,
+          21600.0
+        ]
+      ],
+      "design_rows": 21600,
+      "sampled_supply_heating_terms": 5933,
+      "sampled_supply_cooling_terms": 26,
+      "sampled_reheat_terms": 5927
+    },
+    {
+      "scenario": "building_train_8/phoenix_4",
+      "building": "building_train_8",
+      "station": "phoenix",
+      "policy": "hybrid_p5_selected",
+      "steps": 8640,
+      "paths": [
+        "./experiments/model/dynamics-p6-v1/transitions/building_train_8/phoenix_4.npz",
+        "./experiments/model/dynamics-p6-v1/transitions/building_train_8/phoenix_4.json"
+      ],
+      "dataset_sha256": "8d5343696256e79b4022b98d7d9046f29f6163c34b90486fb5f336640df7a480",
+      "metadata_sha256": "dc178041929bab64353083efa76889bb9f4aaee5a171b5f0b3f6f979bd65d8e8",
+      "design_gram": [
+        [
+          2626716.402796656,
+          -67807.7212263516,
+          0.0,
+          210932.92706298828
+        ],
+        [
+          -67807.7212263516,
+          9185.251647782377,
+          0.0,
+          -6078.991204136391
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          210932.92706298828,
+          -6078.991204136391,
+          0.0,
+          21600.0
+        ]
+      ],
+      "design_rows": 21600,
+      "sampled_supply_heating_terms": 0,
+      "sampled_supply_cooling_terms": 7083,
+      "sampled_reheat_terms": 0
+    },
+    {
+      "scenario": "building_train_8/singapore_7",
+      "building": "building_train_8",
+      "station": "singapore",
+      "policy": "pid_water",
+      "steps": 8640,
+      "paths": [
+        "./experiments/model/dynamics-p6-v1/transitions/building_train_8/singapore_7.npz",
+        "./experiments/model/dynamics-p6-v1/transitions/building_train_8/singapore_7.json"
+      ],
+      "dataset_sha256": "ada39efeabdb87f07c04ae49932009baffc6631496222de25f3d3566b4711a64",
+      "metadata_sha256": "c99a62a40a478d3b3a31473091cf4e80653c1494ec4938ce5e7a09e6a3853beb",
+      "design_gram": [
+        [
+          411100.4586551506,
+          -1329.8232089312692,
+          101085.7912640881,
+          70912.97985839844
+        ],
+        [
+          -1329.8232089312692,
+          40015.1376799585,
+          14737.246729113685,
+          -3778.223618646389
+        ],
+        [
+          101085.7912640881,
+          14737.246729113685,
+          140400.0385661044,
+          8504.256432840497
+        ],
+        [
+          70912.97985839844,
+          -3778.223618646389,
+          8504.256432840497,
+          21600.0
+        ]
+      ],
+      "design_rows": 21600,
+      "sampled_supply_heating_terms": 513,
+      "sampled_supply_cooling_terms": 6726,
+      "sampled_reheat_terms": 619
+    }
+  ],
+  "folds": {
+    "leave_building_r6": {
+      "field": "building",
+      "held_out": "building_train_4",
+      "train": [
+        "building_train_1/atlanta_2",
+        "building_train_1/denver_7",
+        "building_train_1/fairbanks_1",
+        "building_train_1/phoenix_5",
+        "building_train_1/singapore_8",
+        "building_train_2/atlanta_3",
+        "building_train_2/denver_8",
+        "building_train_2/fairbanks_2",
+        "building_train_2/phoenix_6",
+        "building_train_2/singapore_1",
+        "building_train_5/atlanta_6",
+        "building_train_5/denver_3",
+        "building_train_5/fairbanks_5",
+        "building_train_5/phoenix_1",
+        "building_train_5/singapore_4",
+        "building_train_7/atlanta_8",
+        "building_train_7/denver_5",
+        "building_train_7/fairbanks_7",
+        "building_train_7/phoenix_3",
+        "building_train_7/singapore_6",
+        "building_train_8/atlanta_1",
+        "building_train_8/denver_6",
+        "building_train_8/fairbanks_8",
+        "building_train_8/phoenix_4",
+        "building_train_8/singapore_7"
+      ],
+      "validation": [
+        "building_train_4/atlanta_5",
+        "building_train_4/denver_2",
+        "building_train_4/fairbanks_4",
+        "building_train_4/phoenix_8",
+        "building_train_4/singapore_3"
+      ],
+      "design_rank": 4,
+      "design_condition": 8.160323592967737
+    },
+    "leave_weather_r6": {
+      "field": "station",
+      "held_out": "fairbanks",
+      "train": [
+        "building_train_1/atlanta_2",
+        "building_train_1/denver_7",
+        "building_train_1/phoenix_5",
+        "building_train_1/singapore_8",
+        "building_train_2/atlanta_3",
+        "building_train_2/denver_8",
+        "building_train_2/phoenix_6",
+        "building_train_2/singapore_1",
+        "building_train_4/atlanta_5",
+        "building_train_4/denver_2",
+        "building_train_4/phoenix_8",
+        "building_train_4/singapore_3",
+        "building_train_5/atlanta_6",
+        "building_train_5/denver_3",
+        "building_train_5/phoenix_1",
+        "building_train_5/singapore_4",
+        "building_train_7/atlanta_8",
+        "building_train_7/denver_5",
+        "building_train_7/phoenix_3",
+        "building_train_7/singapore_6",
+        "building_train_8/atlanta_1",
+        "building_train_8/denver_6",
+        "building_train_8/phoenix_4",
+        "building_train_8/singapore_7"
+      ],
+      "validation": [
+        "building_train_1/fairbanks_1",
+        "building_train_2/fairbanks_2",
+        "building_train_4/fairbanks_4",
+        "building_train_5/fairbanks_5",
+        "building_train_7/fairbanks_7",
+        "building_train_8/fairbanks_8"
+      ],
+      "design_rank": 4,
+      "design_condition": 2.1265880769542655
+    }
+  }
+}

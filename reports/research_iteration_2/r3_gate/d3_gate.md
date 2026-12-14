@@ -25,4 +25,4 @@ Khoảng bootstrap 95% theo cụm tòa nhà cho mức chênh điểm trung bình
 
 Trên nhóm Denver, thành phần tiện nghi giảm từ 0,02839 xuống 0,02729, trong khi chi phí năng lượng tăng từ 0,01141 lên 0,01382 và carbon tăng từ 0,01865 lên 0,02208. Ca xấu nhất của cả ba controller là `building_0722/denver_1`.
 
-[Kết quả, checksum và phép so sánh từng cặp](d3_gate.json) · [Kết quả D4](d4_progress.md) · [Thành phần điểm và đảo chiều AHU ở D4](d4_diagnostics.json) · [Manifest D4](../../../experiments/research-iteration-2/r3/d4/manifest.json)
+[Kết quả, checksum và phép so sánh từng cặp](d3_gate.json) · [Kết quả D4](d4_progress.md) · [Thành phần điểm và đảo chiều AHU ở D4](d4_diagnostics.json) · Manifest D4 (ngoài kho, `experiments/research-iteration-2/r3/d4/manifest.json`)

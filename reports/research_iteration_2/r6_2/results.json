@@ -1,0 +1,87 @@
+{
+  "task": "R6.2",
+  "config_sha256": "96cb12f1b9fda05982a61fdae58e3ad2d5080ef3a1db939919905e5400c63c74",
+  "audit_sha256": "237ccbbd48a9737e9bd7d2885e0b7b556efeb9c93e105e6532c421f61c658942",
+  "forcing_context": "measured_forcing_with_logged_action_replay",
+  "historical_p6": {
+    "csv_sha256": "5ce5950a7822886ec649c093fe79894b00b3ea92afa2debaddb48b12f97eb7cf",
+    "six_step_means": {
+      "leave_building_group_out": {
+        "persistence": 0.7135957780690578,
+        "ridge": 1.4771255036569717,
+        "hist_gradient_boosting": 0.795276564093669
+      },
+      "leave_weather_station_group_out": {
+        "persistence": 0.47802071688165376,
+        "ridge": 1.2178959109830692,
+        "hist_gradient_boosting": 0.48414351904959735
+      }
+    }
+  },
+  "fit": {
+    "leave_building_r6": {
+      "rc_coefficients": [
+        0.016764039957928162,
+        0.471459793716827,
+        1.5873668625626937e-19,
+        0.07103525732276351
+      ],
+      "ridge_coefficients": [
+        0.015682065492211916,
+        0.7394186909857475,
+        -0.14497758286245702,
+        0.12250872762167721
+      ],
+      "training_rows": 968400,
+      "training_rmse_k": 0.8754909221158397
+    },
+    "leave_weather_r6": {
+      "rc_coefficients": [
+        0.01510126039364195,
+        0.9399802412769134,
+        0.03934093259676208,
+        0.1180838108755401
+      ],
+      "ridge_coefficients": [
+        0.01510119058000368,
+        0.9399778833821902,
+        0.0393412405727653,
+        0.11808312246017921
+      ],
+      "training_rows": 930240,
+      "training_rmse_k": 0.6585249405443347
+    }
+  },
+  "gate_by_fold": {
+    "leave_building_r6": {
+      "mean_six_step_mae_k": {
+        "persistence": 0.3266569349500868,
+        "ridge": 0.7353647170823434,
+        "hist_gradient_boosting": 0.8356459041696986,
+        "bounded_rc": 0.800290457567559
+      },
+      "checks": {
+        "gain_vs_persistence": false,
+        "gain_vs_ridge": false,
+        "physical_range": true
+      },
+      "pass": false
+    },
+    "leave_weather_r6": {
+      "mean_six_step_mae_k": {
+        "persistence": 0.7639655286551355,
+        "ridge": 2.9342798442774884,
+        "hist_gradient_boosting": 1.0337247073475497,
+        "bounded_rc": 2.93428111055475
+      },
+      "checks": {
+        "gain_vs_persistence": false,
+        "gain_vs_ridge": false,
+        "physical_range": true
+      },
+      "pass": false
+    }
+  },
+  "prediction_gate": "STOP",
+  "wall_seconds": 32.9685023999773
+}

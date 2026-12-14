@@ -1,0 +1,43 @@
+{
+  "status": "STOP",
+  "reason": "uniform_vav_capacity_in_every_d2_ahu",
+  "scenario_receipt_sha256": "3ced5f93666175b67e0fd0e3d4e0b71b0fc33d9aa3527b8adc572b6e1d0aa155",
+  "scenarios": {
+    "building_0700/atlanta_4": {
+      "shared_vav_airflow": 2.0,
+      "config_sha256": "b8862fa5bba0c1ac448c4881484974cb76bb76d8caaf3bad73b66c03d38a6bdf"
+    },
+    "building_0700/minneapolis_4": {
+      "shared_vav_airflow": 2.0,
+      "config_sha256": "f41b1e5bc75d99cf37d955a5902ae9f5cfa095d6e950fc4a7051471e4e9dac1d"
+    },
+    "building_0601/atlanta_4": {
+      "shared_vav_airflow": 2.0,
+      "config_sha256": "d438f13c52b5e5c5ed2c01222634a46cce3f53ebef2ee18867f286c3b60b96a0"
+    },
+    "building_0601/minneapolis_4": {
+      "shared_vav_airflow": 2.0,
+      "config_sha256": "e9b32f97e32a1750091ffdcbe92a2cbd059aca0ddd6c9e6b523ceecebc464524"
+    },
+    "building_0701/atlanta_4": {
+      "shared_vav_airflow": 2.0,
+      "config_sha256": "ea90e9143751ade536524974d3125a15bff7f04dd85afc8245b5deb479412e6d"
+    },
+    "building_0701/minneapolis_4": {
+      "shared_vav_airflow": 2.0,
+      "config_sha256": "7ec42e0ddb2c9fde24b45ae3ce741faa30498a5267dd1c5723200442723265b1"
+    },
+    "building_0603/atlanta_4": {
+      "shared_vav_airflow": 2.0,
+      "config_sha256": "b93cb7fc1316af0b4ca144d96a336960ce5daed38598bec41da38d01a5d08fe3"
+    },
+    "building_0603/minneapolis_4": {
+      "shared_vav_airflow": 2.0,
+      "config_sha256": "3e9591205580af2b64921edaf4ac253bd651cf05132f357b893da5ecfbd6aed9"
+    }
+  },
+  "starter_source_sha256": {
+    "vav.py": "e3dc3bb576fcd483bc58e954ea21cdfb008292092f204a1ee165a0e7922f9310",
+    "hvac_floorplan_based.py": "3a6ed4e95c1e635e850eea78d25fba76bda6c5ef5f578c321bfc7a10fc610755"
+  }
+}

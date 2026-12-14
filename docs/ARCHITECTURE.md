@@ -15,6 +15,12 @@ Cấu trúc thư mục theo phiên bản, notebook sinh tự động và cách t
 
 `hvac/common` giải mã giờ và thứ, đổi giá trị cảm biến về Kelvin và mã hóa lệnh. v1 triển khai lại các phương thức của v0 trong các module trên. Từ v2 trở đi, mỗi lớp con kế thừa lớp điều khiển trước. Cờ `comfort_mode_soon` trong simulator nhìn trước 60 phút. Nhận biết bước 5 phút cuối dựa vào giờ quan sát và kết thúc ca từ metadata.
 
+## Các bản ghép từ track
+
+T8 dùng lớp v21 với tham số của nhánh C. T9 và T13 dùng chung khung v22. T10 dùng v24 để theo dõi nhiệt độ ngoài trời và đổi bộ. v24 kế thừa v6, còn H2 (v23d) gắn hai bộ tham số đã khóa vào v24. Bộ ấm lấy từ v23c, bộ lạnh lấy từ T10. Khi thiếu giá trị hợp lệ tại một cảm biến ngoài trời đã ánh xạ, H2 giữ nguyên trung bình và bộ hiện tại.
+
+T11 1,5 K dùng chung một lớp bọc cho v6, v23c và v23d. Bản nghiên cứu 0,5 K giữ riêng để khớp biên nhận cũ. [Sổ phiên bản](VERSIONS.md) ghi từng mã, khóa notebook và nguồn điểm.
+
 ## Luồng một bước
 
 ```mermaid
@@ -61,3 +67,12 @@ Bộ chấm kiểm tra RAM trước khi cấp tiến trình. Trace mới ở `ex
 - Bộ g04-06 giảm 1,594% qua 14 cặp so với v2. Cả sáu khí hậu cải thiện điểm trung bình, chủ yếu nhờ giảm phạt tiện nghi. [Báo cáo CMA-ES](../reports/energy/cma_hbd.md)
 - Khởi động muộn làm tăng điểm ở hai ca HBD thử nhanh. Làm mát ban đêm chưa kích hoạt trong hai ca thử. P6 và E4 đều có điểm công khai cao hơn HBD dù có ca thử nhanh khả quan. [Các thử nghiệm đã loại](VERSIONS.md#đã-thử-và-loại)
 - Trên 5 cặp sàng lọc, v4 giảm 0,214% so với v3. v5 thay đổi lệnh nước nóng ở cả 5 ca nhưng điểm từng ca vẫn khớp v4. Quyết định cho hai bản dựa vào 14 cặp phát triển. [Báo cáo v4](../reports/versions/v4.md) · [Báo cáo v5](../reports/versions/v5.md)
+
+## Các track và mã dùng chung
+
+- [Chỉ mục T1–T15](../reports/tracks/README.md) nối từng báo cáo với thí nghiệm. Khai báo lớp và quan hệ kế thừa trong [sổ dữ liệu](../hvac/versions.json). Tên S21–S24 là các notebook dò mô phỏng, không phải lớp HVAC.
+- T8, T9, T11 tính trước và T13 dùng [checkpoint chung](../research/checkpoints.py). T11 chỉ ghi JSON nén. Các track còn lại giữ JSON và NPZ ở định dạng gốc, loại tệp tạm và kiểm SHA khi phục hồi. T13 dùng trực tiếp policy lập kế hoạch của T9.
+- [Công cụ đóng gói](../tools/build_notebook.py) giữ riêng cách ghép mô-đun T1, lớp kế thừa T2 và thành phần T5. Cả ba chèn mã trước ô máy chủ, giữ ô giấy phép. [Tạo v23c](../tools/build_v23c.py) lấy tám hằng số từ chính lớp Python.
+- [T11 tính trước](../research/t11_lookahead/) và [T11 phòng trống](../research/t11_occupancy/) là hai hướng độc lập. Lớp thử nghiệm 0,5 K giữ mã đã khóa cùng notebook. Bản 1,5 K của v6 dùng cửa sổ hồi phục riêng. v23c và H2 dùng lịch theo thứ.
+- [ML HBD](../research/ml_hbd/) có mã, test và mô hình lịch sử riêng để bảo toàn đường dẫn gốc. T5 tách các thành phần cần so sánh trên nền v6.
+- [Lịch sử các pha](PHASE_HISTORY.md) và [kho tài liệu cũ](archive/README.md) lưu các quyết định trước đây. Nội dung lưu trữ không thay thế hướng dẫn chạy hiện tại.

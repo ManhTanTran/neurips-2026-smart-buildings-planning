@@ -98,7 +98,10 @@
         "public": 0.00953,
         "submitted": null,
         "notebook": "kaggle_submission/energy-hbd.ipynb",
-        "sha256": "a0e8d8941abf9238e124f0c6c8004cbfe54f37d11ddd5a74c30098cdad14c35b"
+        "sha256": "a0e8d8941abf9238e124f0c6c8004cbfe54f37d11ddd5a74c30098cdad14c35b",
+        "submission_id": null,
+        "status": "COMPLETE",
+        "source": "docs/archive/score_improvement_plan.md"
       },
       "decision": "giữ",
       "report": "reports/versions/v0.md",
@@ -124,7 +127,10 @@
           "arm": "hbd"
         }
       },
-      "decision_reason": "Bản nền đã được chọn theo điểm Kaggle."
+      "decision_reason": "Bản nền đã được chọn theo điểm Kaggle.",
+      "track": "HVAC",
+      "train": null,
+      "holdout": null
     },
     {
       "id": "v1",
@@ -232,7 +238,10 @@
         "submitted": null,
         "notebook": "kaggle_submission/energy-hbd.ipynb",
         "sha256": "a0e8d8941abf9238e124f0c6c8004cbfe54f37d11ddd5a74c30098cdad14c35b",
-        "inherited_from": "v0"
+        "inherited_from": "v0",
+        "submission_id": null,
+        "status": "INHERITED",
+        "source": "reports/versions/v1.md"
       },
       "decision": "giữ",
       "report": "reports/versions/v1.md",
@@ -257,7 +266,10 @@
         "against": [
           "policy Python v1"
         ]
-      }
+      },
+      "track": "HVAC",
+      "train": null,
+      "holdout": null
     },
     {
       "id": "v2",
@@ -338,7 +350,10 @@
         "public": null,
         "submitted": null,
         "notebook": null,
-        "sha256": null
+        "sha256": null,
+        "submission_id": null,
+        "status": "NO_SCORE",
+        "source": "reports/versions/v2.md"
       },
       "decision": "giữ",
       "report": "reports/versions/v2.md",
@@ -360,7 +375,10 @@
         "against": [
           "policy Python v2"
         ]
-      }
+      },
+      "track": "HVAC",
+      "train": null,
+      "holdout": null
     },
     {
       "id": "v3",
@@ -441,7 +459,14 @@
         "public": 0.00944,
         "submitted": "2026-12-09",
         "notebook": "kaggle_submission/energy-hbd-cma.ipynb",
-        "sha256": "46c55036e8ac88abaf085abbc98c53232c4f4e192bd76c95bfb0d5ad2422130b"
+        "sha256": "46c55036e8ac88abaf085abbc98c53232c4f4e192bd76c95bfb0d5ad2422130b",
+        "submission_id": null,
+        "status": "COMPLETE",
+        "source": "docs/experiments/kaggle-results.md",
+        "submission_ids": [
+          59547308,
+          59547304
+        ]
       },
       "decision": "giữ",
       "report": "reports/versions/v3.md",
@@ -483,7 +508,10 @@
         },
         "fingerprint": "b29168c9ca5e2dc5401518b9f3c357b184e9cd7e940fe6fca57d75cf10877d67",
         "ok": true
-      }
+      },
+      "track": "HVAC",
+      "train": null,
+      "holdout": null
     },
     {
       "id": "v4",
@@ -688,7 +716,10 @@
         "public": 0.00953,
         "submitted": null,
         "notebook": "kaggle_submission/v4_last_step.ipynb",
-        "sha256": "c08267b472e9d635892d5720ca526073a497f9f732c1bbf8948c67d639df0bca"
+        "sha256": "c08267b472e9d635892d5720ca526073a497f9f732c1bbf8948c67d639df0bca",
+        "submission_id": 59611528,
+        "status": "COMPLETE",
+        "source": "docs/experiments/kaggle-results.md"
       },
       "decision": "giữ",
       "report": "reports/versions/v4.md",
@@ -706,7 +737,10 @@
         "against": [
           "policy Python v4"
         ]
-      }
+      },
+      "track": "HVAC",
+      "train": null,
+      "holdout": null
     },
     {
       "id": "v5",
@@ -912,7 +946,10 @@
         "public": null,
         "submitted": null,
         "notebook": null,
-        "sha256": null
+        "sha256": null,
+        "submission_id": null,
+        "status": "NO_SCORE",
+        "source": "reports/versions/v5.md"
       },
       "decision": "loại",
       "report": "reports/versions/v5.md",
@@ -930,7 +967,10 @@
         "against": [
           "policy Python v5"
         ]
-      }
+      },
+      "track": "HVAC",
+      "train": null,
+      "holdout": null
     },
     {
       "id": "v6",
@@ -1129,8 +1169,12 @@
         "observation": "Phạt tiện nghi tăng trên tiết kiệm năng lượng và carbon: 0.00%. Ca có Δ tương đối xấu nhất: building_0610/denver_1 (+0.190%). Ca có điểm cao nhất: building_0610/denver_1 (0.01837801). Số bước làm mát sớm / cuối ca / chồng nhau: 4520 / 0 / 0. Điểm ứng viên theo khí hậu: Atlanta 0.01116956 (-1.461%), Denver 0.01837801 (+0.190%), Fairbanks 0.00255833 (-4.349%), Minneapolis 0.00660039 (-4.333%), Phoenix 0.00695324 (-1.946%), Singapore 0.01818840 (+0.028%)."
       },
       "kaggle": {
+        "submission_id": 59612289,
+        "status": "COMPLETE",
         "public": 0.00941,
-        "notebook": "kaggle_submission/v6_rule.ipynb"
+        "notebook": "kaggle_submission/v6_rule.ipynb",
+        "sha256": "e363c0397bc3c79a691bb448d46334f045ab13b8088e081fedcbdccc3ec1ed9b",
+        "source": "docs/experiments/kaggle-results.md"
       },
       "decision": "giữ",
       "report": "reports/versions/v6.md",
@@ -1145,6 +1189,16 @@
             "seed": 72001
           }
         ]
+      },
+      "track": "HVAC",
+      "train": null,
+      "holdout": {
+        "cases": 11,
+        "days": 7,
+        "seed": 73001,
+        "steps_per_case": 2016,
+        "mean": 0.010334786412644053,
+        "source": "reports/tracks/t10_k2p2t11.json"
       }
     },
     {
@@ -1344,8 +1398,12 @@
         "observation": "Phạt tiện nghi tăng trên tiết kiệm năng lượng và carbon: 0.00%. Ca có Δ tương đối xấu nhất: building_0610/denver_1 (+0.000%). Ca có điểm cao nhất: building_0610/denver_1 (0.01834318). Số bước làm mát sớm / cuối ca / chồng nhau: 4528 / 294 / 0. Điểm ứng viên theo khí hậu: Atlanta 0.01115552 (-1.585%), Denver 0.01834318 (+0.000%), Fairbanks 0.00255900 (-4.325%), Minneapolis 0.00658838 (-4.507%), Phoenix 0.00693778 (-2.164%), Singapore 0.01818322 (+0.000%). Trace v4: fingerprint từ blob Git 9a8c40d2 hợp lệ cho 14 ca; SHA-256 của danh mục tệp theo tên ca b3da2f31a0fc770a17097f92ae50b62a71ec51d04eefb99eb503117efbe50d61. Trạng thái đầu và checksum người khớp từng cặp. So với v6: Δ -0.1372%, bootstrap ghép cặp 95% -0.1742% đến -0.0964%. Phạt tiện nghi tăng trên tiết kiệm năng lượng và carbon: 8.36%. Ca có Δ tương đối xấu nhất: building_0630/fairbanks_6 (+0.059%). Ca có điểm cao nhất: building_0610/denver_1 (0.01834318). Số bước làm mát sớm / cuối ca / chồng nhau: 4528 / 294 / 0. Điểm ứng viên theo khí hậu: Atlanta 0.01115552 (-0.126%), Denver 0.01834318 (-0.190%), Fairbanks 0.00255900 (+0.026%), Minneapolis 0.00658838 (-0.182%), Phoenix 0.00693778 (-0.222%), Singapore 0.01818322 (-0.028%)."
       },
       "kaggle": {
-        "public": 0.00950,
-        "notebook": "kaggle_submission/v7_last_step_preflush.ipynb"
+        "public": 0.0095,
+        "notebook": "kaggle_submission/v7_last_step_preflush.ipynb",
+        "submission_id": null,
+        "sha256": "605c4d1c1f63a8d5927f14893c647078b90e6ed6ce4ec0c98fab346c88a32c1d",
+        "status": "COMPLETE",
+        "source": "docs/experiments/kaggle-results.md"
       },
       "decision": "loại theo điểm Kaggle public",
       "report": "reports/versions/v7.md",
@@ -1567,7 +1625,10 @@
         ],
         "observation": "Phạt tiện nghi tăng trên tiết kiệm năng lượng và carbon: 8.36%. Ca có Δ tương đối xấu nhất: building_0630/fairbanks_6 (+0.059%). Ca có điểm cao nhất: building_0610/denver_1 (0.01834318). Số bước làm mát sớm / cuối ca / chồng nhau: 4528 / 294 / 0. Điểm ứng viên theo khí hậu: Atlanta 0.01115552 (-0.126%), Denver 0.01834318 (-0.190%), Fairbanks 0.00255900 (+0.026%), Minneapolis 0.00658838 (-0.182%), Phoenix 0.00693778 (-0.222%), Singapore 0.01818322 (-0.028%)."
       },
-      "decision_reason": "V7 đạt điều kiện chấm cục bộ. Điểm Kaggle public 0.00950 do chủ dự án báo, cao hơn v6_rule (0.00941) 0.00009. Loại lớp tắt cuối ca khỏi nền v20."
+      "decision_reason": "V7 đạt điều kiện chấm cục bộ. Điểm Kaggle public 0.00950 do chủ dự án báo, cao hơn v6_rule (0.00941) 0.00009. Loại lớp tắt cuối ca khỏi nền v20.",
+      "track": "HVAC",
+      "train": null,
+      "holdout": null
     },
     {
       "id": "v8",
@@ -1609,7 +1670,8 @@
         "version": 1,
         "submission_id": 59613608,
         "status": "COMPLETE",
-        "kernel_url": "https://www.kaggle.com/code/tantranmanh/smart-buildings-v8-coil-hot-water?scriptVersionId=380447600"
+        "kernel_url": "https://www.kaggle.com/code/tantranmanh/smart-buildings-v8-coil-hot-water?scriptVersionId=380447600",
+        "source": "docs/experiments/kaggle-results.md"
       },
       "decision": "giữ làm đối chiếu",
       "report": "reports/versions/v8.md",
@@ -1628,7 +1690,10 @@
         "against": [
           "policy Python v8"
         ]
-      }
+      },
+      "track": "HVAC",
+      "train": null,
+      "holdout": null
     },
     {
       "id": "v9",
@@ -1711,12 +1776,16 @@
         "submission_id": 59625098,
         "kernel_url": "https://www.kaggle.com/code/tantranmanh/smart-buildings-v9-fan-pressure?scriptVersionId=380540428",
         "status": "COMPLETE",
-        "delta_vs_v3": -1e-05
+        "delta_vs_v3": -1e-05,
+        "source": "docs/experiments/kaggle-results.md"
       },
       "decision": "giữ làm biến thể v3",
       "report": "reports/versions/v9.md",
       "decision_reason": "Đạt pilot ba ca. Bài Kaggle #59625098, Version 1, đạt 0.00943, thấp hơn 0.00001 (0,106%) so với v3 CMA 0.00944.",
-      "results_from": {}
+      "results_from": {},
+      "track": "HVAC",
+      "train": null,
+      "holdout": null
     },
     {
       "id": "v20",
@@ -1742,11 +1811,551 @@
       },
       "kaggle": {
         "public": null,
-        "notebook": null
+        "notebook": null,
+        "submission_id": null,
+        "sha256": null,
+        "status": "NO_SCORE",
+        "source": "reports/versions/v20.md"
       },
       "decision": "dùng làm nền T6",
       "decision_reason": "Dùng v6_preflush, tương đương v6_rule với điểm Kaggle public 0.00941. V20 là tên phiên bản nền cho bộ tối ưu T6.",
-      "report": "reports/versions/v20.md"
+      "report": "reports/versions/v20.md",
+      "track": "HVAC",
+      "train": null,
+      "holdout": null
+    },
+    {
+      "id": "v23c",
+      "folder": "v23c_t6_g01_02",
+      "entry": "V23CPolicy",
+      "parent": "v6",
+      "track": "T6",
+      "change": "v23c · 8 hằng số g01-02",
+      "train": {
+        "runs": 20,
+        "mean": 0.0145785855,
+        "against": "v20",
+        "mean_parent": 0.0146894057,
+        "delta_weighted_pct": -0.754423,
+        "comfort_violations": 4,
+        "source": "reports/tracks/t6.json"
+      },
+      "dev": {
+        "pairs": 14,
+        "steps": 8640,
+        "seed": 71004,
+        "mean": 0.009040628502691059,
+        "delta_vs_parent_pct": null,
+        "source": "reports/v23c/dev14/ket_qua.csv"
+      },
+      "holdout": null,
+      "kaggle": {
+        "submission_id": null,
+        "status": "COMPLETE",
+        "public": 0.00936,
+        "notebook": "kaggle_submission/v23c_t6_g01_02.ipynb",
+        "sha256": "e6241d2c6ca2001b1e15ef0dba3fd113cc3a02d3acda4561f64afe924c207e0e",
+        "source": "reports/tracks/t6.json"
+      },
+      "parity": {
+        "steps": 2016,
+        "reset": true,
+        "ok": true,
+        "test": "tests/hvac/test_v23_parity.py",
+        "source": "W01 ac339b3, bản trên đĩa"
+      },
+      "screen": {
+        "mean": null,
+        "delta_vs_parent_pct": null
+      },
+      "notebook_locked": true,
+      "train_ah": {
+        "mean": 0.014564224333190892,
+        "source": "reports/v23c/t6/xep_hang.csv",
+        "runs": 20
+      }
+    },
+    {
+      "id": "v23d",
+      "folder": "v23d_h2",
+      "entry": "V23DPolicy",
+      "parent": "v6",
+      "track": "T10",
+      "change": "v23d H2 · ngưỡng −5 °C, trễ 4 K",
+      "train": null,
+      "dev": {
+        "mean": null,
+        "delta_vs_parent_pct": null
+      },
+      "holdout": {
+        "cases": 11,
+        "days": 7,
+        "seed": 73001,
+        "steps_per_case": 2016,
+        "mean": 0.010233178587199406,
+        "delta_vs_v6_pct": -0.9831632835714421,
+        "criteria_passed": 5,
+        "criteria_total": 5,
+        "source": "reports/tracks/t10_k2p2t11.json"
+      },
+      "kaggle": {
+        "submission_id": 59853340,
+        "status": "PENDING",
+        "public": null,
+        "notebook": null,
+        "sha256": null,
+        "source": "reports/refactor/dot1.md",
+        "notebook_status": "chưa xác định"
+      },
+      "references": [
+        {
+          "notebook": "kaggle_submission/v23d_h2_locked.ipynb",
+          "sha256": "229ad7afcffc78a43970323f9d93d8ddb4bde869d90e09a22272bfec6669d59a",
+          "source": "track/t10@db53c1a",
+          "role": "H2 khóa, chuẩn so lệnh"
+        },
+        {
+          "notebook": "kaggle_submission/v23d_t6_warm_t10_cold.ipynb",
+          "sha256": "c2c49747a9ed9e2a3117d0df3a4f6264e1633b79ee51d721a2ab21b82ddf4834",
+          "source": "W01 ac339b3, bản trên đĩa",
+          "role": "H2, cách đóng gói khác"
+        }
+      ],
+      "parity": {
+        "steps": 2016,
+        "reset": true,
+        "ok": true,
+        "test": "tests/hvac/test_v23_parity.py",
+        "source": "track/t10@db53c1a"
+      },
+      "description": "Bộ ấm v23c và bộ lạnh T10. Bản khóa H2 là chuẩn so lệnh. Chưa có biên nhận phân biệt hai tệp.",
+      "screen": {
+        "mean": null,
+        "delta_vs_parent_pct": null
+      },
+      "notebook_locked": true,
+      "extra_sources": [
+        "hvac/policies/v24_regime_tuned/policy.py"
+      ]
+    },
+    {
+      "id": "v6_t11",
+      "folder": "v6_t11",
+      "entry": "V6T11Policy",
+      "parent": "v6",
+      "track": "T11",
+      "change": "v6 + T11 1,5 K · hồi phục",
+      "train": null,
+      "dev": {
+        "mean": null,
+        "delta_vs_parent_pct": null
+      },
+      "holdout": null,
+      "kaggle": {
+        "submission_id": null,
+        "status": "NO_SCORE",
+        "public": null,
+        "notebook": null,
+        "sha256": null,
+        "source": "reports/tracks/t11_recovery.md"
+      },
+      "references": [
+        {
+          "notebook": "notebooks/t11_recovery_v6-t11.ipynb",
+          "sha256": "6f9952dcbeffc6589d217db4816febd78fbf671a74c52d3c91ee4241f455c1e1",
+          "source": "track/t11-occupancy@05769d6",
+          "role": "Phiên CPU đo hồi phục"
+        }
+      ],
+      "parity": {
+        "steps": 2016,
+        "reset": true,
+        "ok": true,
+        "test": "tests/hvac/test_v23_parity.py",
+        "source": "track/t11-occupancy@05769d6"
+      },
+      "extra_sources": [
+        "hvac/policies/t11_1p5k/policy.py"
+      ],
+      "recovery": {
+        "days": 10,
+        "cases": 8,
+        "seed": 74112,
+        "delta_vs_v6_pct": -0.0963,
+        "source": "reports/tracks/t11_recovery.md",
+        "mean": 0.017999997,
+        "mean_parent": 0.018017345
+      },
+      "screen": {
+        "mean": null,
+        "delta_vs_parent_pct": null
+      },
+      "notebook_locked": true
+    },
+    {
+      "id": "v23c_t11",
+      "folder": "v23c_t11",
+      "entry": "V23CT11Policy",
+      "parent": "v23c",
+      "track": "T11",
+      "change": "v23c + T11 1,5 K",
+      "train": null,
+      "dev": {
+        "mean": null,
+        "delta_vs_parent_pct": null
+      },
+      "holdout": null,
+      "kaggle": {
+        "submission_id": 59840485,
+        "status": "COMPLETE",
+        "public": 0.00934,
+        "notebook": "kaggle_submission/t11_v23c_1p5k.ipynb",
+        "sha256": "f95a851a9a762a7c2efa0e226e5133bce73166de7d0910b715c92e666ac0cc03",
+        "source": "reports/refactor/dot1.md",
+        "evidence": "Chủ dự án xác nhận bằng ảnh Kaggle"
+      },
+      "parity": {
+        "steps": 2016,
+        "reset": true,
+        "ok": true,
+        "test": "tests/hvac/test_v23_parity.py",
+        "source": "W01 ac339b3, bản trên đĩa"
+      },
+      "extra_sources": [
+        "hvac/policies/t11_1p5k/policy.py"
+      ],
+      "screen": {
+        "mean": null,
+        "delta_vs_parent_pct": null
+      },
+      "notebook_locked": true
+    },
+    {
+      "id": "v23d_t11",
+      "folder": "v23d_t11",
+      "entry": "V23DT11Policy",
+      "parent": "v23d",
+      "track": "T10 + T11",
+      "change": "v23d + T11 1,5 K",
+      "train": null,
+      "dev": {
+        "mean": null,
+        "delta_vs_parent_pct": null
+      },
+      "holdout": {
+        "cases": 11,
+        "days": 7,
+        "seed": 73001,
+        "steps_per_case": 2016,
+        "mean": 0.01021239306770344,
+        "delta_vs_v6_pct": -1.1842851903632101,
+        "criteria_passed": 5,
+        "criteria_total": 5,
+        "source": "reports/tracks/t10_k2p2t11.json",
+        "delta_vs_v23d_pct": -0.20311889721114085,
+        "wins_vs_v23d": 8,
+        "ties_vs_v23d": 2,
+        "losses_vs_v23d": 1
+      },
+      "kaggle": {
+        "submission_id": null,
+        "status": "PENDING",
+        "public": null,
+        "notebook": null,
+        "sha256": null,
+        "source": "reports/tracks/t10_k2p2t11.json"
+      },
+      "references": [
+        {
+          "notebook": "kaggle_submission/t11_v23d_1p5k.ipynb",
+          "sha256": "44365cdde1dda463cd8a559ce7283c7dce626a592863735042b1acba4fe7e4ae",
+          "source": "track/t10@db53c1a",
+          "role": "Đối chiếu tập để dành"
+        }
+      ],
+      "parity": {
+        "steps": 2016,
+        "reset": true,
+        "ok": true,
+        "test": "tests/hvac/test_v23_parity.py",
+        "source": "track/t10@db53c1a"
+      },
+      "extra_sources": [
+        "hvac/policies/t11_1p5k/policy.py"
+      ],
+      "screen": {
+        "mean": null,
+        "delta_vs_parent_pct": null
+      },
+      "notebook_locked": true
+    },
+    {
+      "id": "v11",
+      "track": "T1",
+      "parent": "v6",
+      "change": "Xung sưởi theo AHU",
+      "group": "tracks",
+      "train": null,
+      "dev": null,
+      "holdout": null,
+      "kaggle": {
+        "submission_id": null,
+        "status": "RESEARCH",
+        "public": null,
+        "notebook": null,
+        "sha256": null,
+        "source": "reports/tracks/t1.md"
+      },
+      "folder": "v11_pulse_coast",
+      "aliases": [
+        "T1/v11_pulse_coast"
+      ],
+      "notebook_locked": true,
+      "screen": null,
+      "module": "entry"
+    },
+    {
+      "id": "v12",
+      "track": "T2",
+      "parent": "v6",
+      "change": "Khởi động từng AHU",
+      "group": "tracks",
+      "train": null,
+      "dev": null,
+      "holdout": null,
+      "kaggle": {
+        "submission_id": null,
+        "status": "COMPLETE",
+        "public": 0.0094,
+        "notebook": "kaggle_submission/v12_per_ahu_preheat.ipynb",
+        "sha256": "66cae9d8ee0b5f8333e25c3ea8e396b63f41887bc468a1ff4b9a848930d37b09",
+        "source": "docs/experiments/kaggle-results.md"
+      },
+      "folder": "v12_per_ahu_preheat",
+      "aliases": [
+        "T2/v12_per_ahu_preheat"
+      ],
+      "notebook_locked": true,
+      "screen": null
+    },
+    {
+      "id": "v15a",
+      "track": "T5",
+      "parent": "v6",
+      "change": "Căn chỉnh chi phí",
+      "group": "tracks",
+      "train": null,
+      "dev": null,
+      "holdout": null,
+      "kaggle": {
+        "submission_id": null,
+        "status": "RESEARCH",
+        "public": null,
+        "notebook": null,
+        "sha256": null,
+        "source": "reports/tracks/t5.md"
+      },
+      "folder": "v15a_aligned_cost",
+      "aliases": [
+        "T5/v15a_aligned_cost"
+      ],
+      "notebook_locked": true,
+      "screen": null
+    },
+    {
+      "id": "v15b",
+      "track": "T5",
+      "parent": "v6",
+      "change": "Điều khiển AHU liên tục",
+      "group": "tracks",
+      "train": null,
+      "dev": null,
+      "holdout": null,
+      "kaggle": {
+        "submission_id": null,
+        "status": "RESEARCH",
+        "public": null,
+        "notebook": null,
+        "sha256": null,
+        "source": "reports/tracks/t5.md"
+      },
+      "folder": "v15b_continuous_ahu",
+      "aliases": [
+        "T5/v15b_continuous_ahu"
+      ],
+      "notebook_locked": true,
+      "screen": null
+    },
+    {
+      "id": "v15c",
+      "track": "T5",
+      "parent": "v6",
+      "change": "Nước nóng theo nhu cầu",
+      "group": "tracks",
+      "train": null,
+      "dev": null,
+      "holdout": null,
+      "kaggle": {
+        "submission_id": null,
+        "status": "RESEARCH",
+        "public": null,
+        "notebook": null,
+        "sha256": null,
+        "source": "reports/tracks/t5.md"
+      },
+      "folder": "v15c_demand_hws",
+      "aliases": [
+        "T5/v15c_demand_hws"
+      ],
+      "notebook_locked": true,
+      "screen": null
+    },
+    {
+      "id": "v15d",
+      "track": "T5",
+      "parent": "v6",
+      "change": "Quan sát RLS và prior hình học",
+      "group": "tracks",
+      "train": null,
+      "dev": null,
+      "holdout": null,
+      "kaggle": {
+        "submission_id": null,
+        "status": "COMPLETE",
+        "public": 0.00946,
+        "notebook": "kaggle_submission/v15d.ipynb",
+        "sha256": "bceafdd4e3afe44f5bfbe7c1fc98afb971b423e3ab6e18b4f1327899c857dacc",
+        "source": "docs/experiments/kaggle-results.md"
+      },
+      "folder": "v15d_rls",
+      "aliases": [
+        "T5/v15d_rls"
+      ],
+      "notebook_locked": true,
+      "screen": null
+    },
+    {
+      "id": "v15e",
+      "track": "T5",
+      "parent": "v6",
+      "change": "Giá trị trữ lạnh",
+      "group": "tracks",
+      "train": null,
+      "dev": null,
+      "holdout": null,
+      "kaggle": {
+        "submission_id": null,
+        "status": "RESEARCH",
+        "public": null,
+        "notebook": null,
+        "sha256": null,
+        "source": "reports/tracks/t5.md"
+      },
+      "folder": "v15e_value_preflush",
+      "aliases": [
+        "T5/v15e_value_preflush"
+      ],
+      "notebook_locked": true,
+      "screen": null
+    },
+    {
+      "id": "v21",
+      "track": "T8",
+      "parent": "v6",
+      "change": "Xả gió cuối tuần, nhánh C 11 giờ",
+      "group": "tracks",
+      "train": null,
+      "dev": null,
+      "holdout": null,
+      "kaggle": {
+        "submission_id": null,
+        "status": "NOT_SUBMITTED",
+        "public": null,
+        "notebook": "kaggle_submission/v21_weekend_flush.ipynb",
+        "sha256": "6908f6e8a304ec6702291625c796dd700ae930b1c82b24571cd7263651e586b6",
+        "source": "reports/tracks/t8.json"
+      },
+      "folder": "v21_weekend_flush",
+      "aliases": [
+        "T8/v21_weekend_flush"
+      ],
+      "notebook_locked": true,
+      "screen": null,
+      "entry": "V21WeekendFlush",
+      "module": "locked"
+    },
+    {
+      "id": "v22",
+      "track": "T9",
+      "parent": "v6",
+      "change": "Chọn mức trữ lạnh ban đêm",
+      "group": "tracks",
+      "train": null,
+      "dev": null,
+      "holdout": null,
+      "kaggle": {
+        "submission_id": null,
+        "status": "RESEARCH",
+        "public": null,
+        "notebook": null,
+        "sha256": null,
+        "source": "reports/tracks/t9.md"
+      },
+      "folder": "v22_night_planner",
+      "aliases": [
+        "T9/v22_night_planner"
+      ],
+      "notebook_locked": true,
+      "screen": null
+    },
+    {
+      "id": "v24",
+      "track": "T10",
+      "parent": "v6",
+      "change": "Khung đổi bộ, cần truyền tham số khi dò",
+      "group": "tracks",
+      "train": null,
+      "dev": null,
+      "holdout": null,
+      "kaggle": {
+        "submission_id": null,
+        "status": "RESEARCH",
+        "public": null,
+        "notebook": null,
+        "sha256": null,
+        "source": "reports/tracks/t10.md"
+      },
+      "folder": "v24_regime_tuned",
+      "aliases": [
+        "T10/v24_regime_tuned"
+      ],
+      "notebook_locked": true,
+      "screen": null
+    },
+    {
+      "id": "t11_occupancy",
+      "track": "T11",
+      "parent": "v6",
+      "change": "Thử nới biên nóng 0,5 K",
+      "group": "tracks",
+      "train": null,
+      "dev": null,
+      "holdout": null,
+      "kaggle": {
+        "submission_id": null,
+        "status": "RESEARCH",
+        "public": null,
+        "notebook": null,
+        "sha256": null,
+        "source": "reports/tracks/t11_occupancy.md"
+      },
+      "folder": "t11_occupancy",
+      "aliases": [
+        "T11/t11_occupancy"
+      ],
+      "notebook_locked": true,
+      "screen": null,
+      "entry": "T11OccupancyPolicy"
     }
   ],
   "rejected": [
@@ -1762,28 +2371,690 @@
       "change": "E2b · Làm ấm từ từ đêm lạnh",
       "result": "Fairbanks +10.70% trên 1 cặp thử nhanh.",
       "public": null,
-      "source": "docs/score_improvement_plan.md"
+      "source": "docs/archive/score_improvement_plan.md"
     },
     {
       "id": "e3",
       "change": "E3 · Làm mát đêm",
       "result": "Không kích hoạt trên 2 cặp thử nhanh.",
       "public": null,
-      "source": "docs/score_improvement_plan.md"
+      "source": "docs/archive/score_improvement_plan.md"
     },
     {
       "id": "e4",
       "change": "E4 · Biên tiện nghi thích nghi",
       "result": "Nộp thử trên Kaggle.",
-      "public": 0.00955,
-      "source": "docs/score_improvement_plan.md"
+      "source": "docs/archive/score_improvement_plan.md",
+      "version": "E4"
     },
     {
       "id": "p6",
       "change": "P6 · Nhận biết phòng trống",
       "result": "Nộp thử trên Kaggle.",
-      "public": 0.00954,
-      "source": "docs/score_improvement_plan.md"
+      "source": "docs/archive/score_improvement_plan.md",
+      "version": "P6_hbd"
     }
-  ]
+  ],
+  "notebook_submissions": [
+    {
+      "id": "v23c_A",
+      "parent": "v23c",
+      "track": "dev14",
+      "change": "A",
+      "kaggle": {
+        "submission_id": 59854779,
+        "status": "PENDING",
+        "public": null,
+        "notebook": "kaggle_submission/v23c/A.ipynb",
+        "sha256": "5bc25e01178105ea6bf28f8c4229785af083080090899c6a63f260f0d4421890",
+        "source": "reports/v23c/kaggle.csv"
+      },
+      "train": {
+        "runs": 20,
+        "mean": 0.014557511673158677,
+        "against": "v23c",
+        "mean_parent": 0.014564224333190892,
+        "delta_vs_parent_pct": -0.04609006204964575,
+        "source": "reports/v23c/t6/xep_hang.csv"
+      },
+      "dev": {
+        "pairs": 14,
+        "steps": 8640,
+        "seed": 71004,
+        "mean": 0.0089151624475125,
+        "against": "v23c",
+        "mean_parent": 0.009040628502691059,
+        "delta_vs_parent_pct": -1.38780235402011,
+        "comfort_violations": 1,
+        "source": "reports/v23c/dev14/ket_qua.csv"
+      },
+      "holdout": null
+    },
+    {
+      "id": "v23c_D1",
+      "parent": "v23c",
+      "track": "dev14",
+      "change": "D1",
+      "kaggle": {
+        "submission_id": 59847507,
+        "status": "PENDING",
+        "public": null,
+        "notebook": "kaggle_submission/v23c/D1.ipynb",
+        "sha256": "201fcd8878a0a09d92b916bfb206d917d721c4f65cc68d49f087ded462b6f74f",
+        "source": "reports/v23c/kaggle.csv"
+      },
+      "train": {
+        "runs": 20,
+        "mean": 0.014555230869353054,
+        "against": "v23c",
+        "mean_parent": 0.014564224333190892,
+        "delta_vs_parent_pct": -0.061750379780586465,
+        "source": "reports/v23c/t6/xep_hang.csv"
+      },
+      "dev": {
+        "pairs": 14,
+        "steps": 8640,
+        "seed": 71004,
+        "mean": 0.009034660051799285,
+        "against": "v23c",
+        "mean_parent": 0.009040628502691059,
+        "delta_vs_parent_pct": -0.06601809697187927,
+        "comfort_violations": 0,
+        "source": "reports/v23c/dev14/ket_qua.csv"
+      },
+      "holdout": null
+    },
+    {
+      "id": "early15",
+      "parent": "v23c",
+      "track": "T14.1",
+      "change": "Early15",
+      "kaggle": {
+        "submission_id": 59849789,
+        "status": "PENDING",
+        "public": null,
+        "notebook": "kaggle_submission/t14_1_v23c_early15.ipynb",
+        "sha256": "098cf614a3817af3d08dd9652da2edd443bf6bb413e4a4ace88366e1c64b8ac9",
+        "source": "reports/t14/README.md"
+      },
+      "train": {
+        "runs": 6,
+        "mean": 0.01618914,
+        "against": "v23c",
+        "mean_parent": 0.01619262,
+        "delta_vs_parent_pct": -0.0214,
+        "source": "reports/tracks/t14_1.md"
+      },
+      "dev": null,
+      "holdout": null
+    },
+    {
+      "id": "v6ML",
+      "track": "Pilot",
+      "parent": "v3",
+      "change": "Học thời điểm xả gió",
+      "group": "tracks",
+      "train": null,
+      "dev": null,
+      "holdout": null,
+      "kaggle": {
+        "submission_id": 59612270,
+        "status": "COMPLETE",
+        "public": 0.00941,
+        "notebook": "kaggle_submission/v6_ml.ipynb",
+        "sha256": "94ce56b7ce6e011606effcbd9d685223bd8b58fbb4379bd681ebbd6b7dc2e94c",
+        "source": "docs/experiments/kaggle-results.md"
+      }
+    },
+    {
+      "id": "t12_p1",
+      "track": "T12",
+      "parent": "v23c",
+      "change": "P1 hồi nhiệt theo phòng",
+      "group": "tracks",
+      "train": null,
+      "dev": null,
+      "holdout": null,
+      "kaggle": {
+        "submission_id": null,
+        "status": "NO_SCORE",
+        "public": null,
+        "notebook": "kaggle_submission/t12_p1_v23c.ipynb",
+        "sha256": "ac0fa1d7252f603ea342d5d46e124d6aa91e054705daa5d8a84586fda0aa8c60",
+        "source": "reports/tracks/t12.md"
+      },
+      "pilot": {
+        "cases": 1,
+        "seeds": 2,
+        "mean": 0.037489835,
+        "delta_vs_parent_pct": 0.0342,
+        "source": "reports/tracks/t12.md"
+      }
+    },
+    {
+      "id": "v23c_t13_n2",
+      "track": "T13",
+      "parent": "v23c",
+      "change": "Trữ lạnh theo phòng N2",
+      "group": "tracks",
+      "train": null,
+      "dev": null,
+      "holdout": null,
+      "kaggle": {
+        "submission_id": 59833911,
+        "status": "COMPLETE",
+        "public": 0.00937,
+        "notebook": "kaggle_submission/v23c_t13_n2.ipynb",
+        "sha256": "31d7d5368c289421277ccd058594b9478e4c6cc6caf24da5fff3ac3b98188514",
+        "source": "reports/tracks/t13_submission.json"
+      }
+    },
+    {
+      "id": "t14_lead",
+      "track": "T14.2",
+      "parent": "v23c",
+      "change": "Học lịch khởi động",
+      "group": "tracks",
+      "train": null,
+      "dev": null,
+      "holdout": null,
+      "kaggle": {
+        "submission_id": null,
+        "status": "CANDIDATE",
+        "public": null,
+        "notebook": "kaggle_submission/t14_2_lead_candidate.ipynb",
+        "sha256": "0f7ad5510da0d74b068e6a64438726c4bed5094656546a39f19e253d01641aff",
+        "source": "reports/tracks/t14_2.md"
+      }
+    },
+    {
+      "id": "S21",
+      "track": "Dò",
+      "parent": "v12",
+      "change": "Lưới áp suất và chi phí theo giờ",
+      "group": "tracks",
+      "train": null,
+      "dev": null,
+      "holdout": null,
+      "kaggle": {
+        "submission_id": null,
+        "status": "NOT_SUBMITTED",
+        "public": null,
+        "notebook": "kaggle_submission/v21_submission.ipynb",
+        "sha256": "eea73bae074b0b65846dbe3a4836fdf3a27fe5297501450e77f3038a72ca0cf1",
+        "source": "docs/experiments/kaggle-results.md",
+        "evidence": "origin/track/v21-v24-tung-ban@1223259"
+      },
+      "simulation": "−0,065% so với v12, 6 ca"
+    },
+    {
+      "id": "S22",
+      "track": "Dò",
+      "parent": "S21",
+      "change": "BASE_MARGIN 0.02, MARGIN_SIGMA 1.2",
+      "group": "tracks",
+      "train": null,
+      "dev": null,
+      "holdout": null,
+      "kaggle": {
+        "submission_id": null,
+        "status": "COMPLETE",
+        "public": 0.00937,
+        "notebook": "kaggle_submission/v22_submission.ipynb",
+        "sha256": "2b0348f307f99504c5fd6e83a461aa96e0fbf41c613e3c41cdc3af5dfe6e8dcb",
+        "source": "docs/experiments/kaggle-results.md",
+        "evidence": "origin/track/v21-v24-tung-ban@1223259"
+      },
+      "simulation": "−0,42% so với S21, 8 ca"
+    },
+    {
+      "id": "S23",
+      "track": "Dò",
+      "parent": "S22",
+      "change": "LEAD_HOURS_PER_K 0.065",
+      "group": "tracks",
+      "train": null,
+      "dev": null,
+      "holdout": null,
+      "kaggle": {
+        "submission_id": null,
+        "status": "NOT_SUBMITTED",
+        "public": null,
+        "notebook": "kaggle_submission/v23_submission.ipynb",
+        "sha256": "8834bade70a1275e1c93d323e1400b540406c2ac2136060bbb82033373d16935",
+        "source": "docs/experiments/kaggle-results.md",
+        "evidence": "origin/track/v21-v24-tung-ban@1223259"
+      },
+      "simulation": "−1,11% so với S22, 14 ca"
+    },
+    {
+      "id": "S23b",
+      "track": "Dò",
+      "parent": "S22",
+      "change": "LEAD_HOURS_PER_K 0.045",
+      "group": "tracks",
+      "train": null,
+      "dev": null,
+      "holdout": null,
+      "kaggle": {
+        "submission_id": null,
+        "status": "COMPLETE",
+        "public": 0.00938,
+        "notebook": "kaggle_submission/v23b_submission.ipynb",
+        "sha256": "4a2a0293439b44c518139e2e444e455c6a21b568d2cca289f53dfa49c1ffd7c3",
+        "source": "docs/experiments/kaggle-results.md",
+        "evidence": "origin/track/v21-v24-tung-ban@1223259"
+      },
+      "simulation": "−1,57% so với S22, 14 ca"
+    },
+    {
+      "id": "S24",
+      "track": "Dò",
+      "parent": "S22",
+      "change": "LEAD_HOURS_PER_K 0.03",
+      "group": "tracks",
+      "train": null,
+      "dev": null,
+      "holdout": null,
+      "kaggle": {
+        "submission_id": null,
+        "status": "COMPLETE",
+        "public": 0.00937,
+        "notebook": "kaggle_submission/v24_submission.ipynb",
+        "sha256": "ada63d16fc512cb831c781c4f55e8ef19de435bf5d68e72e2c02ae42388c4a48",
+        "source": "docs/experiments/kaggle-results.md",
+        "evidence": "origin/track/v21-v24-tung-ban@1223259"
+      },
+      "simulation": "−1,78% so với S22, 14 ca"
+    },
+    {
+      "id": "HL",
+      "parent": null,
+      "track": "Mốc",
+      "change": "Hot Loop",
+      "group": "history",
+      "train": null,
+      "dev": null,
+      "holdout": null,
+      "kaggle": {
+        "submission_id": 59258398,
+        "status": "COMPLETE",
+        "public": 0.01001,
+        "notebook": null,
+        "sha256": null,
+        "source": "docs/experiments/kaggle-results.md"
+      }
+    },
+    {
+      "id": "HL_flow",
+      "parent": "HL",
+      "track": "Pilot",
+      "change": "Nhiệt độ gió hồi theo lưu lượng",
+      "group": "history",
+      "train": null,
+      "dev": null,
+      "holdout": null,
+      "kaggle": {
+        "submission_id": null,
+        "status": "COMPLETE",
+        "public": 0.01002,
+        "notebook": "kaggle_submission/hot-loop-flow-weighted-return-v1.ipynb",
+        "sha256": "7a90eab72f4329bee6b54e789aa93d05915f53bd538e3ff56149087fb804ea91",
+        "source": "reports/controllers/hot_loop_research_methods.md"
+      }
+    },
+    {
+      "id": "Hybrid_P5",
+      "parent": null,
+      "track": "Hybrid",
+      "change": "Machine learning · phiên bản 2",
+      "group": "history",
+      "train": null,
+      "dev": null,
+      "holdout": null,
+      "kaggle": {
+        "submission_id": 59212572,
+        "status": "COMPLETE",
+        "public": 0.05893,
+        "notebook": null,
+        "sha256": null,
+        "source": "docs/experiments/kaggle-results.md",
+        "external": "W01/kaggle_submission/machine-learning.ipynb",
+        "external_sha256": "de057b5c64d1d9cddf72b2570f2d0e49f4ca0a4f68a38cf3865deffbca45a893"
+      }
+    },
+    {
+      "id": "P0",
+      "parent": null,
+      "track": "ColdTank",
+      "change": "Nền nhận biết phòng trống",
+      "group": "history",
+      "train": null,
+      "dev": null,
+      "holdout": null,
+      "kaggle": {
+        "submission_id": 59310443,
+        "status": "COMPLETE",
+        "public": 0.00984,
+        "notebook": "kaggle_submission/occupancy-p0.ipynb",
+        "sha256": "8710aef996f5fe5577b6a3a3cf8cd7c799c3668140363062789622b5974d44de",
+        "source": "docs/experiments/kaggle-results.md"
+      }
+    },
+    {
+      "id": "P6_cold",
+      "parent": "P0",
+      "track": "ColdTank",
+      "change": "Nhận biết phòng trống trên ColdTank",
+      "group": "history",
+      "train": null,
+      "dev": null,
+      "holdout": null,
+      "kaggle": {
+        "submission_id": 59472635,
+        "status": "COMPLETE",
+        "public": 0.0098,
+        "notebook": "kaggle_submission/occupancy-v1.ipynb",
+        "sha256": "74aefed0fb827ef7ce794f1c6a9684b17dfb587b47953d12c03f932c82e2b196",
+        "source": "docs/experiments/kaggle-results.md"
+      }
+    },
+    {
+      "id": "E4",
+      "parent": "v0",
+      "track": "HBD",
+      "change": "Biên tiện nghi thích nghi",
+      "group": "history",
+      "train": null,
+      "dev": null,
+      "holdout": null,
+      "kaggle": {
+        "submission_id": 59496808,
+        "status": "COMPLETE",
+        "public": 0.00955,
+        "notebook": "kaggle_submission/energy-hbd-e4.ipynb",
+        "sha256": "2350a319af9c1c9265aba1198a7d213663cfb1459c16bf8ec25fec5f353ae27b",
+        "source": "docs/experiments/kaggle-results.md"
+      }
+    },
+    {
+      "id": "P6_hbd",
+      "parent": "v0",
+      "track": "HBD",
+      "change": "Nhận biết phòng trống trên HBD",
+      "group": "history",
+      "train": null,
+      "dev": null,
+      "holdout": null,
+      "kaggle": {
+        "submission_id": null,
+        "status": "COMPLETE",
+        "public": 0.00954,
+        "notebook": null,
+        "sha256": null,
+        "source": "docs/archive/score_improvement_plan.md",
+        "external": "W01/kaggle_submission/energy-hbd-p6.ipynb",
+        "external_sha256": "d55e232400675f8aa77abfa33cfc148f45a76f4b20f238c6f5732925d489f198"
+      }
+    },
+    {
+      "id": "v10",
+      "parent": "v6",
+      "track": "Pilot",
+      "change": "Ghép preflush và nước nóng theo tải coil",
+      "group": "tracks",
+      "train": null,
+      "dev": null,
+      "holdout": null,
+      "kaggle": {
+        "submission_id": 59626850,
+        "status": "COMPLETE",
+        "public": 0.00941,
+        "notebook": "kaggle_submission/v10_preflush_coil_hot_water.ipynb",
+        "sha256": "bd26e74f78292708e0f818f25d70ac00ddfae43d4219bb53de20a825bcaa3520",
+        "source": "docs/experiments/kaggle-results.md"
+      }
+    },
+    {
+      "id": "v23c_B",
+      "parent": "v23c",
+      "track": "A–H",
+      "change": "Phát hiện nguy cơ quá nóng",
+      "group": "experiments",
+      "train": {
+        "runs": 20,
+        "mean": 0.014561581955334957,
+        "against": "v23c",
+        "mean_parent": 0.014564224333190892,
+        "delta_vs_parent_pct": -0.018142935699734394,
+        "source": "reports/v23c/t6/xep_hang.csv"
+      },
+      "dev": null,
+      "holdout": null,
+      "kaggle": {
+        "submission_id": null,
+        "status": "CANDIDATE",
+        "public": null,
+        "notebook": "kaggle_submission/v23c/B.ipynb",
+        "sha256": "8bfd50ee4843439f9f5305f6c99201ecb70f12bb96ed874d7b484ccc5c93cb11",
+        "source": "reports/v23c/README.md"
+      }
+    },
+    {
+      "id": "v23c_C",
+      "parent": "v23c",
+      "track": "A–H",
+      "change": "Ước lượng nhiệt từng vùng bằng RLS",
+      "group": "experiments",
+      "train": {
+        "runs": 20,
+        "mean": 0.014564355210725782,
+        "against": "v23c",
+        "mean_parent": 0.014564224333190892,
+        "delta_vs_parent_pct": 0.0008986234481013418,
+        "source": "reports/v23c/t6/xep_hang.csv"
+      },
+      "dev": null,
+      "holdout": null,
+      "kaggle": {
+        "submission_id": null,
+        "status": "CANDIDATE",
+        "public": null,
+        "notebook": "kaggle_submission/v23c/C.ipynb",
+        "sha256": "6958f1a7b78ac7585220e0614a179662b3b1ef04ffba0c60dda66603f7cb1c49",
+        "source": "reports/v23c/README.md"
+      }
+    },
+    {
+      "id": "v23c_E",
+      "parent": "v23c",
+      "track": "A–H",
+      "change": "Giữ sàn nhiệt 5 °C",
+      "group": "experiments",
+      "train": {
+        "runs": 20,
+        "mean": 0.015063871085910596,
+        "against": "v23c",
+        "mean_parent": 0.014564224333190892,
+        "delta_vs_parent_pct": 3.4306444427736644,
+        "source": "reports/v23c/t6/xep_hang.csv"
+      },
+      "dev": null,
+      "holdout": null,
+      "kaggle": {
+        "submission_id": null,
+        "status": "CANDIDATE",
+        "public": null,
+        "notebook": "kaggle_submission/v23c/E.ipynb",
+        "sha256": "7662838e7dfe4556ac84ed54d30ecdaedcd7822ee48939820e89d9b846a23670",
+        "source": "reports/v23c/README.md"
+      }
+    },
+    {
+      "id": "v23c_F_baseline",
+      "parent": "v23c",
+      "track": "A–H",
+      "change": "Đối chứng độ nhạy theo lịch người",
+      "group": "experiments",
+      "train": null,
+      "dev": null,
+      "holdout": null,
+      "kaggle": {
+        "submission_id": null,
+        "status": "NO_SCORE",
+        "public": null,
+        "notebook": "kaggle_submission/v23c/F_baseline.ipynb",
+        "sha256": "84bc11ba809a748c5c57e4d02887bafab98a000b6b5a54d32bf9cd51aee6fdd1",
+        "source": "reports/v23c/README.md"
+      }
+    },
+    {
+      "id": "v23c_G",
+      "parent": "v23c",
+      "track": "A–H",
+      "change": "Khởi động sưởi thích ứng",
+      "group": "experiments",
+      "train": {
+        "runs": 20,
+        "mean": 0.014564224333190892,
+        "against": "v23c",
+        "mean_parent": 0.014564224333190892,
+        "delta_vs_parent_pct": 0.0,
+        "source": "reports/v23c/t6/xep_hang.csv"
+      },
+      "dev": null,
+      "holdout": null,
+      "kaggle": {
+        "submission_id": null,
+        "status": "CANDIDATE",
+        "public": null,
+        "notebook": "kaggle_submission/v23c/G.ipynb",
+        "sha256": "74d5bc7344ba5100330f2e21f35d0fb86d8f9328fa9d7483347746593a5bc3c5",
+        "source": "reports/v23c/README.md"
+      }
+    },
+    {
+      "id": "v23c_H",
+      "parent": "v23c",
+      "track": "A–H",
+      "change": "Dự báo nhiệt độ ngoài trời",
+      "group": "experiments",
+      "train": {
+        "runs": 20,
+        "mean": 0.014564224333190892,
+        "against": "v23c",
+        "mean_parent": 0.014564224333190892,
+        "delta_vs_parent_pct": 0.0,
+        "source": "reports/v23c/t6/xep_hang.csv"
+      },
+      "dev": null,
+      "holdout": null,
+      "kaggle": {
+        "submission_id": null,
+        "status": "CANDIDATE",
+        "public": null,
+        "notebook": "kaggle_submission/v23c/H.ipynb",
+        "sha256": "e268130fbf579312c10e227295bba6bb192603f5f83995b13e18d4349379c242",
+        "source": "reports/v23c/README.md"
+      }
+    },
+    {
+      "id": "v23c_AD",
+      "parent": "v23c",
+      "track": "A–H",
+      "change": "A ghép D1",
+      "group": "experiments",
+      "train": null,
+      "dev": {
+        "pairs": 14,
+        "steps": 8640,
+        "seed": 71004,
+        "mean": 0.008923055498867708,
+        "against": "v23c",
+        "mean_parent": 0.009040628502691059,
+        "delta_vs_parent_pct": -1.3004959089775072,
+        "comfort_violations": 1,
+        "source": "reports/v23c/dev14/ket_qua.csv"
+      },
+      "holdout": null,
+      "kaggle": {
+        "submission_id": null,
+        "status": "CANDIDATE",
+        "public": null,
+        "notebook": "kaggle_submission/v23c/AD.ipynb",
+        "sha256": "6570a2eb1784dc376991a1f532ab59c6ef6143a826a1e00cfeeea0f952b0bcb7",
+        "source": "reports/v23c/README.md"
+      }
+    },
+    {
+      "id": "v23c_ADB",
+      "parent": "v23c",
+      "track": "A–H",
+      "change": "AD ghép B",
+      "group": "experiments",
+      "train": null,
+      "dev": {
+        "pairs": 14,
+        "steps": 8640,
+        "seed": 71004,
+        "mean": 0.00892244912994665,
+        "against": "v23c",
+        "mean_parent": 0.009040628502691059,
+        "delta_vs_parent_pct": -1.307203063473188,
+        "comfort_violations": 1,
+        "source": "reports/v23c/dev14/ket_qua.csv"
+      },
+      "holdout": null,
+      "kaggle": {
+        "submission_id": null,
+        "status": "CANDIDATE",
+        "public": null,
+        "notebook": "kaggle_submission/v23c/ADB.ipynb",
+        "sha256": "5ab7dd6b2da16b9904a81f4c624bbd8c8586a9094908461cea92ac61e1ee1ccc",
+        "source": "reports/v23c/README.md"
+      }
+    },
+    {
+      "id": "v23c_AM",
+      "parent": "v23c",
+      "track": "A–H",
+      "change": "Điều chỉnh biên dần về 0",
+      "group": "experiments",
+      "train": null,
+      "dev": {
+        "pairs": 14,
+        "steps": 8640,
+        "seed": 71004,
+        "mean": 0.009036823765603543,
+        "against": "v23c",
+        "mean_parent": 0.009040628502691059,
+        "delta_vs_parent_pct": -0.0420848737052061,
+        "comfort_violations": 1,
+        "source": "reports/v23c/dev14/ket_qua.csv"
+      },
+      "holdout": null,
+      "kaggle": {
+        "submission_id": null,
+        "status": "CANDIDATE",
+        "public": null,
+        "notebook": "kaggle_submission/v23c/AM.ipynb",
+        "sha256": "83ebf3cb13cba2ed55f6990425ba124ba07a8987327f302d80cec954c1acc648",
+        "source": "reports/v23c/README.md"
+      }
+    }
+  ],
+  "main_policy": "v23c_t11",
+  "summary": [
+    "v6",
+    "v12",
+    "v23c",
+    "v23c_t13_n2",
+    "v23c_t11",
+    "v23d",
+    "v23d_t11",
+    "v23c_A",
+    "v23c_D1",
+    "early15"
+  ],
+  "updated": "2026-12-14"
 }

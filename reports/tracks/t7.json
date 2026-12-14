@@ -1,0 +1,1846 @@
+{
+  "id": "v17",
+  "folder": "v17_boiler",
+  "parent": "v6",
+  "change": "Giảm gas của bình và BOOST bằng dự báo tải coil",
+  "description": "Trần vật lý trên log sẵn có, giữ tải coil và nhiệt dự trữ cuối kỳ.",
+  "parity": null,
+  "screen": {
+    "cases": 6,
+    "completed": 5,
+    "candidate_completed": 0,
+    "steps": 1440,
+    "seed": 72001,
+    "mean": null,
+    "bootstrap_pct": null,
+    "per_climate_pct": null,
+    "component_delta": null,
+    "passed": null,
+    "baseline": [
+      {
+        "case": "building_train_8/atlanta_1",
+        "steps": 1440,
+        "seed": 72001,
+        "sha256": "8c7d9f11162dfa2243a7fab61221980510d5557278411f2f9c8d78b2fcf00eb7",
+        "fingerprint": "605671287c1366f7bd61b1735ea9e8720e95421c5435e9beb3bb13682ba56bc7",
+        "tariff_utc_offset_hours": 0,
+        "start": "2023-01-22T06:00:00",
+        "score": 0.0026689020466215477,
+        "components": {
+          "comfort": 5.574399655946157e-07,
+          "energy": 0.0009330757437560856,
+          "carbon": 0.0017352688721237223
+        },
+        "upper_loss_saved_kwh": 26.85956769104994,
+        "equal_terminal_upper_points": 0.11470667305814623,
+        "equal_terminal_upper_energy_points": 0.04572058579533967,
+        "equal_terminal_upper_carbon_points": 0.07571280754943713,
+        "unequal_terminal_upper_points": 0.4136862838671673,
+        "terminal_extra_upper_points": 0.2989796108090211,
+        "final_tank_k": [
+          337.92922082034664,
+          348.49241599042523
+        ],
+        "total": {
+          "steps": 1440,
+          "gas_kwh": 733.5768237380981,
+          "gas_energy_points": 0.8923543763287353,
+          "gas_carbon_points": 2.386181661915489,
+          "coil_kwh": [
+            674.042839359568,
+            699.6042580602109
+          ],
+          "tank_loss_kwh": [
+            37.57917274911685,
+            44.74302652853954
+          ],
+          "tank_storage_net_kwh": [
+            -3.606607071229597,
+            14.790957849990608
+          ],
+          "coil_energy_points": [
+            0.7439150706144232,
+            0.9014241100554088
+          ],
+          "coil_carbon_points": [
+            2.1463981309897933,
+            2.2961474282649963
+          ],
+          "tank_loss_energy_points": [
+            0.046152356197728325,
+            0.05481363702901551
+          ],
+          "tank_loss_carbon_points": [
+            0.12180510656720601,
+            0.14501911550249216
+          ],
+          "fan_kwh": 60.045740865071615,
+          "pump_kwh": 0.6262063459063695,
+          "pump_flow_steps": 331,
+          "gas_zero_steps": 1033
+        },
+        "windows": {
+          "đêm": {
+            "steps": 360,
+            "gas_kwh": 0.0,
+            "gas_energy_points": 0.0,
+            "gas_carbon_points": 0.0,
+            "coil_kwh": [
+              0.0,
+              0.0
+            ],
+            "tank_loss_kwh": [
+              9.277438499723205,
+              10.978513191089654
+            ],
+            "tank_storage_net_kwh": [
+              -10.978513191089654,
+              -9.277438499723205
+            ],
+            "coil_energy_points": [
+              0.0,
+              0.0
+            ],
+            "coil_carbon_points": [
+              0.0,
+              0.0
+            ],
+            "tank_loss_energy_points": [
+              0.011953767643431111,
+              0.014145563536804316
+            ],
+            "tank_loss_carbon_points": [
+              0.030391038007251625,
+              0.035963387587930995
+            ],
+            "fan_kwh": 0.0,
+            "pump_kwh": 0.0,
+            "pump_flow_steps": 0,
+            "gas_zero_steps": 360
+          },
+          "khởi động sáng": {
+            "steps": 180,
+            "gas_kwh": 278.8466004842122,
+            "gas_energy_points": 0.3566187517607703,
+            "gas_carbon_points": 0.9143072871635384,
+            "coil_kwh": [
+              173.31664720671907,
+              313.0624961697933
+            ],
+            "tank_loss_kwh": [
+              4.610374029305092,
+              5.531863729111888
+            ],
+            "tank_storage_net_kwh": [
+              -39.74775941469295,
+              100.91957924818806
+            ],
+            "coil_energy_points": [
+              0.2060613419603236,
+              0.4033738770888001
+            ],
+            "coil_carbon_points": [
+              0.5668712859495645,
+              1.027419936680607
+            ],
+            "tank_loss_energy_points": [
+              0.005927081986304452,
+              0.0071114029672267355
+            ],
+            "tank_loss_carbon_points": [
+              0.015124074882221256,
+              0.018146864362289565
+            ],
+            "fan_kwh": 4.221334060668945,
+            "pump_kwh": 0.46809146148885095,
+            "pump_flow_steps": 39,
+            "gas_zero_steps": 141
+          },
+          "giờ làm": {
+            "steps": 690,
+            "gas_kwh": 448.69908325195314,
+            "gas_energy_points": 0.5289161764258831,
+            "gas_carbon_points": 1.4523150228434285,
+            "coil_kwh": [
+              355.5248953877244,
+              522.2209817473552
+            ],
+            "tank_loss_kwh": [
+              18.229246452484517,
+              21.761513409877324
+            ],
+            "tank_storage_net_kwh": [
+              -91.75114494788649,
+              71.4126744543514
+            ],
+            "coil_energy_points": [
+              0.3923791074004088,
+              0.6728698093249132
+            ],
+            "coil_carbon_points": [
+              1.1321208778148284,
+              1.7080418081240774
+            ],
+            "tank_loss_energy_points": [
+              0.021546745513923896,
+              0.025607535757676183
+            ],
+            "tank_loss_carbon_points": [
+              0.058532608100513424,
+              0.0698711798704666
+            ],
+            "fan_kwh": 50.436922663370765,
+            "pump_kwh": 0.15807085608304375,
+            "pump_flow_steps": 274,
+            "gas_zero_steps": 365
+          },
+          "cuối ca": {
+            "steps": 210,
+            "gas_kwh": 6.03114000193278,
+            "gas_energy_points": 0.006819448142081949,
+            "gas_carbon_points": 0.019559351908522572,
+            "coil_kwh": [
+              0.0,
+              25.8409015357397
+            ],
+            "tank_loss_kwh": [
+              5.462113767604038,
+              6.471136198460674
+            ],
+            "tank_storage_net_kwh": [
+              -26.280897732267594,
+              0.5690262343287422
+            ],
+            "coil_energy_points": [
+              0.0,
+              0.03329541151517528
+            ],
+            "coil_carbon_points": [
+              0.0,
+              0.08436848098111753
+            ],
+            "tank_loss_energy_points": [
+              0.006724761054068868,
+              0.007949134767308276
+            ],
+            "tank_loss_carbon_points": [
+              0.01775738557721971,
+              0.021037683681805017
+            ],
+            "fan_kwh": 5.387484141031901,
+            "pump_kwh": 4.402833447481195e-05,
+            "pump_flow_steps": 18,
+            "gas_zero_steps": 167
+          }
+        }
+      },
+      {
+        "case": "building_train_8/denver_6",
+        "steps": 1440,
+        "seed": 72001,
+        "sha256": "4ac2bc4e583d8df976ff0ff2657d8c22665e1065fdf227163dcfb72f9977d03f",
+        "fingerprint": "72fa53274bed876d57451aa65a06f43bf158e910763bd3fd4a60fd102a9da414",
+        "tariff_utc_offset_hours": 0,
+        "start": "2023-08-13T06:00:00",
+        "score": 0.0040519054579009305,
+        "components": {
+          "comfort": 1.5733529676253964e-06,
+          "energy": 0.0032812190042507917,
+          "carbon": 0.00076911309826149
+        },
+        "upper_loss_saved_kwh": 3.446095649719238,
+        "equal_terminal_upper_points": 0.004533512307215998,
+        "equal_terminal_upper_energy_points": 0.0013173760086197042,
+        "equal_terminal_upper_carbon_points": 0.003309663491544771,
+        "unequal_terminal_upper_points": 0.014867724512538354,
+        "terminal_extra_upper_points": 0.014867724512537957,
+        "final_tank_k": [
+          326.1997401763581,
+          326.2282467043759
+        ],
+        "total": {
+          "steps": 1440,
+          "gas_kwh": 3.446095649719238,
+          "gas_energy_points": 0.0035776210326475964,
+          "gas_carbon_points": 0.011290103479890361,
+          "coil_kwh": [
+            1.092459456231154e-13,
+            0.0701247552405162
+          ],
+          "tank_loss_kwh": [
+            27.411423420653836,
+            27.431899306264935
+          ],
+          "tank_storage_net_kwh": [
+            -24.035452526176325,
+            -23.985803656545272
+          ],
+          "coil_energy_points": [
+            9.725237681633947e-17,
+            7.382257704872487e-05
+          ],
+          "coil_carbon_points": [
+            3.4787891779469136e-16,
+            0.0002301540828949126
+          ],
+          "tank_loss_energy_points": [
+            0.027565904517937473,
+            0.027586017759755718
+          ],
+          "tank_loss_carbon_points": [
+            0.0889703267127193,
+            0.0890366826910804
+          ],
+          "fan_kwh": 82.42456766382853,
+          "pump_kwh": 1.452608027345074e-08,
+          "pump_flow_steps": 6,
+          "gas_zero_steps": 1411
+        },
+        "windows": {
+          "đêm": {
+            "steps": 360,
+            "gas_kwh": 0.0,
+            "gas_energy_points": 0.0,
+            "gas_carbon_points": 0.0,
+            "coil_kwh": [
+              0.0,
+              0.0
+            ],
+            "tank_loss_kwh": [
+              7.606632432592507,
+              7.611628793246134
+            ],
+            "tank_storage_net_kwh": [
+              -7.611628793246134,
+              -7.606632432592507
+            ],
+            "coil_energy_points": [
+              0.0,
+              0.0
+            ],
+            "coil_carbon_points": [
+              0.0,
+              0.0
+            ],
+            "tank_loss_energy_points": [
+              0.008007745722753642,
+              0.008013005551726318
+            ],
+            "tank_loss_carbon_points": [
+              0.02491840732700811,
+              0.024934774314498122
+            ],
+            "fan_kwh": 6.391272374471028,
+            "pump_kwh": 0.0,
+            "pump_flow_steps": 0,
+            "gas_zero_steps": 360
+          },
+          "khởi động sáng": {
+            "steps": 180,
+            "gas_kwh": 2.9132924041748045,
+            "gas_energy_points": 0.0030636381713216106,
+            "gas_carbon_points": 0.009554285970649655,
+            "coil_kwh": [
+              1.092459456231154e-13,
+              0.0701247552405162
+            ],
+            "tank_loss_kwh": [
+              3.9527421577574255,
+              3.9552496971511095
+            ],
+            "tank_storage_net_kwh": [
+              -1.1120820482168212,
+              -1.0394497535827303
+            ],
+            "coil_energy_points": [
+              1.0538701516777685e-16,
+              7.382257704872487e-05
+            ],
+            "coil_carbon_points": [
+              3.57313568420742e-16,
+              0.00023013798353501382
+            ],
+            "tank_loss_energy_points": [
+              0.004151785640040336,
+              0.004154417916596399
+            ],
+            "tank_loss_carbon_points": [
+              0.012966873993731861,
+              0.01297509969949151
+            ],
+            "fan_kwh": 21.470890248616538,
+            "pump_kwh": 1.452608027345074e-08,
+            "pump_flow_steps": 6,
+            "gas_zero_steps": 174
+          },
+          "giờ làm": {
+            "steps": 690,
+            "gas_kwh": 0.5328032455444336,
+            "gas_energy_points": 0.0005139828613259863,
+            "gas_carbon_points": 0.0017358175092407051,
+            "coil_kwh": [
+              0.0,
+              0.0
+            ],
+            "tank_loss_kwh": [
+              11.826550236345357,
+              11.836557596132959
+            ],
+            "tank_storage_net_kwh": [
+              -11.303754350588525,
+              -11.293746990800923
+            ],
+            "coil_energy_points": [
+              0.0,
+              0.0
+            ],
+            "coil_carbon_points": [
+              0.0,
+              0.0
+            ],
+            "tank_loss_energy_points": [
+              0.011361340050015638,
+              0.011370635974430863
+            ],
+            "tank_loss_carbon_points": [
+              0.0379966732711461,
+              0.03802879866883904
+            ],
+            "fan_kwh": 47.18391012191773,
+            "pump_kwh": 0.0,
+            "pump_flow_steps": 0,
+            "gas_zero_steps": 667
+          },
+          "cuối ca": {
+            "steps": 210,
+            "gas_kwh": 0.0,
+            "gas_energy_points": 0.0,
+            "gas_carbon_points": 0.0,
+            "coil_kwh": [
+              0.0,
+              0.0
+            ],
+            "tank_loss_kwh": [
+              4.025498593958548,
+              4.028463219734732
+            ],
+            "tank_storage_net_kwh": [
+              -4.028463219734732,
+              -4.025498593958548
+            ],
+            "coil_energy_points": [
+              0.0,
+              0.0
+            ],
+            "coil_carbon_points": [
+              0.0,
+              0.0
+            ],
+            "tank_loss_energy_points": [
+              0.004045033105127855,
+              0.004047958317002139
+            ],
+            "tank_loss_carbon_points": [
+              0.01308837212083324,
+              0.01309801000825173
+            ],
+            "fan_kwh": 7.378494918823242,
+            "pump_kwh": 0.0,
+            "pump_flow_steps": 0,
+            "gas_zero_steps": 210
+          }
+        }
+      },
+      {
+        "case": "building_train_8/fairbanks_8",
+        "steps": 1440,
+        "seed": 72001,
+        "sha256": "5c11f6edadb1bb18618ef56caa2473f50802454220984d0ff39b133cbcb0c64e",
+        "fingerprint": "25d9bce3720c27d863ada5e951a77d57a00a555d21d056d7e86746dc5ad41695",
+        "tariff_utc_offset_hours": 0,
+        "start": "2023-10-22T06:00:00",
+        "score": 0.015220100189667896,
+        "components": {
+          "comfort": 3.120875450501141e-06,
+          "energy": 0.003929631074208575,
+          "carbon": 0.01128734824727063
+        },
+        "upper_loss_saved_kwh": 27.99732282439918,
+        "equal_terminal_upper_points": 0.13308647632448986,
+        "equal_terminal_upper_energy_points": 0.06764213856042206,
+        "equal_terminal_upper_carbon_points": 0.08770352984785956,
+        "unequal_terminal_upper_points": 0.4313212223760434,
+        "terminal_extra_upper_points": 0.29823474605155353,
+        "final_tank_k": [
+          337.92922082034664,
+          350.0
+        ],
+        "total": {
+          "steps": 1440,
+          "gas_kwh": 4971.05843166097,
+          "gas_energy_points": 5.07288831232478,
+          "gas_carbon_points": 16.119598276155664,
+          "coil_kwh": [
+            4894.332781648721,
+            4923.099226379161
+          ],
+          "tank_loss_kwh": [
+            51.56581235303871,
+            59.308983345582774
+          ],
+          "tank_storage_net_kwh": [
+            -3.606607071229597,
+            17.416666666666668
+          ],
+          "coil_energy_points": [
+            4.567873471832967,
+            5.419379781604053
+          ],
+          "coil_carbon_points": [
+            15.585339864976891,
+            16.15793714447493
+          ],
+          "tank_loss_energy_points": [
+            0.05380116678537977,
+            0.06176625402448446
+          ],
+          "tank_loss_carbon_points": [
+            0.1671688234095708,
+            0.19225400631539127
+          ],
+          "fan_kwh": 71.31170384216308,
+          "pump_kwh": 7.773363894144694,
+          "pump_flow_steps": 721,
+          "gas_zero_steps": 637
+        },
+        "windows": {
+          "đêm": {
+            "steps": 360,
+            "gas_kwh": 0.0,
+            "gas_energy_points": 0.0,
+            "gas_carbon_points": 0.0,
+            "coil_kwh": [
+              0.0,
+              0.0
+            ],
+            "tank_loss_kwh": [
+              12.974245181666237,
+              14.753193822189234
+            ],
+            "tank_storage_net_kwh": [
+              -14.753193822189234,
+              -12.974245181666237
+            ],
+            "coil_energy_points": [
+              0.0,
+              0.0
+            ],
+            "coil_carbon_points": [
+              0.0,
+              0.0
+            ],
+            "tank_loss_energy_points": [
+              0.01428213383194576,
+              0.01624041211390778
+            ],
+            "tank_loss_carbon_points": [
+              0.04250115823876183,
+              0.0483286058878157
+            ],
+            "fan_kwh": 0.0,
+            "pump_kwh": 0.0,
+            "pump_flow_steps": 0,
+            "gas_zero_steps": 360
+          },
+          "khởi động sáng": {
+            "steps": 180,
+            "gas_kwh": 1614.70820703125,
+            "gas_energy_points": 1.7665411471848735,
+            "gas_carbon_points": 5.294889332026759,
+            "coil_kwh": [
+              1486.7650362513962,
+              1673.7626353789167
+            ],
+            "tank_loss_kwh": [
+              6.640596094915168,
+              7.638153266002391
+            ],
+            "tank_storage_net_kwh": [
+              -66.10948691948626,
+              120.71947999075516
+            ],
+            "coil_energy_points": [
+              1.5018637255590288,
+              1.8424888405201152
+            ],
+            "coil_carbon_points": [
+              4.8628012460883,
+              5.493015362423659
+            ],
+            "tank_loss_energy_points": [
+              0.007292900226475909,
+              0.008388167737664818
+            ],
+            "tank_loss_carbon_points": [
+              0.021784111462576902,
+              0.02505643403942539
+            ],
+            "fan_kwh": 21.73424059041341,
+            "pump_kwh": 5.129358528852463,
+            "pump_flow_steps": 97,
+            "gas_zero_steps": 83
+          },
+          "giờ làm": {
+            "steps": 690,
+            "gas_kwh": 3160.2864674479165,
+            "gas_energy_points": 3.120978255595624,
+            "gas_carbon_points": 10.188884024460995,
+            "coil_kwh": [
+              3052.656157671504,
+              3224.754749915305
+            ],
+            "tank_loss_kwh": [
+              24.314292507928656,
+              28.22669484855971
+            ],
+            "tank_storage_net_kwh": [
+              -88.7825749753173,
+              79.4036149278528
+            ],
+            "coil_energy_points": [
+              2.8490394305713616,
+              3.549831089871411
+            ],
+            "coil_carbon_points": [
+              9.720770088747019,
+              10.54728960788244
+            ],
+            "tank_loss_energy_points": [
+              0.024241969133838377,
+              0.028064591549408602
+            ],
+            "tank_loss_carbon_points": [
+              0.07805670663756634,
+              0.0906147344723786
+            ],
+            "fan_kwh": 45.59971832275391,
+            "pump_kwh": 2.5779127278725307,
+            "pump_flow_steps": 552,
+            "gas_zero_steps": 148
+          },
+          "cuối ca": {
+            "steps": 210,
+            "gas_kwh": 196.0637571818034,
+            "gas_energy_points": 0.1853689095442822,
+            "gas_carbon_points": 0.6358249196679071,
+            "coil_kwh": [
+              105.42726207879309,
+              274.0661667319647
+            ],
+            "tank_loss_kwh": [
+              7.636678568528651,
+              8.690941408831447
+            ],
+            "tank_storage_net_kwh": [
+              -85.63908811868994,
+              81.94555369417887
+            ],
+            "coil_energy_points": [
+              0.09839510616510933,
+              0.3016938262894448
+            ],
+            "coil_carbon_points": [
+              0.340318829003462,
+              0.8948041593484467
+            ],
+            "tank_loss_energy_points": [
+              0.007984163593119731,
+              0.009073082623503256
+            ],
+            "tank_loss_carbon_points": [
+              0.02482684707066575,
+              0.028254231915771602
+            ],
+            "fan_kwh": 3.9777449289957683,
+            "pump_kwh": 0.06609263741970062,
+            "pump_flow_steps": 72,
+            "gas_zero_steps": 46
+          }
+        }
+      },
+      {
+        "case": "building_train_8/phoenix_4",
+        "steps": 1440,
+        "seed": 72001,
+        "sha256": "0a6628f7fe27c7aad838e727d5e0b1aeccef0f45ce63f0c97db83ea79000947c",
+        "fingerprint": "620bf51cbdf3a38c9345dbec5935150b654e1840db53252f7cdd853e84d062ce",
+        "tariff_utc_offset_hours": 0,
+        "start": "2023-06-04T06:00:00",
+        "score": 0.009643314199315177,
+        "components": {
+          "comfort": 1.1305214407641983e-06,
+          "energy": 0.007836428839299414,
+          "carbon": 0.001805754806328979
+        },
+        "upper_loss_saved_kwh": 0.0,
+        "equal_terminal_upper_points": 0.0,
+        "equal_terminal_upper_energy_points": 0.0,
+        "equal_terminal_upper_carbon_points": 0.0,
+        "unequal_terminal_upper_points": 0.0,
+        "terminal_extra_upper_points": 0.0,
+        "final_tank_k": [
+          328.4782192268054,
+          328.4782192268054
+        ],
+        "total": {
+          "steps": 1440,
+          "gas_kwh": 0.0,
+          "gas_energy_points": 0.0,
+          "gas_carbon_points": 0.0,
+          "coil_kwh": [
+            0.0,
+            0.0
+          ],
+          "tank_loss_kwh": [
+            20.067101513315798,
+            20.067101513315798
+          ],
+          "tank_storage_net_kwh": [
+            -20.067101513313965,
+            -20.067101513313965
+          ],
+          "coil_energy_points": [
+            0.0,
+            0.0
+          ],
+          "coil_carbon_points": [
+            0.0,
+            0.0
+          ],
+          "tank_loss_energy_points": [
+            0.020389223235896634,
+            0.020389223235896634
+          ],
+          "tank_loss_carbon_points": [
+            0.0651273441012018,
+            0.0651273441012018
+          ],
+          "fan_kwh": 78.80334518941244,
+          "pump_kwh": 0.0,
+          "pump_flow_steps": 0,
+          "gas_zero_steps": 1440
+        },
+        "windows": {
+          "đêm": {
+            "steps": 360,
+            "gas_kwh": 0.0,
+            "gas_energy_points": 0.0,
+            "gas_carbon_points": 0.0,
+            "coil_kwh": [
+              0.0,
+              0.0
+            ],
+            "tank_loss_kwh": [
+              5.4019329504822,
+              5.4019329504822
+            ],
+            "tank_storage_net_kwh": [
+              -5.401932950481572,
+              -5.401932950481572
+            ],
+            "coil_energy_points": [
+              0.0,
+              0.0
+            ],
+            "coil_carbon_points": [
+              0.0,
+              0.0
+            ],
+            "tank_loss_energy_points": [
+              0.0057479743097346445,
+              0.0057479743097346445
+            ],
+            "tank_loss_carbon_points": [
+              0.01769786626420976,
+              0.01769786626420976
+            ],
+            "fan_kwh": 0.0,
+            "pump_kwh": 0.0,
+            "pump_flow_steps": 0,
+            "gas_zero_steps": 360
+          },
+          "khởi động sáng": {
+            "steps": 180,
+            "gas_kwh": 0.0,
+            "gas_energy_points": 0.0,
+            "gas_carbon_points": 0.0,
+            "coil_kwh": [
+              0.0,
+              0.0
+            ],
+            "tank_loss_kwh": [
+              3.0887672066039364,
+              3.0887672066039364
+            ],
+            "tank_storage_net_kwh": [
+              -3.0887672066039014,
+              -3.0887672066039014
+            ],
+            "coil_energy_points": [
+              0.0,
+              0.0
+            ],
+            "coil_carbon_points": [
+              0.0,
+              0.0
+            ],
+            "tank_loss_energy_points": [
+              0.0032792162835228325,
+              0.0032792162835228325
+            ],
+            "tank_loss_carbon_points": [
+              0.010132610200300242,
+              0.010132610200300242
+            ],
+            "fan_kwh": 8.778844273885092,
+            "pump_kwh": 0.0,
+            "pump_flow_steps": 0,
+            "gas_zero_steps": 180
+          },
+          "giờ làm": {
+            "steps": 690,
+            "gas_kwh": 0.0,
+            "gas_energy_points": 0.0,
+            "gas_carbon_points": 0.0,
+            "coil_kwh": [
+              0.0,
+              0.0
+            ],
+            "tank_loss_kwh": [
+              9.041563013307586,
+              9.041563013307586
+            ],
+            "tank_storage_net_kwh": [
+              -9.041563013306884,
+              -9.041563013306884
+            ],
+            "coil_energy_points": [
+              0.0,
+              0.0
+            ],
+            "coil_carbon_points": [
+              0.0,
+              0.0
+            ],
+            "tank_loss_energy_points": [
+              0.008787044265258845,
+              0.008787044265258845
+            ],
+            "tank_loss_carbon_points": [
+              0.029055067859821884,
+              0.029055067859821884
+            ],
+            "fan_kwh": 63.038948232014974,
+            "pump_kwh": 0.0,
+            "pump_flow_steps": 0,
+            "gas_zero_steps": 690
+          },
+          "cuối ca": {
+            "steps": 210,
+            "gas_kwh": 0.0,
+            "gas_energy_points": 0.0,
+            "gas_carbon_points": 0.0,
+            "coil_kwh": [
+              0.0,
+              0.0
+            ],
+            "tank_loss_kwh": [
+              2.5348383429220727,
+              2.5348383429220727
+            ],
+            "tank_storage_net_kwh": [
+              -2.5348383429216077,
+              -2.5348383429216077
+            ],
+            "coil_energy_points": [
+              0.0,
+              0.0
+            ],
+            "coil_carbon_points": [
+              0.0,
+              0.0
+            ],
+            "tank_loss_energy_points": [
+              0.002574988377380313,
+              0.002574988377380313
+            ],
+            "tank_loss_carbon_points": [
+              0.008241799776869911,
+              0.008241799776869911
+            ],
+            "fan_kwh": 6.98555268351237,
+            "pump_kwh": 0.0,
+            "pump_flow_steps": 0,
+            "gas_zero_steps": 210
+          }
+        }
+      },
+      {
+        "case": "building_train_8/singapore_7",
+        "steps": 1440,
+        "seed": 72001,
+        "sha256": "6a76f7052c3e36b72911ca2ccac8a65080d6e232685f667cce755de10ece21c2",
+        "fingerprint": "3e4793f8aea11a55b15a3d5769e9c2d42c2d071a37b8fe90b711879e430d463b",
+        "tariff_utc_offset_hours": 0,
+        "start": "2023-10-15T06:00:00",
+        "score": 0.0062633907283371724,
+        "components": {
+          "comfort": 1.3210068425451027e-06,
+          "energy": 0.00507589631403486,
+          "carbon": 0.0011861734093529068
+        },
+        "upper_loss_saved_kwh": 0.0,
+        "equal_terminal_upper_points": 0.0,
+        "equal_terminal_upper_energy_points": 0.0,
+        "equal_terminal_upper_carbon_points": 0.0,
+        "unequal_terminal_upper_points": 0.0,
+        "terminal_extra_upper_points": 0.0,
+        "final_tank_k": [
+          326.59853587536765,
+          326.59853587536765
+        ],
+        "total": {
+          "steps": 1440,
+          "gas_kwh": 0.0,
+          "gas_energy_points": 0.0,
+          "gas_carbon_points": 0.0,
+          "coil_kwh": [
+            0.0,
+            0.0
+          ],
+          "tank_loss_kwh": [
+            23.34088335040201,
+            23.34088335040201
+          ],
+          "tank_storage_net_kwh": [
+            -23.340883350401352,
+            -23.340883350401352
+          ],
+          "coil_energy_points": [
+            0.0,
+            0.0
+          ],
+          "coil_carbon_points": [
+            0.0,
+            0.0
+          ],
+          "tank_loss_energy_points": [
+            0.024428664986810428,
+            0.024428664986810428
+          ],
+          "tank_loss_carbon_points": [
+            0.07567312219099584,
+            0.07567312219099584
+          ],
+          "fan_kwh": 59.292521682739256,
+          "pump_kwh": 0.0,
+          "pump_flow_steps": 0,
+          "gas_zero_steps": 1440
+        },
+        "windows": {
+          "đêm": {
+            "steps": 360,
+            "gas_kwh": 0.0,
+            "gas_energy_points": 0.0,
+            "gas_carbon_points": 0.0,
+            "coil_kwh": [
+              0.0,
+              0.0
+            ],
+            "tank_loss_kwh": [
+              5.882306325636662,
+              5.882306325636662
+            ],
+            "tank_storage_net_kwh": [
+              -5.882306325636417,
+              -5.882306325636417
+            ],
+            "coil_energy_points": [
+              0.0,
+              0.0
+            ],
+            "coil_carbon_points": [
+              0.0,
+              0.0
+            ],
+            "tank_loss_energy_points": [
+              0.006475281221134945,
+              0.006475281221134945
+            ],
+            "tank_loss_carbon_points": [
+              0.01926933144953065,
+              0.01926933144953065
+            ],
+            "fan_kwh": 0.0,
+            "pump_kwh": 0.0,
+            "pump_flow_steps": 0,
+            "gas_zero_steps": 360
+          },
+          "khởi động sáng": {
+            "steps": 180,
+            "gas_kwh": 0.0,
+            "gas_energy_points": 0.0,
+            "gas_carbon_points": 0.0,
+            "coil_kwh": [
+              0.0,
+              0.0
+            ],
+            "tank_loss_kwh": [
+              2.9860835723893695,
+              2.9860835723893695
+            ],
+            "tank_storage_net_kwh": [
+              -2.9860835723890347,
+              -2.9860835723890347
+            ],
+            "coil_energy_points": [
+              0.0,
+              0.0
+            ],
+            "coil_carbon_points": [
+              0.0,
+              0.0
+            ],
+            "tank_loss_energy_points": [
+              0.003279629906301192,
+              0.003279629906301192
+            ],
+            "tank_loss_carbon_points": [
+              0.009795737335079638,
+              0.009795737335079638
+            ],
+            "fan_kwh": 3.904176310221354,
+            "pump_kwh": 0.0,
+            "pump_flow_steps": 0,
+            "gas_zero_steps": 180
+          },
+          "giờ làm": {
+            "steps": 690,
+            "gas_kwh": 0.0,
+            "gas_energy_points": 0.0,
+            "gas_carbon_points": 0.0,
+            "coil_kwh": [
+              0.0,
+              0.0
+            ],
+            "tank_loss_kwh": [
+              11.031004342130602,
+              11.031004342130602
+            ],
+            "tank_storage_net_kwh": [
+              -11.031004342130586,
+              -11.031004342130586
+            ],
+            "coil_energy_points": [
+              0.0,
+              0.0
+            ],
+            "coil_carbon_points": [
+              0.0,
+              0.0
+            ],
+            "tank_loss_energy_points": [
+              0.011064295421729788,
+              0.011064295421729788
+            ],
+            "tank_loss_carbon_points": [
+              0.03541959950232153,
+              0.03541959950232153
+            ],
+            "fan_kwh": 49.2842885538737,
+            "pump_kwh": 0.0,
+            "pump_flow_steps": 0,
+            "gas_zero_steps": 690
+          },
+          "cuối ca": {
+            "steps": 210,
+            "gas_kwh": 0.0,
+            "gas_energy_points": 0.0,
+            "gas_carbon_points": 0.0,
+            "coil_kwh": [
+              0.0,
+              0.0
+            ],
+            "tank_loss_kwh": [
+              3.441489110245373,
+              3.441489110245373
+            ],
+            "tank_storage_net_kwh": [
+              -3.441489110245314,
+              -3.441489110245314
+            ],
+            "coil_energy_points": [
+              0.0,
+              0.0
+            ],
+            "coil_carbon_points": [
+              0.0,
+              0.0
+            ],
+            "tank_loss_energy_points": [
+              0.003609458437644505,
+              0.003609458437644505
+            ],
+            "tank_loss_carbon_points": [
+              0.01118845390406403,
+              0.01118845390406403
+            ],
+            "fan_kwh": 6.104056818644206,
+            "pump_kwh": 0.0,
+            "pump_flow_steps": 0,
+            "gas_zero_steps": 210
+          }
+        }
+      }
+    ]
+  },
+  "dev": {
+    "pairs": 14,
+    "completed": 3,
+    "candidate_completed": 0,
+    "steps": 8640,
+    "seed": 71004,
+    "mean": null,
+    "bootstrap_pct": null,
+    "per_climate_pct": null,
+    "component_delta": null,
+    "passed": null,
+    "baseline": [
+      {
+        "case": "building_0601/atlanta_4",
+        "steps": 8640,
+        "seed": 71004,
+        "sha256": "ddacf7522fc86933bba89553756036ea81e506ff5ff483622a2ef65eace52a0a",
+        "fingerprint": "965ecd9815528bb924d0ea69d05272fe8d63c5da1f43be91335f4bd5f716bd0a",
+        "tariff_utc_offset_hours": 0,
+        "start": "2023-05-28T06:00:00",
+        "score": 0.013443284124361318,
+        "components": {
+          "comfort": 2.040092905494993e-05,
+          "energy": 0.010909135237950639,
+          "carbon": 0.0025137479537864415
+        },
+        "upper_loss_saved_kwh": 25.278700256665548,
+        "equal_terminal_upper_points": 0.0040913387040554805,
+        "equal_terminal_upper_energy_points": 0.001451525690263194,
+        "equal_terminal_upper_carbon_points": 0.002825859173315497,
+        "unequal_terminal_upper_points": 0.006721632695168867,
+        "terminal_extra_upper_points": 0.0026302939911133864,
+        "final_tank_k": [
+          310.948455832272,
+          310.948455832272
+        ],
+        "total": {
+          "steps": 8640,
+          "gas_kwh": 25.278700256665548,
+          "gas_energy_points": 0.009795385474728633,
+          "gas_carbon_points": 0.030830431891563197,
+          "coil_kwh": [
+            0.0,
+            0.0
+          ],
+          "tank_loss_kwh": [
+            75.87680634878998,
+            75.87680634878998
+          ],
+          "tank_storage_net_kwh": [
+            -50.59810609212444,
+            -50.59810609212444
+          ],
+          "coil_energy_points": [
+            0.0,
+            0.0
+          ],
+          "coil_carbon_points": [
+            0.0,
+            0.0
+          ],
+          "tank_loss_energy_points": [
+            0.029121797487385633,
+            0.029121797487385633
+          ],
+          "tank_loss_carbon_points": [
+            0.09238121622528944,
+            0.09238121622528944
+          ],
+          "fan_kwh": 3916.798058247884,
+          "pump_kwh": 0.0,
+          "pump_flow_steps": 0,
+          "gas_zero_steps": 3886
+        },
+        "windows": {
+          "đêm": {
+            "steps": 2160,
+            "gas_kwh": 8.455536800702413,
+            "gas_energy_points": 0.0033739456379069063,
+            "gas_carbon_points": 0.01038795742256418,
+            "coil_kwh": [
+              0.0,
+              0.0
+            ],
+            "tank_loss_kwh": [
+              21.907434421033145,
+              21.907434421033145
+            ],
+            "tank_storage_net_kwh": [
+              -13.451897620330731,
+              -13.451897620330731
+            ],
+            "coil_energy_points": [
+              0.0,
+              0.0
+            ],
+            "coil_carbon_points": [
+              0.0,
+              0.0
+            ],
+            "tank_loss_energy_points": [
+              0.0087050397080964,
+              0.0087050397080964
+            ],
+            "tank_loss_carbon_points": [
+              0.026913245842835803,
+              0.026913245842835803
+            ],
+            "fan_kwh": 32.7611953125,
+            "pump_kwh": 0.0,
+            "pump_flow_steps": 0,
+            "gas_zero_steps": 936
+          },
+          "khởi động sáng": {
+            "steps": 1080,
+            "gas_kwh": 4.36417986424764,
+            "gas_energy_points": 0.0017389284999474535,
+            "gas_carbon_points": 0.005368773791331809,
+            "coil_kwh": [
+              0.0,
+              0.0
+            ],
+            "tank_loss_kwh": [
+              11.227683870518785,
+              11.227683870518785
+            ],
+            "tank_storage_net_kwh": [
+              -6.863504006271145,
+              -6.863504006271145
+            ],
+            "coil_energy_points": [
+              0.0,
+              0.0
+            ],
+            "coil_carbon_points": [
+              0.0,
+              0.0
+            ],
+            "tank_loss_energy_points": [
+              0.004457071504809036,
+              0.004457071504809036
+            ],
+            "tank_loss_carbon_points": [
+              0.013812122273678847,
+              0.013812122273678847
+            ],
+            "fan_kwh": 1022.3591880900065,
+            "pump_kwh": 0.0,
+            "pump_flow_steps": 0,
+            "gas_zero_steps": 468
+          },
+          "giờ làm": {
+            "steps": 4140,
+            "gas_kwh": 8.574761330604554,
+            "gas_energy_points": 0.0031791619839121816,
+            "gas_carbon_points": 0.010336885500268416,
+            "coil_kwh": [
+              0.0,
+              0.0
+            ],
+            "tank_loss_kwh": [
+              31.624679492408994,
+              31.624679492408994
+            ],
+            "tank_storage_net_kwh": [
+              -23.04991816180301,
+              -23.04991816180301
+            ],
+            "coil_energy_points": [
+              0.0,
+              0.0
+            ],
+            "coil_carbon_points": [
+              0.0,
+              0.0
+            ],
+            "tank_loss_energy_points": [
+              0.011697575316260393,
+              0.011697575316260393
+            ],
+            "tank_loss_carbon_points": [
+              0.03810076096560527,
+              0.03810076096560527
+            ],
+            "fan_kwh": 2670.2352578125,
+            "pump_kwh": 0.0,
+            "pump_flow_steps": 0,
+            "gas_zero_steps": 1932
+          },
+          "cuối ca": {
+            "steps": 1260,
+            "gas_kwh": 3.8842222611109416,
+            "gas_energy_points": 0.0015033493529620914,
+            "gas_carbon_points": 0.004736815177398789,
+            "coil_kwh": [
+              0.0,
+              0.0
+            ],
+            "tank_loss_kwh": [
+              11.117008564829058,
+              11.117008564829058
+            ],
+            "tank_storage_net_kwh": [
+              -7.232786303717687,
+              -7.232786303717687
+            ],
+            "coil_energy_points": [
+              0.0,
+              0.0
+            ],
+            "coil_carbon_points": [
+              0.0,
+              0.0
+            ],
+            "tank_loss_energy_points": [
+              0.004262110958219805,
+              0.004262110958219805
+            ],
+            "tank_loss_carbon_points": [
+              0.013555087143169534,
+              0.013555087143169534
+            ],
+            "fan_kwh": 191.44241703287761,
+            "pump_kwh": 0.0,
+            "pump_flow_steps": 0,
+            "gas_zero_steps": 550
+          }
+        }
+      },
+      {
+        "case": "building_0700/atlanta_4",
+        "steps": 8640,
+        "seed": 71004,
+        "sha256": "67d9daf8652884e080e0c84ff3ba3ac84953eaf27b498bbde0ce5b70a5565920",
+        "fingerprint": "9da5bf080670491297ce0a532adeed1bda8010dca33e3fc5ff58bede7f8ad2bf",
+        "tariff_utc_offset_hours": 0,
+        "start": "2023-05-28T06:00:00",
+        "score": 0.01605406272968663,
+        "components": {
+          "comfort": 3.8656434917546297e-05,
+          "energy": 0.013005216355510588,
+          "carbon": 0.0030101899533915206
+        },
+        "upper_loss_saved_kwh": 25.278700256665548,
+        "equal_terminal_upper_points": 0.006546141926488908,
+        "equal_terminal_upper_energy_points": 0.0023224411044209387,
+        "equal_terminal_upper_carbon_points": 0.004521374677304655,
+        "unequal_terminal_upper_points": 0.010754612312270326,
+        "terminal_extra_upper_points": 0.004208470385781418,
+        "final_tank_k": [
+          310.948455832272,
+          310.948455832272
+        ],
+        "total": {
+          "steps": 8640,
+          "gas_kwh": 25.278700256665548,
+          "gas_energy_points": 0.015672616759565813,
+          "gas_carbon_points": 0.04932869102650111,
+          "coil_kwh": [
+            0.0,
+            0.0
+          ],
+          "tank_loss_kwh": [
+            75.87680634878998,
+            75.87680634878998
+          ],
+          "tank_storage_net_kwh": [
+            -50.59810609212444,
+            -50.59810609212444
+          ],
+          "coil_energy_points": [
+            0.0,
+            0.0
+          ],
+          "coil_carbon_points": [
+            0.0,
+            0.0
+          ],
+          "tank_loss_energy_points": [
+            0.04659487597981701,
+            0.04659487597981701
+          ],
+          "tank_loss_carbon_points": [
+            0.1478099459604631,
+            0.1478099459604631
+          ],
+          "fan_kwh": 2737.386269317627,
+          "pump_kwh": 0.0,
+          "pump_flow_steps": 0,
+          "gas_zero_steps": 3886
+        },
+        "windows": {
+          "đêm": {
+            "steps": 2160,
+            "gas_kwh": 8.455536800702413,
+            "gas_energy_points": 0.00539831302065105,
+            "gas_carbon_points": 0.016620731876102687,
+            "coil_kwh": [
+              0.0,
+              0.0
+            ],
+            "tank_loss_kwh": [
+              21.907434421033145,
+              21.907434421033145
+            ],
+            "tank_storage_net_kwh": [
+              -13.451897620330731,
+              -13.451897620330731
+            ],
+            "coil_energy_points": [
+              0.0,
+              0.0
+            ],
+            "coil_carbon_points": [
+              0.0,
+              0.0
+            ],
+            "tank_loss_energy_points": [
+              0.01392806353295424,
+              0.01392806353295424
+            ],
+            "tank_loss_carbon_points": [
+              0.04306119334853728,
+              0.04306119334853728
+            ],
+            "fan_kwh": 21.291497029622395,
+            "pump_kwh": 0.0,
+            "pump_flow_steps": 0,
+            "gas_zero_steps": 936
+          },
+          "khởi động sáng": {
+            "steps": 1080,
+            "gas_kwh": 4.36417986424764,
+            "gas_energy_points": 0.0027822855999159258,
+            "gas_carbon_points": 0.008590038066130894,
+            "coil_kwh": [
+              0.0,
+              0.0
+            ],
+            "tank_loss_kwh": [
+              11.227683870518785,
+              11.227683870518785
+            ],
+            "tank_storage_net_kwh": [
+              -6.863504006271145,
+              -6.863504006271145
+            ],
+            "coil_energy_points": [
+              0.0,
+              0.0
+            ],
+            "coil_carbon_points": [
+              0.0,
+              0.0
+            ],
+            "tank_loss_energy_points": [
+              0.007131314407694458,
+              0.007131314407694458
+            ],
+            "tank_loss_carbon_points": [
+              0.02209939563788615,
+              0.02209939563788615
+            ],
+            "fan_kwh": 431.9197466023763,
+            "pump_kwh": 0.0,
+            "pump_flow_steps": 0,
+            "gas_zero_steps": 468
+          },
+          "giờ làm": {
+            "steps": 4140,
+            "gas_kwh": 8.574761330604554,
+            "gas_energy_points": 0.00508665917425949,
+            "gas_carbon_points": 0.016539016800429462,
+            "coil_kwh": [
+              0.0,
+              0.0
+            ],
+            "tank_loss_kwh": [
+              31.624679492408994,
+              31.624679492408994
+            ],
+            "tank_storage_net_kwh": [
+              -23.04991816180301,
+              -23.04991816180301
+            ],
+            "coil_energy_points": [
+              0.0,
+              0.0
+            ],
+            "coil_carbon_points": [
+              0.0,
+              0.0
+            ],
+            "tank_loss_energy_points": [
+              0.018716120506016627,
+              0.018716120506016627
+            ],
+            "tank_loss_carbon_points": [
+              0.060961217544968416,
+              0.060961217544968416
+            ],
+            "fan_kwh": 2159.808355580648,
+            "pump_kwh": 0.0,
+            "pump_flow_steps": 0,
+            "gas_zero_steps": 1932
+          },
+          "cuối ca": {
+            "steps": 1260,
+            "gas_kwh": 3.8842222611109416,
+            "gas_energy_points": 0.002405358964739346,
+            "gas_carbon_points": 0.007578904283838061,
+            "coil_kwh": [
+              0.0,
+              0.0
+            ],
+            "tank_loss_kwh": [
+              11.117008564829058,
+              11.117008564829058
+            ],
+            "tank_storage_net_kwh": [
+              -7.232786303717687,
+              -7.232786303717687
+            ],
+            "coil_energy_points": [
+              0.0,
+              0.0
+            ],
+            "coil_carbon_points": [
+              0.0,
+              0.0
+            ],
+            "tank_loss_energy_points": [
+              0.006819377533151689,
+              0.006819377533151689
+            ],
+            "tank_loss_carbon_points": [
+              0.021688139429071253,
+              0.021688139429071253
+            ],
+            "fan_kwh": 124.36667010498047,
+            "pump_kwh": 0.0,
+            "pump_flow_steps": 0,
+            "gas_zero_steps": 550
+          }
+        }
+      },
+      {
+        "case": "building_0700/minneapolis_4",
+        "steps": 8640,
+        "seed": 71004,
+        "sha256": "edf27fc0b24ddee975fd31ea88d92f291c248f59c59c4f20b453b05c150185b6",
+        "fingerprint": "9bdd3d1172f45c9709926de9c5e493fddc3235626013bb5dd4ea9d146a2c93a8",
+        "tariff_utc_offset_hours": 0,
+        "start": "2023-05-14T06:00:00",
+        "score": 0.009298241033102554,
+        "components": {
+          "comfort": 5.052574173210662e-07,
+          "energy": 0.007056463742806213,
+          "carbon": 0.0022412720242371304
+        },
+        "upper_loss_saved_kwh": 104.97844154975324,
+        "equal_terminal_upper_points": 0.271117949028193,
+        "equal_terminal_upper_energy_points": 0.0815118793734446,
+        "equal_terminal_upper_carbon_points": 0.199971257830418,
+        "unequal_terminal_upper_points": 0.28726212085579705,
+        "terminal_extra_upper_points": 0.016144171827604102,
+        "final_tank_k": [
+          311.81189866680216,
+          313.6383846204133
+        ],
+        "total": {
+          "steps": 8640,
+          "gas_kwh": 2882.581838096619,
+          "gas_energy_points": 1.712803664666896,
+          "gas_carbon_points": 5.6337086488710275,
+          "coil_kwh": [
+            2747.5943087268734,
+            2780.9971144314122
+          ],
+          "tank_loss_kwh": [
+            150.67900015385985,
+            180.90067615585914
+          ],
+          "tank_storage_net_kwh": [
+            -49.094276488652895,
+            -45.91314678611347
+          ],
+          "coil_energy_points": [
+            1.455811898993663,
+            1.7754866766094575
+          ],
+          "coil_carbon_points": [
+            5.249605168632527,
+            5.47644983467024
+          ],
+          "tank_loss_energy_points": [
+            0.09099626835070052,
+            0.10907614987119461
+          ],
+          "tank_loss_carbon_points": [
+            0.2932646538779451,
+            0.35202379204665835
+          ],
+          "fan_kwh": 1991.3403584594726,
+          "pump_kwh": 8.567620217567763,
+          "pump_flow_steps": 443,
+          "gas_zero_steps": 8042
+        },
+        "windows": {
+          "đêm": {
+            "steps": 2160,
+            "gas_kwh": 0.0,
+            "gas_energy_points": 0.0,
+            "gas_carbon_points": 0.0,
+            "coil_kwh": [
+              0.0,
+              0.0
+            ],
+            "tank_loss_kwh": [
+              39.99343761400891,
+              47.30980807865616
+            ],
+            "tank_storage_net_kwh": [
+              -47.30980807865616,
+              -39.99343761400891
+            ],
+            "coil_energy_points": [
+              0.0,
+              0.0
+            ],
+            "coil_carbon_points": [
+              0.0,
+              0.0
+            ],
+            "tank_loss_energy_points": [
+              0.025221289169099124,
+              0.029825049197460082
+            ],
+            "tank_loss_carbon_points": [
+              0.07860991250940777,
+              0.09299001260649026
+            ],
+            "fan_kwh": 32.52726849365234,
+            "pump_kwh": 0.0,
+            "pump_flow_steps": 0,
+            "gas_zero_steps": 2160
+          },
+          "khởi động sáng": {
+            "steps": 1080,
+            "gas_kwh": 1265.2931271158855,
+            "gas_energy_points": 0.7880920959969939,
+            "gas_carbon_points": 2.489355107396225,
+            "coil_kwh": [
+              1060.3021506534533,
+              1300.4570261739711
+            ],
+            "tank_loss_kwh": [
+              20.7175480872303,
+              24.41148195278574
+            ],
+            "tank_storage_net_kwh": [
+              -59.575381010871524,
+              184.27342837520177
+            ],
+            "coil_energy_points": [
+              0.6089129349555834,
+              0.8302576480548117
+            ],
+            "coil_carbon_points": [
+              2.080774766843206,
+              2.560732425955334
+            ],
+            "tank_loss_energy_points": [
+              0.0130463550986867,
+              0.015366865210898247
+            ],
+            "tank_loss_carbon_points": [
+              0.04077783326738002,
+              0.04804843524634908
+            ],
+            "fan_kwh": 350.9980231323242,
+            "pump_kwh": 5.798633951958269,
+            "pump_flow_steps": 76,
+            "gas_zero_steps": 1004
+          },
+          "giờ làm": {
+            "steps": 4140,
+            "gas_kwh": 1611.6384424235025,
+            "gas_energy_points": 0.921616897957593,
+            "gas_carbon_points": 3.1333546763099673,
+            "coil_kwh": [
+              1452.1762930717184,
+              1706.8917362709765
+            ],
+            "tank_loss_kwh": [
+              69.06204293324382,
+              83.93251688645934
+            ],
+            "tank_storage_net_kwh": [
+              -179.1858107339333,
+              90.40010641854019
+            ],
+            "coil_energy_points": [
+              0.769435109170067,
+              1.089739906754098
+            ],
+            "coil_carbon_points": [
+              2.774555235342323,
+              3.3496652368166813
+            ],
+            "tank_loss_energy_points": [
+              0.040087761344701496,
+              0.04863784114322542
+            ],
+            "tank_loss_carbon_points": [
+              0.13309358339064295,
+              0.16173475952097277
+            ],
+            "fan_kwh": 1484.9284139607748,
+            "pump_kwh": 2.7689424079897065,
+            "pump_flow_steps": 349,
+            "gas_zero_steps": 3659
+          },
+          "cuối ca": {
+            "steps": 1260,
+            "gas_kwh": 5.650268557230632,
+            "gas_energy_points": 0.0030946707123090137,
+            "gas_carbon_points": 0.010998865164836006,
+            "coil_kwh": [
+              0.0,
+              25.461971575729955
+            ],
+            "tank_loss_kwh": [
+              20.905971519376827,
+              25.24686923795789
+            ],
+            "tank_storage_net_kwh": [
+              -45.05857225645721,
+              -15.255702962146195
+            ],
+            "coil_energy_points": [
+              0.0,
+              0.016255820999713663
+            ],
+            "coil_carbon_points": [
+              0.0,
+              0.049878782943953565
+            ],
+            "tank_loss_energy_points": [
+              0.012640862738213196,
+              0.015246394319610876
+            ],
+            "tank_loss_carbon_points": [
+              0.04078332471051435,
+              0.04925058467284627
+            ],
+            "fan_kwh": 122.88665287272136,
+            "pump_kwh": 4.3857619787255925e-05,
+            "pump_flow_steps": 18,
+            "gas_zero_steps": 1219
+          }
+        }
+      }
+    ]
+  },
+  "kaggle": {
+    "public": null,
+    "submitted": null,
+    "notebook": null,
+    "sha256": null
+  },
+  "packaged": null,
+  "decision": "dừng ở phân tích",
+  "worth_separate_submission": false,
+  "report": "reports/tracks/t7.md",
+  "decision_reason": "Trần cân bằng dưới 0,5% trên năm ca sẵn có. Thiếu ca Minneapolis fast_6. Ca dev Minneapolis 30 ngày có trần dưới 0,5%.",
+  "metrics": {
+    "active_steps": null,
+    "ms_per_step": null,
+    "fallback_steps": null,
+    "new_simulations": 0
+  },
+  "missing": {
+    "screen": [
+      "building_0815/minneapolis_2"
+    ],
+    "dev_winter_trace_target": 2,
+    "dev_winter_trace_count": 1,
+    "telemetry": [
+      "nhiệt bình thực và lệnh BOOST",
+      "nhiệt và lưu lượng gió theo VAV/AHU",
+      "tỷ lệ gió ngoài thực và trạng thái từng AHU"
+    ]
+  },
+  "bounds": {
+    "conditions": [
+      "giữ tải coil",
+      "chỉ hạ điểm đặt của v6",
+      "sàn điểm đặt 310 K",
+      "cân bằng nhiệt tích đầu và cuối"
+    ],
+    "threshold_fraction": 0.005,
+    "screen_covered_case_steps": 7200,
+    "screen_covered_score_sum": 54.500562175453524,
+    "screen_covered_loss_saved_upper_kwh": 58.302986165168356,
+    "screen_covered_upper_score_fraction": 0.004629799246428642,
+    "screen_covered_upper_points": 0.25232666168985207,
+    "screen_covered_unequal_terminal_score_fraction": 0.015777364424013736,
+    "screen_covered_unequal_terminal_points": 0.8598752307557491,
+    "screen_missing_case_threshold_margin_points": 0.02017614918741556,
+    "screen_covered_upper_points_per_step": 3.504536967914612e-05,
+    "screen_covered_energy_upper_points_per_step": 1.59277917172752e-05,
+    "screen_covered_carbon_upper_points_per_step": 2.3156389012339092e-05,
+    "dev_minneapolis_upper_score_fraction": 0.0033747664893736414,
+    "tank_capacity_j_per_k": 6270000,
+    "tank_ua_w_per_k": 6.250835775439718,
+    "boost_waste_kwh": null,
+    "outdoor_air_coil_kwh": null,
+    "room_load_coil_kwh": null
+  },
+  "sources": {
+    "main_commit": "7dd910f",
+    "starter_commit": "1fb75606d12e016463fbc63de704967c5b2bf9d5",
+    "baseline": "v6_rule",
+    "baseline_kaggle_public": 0.00941,
+    "baseline_notebook": "kaggle_submission/v6_rule.ipynb",
+    "notebook_sha256": "e363c0397bc3c79a691bb448d46334f045ab13b8088e081fedcbdccc3ec1ed9b",
+    "t0_v6_source_sha256": "0182f24fcbf223aa731ad355c157d21b35c33db04ebf956926184c8ca4d41c8c",
+    "t0_archive": "v7-budget/experiments/hvac/study/{screen,dev}/v6",
+    "t0_parity_steps_denver": 864
+  },
+  "kaggle_decision": {
+    "keep_at_or_below": 0.00939,
+    "tie": [
+      0.0094,
+      0.00942
+    ],
+    "reject_at_or_above": 0.00943
+  }
+}

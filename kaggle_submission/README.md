@@ -1,48 +1,139 @@
 # Danh mục notebook HVAC
 
-Bảng phân biệt notebook đóng gói từ source hiện tại, bản đã dùng để lấy điểm Kaggle và bản đo kỹ thuật. Điểm local và điểm Kaggle dùng các tập đánh giá khác nhau. [Tiến độ các phase](../README.md#kết-quả-từng-phase) · [Lịch sử kết quả](../docs/VERSIONS.md)
+> **Không công khai kho trước khi làm rõ quyền phân phối.** Giấy phép notebook của une-vie-à-viber **CHƯA XÁC MINH**. Xem [thông tin nguồn](../hvac/policies/v0_baseline/SOURCE.md).
+
+Bảng phân biệt notebook đóng gói từ source hiện tại, bản đã dùng để lấy điểm Kaggle và bản đo kỹ thuật. Điểm local và điểm Kaggle dùng các tập đánh giá khác nhau. [Tiến độ các phase](../docs/PHASE_HISTORY.md#kết-quả-từng-phase) · [Lịch sử kết quả](../docs/VERSIONS.md)
 
 <!-- hvac-notebooks:start -->
-## Notebook sinh từ controller v0–v20
+## Sổ Kaggle theo mã phiên bản
 
-| Notebook | Thay đổi | Dev (14 cặp) | Kaggle | Quyết định |
-| --- | --- | ---: | ---: | --- |
-| [`v0_baseline.ipynb`](v0_baseline.ipynb) | HBD nguyên bản | 0.00939262 | 0.00953 | giữ |
-| [`v1_modular.ipynb`](v1_modular.ipynb) | Tách HBD thành các module | 0.00939262 | 0.00953 | giữ |
-| [`v2_hot_guard.ipynb`](v2_hot_guard.ipynb) | Chốt áp suất làm mát khi trời nóng | 0.00937526 | — | giữ |
-| [`v3_cma.ipynb`](v3_cma.ipynb) | Bộ tham số CMA-ES g04-06 (15 tham số) | 0.00922580 | 0.00944 | giữ |
-| [`v4_last_step.ipynb`](v4_last_step.ipynb) | Tắt AHU ở bước cuối ca tiện nghi | 0.00921402 | 0.00953 | giữ |
-| [`v5_tank_drain.ipynb`](v5_tank_drain.ipynb) | Hạ điểm đặt nước nóng trong giờ cuối khi van còn dư | 0.00921402 | — | loại |
-| `v6` | Làm mát sớm theo quy tắc đã chấm Kaggle | 0.00904781 | 0.00941 | giữ |
-| [`v7_last_step_preflush.ipynb`](v7_last_step_preflush.ipynb) | Ghép bước cuối ca và làm mát sớm | 0.00903540 | 0.00950 | loại theo điểm Kaggle public |
-| [`v8_coil_hot_water.ipynb`](v8_coil_hot_water.ipynb) | Điểm đặt nước nóng 4C theo tải coil | — | 0.00944 | giữ làm đối chiếu |
-| [`v9_fan_pressure.ipynb`](v9_fan_pressure.ipynb) | Áp suất quạt trung gian | — | 0.00943 | giữ làm biến thể v3 |
-| `v20` | Chốt v6_preflush làm nền cho CMA-ES lượt 3 | — | — | dùng làm nền T6 |
+Kế thừa nghĩa là dùng lại điểm của nền đã đối chiếu. Một mã có thể có nhiều bài nộp. Cột nguồn dẫn đến biên nhận hoặc ghi nhận của chủ dự án. Không ghép ID chỉ vì trùng điểm.
 
-Điểm Kaggle ở bảng này theo policy. v0 và v3 lấy điểm từ notebook HBD đã nộp tương đương. v1 kế thừa điểm của v0. Dấu — biểu thị chưa có điểm trên tập tương ứng.
+| Mã | Nền | Track | Mô tả | Mã bài | Trạng thái | Public | Nguồn |
+|---|---|---|---|---|---|---:|---|
+| `v0` | — | HVAC | HBD nguyên bản | — | COMPLETE | 0.00953 | [Nguồn](../docs/archive/score_improvement_plan.md) |
+| `v1` | v0 | HVAC | Tách HBD thành các module | — | Kế thừa | 0.00953 | [Nguồn](../reports/versions/v1.md) |
+| `v2` | v1 | HVAC | Chốt áp suất làm mát khi trời nóng | — | Chưa có điểm | — | [Nguồn](../reports/versions/v2.md) |
+| `v3` | v2 | HVAC | Bộ tham số CMA-ES g04-06 (15 tham số) | 59547308, 59547304 | COMPLETE | 0.00944 | [Nguồn](../docs/experiments/kaggle-results.md) |
+| `v4` | v3 | HVAC | Tắt AHU ở bước cuối ca tiện nghi | 59611528 | COMPLETE | 0.00953 | [Nguồn](../docs/experiments/kaggle-results.md) |
+| `v5` | v4 | HVAC | Hạ điểm đặt nước nóng trong giờ cuối khi van còn dư | — | Chưa có điểm | — | [Nguồn](../reports/versions/v5.md) |
+| `v6` | v3 | HVAC | Làm mát sớm theo quy tắc đã chấm Kaggle | 59612289 | COMPLETE | 0.00941 | [Nguồn](../docs/experiments/kaggle-results.md) |
+| `v7` | v4 | HVAC | Ghép bước cuối ca và làm mát sớm | — | COMPLETE | 0.00950 | [Nguồn](../docs/experiments/kaggle-results.md) |
+| `v8` | v3 | HVAC | Điểm đặt nước nóng 4C theo tải coil | 59613608 | COMPLETE | 0.00944 | [Nguồn](../docs/experiments/kaggle-results.md) |
+| `v9` | v3 | HVAC | Áp suất quạt trung gian | 59625098 | COMPLETE | 0.00943 | [Nguồn](../docs/experiments/kaggle-results.md) |
+| `v20` | v6 | HVAC | Chốt v6_preflush làm nền cho CMA-ES lượt 3 | — | Chưa có điểm | — | [Nguồn](../reports/versions/v20.md) |
+| `v23c` | v6 | T6 | v23c · 8 hằng số g01-02 | — | COMPLETE | 0.00936 | [Nguồn](../reports/tracks/t6.json) |
+| `v23d` | v6 | T10 | v23d H2 · ngưỡng −5 °C, trễ 4 K | 59853340 | PENDING | — | [Nguồn](../reports/refactor/dot1.md) |
+| `v6_t11` | v6 | T11 | v6 + T11 1,5 K · hồi phục | — | Chưa có điểm | — | [Nguồn](../reports/tracks/t11_recovery.md) |
+| `v23c_t11` | v23c | T11 | v23c + T11 1,5 K | 59840485 | COMPLETE | 0.00934 | [Nguồn](../reports/refactor/dot1.md) |
+| `v23d_t11` | v23d | T10 + T11 | v23d + T11 1,5 K | — | PENDING | — | [Nguồn](../reports/tracks/t10_k2p2t11.json) |
+| `v11` | v6 | T1 | Xung sưởi theo AHU | — | Nghiên cứu | — | [Nguồn](../reports/tracks/t1.md) |
+| `v12` | v6 | T2 | Khởi động từng AHU | — | COMPLETE | 0.00940 | [Nguồn](../docs/experiments/kaggle-results.md) |
+| `v15a` | v6 | T5 | Căn chỉnh chi phí | — | Nghiên cứu | — | [Nguồn](../reports/tracks/t5.md) |
+| `v15b` | v6 | T5 | Điều khiển AHU liên tục | — | Nghiên cứu | — | [Nguồn](../reports/tracks/t5.md) |
+| `v15c` | v6 | T5 | Nước nóng theo nhu cầu | — | Nghiên cứu | — | [Nguồn](../reports/tracks/t5.md) |
+| `v15d` | v6 | T5 | Quan sát RLS và prior hình học | — | COMPLETE | 0.00946 | [Nguồn](../docs/experiments/kaggle-results.md) |
+| `v15e` | v6 | T5 | Giá trị trữ lạnh | — | Nghiên cứu | — | [Nguồn](../reports/tracks/t5.md) |
+| `v21` | v6 | T8 | Xả gió cuối tuần, nhánh C 11 giờ | — | Chưa nộp | — | [Nguồn](../reports/tracks/t8.json) |
+| `v22` | v6 | T9 | Chọn mức trữ lạnh ban đêm | — | Nghiên cứu | — | [Nguồn](../reports/tracks/t9.md) |
+| `v24` | v6 | T10 | Khung đổi bộ, cần truyền tham số khi dò | — | Nghiên cứu | — | [Nguồn](../reports/tracks/t10.md) |
+| `t11_occupancy` | v6 | T11 | Thử nới biên nóng 0,5 K | — | Nghiên cứu | — | [Nguồn](../reports/tracks/t11_occupancy.md) |
+| `v23c_A` | v23c | dev14 | A | 59854779 | PENDING | — | [Nguồn](../reports/v23c/kaggle.csv) |
+| `v23c_D1` | v23c | dev14 | D1 | 59847507 | PENDING | — | [Nguồn](../reports/v23c/kaggle.csv) |
+| `early15` | v23c | T14.1 | Early15 | 59849789 | PENDING | — | [Nguồn](../reports/t14/README.md) |
+| `v6ML` | v3 | Pilot | Học thời điểm xả gió | 59612270 | COMPLETE | 0.00941 | [Nguồn](../docs/experiments/kaggle-results.md) |
+| `t12_p1` | v23c | T12 | P1 hồi nhiệt theo phòng | — | Chưa có điểm | — | [Nguồn](../reports/tracks/t12.md) |
+| `v23c_t13_n2` | v23c | T13 | Trữ lạnh theo phòng N2 | 59833911 | COMPLETE | 0.00937 | [Nguồn](../reports/tracks/t13_submission.json) |
+| `t14_lead` | v23c | T14.2 | Học lịch khởi động | — | Ứng viên | — | [Nguồn](../reports/tracks/t14_2.md) |
+| `S21` | v12 | Dò | Lưới áp suất và chi phí theo giờ | — | Chưa nộp | — | Dòng dò · 1223259 |
+| `S22` | S21 | Dò | BASE_MARGIN 0.02, MARGIN_SIGMA 1.2 | — | COMPLETE | 0.00937 | Dòng dò · 1223259 |
+| `S23` | S22 | Dò | LEAD_HOURS_PER_K 0.065 | — | Chưa nộp | — | Dòng dò · 1223259 |
+| `S23b` | S22 | Dò | LEAD_HOURS_PER_K 0.045 | — | COMPLETE | 0.00938 | Dòng dò · 1223259 |
+| `S24` | S22 | Dò | LEAD_HOURS_PER_K 0.03 | — | COMPLETE | 0.00937 | Dòng dò · 1223259 |
+| `HL` | — | Mốc | Hot Loop | 59258398 | COMPLETE | 0.01001 | [Nguồn](../docs/experiments/kaggle-results.md) |
+| `HL_flow` | HL | Pilot | Nhiệt độ gió hồi theo lưu lượng | — | COMPLETE | 0.01002 | [Nguồn](../reports/controllers/hot_loop_research_methods.md) |
+| `Hybrid_P5` | — | Hybrid | Machine learning · phiên bản 2 | 59212572 | COMPLETE | 0.05893 | [Nguồn](../docs/experiments/kaggle-results.md) |
+| `P0` | — | ColdTank | Nền nhận biết phòng trống | 59310443 | COMPLETE | 0.00984 | [Nguồn](../docs/experiments/kaggle-results.md) |
+| `P6_cold` | P0 | ColdTank | Nhận biết phòng trống trên ColdTank | 59472635 | COMPLETE | 0.00980 | [Nguồn](../docs/experiments/kaggle-results.md) |
+| `E4` | v0 | HBD | Biên tiện nghi thích nghi | 59496808 | COMPLETE | 0.00955 | [Nguồn](../docs/experiments/kaggle-results.md) |
+| `P6_hbd` | v0 | HBD | Nhận biết phòng trống trên HBD | — | COMPLETE | 0.00954 | [Nguồn](../docs/archive/score_improvement_plan.md) |
+| `v10` | v6 | Pilot | Ghép preflush và nước nóng theo tải coil | 59626850 | COMPLETE | 0.00941 | [Nguồn](../docs/experiments/kaggle-results.md) |
+| `v23c_B` | v23c | A–H | Phát hiện nguy cơ quá nóng | — | Ứng viên | — | [Nguồn](../reports/v23c/README.md) |
+| `v23c_C` | v23c | A–H | Ước lượng nhiệt từng vùng bằng RLS | — | Ứng viên | — | [Nguồn](../reports/v23c/README.md) |
+| `v23c_E` | v23c | A–H | Giữ sàn nhiệt 5 °C | — | Ứng viên | — | [Nguồn](../reports/v23c/README.md) |
+| `v23c_F_baseline` | v23c | A–H | Đối chứng độ nhạy theo lịch người | — | Chưa có điểm | — | [Nguồn](../reports/v23c/README.md) |
+| `v23c_G` | v23c | A–H | Khởi động sưởi thích ứng | — | Ứng viên | — | [Nguồn](../reports/v23c/README.md) |
+| `v23c_H` | v23c | A–H | Dự báo nhiệt độ ngoài trời | — | Ứng viên | — | [Nguồn](../reports/v23c/README.md) |
+| `v23c_AD` | v23c | A–H | A ghép D1 | — | Ứng viên | — | [Nguồn](../reports/v23c/README.md) |
+| `v23c_ADB` | v23c | A–H | AD ghép B | — | Ứng viên | — | [Nguồn](../reports/v23c/README.md) |
+| `v23c_AM` | v23c | A–H | Điều chỉnh biên dần về 0 | — | Ứng viên | — | [Nguồn](../reports/v23c/README.md) |
+
+## Notebook và SHA-256
+
+Mã băm tính trên byte gốc. Tệp dựng lại và tệp đối chiếu không chứng minh đã nộp. Hai tệp H2 cùng khớp lệnh. Vị trí W01 chỉ tệp ngoài Git ở checkout chính.
+
+| Mã | Notebook | Vai trò | SHA-256 |
+|---|---|---|---|
+| `v0` | [energy-hbd.ipynb](energy-hbd.ipynb) | Theo sổ Kaggle | `a0e8d8941abf9238e124f0c6c8004cbfe54f37d11ddd5a74c30098cdad14c35b` |
+| `v0` | [v0_baseline.ipynb](v0_baseline.ipynb) | Dựng từ mã Python | `523d6f56958056e4ee35908d6820ff74b5808c13e841a01a81130f040de0ff37` |
+| `v1` | [energy-hbd.ipynb](energy-hbd.ipynb) | Kế thừa từ v0 | `a0e8d8941abf9238e124f0c6c8004cbfe54f37d11ddd5a74c30098cdad14c35b` |
+| `v1` | [v1_modular.ipynb](v1_modular.ipynb) | Dựng từ mã Python | `267db9bafd13aaace7a150707426cf83b104732393813cd6dd5bb476ac8cadb6` |
+| `v2` | [v2_hot_guard.ipynb](v2_hot_guard.ipynb) | Dựng từ mã Python | `f199d2da439f591036fefa1362a4c866d7724dfd92db6c9d9b74bb1215d9edd2` |
+| `v3` | [energy-hbd-cma.ipynb](energy-hbd-cma.ipynb) | Theo sổ Kaggle | `46c55036e8ac88abaf085abbc98c53232c4f4e192bd76c95bfb0d5ad2422130b` |
+| `v3` | [v3_cma.ipynb](v3_cma.ipynb) | Dựng từ mã Python | `d47804bfae9d7968d64a085108f5c2c14751985cdd74fb4918587baf084fd722` |
+| `v4` | [v4_last_step.ipynb](v4_last_step.ipynb) | Theo sổ Kaggle | `c08267b472e9d635892d5720ca526073a497f9f732c1bbf8948c67d639df0bca` |
+| `v5` | [v5_tank_drain.ipynb](v5_tank_drain.ipynb) | Dựng từ mã Python | `cd57dfb134b6fbe3f84692dca5f0ce02e14f973cfd87aa432d4777c378c85a5b` |
+| `v6` | [v6_rule.ipynb](v6_rule.ipynb) | Theo sổ Kaggle | `e363c0397bc3c79a691bb448d46334f045ab13b8088e081fedcbdccc3ec1ed9b` |
+| `v7` | [v7_last_step_preflush.ipynb](v7_last_step_preflush.ipynb) | Theo sổ Kaggle | `605c4d1c1f63a8d5927f14893c647078b90e6ed6ce4ec0c98fab346c88a32c1d` |
+| `v8` | [v8_coil_hot_water.ipynb](v8_coil_hot_water.ipynb) | Theo sổ Kaggle | `40decacc6cb385d5162dccf4696797d9f8bf09b485ebde631c6ebae84e74f7a5` |
+| `v9` | [v9_fan_pressure.ipynb](v9_fan_pressure.ipynb) | Theo sổ Kaggle | `098eedc841f399dd4123f4b9d3222099941b2809f86311628cc9283146cf53b6` |
+| `v23c` | [v23c_t6_g01_02.ipynb](v23c_t6_g01_02.ipynb) | Theo sổ Kaggle | `e6241d2c6ca2001b1e15ef0dba3fd113cc3a02d3acda4561f64afe924c207e0e` |
+| `v23d` | [v23d_h2_locked.ipynb](v23d_h2_locked.ipynb) | H2 khóa, chuẩn so lệnh | `229ad7afcffc78a43970323f9d93d8ddb4bde869d90e09a22272bfec6669d59a` |
+| `v23d` | [v23d_t6_warm_t10_cold.ipynb](v23d_t6_warm_t10_cold.ipynb) | H2, cách đóng gói khác | `c2c49747a9ed9e2a3117d0df3a4f6264e1633b79ee51d721a2ab21b82ddf4834` |
+| `v6_t11` | [t11_recovery_v6-t11.ipynb](../notebooks/t11_recovery_v6-t11.ipynb) | Phiên CPU đo hồi phục | `6f9952dcbeffc6589d217db4816febd78fbf671a74c52d3c91ee4241f455c1e1` |
+| `v23c_t11` | [t11_v23c_1p5k.ipynb](t11_v23c_1p5k.ipynb) | Theo sổ Kaggle | `f95a851a9a762a7c2efa0e226e5133bce73166de7d0910b715c92e666ac0cc03` |
+| `v23d_t11` | [t11_v23d_1p5k.ipynb](t11_v23d_1p5k.ipynb) | Đối chiếu tập để dành | `44365cdde1dda463cd8a559ce7283c7dce626a592863735042b1acba4fe7e4ae` |
+| `v12` | [v12_per_ahu_preheat.ipynb](v12_per_ahu_preheat.ipynb) | Theo sổ Kaggle | `66cae9d8ee0b5f8333e25c3ea8e396b63f41887bc468a1ff4b9a848930d37b09` |
+| `v15d` | [v15d.ipynb](v15d.ipynb) | Theo sổ Kaggle | `bceafdd4e3afe44f5bfbe7c1fc98afb971b423e3ab6e18b4f1327899c857dacc` |
+| `v21` | [v21_weekend_flush.ipynb](v21_weekend_flush.ipynb) | Chưa nộp | `6908f6e8a304ec6702291625c796dd700ae930b1c82b24571cd7263651e586b6` |
+| `v23c_A` | [A.ipynb](v23c/A.ipynb) | Theo sổ Kaggle | `5bc25e01178105ea6bf28f8c4229785af083080090899c6a63f260f0d4421890` |
+| `v23c_D1` | [D1.ipynb](v23c/D1.ipynb) | Theo sổ Kaggle | `201fcd8878a0a09d92b916bfb206d917d721c4f65cc68d49f087ded462b6f74f` |
+| `early15` | [t14_1_v23c_early15.ipynb](t14_1_v23c_early15.ipynb) | Theo sổ Kaggle | `098cf614a3817af3d08dd9652da2edd443bf6bb413e4a4ace88366e1c64b8ac9` |
+| `v6ML` | [v6_ml.ipynb](v6_ml.ipynb) | Theo sổ Kaggle | `94ce56b7ce6e011606effcbd9d685223bd8b58fbb4379bd681ebbd6b7dc2e94c` |
+| `t12_p1` | [t12_p1_v23c.ipynb](t12_p1_v23c.ipynb) | Chưa có điểm | `ac0fa1d7252f603ea342d5d46e124d6aa91e054705daa5d8a84586fda0aa8c60` |
+| `v23c_t13_n2` | [v23c_t13_n2.ipynb](v23c_t13_n2.ipynb) | Theo sổ Kaggle | `31d7d5368c289421277ccd058594b9478e4c6cc6caf24da5fff3ac3b98188514` |
+| `t14_lead` | [t14_2_lead_candidate.ipynb](t14_2_lead_candidate.ipynb) | Ứng viên | `0f7ad5510da0d74b068e6a64438726c4bed5094656546a39f19e253d01641aff` |
+| `S21` | [v21_submission.ipynb](v21_submission.ipynb) | Chưa nộp | `eea73bae074b0b65846dbe3a4836fdf3a27fe5297501450e77f3038a72ca0cf1` |
+| `S22` | [v22_submission.ipynb](v22_submission.ipynb) | Theo sổ Kaggle | `2b0348f307f99504c5fd6e83a461aa96e0fbf41c613e3c41cdc3af5dfe6e8dcb` |
+| `S23` | [v23_submission.ipynb](v23_submission.ipynb) | Chưa nộp | `8834bade70a1275e1c93d323e1400b540406c2ac2136060bbb82033373d16935` |
+| `S23b` | [v23b_submission.ipynb](v23b_submission.ipynb) | Theo sổ Kaggle | `4a2a0293439b44c518139e2e444e455c6a21b568d2cca289f53dfa49c1ffd7c3` |
+| `S24` | [v24_submission.ipynb](v24_submission.ipynb) | Theo sổ Kaggle | `ada63d16fc512cb831c781c4f55e8ef19de435bf5d68e72e2c02ae42388c4a48` |
+| `HL_flow` | [hot-loop-flow-weighted-return-v1.ipynb](hot-loop-flow-weighted-return-v1.ipynb) | Theo sổ Kaggle | `7a90eab72f4329bee6b54e789aa93d05915f53bd538e3ff56149087fb804ea91` |
+| `Hybrid_P5` | `W01/kaggle_submission/machine-learning.ipynb` | Ngoài Git | `de057b5c64d1d9cddf72b2570f2d0e49f4ca0a4f68a38cf3865deffbca45a893` |
+| `P0` | [occupancy-p0.ipynb](occupancy-p0.ipynb) | Theo sổ Kaggle | `8710aef996f5fe5577b6a3a3cf8cd7c799c3668140363062789622b5974d44de` |
+| `P6_cold` | [occupancy-v1.ipynb](occupancy-v1.ipynb) | Theo sổ Kaggle | `74aefed0fb827ef7ce794f1c6a9684b17dfb587b47953d12c03f932c82e2b196` |
+| `E4` | [energy-hbd-e4.ipynb](energy-hbd-e4.ipynb) | Theo sổ Kaggle | `2350a319af9c1c9265aba1198a7d213663cfb1459c16bf8ec25fec5f353ae27b` |
+| `P6_hbd` | `W01/kaggle_submission/energy-hbd-p6.ipynb` | Ngoài Git | `d55e232400675f8aa77abfa33cfc148f45a76f4b20f238c6f5732925d489f198` |
+| `v10` | [v10_preflush_coil_hot_water.ipynb](v10_preflush_coil_hot_water.ipynb) | Theo sổ Kaggle | `bd26e74f78292708e0f818f25d70ac00ddfae43d4219bb53de20a825bcaa3520` |
+| `v23c_B` | [B.ipynb](v23c/B.ipynb) | Ứng viên | `8bfd50ee4843439f9f5305f6c99201ecb70f12bb96ed874d7b484ccc5c93cb11` |
+| `v23c_C` | [C.ipynb](v23c/C.ipynb) | Ứng viên | `6958f1a7b78ac7585220e0614a179662b3b1ef04ffba0c60dda66603f7cb1c49` |
+| `v23c_E` | [E.ipynb](v23c/E.ipynb) | Ứng viên | `7662838e7dfe4556ac84ed54d30ecdaedcd7822ee48939820e89d9b846a23670` |
+| `v23c_F_baseline` | [F_baseline.ipynb](v23c/F_baseline.ipynb) | Chưa có điểm | `84bc11ba809a748c5c57e4d02887bafab98a000b6b5a54d32bf9cd51aee6fdd1` |
+| `v23c_G` | [G.ipynb](v23c/G.ipynb) | Ứng viên | `74d5bc7344ba5100330f2e21f35d0fb86d8f9328fa9d7483347746593a5bc3c5` |
+| `v23c_H` | [H.ipynb](v23c/H.ipynb) | Ứng viên | `e268130fbf579312c10e227295bba6bb192603f5f83995b13e18d4349379c242` |
+| `v23c_AD` | [AD.ipynb](v23c/AD.ipynb) | Ứng viên | `6570a2eb1784dc376991a1f532ab59c6ef6143a826a1e00cfeeea0f952b0bcb7` |
+| `v23c_ADB` | [ADB.ipynb](v23c/ADB.ipynb) | Ứng viên | `5ab7dd6b2da16b9904a81f4c624bbd8c8586a9094908461cea92ac61e1ee1ccc` |
+| `v23c_AM` | [AM.ipynb](v23c/AM.ipynb) | Ứng viên | `83ebf3cb13cba2ed55f6990425ba124ba07a8987327f302d80cec954c1acc648` |
+
 <!-- hvac-notebooks:end -->
 
-## Các bản HBD đã dùng làm đối chứng hoặc nộp thử
+## Tệp giữ ngoài kho
 
-| Notebook | Thay đổi hoặc vai trò | Kết quả |
-| --- | --- | --- |
-| [`energy-hbd.ipynb`](energy-hbd.ipynb) | Đóng gói HBD nguyên bản của nmindui để lấy mốc so sánh. Là đối chứng của notebook v0 mới. | Kaggle **0.00953**. [Chấm HBD](../reports/energy/e1-dev.md) |
-| [`energy-hbd-cma.ipynb`](energy-hbd-cma.ipynb) | Ghép chốt Phoenix với 15 tham số CMA-ES `g04-06`. Đây là bản đã có điểm Kaggle của v3. | Dev **0.00922580** trên 14 cặp. Kaggle **0.00944**. [Chấm v3](../reports/versions/v3.md) |
-| [`energy-hbd-e4.ipynb`](energy-hbd-e4.ipynb) | Điều chỉnh biên tiện nghi theo sai số dự báo. | Kaggle **0.00955**. Dừng nhánh E4. [Lịch sử thử nghiệm](../docs/VERSIONS.md#đã-thử-và-loại) |
-| `energy-hbd-p6.ipynb` (lưu tại máy) | Ghép mô hình nhận biết phòng trống P6 với HBD. Khác bản P6 trên nền ColdTank bên dưới. | Kaggle **0.00954**. Dừng ghép vào HBD. [Lịch sử thử nghiệm](../docs/VERSIONS.md#đã-thử-và-loại) |
+[Xem băm gốc W01](../reports/refactor/dot2_sha256.json). Hai bản Hybrid P5 và Machine learning dùng chung mã của một lượt nộp. [Đối chiếu mã](../reports/full_implementation_report.md#kết-quả-kaggle-và-cách-diễn-giải). P6 trên HBD và P6 trên ColdTank dùng hai nền khác nhau.
 
-## Notebook từ các phase nghiên cứu trước
-
-| Notebook | Thay đổi hoặc vai trò | Kết quả |
-| --- | --- | --- |
-| `neurips_2026_smart_buildings_hybrid_p5.ipynb` (lưu tại máy) | Gói controller Hybrid P5 đã khóa `reheat_mode=binary`. | Khớp source của lượt Kaggle **0.05893**. [Báo cáo nộp](../reports/submission/final.md) |
-| `machine-learning.ipynb` (lưu tại máy) | Bản người dùng cung cấp từ lượt nộp tên `Machine learning - Version 2`, có source khớp Hybrid P5 ở dòng trên. | Cùng lượt Kaggle **0.05893**. [Xác minh SHA-256](../reports/full_implementation_report.md#kết-quả-kaggle-và-cách-diễn-giải) |
-| [`occupancy-p0.ipynb`](occupancy-p0.ipynb) | Gói ColdTank làm nền Round 2 trước khi thêm nhận biết phòng trống. | Kaggle **0.00984**. [Báo cáo P0](../reports/occupancy/p0.md) |
-| [`occupancy-v1.ipynb`](occupancy-v1.ipynb) | Gói P6 trên nền ColdTank, nới dải nhiệt 1,5 K đến 19:00 ở phòng được nhận diện trống. | D5 giảm **0,211%** qua 30 cặp. Kaggle **0.00980**. [Báo cáo P6](../reports/occupancy/p6.md) |
-| [`hot-loop-flow-weighted-return-v1.ipynb`](hot-loop-flow-weighted-return-v1.ipynb) | Ước lượng nhiệt độ gió hồi theo lưu lượng từng phòng, giới hạn hiệu chỉnh ±1 K. | Kaggle **0.01002**, so với mốc Hot Loop **0.01001** đã ghi nhận. [Báo cáo](../reports/controllers/hot_loop_research_methods.md) |
-| `smooth-two-hour-v1.ipynb` (lưu tại máy) | Giữ nhiệt bồn tối đa 2 giờ sau lần cần sưởi, rồi yêu cầu 310 K. | Giảm **5,30%** trên 3 cặp local 30 ngày so với Hot Loop. [Báo cáo](../reports/occupancy/smooth_two_hour_30d/README.md) |
-| `smart_buildings_kaggle_cpu_benchmark.ipynb` (lưu tại máy) | Chạy một ca Hybrid P5 để đo tốc độ máy Kaggle CPU. | Thời gian mỗi bước giảm **7,86%** trên một ca so với máy cục bộ. [Báo cáo đo CPU](../reports/research_iteration_2/kaggle_cpu_benchmark/report.md) |
-| `neurips_2026_smart_buildings_pid_water.ipynb` (lưu tại máy) | Nhúng PID Water chính thức ở phiên bản starter kit đã khóa để đối chứng trên Kaggle. | Khớp **17.280 lệnh** offline. Chưa có điểm Kaggle. [Báo cáo R8.4](../reports/research_iteration_2/r8_4/preparation.md) |
+- [Smooth Two Hour](../reports/occupancy/smooth_two_hour_30d/README.md) giữ nhiệt bồn tối đa hai giờ sau lần cần sưởi.
+- [Gói đo tốc độ CPU](../reports/research_iteration_2/kaggle_cpu_benchmark/report.md) đo thời gian chạy Hybrid P5.
+- [PID Water](../reports/research_iteration_2/r8_4/preparation.md) giữ bộ đối chứng đã kiểm lệnh ngoại tuyến.
 
 ## Chạy notebook trên Kaggle
 

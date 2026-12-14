@@ -1,0 +1,9 @@
+{
+  "status": "complete",
+  "completed_at_utc": "2026-12-01T14:43:39+00:00",
+  "expected_episodes": 30,
+  "completed_episodes": 30,
+  "failed_episodes": 0,
+  "newly_completed": 30,
+  "workers": 2
+}

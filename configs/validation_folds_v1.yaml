@@ -1,0 +1,164 @@
+schema_version: 1
+split_id: smart-buildings-grouped-v1
+frozen_on: '2026-11-30'
+source:
+  starter_kit_commit: 1fb75606d12e016463fbc63de704967c5b2bf9d5
+  training_set_sha256: d3b7d54345f3534d93b9b7feef3d0a608ccda43ce54c35fdaa31be15bb0379f2
+  p4_manifest_sha256: 451c1c9cbedf0f987c4bfa1c5a942349a2a59d8ae39de765ca77ab32b79ae9ed
+unit: whole (building, weather strip) episode; never split timesteps
+scenario_keys:
+- building_train_1/atlanta_2
+- building_train_1/denver_7
+- building_train_1/fairbanks_1
+- building_train_1/phoenix_5
+- building_train_1/singapore_8
+- building_train_2/atlanta_3
+- building_train_2/denver_8
+- building_train_2/fairbanks_2
+- building_train_2/phoenix_6
+- building_train_2/singapore_1
+- building_train_4/atlanta_5
+- building_train_4/denver_2
+- building_train_4/fairbanks_4
+- building_train_4/phoenix_8
+- building_train_4/singapore_3
+- building_train_5/atlanta_6
+- building_train_5/denver_3
+- building_train_5/fairbanks_5
+- building_train_5/phoenix_1
+- building_train_5/singapore_4
+- building_train_7/atlanta_8
+- building_train_7/denver_5
+- building_train_7/fairbanks_7
+- building_train_7/phoenix_3
+- building_train_7/singapore_6
+- building_train_8/atlanta_1
+- building_train_8/denver_6
+- building_train_8/fairbanks_8
+- building_train_8/phoenix_4
+- building_train_8/singapore_7
+scenario_count: 30
+leave_one_building_out:
+- fold_id: lobo-building_train_1
+  held_out_group: building_train_1
+  scenario_keys:
+  - building_train_1/atlanta_2
+  - building_train_1/denver_7
+  - building_train_1/fairbanks_1
+  - building_train_1/phoenix_5
+  - building_train_1/singapore_8
+- fold_id: lobo-building_train_2
+  held_out_group: building_train_2
+  scenario_keys:
+  - building_train_2/atlanta_3
+  - building_train_2/denver_8
+  - building_train_2/fairbanks_2
+  - building_train_2/phoenix_6
+  - building_train_2/singapore_1
+- fold_id: lobo-building_train_4
+  held_out_group: building_train_4
+  scenario_keys:
+  - building_train_4/atlanta_5
+  - building_train_4/denver_2
+  - building_train_4/fairbanks_4
+  - building_train_4/phoenix_8
+  - building_train_4/singapore_3
+- fold_id: lobo-building_train_5
+  held_out_group: building_train_5
+  scenario_keys:
+  - building_train_5/atlanta_6
+  - building_train_5/denver_3
+  - building_train_5/fairbanks_5
+  - building_train_5/phoenix_1
+  - building_train_5/singapore_4
+- fold_id: lobo-building_train_7
+  held_out_group: building_train_7
+  scenario_keys:
+  - building_train_7/atlanta_8
+  - building_train_7/denver_5
+  - building_train_7/fairbanks_7
+  - building_train_7/phoenix_3
+  - building_train_7/singapore_6
+- fold_id: lobo-building_train_8
+  held_out_group: building_train_8
+  scenario_keys:
+  - building_train_8/atlanta_1
+  - building_train_8/denver_6
+  - building_train_8/fairbanks_8
+  - building_train_8/phoenix_4
+  - building_train_8/singapore_7
+leave_one_weather_station_out:
+- fold_id: lowso-atlanta
+  held_out_group: atlanta
+  scenario_keys:
+  - building_train_1/atlanta_2
+  - building_train_2/atlanta_3
+  - building_train_4/atlanta_5
+  - building_train_5/atlanta_6
+  - building_train_7/atlanta_8
+  - building_train_8/atlanta_1
+- fold_id: lowso-denver
+  held_out_group: denver
+  scenario_keys:
+  - building_train_1/denver_7
+  - building_train_2/denver_8
+  - building_train_4/denver_2
+  - building_train_5/denver_3
+  - building_train_7/denver_5
+  - building_train_8/denver_6
+- fold_id: lowso-fairbanks
+  held_out_group: fairbanks
+  scenario_keys:
+  - building_train_1/fairbanks_1
+  - building_train_2/fairbanks_2
+  - building_train_4/fairbanks_4
+  - building_train_5/fairbanks_5
+  - building_train_7/fairbanks_7
+  - building_train_8/fairbanks_8
+- fold_id: lowso-phoenix
+  held_out_group: phoenix
+  scenario_keys:
+  - building_train_1/phoenix_5
+  - building_train_2/phoenix_6
+  - building_train_4/phoenix_8
+  - building_train_5/phoenix_1
+  - building_train_7/phoenix_3
+  - building_train_8/phoenix_4
+- fold_id: lowso-singapore
+  held_out_group: singapore
+  scenario_keys:
+  - building_train_1/singapore_8
+  - building_train_2/singapore_1
+  - building_train_4/singapore_3
+  - building_train_5/singapore_4
+  - building_train_7/singapore_6
+  - building_train_8/singapore_7
+unused_same_station_weather_strips:
+  atlanta:
+  - atlanta_4
+  - atlanta_7
+  denver:
+  - denver_1
+  - denver_4
+  fairbanks:
+  - fairbanks_3
+  - fairbanks_6
+  phoenix:
+  - phoenix_2
+  - phoenix_7
+  singapore:
+  - singapore_2
+  - singapore_5
+screening_scenarios:
+- building_train_1/fairbanks_1
+- building_train_2/phoenix_6
+final_transfer_check:
+  building_seed: 500
+  weather: minneapolis_1
+  steps: 8640
+  selection_or_tuning_use: false
+protocol:
+  selection_metric: equal-weight mean of abs(total_reward / 8640)
+  lower_is_better: true
+  group_folds_are_diagnostics_after_repeated_selection: true
+  final_transfer_is_run_once_after_config_freeze: true

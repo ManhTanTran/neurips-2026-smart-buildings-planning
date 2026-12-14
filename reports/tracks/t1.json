@@ -1,0 +1,125 @@
+{
+  "id": "v11",
+  "folder": "v11_pulse_coast",
+  "parent": "v6",
+  "change": "Xung sưởi hoặc làm mát rồi tắt theo từng AHU",
+  "description": "Ứng viên Kaggle-first chỉ thêm xung sưởi theo từng AHU lên notebook v6_rule.",
+  "screen": {
+    "cases": 6,
+    "steps": 1440,
+    "seed": 72001,
+    "mean": null,
+    "delta_vs_parent_pct": null,
+    "bootstrap_pct": null,
+    "per_climate_pct": null,
+    "component_delta": null,
+    "passed": null,
+    "source": "reports/tracks/fast_6.md",
+    "status": "Dùng trace sẵn có để phân tích trần. Trace v6 thiếu dữ liệu cấp AHU."
+  },
+  "dev": {
+    "pairs": 14,
+    "steps": 8640,
+    "seed": 71004,
+    "mean": null,
+    "delta_vs_parent_pct": null,
+    "bootstrap_pct": null,
+    "per_climate_pct": null,
+    "component_delta": null,
+    "passed": null,
+    "status": "Không yêu cầu trong quy trình Kaggle-first."
+  },
+  "parity": {
+    "against": "Notebook v6_rule khi tắt lớp, cùng chuỗi quan sát P2 Fairbanks đã lưu",
+    "steps": 576,
+    "ok": true,
+    "source_sha256": "613dba571139aff6092e7312fa540d63b5c1e4f56c7ae1ba6b9380658c0a0ef2",
+    "notebook_steps": 2016
+  },
+  "packaged": null,
+  "kaggle": null,
+  "decision": "loại tại kiểm tra CPU",
+  "decision_reason": "Ca Fairbanks 576 bước, seed 72001, kích hoạt 0 bước, điểm thay đổi +0.000%.",
+  "report": "reports/tracks/t1.md",
+  "results_from": {},
+  "cpu": {
+    "base_sha256": "e363c0397bc3c79a691bb448d46334f045ab13b8088e081fedcbdccc3ec1ed9b",
+    "policy_sha256": "613dba571139aff6092e7312fa540d63b5c1e4f56c7ae1ba6b9380658c0a0ef2",
+    "disabled_parity_steps": 576,
+    "notebook_preview_parity_steps": 2016,
+    "baseline": {
+      "steps": 576,
+      "seed": 72001,
+      "initial_sha256": "7965bc399c302eb2f0b495a43953d0ae001ad20eedacd82b6a15d78280ef770e",
+      "occupancy_sha256": "ec0be02fe726c2979ccd8d6a2e90aec8995ccdbedd09ba5ce5fa09af5a242ee2",
+      "score": 0.009818777279577053,
+      "parts": {
+        "comfort": 1.1184769583394425e-06,
+        "energy": 0.002560415070987194,
+        "carbon": 0.007257243731631519
+      },
+      "mean_ms": 1.5763173613423633,
+      "p95_ms": 3.1822500004636822,
+      "max_ms": 5.027699997299351,
+      "guarded": 0,
+      "active_steps": 0,
+      "phase_ahu_steps": {},
+      "comfort_by_phase_sum": {
+        "ngoài chu kỳ": 0.000644242728003519
+      },
+      "mean_coast_minutes": null,
+      "on_to_off_by_ahu_day": {
+        "0/2023-10-22": 0,
+        "1/2023-10-22": 0,
+        "2/2023-10-22": 0,
+        "0/2023-10-23": 1,
+        "1/2023-10-23": 1,
+        "2/2023-10-23": 1,
+        "0/2023-10-24": 0,
+        "1/2023-10-24": 0,
+        "2/2023-10-24": 0
+      }
+    },
+    "simulation_seconds": 63.749000000003434,
+    "candidate": {
+      "steps": 576,
+      "seed": 72001,
+      "initial_sha256": "7965bc399c302eb2f0b495a43953d0ae001ad20eedacd82b6a15d78280ef770e",
+      "occupancy_sha256": "ec0be02fe726c2979ccd8d6a2e90aec8995ccdbedd09ba5ce5fa09af5a242ee2",
+      "score": 0.009818777279577053,
+      "parts": {
+        "comfort": 1.1184769583394425e-06,
+        "energy": 0.002560415070987194,
+        "carbon": 0.007257243731631519
+      },
+      "mean_ms": 3.159498784359332,
+      "p95_ms": 10.14959999884013,
+      "max_ms": 12.522699995315634,
+      "guarded": 0,
+      "active_steps": 0,
+      "phase_ahu_steps": {},
+      "comfort_by_phase_sum": {
+        "ngoài chu kỳ": 0.000644242728003519
+      },
+      "mean_coast_minutes": null,
+      "on_to_off_by_ahu_day": {
+        "0/2023-10-22": 0,
+        "1/2023-10-22": 0,
+        "2/2023-10-22": 0,
+        "0/2023-10-23": 1,
+        "1/2023-10-23": 1,
+        "2/2023-10-23": 1,
+        "0/2023-10-24": 0,
+        "1/2023-10-24": 0,
+        "2/2023-10-24": 0
+      }
+    },
+    "delta": {
+      "comfort": 0.0,
+      "energy": 0.0,
+      "carbon": 0.0
+    },
+    "delta_score": 0.0,
+    "passed": false
+  }
+}
