@@ -167,6 +167,21 @@ def test_new_score_does_not_replace_primary():
         assert f"Bản chính là {rows[main]['change']}" in text
 
 
+def test_results_sort_scores_and_resolve_links():
+    history = read_history()
+    rows = rows_by_id(history)
+    rows["v23c_A"]["kaggle"].update(status="PENDING", public=None)
+    rows["v23c_D1"]["kaggle"].update(status="COMPLETE", public=0.00888)
+    for root in (".", "docs"):
+        text = "\n".join(update_versions.results(history, root))
+        public, rest = text.split("<details>", 1)
+        assert public.index("D1.ipynb") < public.index("t11_v23c_1p5k.ipynb")
+        assert "A.ipynb" not in public and "A.ipynb" in rest
+        assert "Điểm K2" not in public and "Điểm K2" in rest
+        for target in re.findall(r"\]\(([^)]+)\)", text):
+            assert (ROOT / root / target).is_file(), target
+
+
 def test_documents_current(monkeypatch):
     def no_write(*args, **kwargs):
         pytest.fail("Chế độ kiểm tra không được ghi tệp.")

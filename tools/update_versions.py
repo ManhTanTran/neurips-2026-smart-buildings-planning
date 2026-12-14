@@ -74,41 +74,104 @@ def link(source, root, label="Nguồn"):
     return f"[{label}]({posixpath.relpath(source, root)})"
 
 
-def results(history):
+def results(history, root="."):
     rows = rows_by_id(history)
+    selected = [rows[key] for key in history["summary"]]
+    public = sorted((r for r in selected if r["kaggle"]["status"] == "COMPLETE"),
+                    key=lambda r: r["kaggle"]["public"])
+    remaining = [r for r in selected if r["kaggle"]["status"] != "COMPLETE"]
+    baseline = rows["v6"]["kaggle"]["public"]
+    titles = {
+        "v23c": "v23c · g01-02", "v23c_t13_n2": "v23c + T13-N2",
+        "v23d": "v23d H2", "v23c_A": "v23c + A", "v23c_D1": "v23c + D1",
+    }
+
+    def title(row):
+        key = row["id"]
+        name = titles.get(key, row["change"] if key.startswith("v23") or key == "early15" else key)
+        book = row["kaggle"].get("notebook")
+        return link(book, root, name) if book else name
+
     lines = [
         "## Kết quả chính",
         "",
-        build_flow.headline(history) + " Các bài thử với hằng số bên ngoài không nằm trong sổ này.",
+        "> [!NOTE]",
+        "> " + build_flow.headline(history),
         "",
-        "| Bản | Nền | Track | Mã bài | Trạng thái | Public | K2 để dành |",
-        "|---|---|---|---:|---|---:|---:|",
+        "### Kaggle · Điểm công khai",
+        "",
+        "Điểm càng thấp càng tốt. Cột Δ dùng điểm hiển thị của v6 làm mốc. "
+        "Các bài có thể được chấm trên những tập con khác nhau.",
+        "",
+        "| Phiên bản | Điểm public ↓ | Δ so với v6 | Bản nền | Mã bài |",
+        "|:---|---:|---:|:---|---:|",
     ]
-    for key in history["summary"]:
-        row = rows[key]
-        title = row["change"] if key.startswith("v23") or key == "early15" else key
-        if key == "v23c_t13_n2":
-            title = "v23c + T13-N2"
-        holdout = row.get("holdout") or {}
-        lines.append(f"| {title} | {row['parent']} | {row['track']} | {ids(row)} "
-                     f"| {STATUSES[row['kaggle']['status']]} | {kaggle_score(row)} | {score(holdout.get('mean'))} |")
-    h2 = rows["v23d"]
-    recovery = rows["v6_t11"]["recovery"]
-    trial = rows["v23d_t11"]["holdout"]
+    for row in public:
+        value = row["kaggle"]["public"]
+        delta = "Mốc" if row["id"] == "v6" else percent(100 * (value / baseline - 1)).replace("-", "−")
+        name, points = title(row), kaggle_score(row)
+        if value == public[0]["kaggle"]["public"]:
+            name, points = f"**{name}**", f"**{points}**"
+        lines.append(f"| {name} | {points} | {delta} | {row['parent']} | {ids(row)} |")
     lines += [
         "",
-        f"**K2** · {trial['cases']} ca để dành, {trial['days']} ngày mỗi ca. v23d + T11 đạt "
-        f"{trial['criteria_passed']}/{trial['criteria_total']} tiêu chí, "
-        f"{percent(trial['delta_vs_v6_pct']).replace('-', '−')} so với v6 và "
-        f"{percent(trial['delta_vs_v23d_pct']).replace('-', '−')} so với H2 "
-        f"({trial['wins_vs_v23d']} thắng, {trial['ties_vs_v23d']} hòa, {trial['losses_vs_v23d']} thua). "
-        f"Ở phép thử riêng {recovery['days']} ngày trên {recovery['cases']} ca với v6, "
-        f"T11 chỉ giảm {abs(recovery['delta_vs_v6_pct']):.3f}%.",
+        "Tên phiên bản dẫn đến notebook. "
+        + link("docs/experiments/kaggle-results.md", root, "Biên nhận Kaggle") + " "
+        "ghi nguồn xác nhận điểm. Bảng chỉ gồm các bản dùng hằng số do nhóm hiệu chỉnh.",
         "",
-        "Điểm v23c + T11 do chủ dự án xác nhận bằng ảnh Kaggle. "
-        f"**Bài H2 {ids(h2)}** · Tệp nộp {h2['kaggle'].get('notebook_status') or h2['kaggle']['notebook']}. "
-        "Cả hai cách đóng gói đều khớp lệnh. PENDING chỉ áp dụng cho điểm công khai. "
-        "Dấu — ở cột mã bài nghĩa là chưa có ID được xác nhận.",
+    ]
+    if remaining:
+        lines += [
+            "<details>",
+            f"<summary><strong>Chưa có điểm công khai ({len(remaining)})</strong></summary>",
+            "",
+            "| Phiên bản | Nhánh | Mã bài | Trạng thái |",
+            "|:---|:---|---:|:---|",
+        ]
+        for row in remaining:
+            status = row["kaggle"]["status"]
+            label = {"PENDING": "Chờ điểm", "ERROR": "Lỗi chấm"}.get(status, STATUSES[status])
+            if status == "PENDING" and ids(row) == "—":
+                label = "Chưa xác nhận mã bài"
+            lines.append(f"| {title(row)} | {row['track']} | {ids(row)} | {label} |")
+        lines += ["", "</details>", ""]
+
+    trial = rows["v23d_t11"]["holdout"]
+    recovery = rows["v6_t11"]["recovery"]
+    lines += [
+        "### K2 · Kiểm thử nội bộ",
+        "",
+        f"**v23d + T11 đạt {trial['criteria_passed']}/{trial['criteria_total']} tiêu chí** "
+        f"trên {trial['cases']} ca, mỗi ca {trial['days']} ngày. So với H2, "
+        f"bản này thắng {trial['wins_vs_v23d']} ca, hòa {trial['ties_vs_v23d']} và thua {trial['losses_vs_v23d']}.",
+        "",
+        "| Phiên bản | Điểm K2 ↓ | Δ so với v6 | Δ so với H2 |",
+        "|:---|---:|---:|---:|",
+    ]
+    holdouts = {"v23d_t11": "v23d + T11 1,5 K", "v23d": "v23d H2", "v6": "v6"}
+    for key in sorted(holdouts, key=lambda k: rows[k]["holdout"]["mean"]):
+        name = holdouts[key]
+        mean = rows[key]["holdout"]["mean"]
+        changes = []
+        for ref in ("v6", "v23d"):
+            change = 100 * (mean / rows[ref]["holdout"]["mean"] - 1)
+            changes.append("Mốc" if key == ref else percent(change).replace("-", "−"))
+        lines.append(f"| {name} | {score(mean)} | {changes[0]} | {changes[1]} |")
+    lines += [
+        "",
+        f"Trong phép thử riêng trên {recovery['cases']} ca kéo dài {recovery['days']} ngày, "
+        f"mức thay đổi khi thêm T11 vào v6 là **{percent(recovery['delta_vs_v6_pct']).replace('-', '−')}**.",
+        "",
+        "<details>",
+        "<summary>Nguồn điểm và cách đối chiếu</summary>",
+        "",
+        "- Điểm v23c + T11 được xác nhận bằng ảnh Kaggle do chủ dự án cung cấp.",
+        f"- H2 dùng ngưỡng −5 °C và độ trễ 4 K. Hai notebook cho cùng lệnh điều khiển. "
+        f"Tệp nộp cho bài {ids(rows['v23d'])} "
+        f"{rows['v23d']['kaggle'].get('notebook_status') or rows['v23d']['kaggle']['notebook']}.",
+        "- Dấu — nghĩa là chưa xác nhận được mã bài. K2 và Kaggle dùng hai tập chấm riêng.",
+        "",
+        "</details>",
         "",
     ]
     return lines
@@ -262,7 +325,7 @@ def table(history):
         "",
         "[Tập chấm](#tap-cham) · [Đổi tên](#doi-ten) · [Kaggle](#kaggle) · [SHA-256](#notebook) · [Lịch sử](#lich-su)",
         "",
-        *results(history),
+        *results(history, "docs"),
         '<a id="tap-cham"></a>', "",
         *internal_results(history),
         *simulation_table(history, "docs"),

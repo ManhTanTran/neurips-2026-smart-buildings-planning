@@ -2437,8 +2437,8 @@
       "change": "D1",
       "kaggle": {
         "submission_id": 59847507,
-        "status": "PENDING",
-        "public": null,
+        "status": "COMPLETE",
+        "public": 0.00935,
         "notebook": "kaggle_submission/v23c/D1.ipynb",
         "sha256": "201fcd8878a0a09d92b916bfb206d917d721c4f65cc68d49f087ded462b6f74f",
         "source": "reports/v23c/kaggle.csv"

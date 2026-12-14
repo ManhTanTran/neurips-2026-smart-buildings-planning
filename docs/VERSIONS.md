@@ -6,24 +6,56 @@
 
 ## Kết quả chính
 
-**Bản chính là v23c + T11 1,5 K.** Với bài 59840485, **0.00934** là điểm tốt nhất trong các bản dùng hằng số do nhóm dò. Các bài thử với hằng số bên ngoài không nằm trong sổ này.
+> [!NOTE]
+> **Bản chính là v23c + T11 1,5 K.** Với bài 59840485, **0.00934** là điểm tốt nhất trong các bản dùng hằng số do nhóm dò.
 
-| Bản | Nền | Track | Mã bài | Trạng thái | Public | K2 để dành |
-|---|---|---|---:|---|---:|---:|
-| v6 | v3 | HVAC | 59612289 | COMPLETE | 0.00941 | 0.01033479 |
-| v12 | v6 | T2 | — | COMPLETE | 0.00940 | — |
-| v23c · 8 hằng số g01-02 | v6 | T6 | — | COMPLETE | 0.00936 | — |
-| v23c + T13-N2 | v23c | T13 | 59833911 | COMPLETE | 0.00937 | — |
-| v23c + T11 1,5 K | v23c | T11 | 59840485 | COMPLETE | 0.00934 | — |
-| v23d H2 · ngưỡng −5 °C, trễ 4 K | v6 | T10 | 59853340 | PENDING | — | 0.01023318 |
-| v23d + T11 1,5 K | v23d | T10 + T11 | — | PENDING | — | 0.01021239 |
-| A | v23c | dev14 | 59854779 | PENDING | — | — |
-| D1 | v23c | dev14 | 59847507 | PENDING | — | — |
-| Early15 | v23c | T14.1 | 59849789 | PENDING | — | — |
+### Kaggle · Điểm công khai
 
-**K2** · 11 ca để dành, 7 ngày mỗi ca. v23d + T11 đạt 5/5 tiêu chí, −1.184% so với v6 và −0.203% so với H2 (8 thắng, 2 hòa, 1 thua). Ở phép thử riêng 10 ngày trên 8 ca với v6, T11 chỉ giảm 0.096%.
+Điểm càng thấp càng tốt. Cột Δ dùng điểm hiển thị của v6 làm mốc. Các bài có thể được chấm trên những tập con khác nhau.
 
-Điểm v23c + T11 do chủ dự án xác nhận bằng ảnh Kaggle. **Bài H2 59853340** · Tệp nộp chưa xác định. Cả hai cách đóng gói đều khớp lệnh. PENDING chỉ áp dụng cho điểm công khai. Dấu — ở cột mã bài nghĩa là chưa có ID được xác nhận.
+| Phiên bản | Điểm public ↓ | Δ so với v6 | Bản nền | Mã bài |
+|:---|---:|---:|:---|---:|
+| **[v23c + T11 1,5 K](../kaggle_submission/t11_v23c_1p5k.ipynb)** | **0.00934** | −0.744% | v23c | 59840485 |
+| [v23c + D1](../kaggle_submission/v23c/D1.ipynb) | 0.00935 | −0.638% | v23c | 59847507 |
+| [v23c · g01-02](../kaggle_submission/v23c_t6_g01_02.ipynb) | 0.00936 | −0.531% | v6 | — |
+| [v23c + T13-N2](../kaggle_submission/v23c_t13_n2.ipynb) | 0.00937 | −0.425% | v23c | 59833911 |
+| [v12](../kaggle_submission/v12_per_ahu_preheat.ipynb) | 0.00940 | −0.106% | v6 | — |
+| [v6](../kaggle_submission/v6_rule.ipynb) | 0.00941 | Mốc | v3 | 59612289 |
+
+Tên phiên bản dẫn đến notebook. [Biên nhận Kaggle](experiments/kaggle-results.md) ghi nguồn xác nhận điểm. Bảng chỉ gồm các bản dùng hằng số do nhóm hiệu chỉnh.
+
+<details>
+<summary><strong>Chưa có điểm công khai (4)</strong></summary>
+
+| Phiên bản | Nhánh | Mã bài | Trạng thái |
+|:---|:---|---:|:---|
+| v23d H2 | T10 | 59853340 | Chờ điểm |
+| v23d + T11 1,5 K | T10 + T11 | — | Chưa xác nhận mã bài |
+| [v23c + A](../kaggle_submission/v23c/A.ipynb) | dev14 | 59854779 | Chờ điểm |
+| [Early15](../kaggle_submission/t14_1_v23c_early15.ipynb) | T14.1 | 59849789 | Chờ điểm |
+
+</details>
+
+### K2 · Kiểm thử nội bộ
+
+**v23d + T11 đạt 5/5 tiêu chí** trên 11 ca, mỗi ca 7 ngày. So với H2, bản này thắng 8 ca, hòa 2 và thua 1.
+
+| Phiên bản | Điểm K2 ↓ | Δ so với v6 | Δ so với H2 |
+|:---|---:|---:|---:|
+| v23d + T11 1,5 K | 0.01021239 | −1.184% | −0.203% |
+| v23d H2 | 0.01023318 | −0.983% | Mốc |
+| v6 | 0.01033479 | Mốc | +0.993% |
+
+Trong phép thử riêng trên 8 ca kéo dài 10 ngày, mức thay đổi khi thêm T11 vào v6 là **−0.096%**.
+
+<details>
+<summary>Nguồn điểm và cách đối chiếu</summary>
+
+- Điểm v23c + T11 được xác nhận bằng ảnh Kaggle do chủ dự án cung cấp.
+- H2 dùng ngưỡng −5 °C và độ trễ 4 K. Hai notebook cho cùng lệnh điều khiển. Tệp nộp cho bài 59853340 chưa xác định.
+- Dấu — nghĩa là chưa xác nhận được mã bài. K2 và Kaggle dùng hai tập chấm riêng.
+
+</details>
 
 <a id="tap-cham"></a>
 
@@ -39,7 +71,7 @@
 | v23c_A | 0.01455751 | -0.046% | 0.00891516 | -1.388% | 1 | — |
 | v23c_B | 0.01456158 | -0.018% | — | — | — | — |
 | v23c_C | 0.01456436 | +0.001% | — | — | — | — |
-| v23c_D1 | 0.01455523 | -0.062% | 0.00903466 | -0.066% | 0 | — |
+| v23c_D1 | 0.01455523 | -0.062% | 0.00903466 | -0.066% | 0 | 0.00935 |
 | v23c_E | 0.01506387 | +3.431% | — | — | — | — |
 | v23c_G | 0.01456422 | +0.000% | — | — | — | — |
 | v23c_H | 0.01456422 | +0.000% | — | — | — | — |
@@ -122,7 +154,7 @@ Kế thừa nghĩa là dùng lại điểm của nền đã đối chiếu. Mộ
 | `v24` | v6 | T10 | Khung đổi bộ, cần truyền tham số khi dò | — | Nghiên cứu | — | [Nguồn](../reports/tracks/t10.md) |
 | `t11_occupancy` | v6 | T11 | Thử nới biên nóng 0,5 K | — | Nghiên cứu | — | [Nguồn](../reports/tracks/t11_occupancy.md) |
 | `v23c_A` | v23c | dev14 | A | 59854779 | PENDING | — | [Nguồn](../reports/v23c/kaggle.csv) |
-| `v23c_D1` | v23c | dev14 | D1 | 59847507 | PENDING | — | [Nguồn](../reports/v23c/kaggle.csv) |
+| `v23c_D1` | v23c | dev14 | D1 | 59847507 | COMPLETE | 0.00935 | [Nguồn](../reports/v23c/kaggle.csv) |
 | `early15` | v23c | T14.1 | Early15 | 59849789 | PENDING | — | [Nguồn](../reports/t14/README.md) |
 | `v6ML` | v3 | Pilot | Học thời điểm xả gió | 59612270 | COMPLETE | 0.00941 | [Nguồn](experiments/kaggle-results.md) |
 | `t12_p1` | v23c | T12 | P1 hồi nhiệt theo phòng | — | Chưa có điểm | — | [Nguồn](../reports/tracks/t12.md) |

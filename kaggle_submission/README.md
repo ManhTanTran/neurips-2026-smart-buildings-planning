@@ -39,7 +39,7 @@ Kế thừa nghĩa là dùng lại điểm của nền đã đối chiếu. Mộ
 | `v24` | v6 | T10 | Khung đổi bộ, cần truyền tham số khi dò | — | Nghiên cứu | — | [Nguồn](../reports/tracks/t10.md) |
 | `t11_occupancy` | v6 | T11 | Thử nới biên nóng 0,5 K | — | Nghiên cứu | — | [Nguồn](../reports/tracks/t11_occupancy.md) |
 | `v23c_A` | v23c | dev14 | A | 59854779 | PENDING | — | [Nguồn](../reports/v23c/kaggle.csv) |
-| `v23c_D1` | v23c | dev14 | D1 | 59847507 | PENDING | — | [Nguồn](../reports/v23c/kaggle.csv) |
+| `v23c_D1` | v23c | dev14 | D1 | 59847507 | COMPLETE | 0.00935 | [Nguồn](../reports/v23c/kaggle.csv) |
 | `early15` | v23c | T14.1 | Early15 | 59849789 | PENDING | — | [Nguồn](../reports/t14/README.md) |
 | `v6ML` | v3 | Pilot | Học thời điểm xả gió | 59612270 | COMPLETE | 0.00941 | [Nguồn](../docs/experiments/kaggle-results.md) |
 | `t12_p1` | v23c | T12 | P1 hồi nhiệt theo phòng | — | Chưa có điểm | — | [Nguồn](../reports/tracks/t12.md) |
