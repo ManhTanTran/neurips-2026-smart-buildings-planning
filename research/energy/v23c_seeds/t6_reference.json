@@ -1,0 +1,342 @@
+[
+  {
+    "case": "building_1005/singapore_1",
+    "climate": "singapore",
+    "steps": 2016,
+    "seed": 73001,
+    "score": 0.006414186888067643,
+    "parts": {
+      "comfort": 4.077168491466496E-06,
+      "energy": 0.005153282541072086,
+      "carbon": 0.0012568271801149148
+    },
+    "initial_sha": "234612476a6b07db10253e5e23aed65372141ccee7f8230e15478e18131b7be4",
+    "action_sha": "5995f3b4fcb9182ed7b540096f081d5ebe1b40919bbc82a3e7a6f5acd7e9c167",
+    "occupancy_sha": "a9ed07306ce9ba73d0e0d0f927d77756013b9b61d99225442dd6bc3872036076",
+    "seconds": 116.28813760000048,
+    "fingerprint": "2ffb1633f16807087794183ce4d74a62958ca449497f68e504d62954c13542be"
+  },
+  {
+    "case": "building_1005/singapore_1",
+    "climate": "singapore",
+    "steps": 2016,
+    "seed": 73002,
+    "score": 0.006439095523322947,
+    "parts": {
+      "comfort": 3.007660508744369E-06,
+      "energy": 0.005174040659848187,
+      "carbon": 0.0012620472167212042
+    },
+    "initial_sha": "234612476a6b07db10253e5e23aed65372141ccee7f8230e15478e18131b7be4",
+    "action_sha": "c1ceb4d3aec316b58837297bfe4f78a520cc3ffd4502ddd98c6e9c5908e94272",
+    "occupancy_sha": "6c6ae191e3e3b3f4e6467946f0c270267ae9e0455d00f4a1b839d3f0e98d6b75",
+    "seconds": 115.93106940000143,
+    "fingerprint": "23b46d2d2292e3cd1427bbc347f8e944238c53873e671e19341d3f9fa5c47e61"
+  },
+  {
+    "case": "building_1007/denver_3",
+    "climate": "denver",
+    "steps": 2016,
+    "seed": 73001,
+    "score": 0.009375268654853894,
+    "parts": {
+      "comfort": 3.3570102541414737E-05,
+      "energy": 0.003481524357639789,
+      "carbon": 0.005860174191201666
+    },
+    "initial_sha": "7ab6202fcc8b81159c2c575c4e25c6ba4d14591e110e4982c08c0ba45c36fc0d",
+    "action_sha": "bfc3d6dd5976552dc52a728a17dc1457e259a34a6b85d348d717fa11374f64e0",
+    "occupancy_sha": "93c2697916aab95c439a260ac45cc6dd51040ead22ed6876d5f5d91b61cfbd3f",
+    "seconds": 129.2500444000034,
+    "fingerprint": "3c13da6bae027c1e30990185690d61491428c4557431d8fbd0a7f984db785b63"
+  },
+  {
+    "case": "building_1007/denver_3",
+    "climate": "denver",
+    "steps": 2016,
+    "seed": 73002,
+    "score": 0.00933838800756348,
+    "parts": {
+      "comfort": 4.705259255860569E-05,
+      "energy": 0.003471386102934943,
+      "carbon": 0.005819949320276566
+    },
+    "initial_sha": "7ab6202fcc8b81159c2c575c4e25c6ba4d14591e110e4982c08c0ba45c36fc0d",
+    "action_sha": "f0b0791801aafe230b330b25b8630fd7851659add66232e8ccf5f6a74d265ceb",
+    "occupancy_sha": "350631edbac065c8e7419696e4078f946226b3a69c0336731e2bc6354490659a",
+    "seconds": 129.5424966999999,
+    "fingerprint": "e8d74fe852241343ad297031409a666a2071802c3244e924cb157ad297db1173"
+  },
+  {
+    "case": "building_1008/fairbanks_2",
+    "climate": "fairbanks",
+    "steps": 2016,
+    "seed": 73001,
+    "score": 0.0131073645883488,
+    "parts": {
+      "comfort": 7.5233531138506145E-06,
+      "energy": 0.003606829694958183,
+      "carbon": 0.009493011532101393
+    },
+    "initial_sha": "8549b5b36ac37773faaa785bdbf3c54c06e4f059c316741a3f99cbac9cbee3b5",
+    "action_sha": "8152ab7c936b4cde9aec9f20bc34af6dfec6ff6074501626b8ded2876ffe2b4d",
+    "occupancy_sha": "cb1901d262f1d9fe552947ae0dff038c3c8e0ece3fa3fcc9d11e73d5a3474920",
+    "seconds": 100.63790830000653,
+    "fingerprint": "cd1c2d8d1598b604a8acd19dd42a2794102b414a5573171d378bd7c994616a9f"
+  },
+  {
+    "case": "building_1008/fairbanks_2",
+    "climate": "fairbanks",
+    "steps": 2016,
+    "seed": 73002,
+    "score": 0.013124073582809889,
+    "parts": {
+      "comfort": 4.15411354591724E-06,
+      "energy": 0.0036118312063456596,
+      "carbon": 0.009508088233291174
+    },
+    "initial_sha": "8549b5b36ac37773faaa785bdbf3c54c06e4f059c316741a3f99cbac9cbee3b5",
+    "action_sha": "f0d2e90e1edd5f04b732bbb05959836ced79a50607b1774279284620e85c2623",
+    "occupancy_sha": "d26eee51dbb46a1bea0bcaa973ef20569863a80ae3507193e27d0282154289cc",
+    "seconds": 100.73668950000138,
+    "fingerprint": "1cf39fff68d9ffc1e0eee558581283d48493d68692b6b89f5a65fbedfe9428ba"
+  },
+  {
+    "case": "building_1010/phoenix_3",
+    "climate": "phoenix",
+    "steps": 2016,
+    "seed": 73001,
+    "score": 0.007733783522809741,
+    "parts": {
+      "comfort": 9.57968468369364E-07,
+      "energy": 0.006259504814783763,
+      "carbon": 0.0014733207487595444
+    },
+    "initial_sha": "7772eaaab8e45162177eb5b96d70c3b1d43a979063acbe09f5432aaccaa3862b",
+    "action_sha": "29110d8816dd723559eb3851710a064717fcd3f4933b33d3aa7c220a25599489",
+    "occupancy_sha": "533cc447b7340519b6e27008d2fe8fa1129dcacca3bee49e5ad45fedaf3c8f61",
+    "seconds": 141.26713989999553,
+    "fingerprint": "609e21857298ab47db27d2a92c4ceeadcfc113a2d7500f6dec515b263ef5837c"
+  },
+  {
+    "case": "building_1010/phoenix_3",
+    "climate": "phoenix",
+    "steps": 2016,
+    "seed": 73002,
+    "score": 0.0077262070087257715,
+    "parts": {
+      "comfort": 1.109170462752575E-06,
+      "energy": 0.006253606408634889,
+      "carbon": 0.001471491437925059
+    },
+    "initial_sha": "7772eaaab8e45162177eb5b96d70c3b1d43a979063acbe09f5432aaccaa3862b",
+    "action_sha": "e01bf887896796822dee95c4663e7f8ca473cfdbfc9c9d9a388c35055c789d27",
+    "occupancy_sha": "9724a51f39330f9749c605321dfcded8ef6574d8a575e5ab8e3f1784cec03353",
+    "seconds": 141.36850779999804,
+    "fingerprint": "d502d9665c9f01a31655d1705c097f340610fc431d827eb5a2cdfe7141b8e200"
+  },
+  {
+    "case": "building_1011/singapore_3",
+    "climate": "singapore",
+    "steps": 2016,
+    "seed": 73001,
+    "score": 0.0112371571410063,
+    "parts": {
+      "comfort": 1.387950545699079E-06,
+      "energy": 0.00913298961499499,
+      "carbon": 0.0021027795933482667
+    },
+    "initial_sha": "f33fa7fe7ef7c75d36f1c88bfe977bd4cd7d9a911b3a50d032e0fb3571b7f67c",
+    "action_sha": "6fafbf59037c3960abb3e318fcafc1aff720ef063031a36316b2b4268650a029",
+    "occupancy_sha": "4b9d694d8d683fe07410f4d5a64daf19acb93579b9c61094cce3eff9db06da15",
+    "seconds": 145.51490910000575,
+    "fingerprint": "d9c3d497569672a9eccfdbf2b0fd55eba88c54558e92715fddeadc6b0bd4f42b"
+  },
+  {
+    "case": "building_1011/singapore_3",
+    "climate": "singapore",
+    "steps": 2016,
+    "seed": 73002,
+    "score": 0.01122459584370344,
+    "parts": {
+      "comfort": 1.2461632567670848E-06,
+      "energy": 0.009122960553282784,
+      "carbon": 0.002100389134619267
+    },
+    "initial_sha": "f33fa7fe7ef7c75d36f1c88bfe977bd4cd7d9a911b3a50d032e0fb3571b7f67c",
+    "action_sha": "85090a24bca5cb331194856aa7afa2d9a1346be01995b7b29d5a6027388a3a2a",
+    "occupancy_sha": "04adfd7eca2d2f2cacad6dee1d88a5d8e4c62809a60bdd8fa24fda23231ae067",
+    "seconds": 145.07107520000136,
+    "fingerprint": "7ea5648b773f3720d989e8ee601ef2e53af026aa314584977c76c961e4755bb9"
+  },
+  {
+    "case": "building_1012/atlanta_3",
+    "climate": "atlanta",
+    "steps": 2016,
+    "seed": 73001,
+    "score": 0.003367094694719223,
+    "parts": {
+      "comfort": 2.307169580802116E-06,
+      "energy": 0.0024814539253369848,
+      "carbon": 0.0008833336030384378
+    },
+    "initial_sha": "d7316d258349dc4d2ae6b820808054742243b13a7930a586b4b251833ed12a57",
+    "action_sha": "cbedb50a2096feaa979303b235b0ac1cb9f470393af6dfe0d5535c1eb122e34c",
+    "occupancy_sha": "533cc447b7340519b6e27008d2fe8fa1129dcacca3bee49e5ad45fedaf3c8f61",
+    "seconds": 135.27172180000343,
+    "fingerprint": "01999f9dfeea32edff1cc6c75119fa3df21261ca9b6962ddab64a974cc782e04"
+  },
+  {
+    "case": "building_1012/atlanta_3",
+    "climate": "atlanta",
+    "steps": 2016,
+    "seed": 73002,
+    "score": 0.0033745673634488385,
+    "parts": {
+      "comfort": 1.6386984066500751E-06,
+      "energy": 0.0024898834181681564,
+      "carbon": 0.0008830452482456281
+    },
+    "initial_sha": "d7316d258349dc4d2ae6b820808054742243b13a7930a586b4b251833ed12a57",
+    "action_sha": "5bfdabbaeab892924d5b112a6d9bf62c808adb1d4dfdbfa4aba45dca142a3b63",
+    "occupancy_sha": "9724a51f39330f9749c605321dfcded8ef6574d8a575e5ab8e3f1784cec03353",
+    "seconds": 134.40057030000025,
+    "fingerprint": "060cbeec56088e70a59be841b13443c4f0725988d1678124f4d4e6ef52794bc9"
+  },
+  {
+    "case": "building_1014/fairbanks_1",
+    "climate": "fairbanks",
+    "steps": 2016,
+    "seed": 73001,
+    "score": 0.03089887687836756,
+    "parts": {
+      "comfort": 0.001227989378001431,
+      "energy": 0.008710919571522317,
+      "carbon": 0.0209599679693311
+    },
+    "initial_sha": "0a718a3fbef7f7987e4ce29e0dee16e38848f0792d05b045b7440fa25a534bd6",
+    "action_sha": "ef484da2a84666966a4c7ab99b899a1b37faad8b494d8148c2649f6566134d68",
+    "occupancy_sha": "7952a5cfd8a9772f6dffcc6598ca3f1b09966aab8dc13c3c2c1a07ea726cac86",
+    "seconds": 145.51441829999385,
+    "fingerprint": "6cc1bbe7356b4d54c3b8d207e0fea184ee317e4dd8988bf2aa7b00fbc0c2d2ba"
+  },
+  {
+    "case": "building_1014/fairbanks_1",
+    "climate": "fairbanks",
+    "steps": 2016,
+    "seed": 73002,
+    "score": 0.03109003922460062,
+    "parts": {
+      "comfort": 0.0014951748380797186,
+      "energy": 0.008663930850259152,
+      "carbon": 0.020930933608045932
+    },
+    "initial_sha": "0a718a3fbef7f7987e4ce29e0dee16e38848f0792d05b045b7440fa25a534bd6",
+    "action_sha": "9e5f8c7329b17ac8f31ae7818ac843918b4f4efc89baaff69ef0b4952efc830a",
+    "occupancy_sha": "4a71b951bc1d476b00c902fd96ce6b2fcea82b766eb4ba3a34393696e214c667",
+    "seconds": 145.45630969999183,
+    "fingerprint": "a58e31f362d8125a94f0ab188cd2c55f7661afae89d3b968cc1576d83ceb9a4e"
+  },
+  {
+    "case": "building_1015/minneapolis_2",
+    "climate": "minneapolis",
+    "steps": 2016,
+    "seed": 73001,
+    "score": 0.036867811127014274,
+    "parts": {
+      "comfort": 0.0020403145245977395,
+      "energy": 0.010352954984937386,
+      "carbon": 0.024474541630808658
+    },
+    "initial_sha": "23328ff240c7ff5cbc9892aeeeafb0345ec1abd01626e50cacf65a8cc84f4d8a",
+    "action_sha": "a7c09f3dcf7c90afa193db6541204ef54b8286582bc9b28b9d1b287d5a7d04a4",
+    "occupancy_sha": "e62da53ebc2ed8d98d190c808522bc73807182db5f3350172eadb80b0db2cf66",
+    "seconds": 246.3481191000028,
+    "fingerprint": "a924c428076889f5095f91ae7d37d0b28526849470c54385d1fe990cef4b40bf"
+  },
+  {
+    "case": "building_1015/minneapolis_2",
+    "climate": "minneapolis",
+    "steps": 2016,
+    "seed": 73002,
+    "score": 0.038086230546728723,
+    "parts": {
+      "comfort": 0.0033323247067394437,
+      "energy": 0.010341485346870762,
+      "carbon": 0.024412420495727498
+    },
+    "initial_sha": "23328ff240c7ff5cbc9892aeeeafb0345ec1abd01626e50cacf65a8cc84f4d8a",
+    "action_sha": "75bd248c1be84ad742cbd5751be2a52d1fd08fb4dd094305f3699c2a504e95e4",
+    "occupancy_sha": "baaf22921f167ef110728a6daa1a72aa62ffba55724b0cee9d1f5edb7442ca36",
+    "seconds": 242.80970489999163,
+    "fingerprint": "cc5a1ed845e98ceccc5171ca8356ef3743d9cda1f87a735a0d2fe269b9ec4981"
+  },
+  {
+    "case": "building_1017/phoenix_4",
+    "climate": "phoenix",
+    "steps": 2016,
+    "seed": 73001,
+    "score": 0.011286141040193523,
+    "parts": {
+      "comfort": 1.6080209731941133E-06,
+      "energy": 0.00916166874572694,
+      "carbon": 0.0021228642528599486
+    },
+    "initial_sha": "38f6e986d98ea1c6024ad4af1c339bb846acfa85c730f74f6641582d1e3b69df",
+    "action_sha": "ae976b10c894b27e579d207cd81b73c2aaee1358b31ce77f1e23f23c6474b8b4",
+    "occupancy_sha": "169620effecf182fc064a00871331c39e19080186073c2ca7cf86ff7b3054ea6",
+    "seconds": 301.37182040000334,
+    "fingerprint": "331970247b736a5646f5d7c32589b77ec9f0436e8d9f576c6df210bc6f2a338b"
+  },
+  {
+    "case": "building_1017/phoenix_4",
+    "climate": "phoenix",
+    "steps": 2016,
+    "seed": 73002,
+    "score": 0.011260048927238493,
+    "parts": {
+      "comfort": 1.6594173010385846E-06,
+      "energy": 0.009140455591610617,
+      "carbon": 0.0021179339198473222
+    },
+    "initial_sha": "38f6e986d98ea1c6024ad4af1c339bb846acfa85c730f74f6641582d1e3b69df",
+    "action_sha": "9c50c82411e5ba6ee68feb42305db8a81342cf3f36ff3e48563ecfc4303cbdf7",
+    "occupancy_sha": "c12b50c98b8165ecdb6880a391f0df42419127b0af7d512b15bc85818e64891e",
+    "seconds": 301.21512079999957,
+    "fingerprint": "bf779633fb9e57c89971609e8c60ba421c3ab6317cd76eee17f59def92b799d2"
+  },
+  {
+    "case": "building_1021/fairbanks_2",
+    "climate": "fairbanks",
+    "steps": 2016,
+    "seed": 73001,
+    "score": 0.014668047789694948,
+    "parts": {
+      "comfort": 1.1875726190456787E-06,
+      "energy": 0.004186021178319217,
+      "carbon": 0.010480839044763948
+    },
+    "initial_sha": "745fa29568cae779d60aa60c579c56e513ed5fee4ecb510011dd031bddbd2bb9",
+    "action_sha": "2575fe326a4cd88daa91ece5722d782b79b9c573f35e88a152759b28897274da",
+    "occupancy_sha": "a52575d8a6ee67df41b83a910154ac22ef5058e7930eddabf87eb49afa60f961",
+    "seconds": 220.49117219999607,
+    "fingerprint": "f79030721a05a9544413df48aed70d67627a43130aed771afa55da8df8dba449"
+  },
+  {
+    "case": "building_1021/fairbanks_2",
+    "climate": "fairbanks",
+    "steps": 2016,
+    "seed": 73002,
+    "score": 0.014665508310599762,
+    "parts": {
+      "comfort": 1.3163399717247295E-06,
+      "energy": 0.004190244902665943,
+      "carbon": 0.01047394706394034
+    },
+    "initial_sha": "745fa29568cae779d60aa60c579c56e513ed5fee4ecb510011dd031bddbd2bb9",
+    "action_sha": "ef635beb2b23260b1652a72ed609491c75f3e08085ffd40d2deee3a3b065d07d",
+    "occupancy_sha": "04f650d4d38ab0f066d6d668a7ac861dcd0d9becc638773af1579ceafc2c9b5d",
+    "seconds": 221.34471440000925,
+    "fingerprint": "796c97cd66929ee113e94626509557fb15978a3e8235c828f95d20e7f2cb625f"
+  }
+]
