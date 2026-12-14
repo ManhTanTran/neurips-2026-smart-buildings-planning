@@ -2,7 +2,7 @@
 
 Dự án xây bộ điều khiển HVAC để giữ tiện nghi trong khi giảm chi phí năng lượng và phát thải. Điểm mỗi bước kết hợp tiện nghi 60%, chi phí năng lượng 20% và carbon 20%. Điểm càng thấp càng tốt. Các điểm local, sàng lọc, dev và Kaggle được ghi kèm tập chấm để so sánh đúng điều kiện.
 
-[Luồng thử nghiệm và kết quả](docs/FLOW.md) · [Sổ thử nghiệm đang theo dõi](docs/experiments/README.md) · [Tiến độ từng phase](#kết-quả-từng-phase) · [Lịch sử HVAC](docs/VERSIONS.md) · [Danh mục notebook](kaggle_submission/README.md) · [Kiến trúc](docs/ARCHITECTURE.md)
+[**Báo cáo v23c A–H và điểm Kaggle**](reports/v23c/README.md) · [Luồng thử nghiệm và kết quả](docs/FLOW.md) · [Sổ thử nghiệm đang theo dõi](docs/experiments/README.md) · [Tiến độ từng phase](#kết-quả-từng-phase) · [Lịch sử HVAC](docs/VERSIONS.md) · [Danh mục notebook](kaggle_submission/README.md) · [Kiến trúc](docs/ARCHITECTURE.md)
 
 <!-- hvac-versions:start -->
 ## Phương pháp và kết quả
