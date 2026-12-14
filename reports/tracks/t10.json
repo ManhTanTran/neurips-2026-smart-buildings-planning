@@ -1,10 +1,10 @@
 {
-  "conclusion": "K1 hoàn tất. Đi tiếp K2 pha 1 trên 12 ca dò. Chưa chấm 11 ca để dành.",
+  "conclusion": "H2 đạt 5/5 tiêu chí trên 11 ca để dành. Dừng sau K2 pha 2.",
   "k1_improvement": {
     "cold": 0.016050312574673264,
     "warm": 0.01269760621089977
   },
-  "k2_improvement": null,
+  "k2_improvement": 0.009831632835714421,
   "selected": {
     "cold": {
       "BASE_MARGIN": 0.009434393476485295,
@@ -420,5 +420,22 @@
     "v23a": 0.00931,
     "v23c": 0.00936,
     "v6": 0.00941
+  },
+  "k2_phase2": {
+    "reductions": {
+      "v23a": 0.0186707770629162,
+      "v6": 0.009831632835714421
+    },
+    "criteria": {
+      "comfort": true,
+      "per_case": true,
+      "v23a": true,
+      "v6": true,
+      "wins": true
+    },
+    "wins": 10,
+    "ratio": -0.015617768261570686,
+    "report": "t10_k2p2.json",
+    "policy": "H2"
   }
 }
