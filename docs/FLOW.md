@@ -9,7 +9,7 @@ Cập nhật 14/12/2026. Điểm Kaggle càng thấp càng tốt.
 - **Bản chính là v23c + T11 1,5 K.** Với bài 59840485, **0.00934** là điểm tốt nhất trong các bản dùng hằng số do nhóm dò.
 - Các bài thử với hằng số bên ngoài không nằm trong sổ này.
 - Điểm thay đổi −6,7% so với Hot Loop (0.01001).
-- Trong 40 thử nghiệm, có 20 đã kết luận hòa, loại hoặc dừng, 3 bài chờ điểm có mã nộp.
+- Trong 40 thử nghiệm, có 20 đã kết luận hòa, loại hoặc dừng, 2 bài chờ điểm có mã nộp.
 - PENDING khi chưa có mã bài chỉ ghi nhận thiếu điểm công khai. K2 là phép đo nội bộ.
 - [Đối chiếu tập chấm và SHA-256](VERSIONS.md) · [Báo cáo T1–T15](../reports/tracks/README.md)
 
@@ -68,7 +68,7 @@ flowchart LR
   v23c_t13_n2["<b>v23c_t13_n2</b> · T13 · N2 theo phòng<br/>0.00937"]:::dung
   v23c_A["<b>v23c_A</b> · A · Làm mát sớm<br/>PENDING"]:::cho_diem
   v23c_D1["<b>v23c_D1</b> · D1 · Biên theo giờ<br/>0.00935"]:::moc
-  early15["<b>early15</b> · Early15 · T14.1<br/>PENDING"]:::cho_diem
+  early15["<b>early15</b> · Early15 · T14.1<br/>0.00936"]:::moc
   T14["<b>T14</b> · T14 · Lịch khởi động"]:::dung
   T15["<b>T15</b> · T15 · Kiểm tra can thiệp"]:::dung
   S21["<b>S21</b> · S21 · Dò mô phỏng"]:::dung
@@ -221,7 +221,7 @@ Các mốc theo thứ tự trình bày, chỉ lấy điểm công khai đã xác
 |---|---|---|---|---:|---|---|---|---|
 | **v23c_A** · A · Làm mát sớm | Thích ứng với tốc độ hạ nhiệt | v23c | Train −0.046% so với v23c · Dev −1.388% so với v23c | PENDING | 59854779 | Chờ điểm Kaggle | Dẫn đầu dev_14, một ca vượt ngưỡng tiện nghi | [Báo cáo](../reports/v23c/README.md) |
 | **v23c_D1** · D1 · Biên theo giờ | Đổi biên làm mát theo giờ | v23c | Train −0.062% so với v23c · Dev −0.066% so với v23c | 0.00935 | 59847507 | Mốc cũ | Qua ngưỡng tiện nghi trên 14 ca dev | [Báo cáo](../reports/v23c/README.md) |
-| **early15** · Early15 · T14.1 | Khởi động sớm 15 phút | v23c | Train −0.021% so với v23c | PENDING | 59849789 | Chờ điểm Kaggle | Đo riêng với phiên học lịch T14.2 | [Báo cáo](../reports/tracks/t14_1.md) |
+| **early15** · Early15 · T14.1 | Khởi động sớm 15 phút | v23c | Train −0.021% so với v23c | 0.00936 | 59849789 | Mốc cũ | Đo riêng với phiên học lịch T14.2 | [Báo cáo](../reports/tracks/t14_1.md) |
 
 ### Chẩn đoán
 

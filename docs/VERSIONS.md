@@ -18,6 +18,7 @@
 | **[v23c + T11 1,5 K](../kaggle_submission/t11_v23c_1p5k.ipynb)** | **0.00934** | −0.744% | v23c | 59840485 |
 | [v23c + D1](../kaggle_submission/v23c/D1.ipynb) | 0.00935 | −0.638% | v23c | 59847507 |
 | [v23c · g01-02](../kaggle_submission/v23c_t6_g01_02.ipynb) | 0.00936 | −0.531% | v6 | — |
+| [Early15](../kaggle_submission/t14_1_v23c_early15.ipynb) | 0.00936 | −0.531% | v23c | 59849789 |
 | [v23c + T13-N2](../kaggle_submission/v23c_t13_n2.ipynb) | 0.00937 | −0.425% | v23c | 59833911 |
 | [v12](../kaggle_submission/v12_per_ahu_preheat.ipynb) | 0.00940 | −0.106% | v6 | — |
 | [v6](../kaggle_submission/v6_rule.ipynb) | 0.00941 | Mốc | v3 | 59612289 |
@@ -25,14 +26,13 @@
 Tên phiên bản dẫn đến notebook. [Biên nhận Kaggle](experiments/kaggle-results.md) ghi nguồn xác nhận điểm. Bảng chỉ gồm các bản dùng hằng số do nhóm hiệu chỉnh.
 
 <details>
-<summary><strong>Chưa có điểm công khai (4)</strong></summary>
+<summary><strong>Chưa có điểm công khai (3)</strong></summary>
 
 | Phiên bản | Nhánh | Mã bài | Trạng thái |
 |:---|:---|---:|:---|
 | v23d H2 | T10 | 59853340 | Chờ điểm |
 | v23d + T11 1,5 K | T10 + T11 | — | Chưa xác nhận mã bài |
 | [v23c + A](../kaggle_submission/v23c/A.ipynb) | dev14 | 59854779 | Chờ điểm |
-| [Early15](../kaggle_submission/t14_1_v23c_early15.ipynb) | T14.1 | 59849789 | Chờ điểm |
 
 </details>
 
@@ -155,7 +155,7 @@ Kế thừa nghĩa là dùng lại điểm của nền đã đối chiếu. Mộ
 | `t11_occupancy` | v6 | T11 | Thử nới biên nóng 0,5 K | — | Nghiên cứu | — | [Nguồn](../reports/tracks/t11_occupancy.md) |
 | `v23c_A` | v23c | dev14 | A | 59854779 | PENDING | — | [Nguồn](../reports/v23c/kaggle.csv) |
 | `v23c_D1` | v23c | dev14 | D1 | 59847507 | COMPLETE | 0.00935 | [Nguồn](../reports/v23c/kaggle.csv) |
-| `early15` | v23c | T14.1 | Early15 | 59849789 | PENDING | — | [Nguồn](../reports/t14/README.md) |
+| `early15` | v23c | T14.1 | Early15 | 59849789 | COMPLETE | 0.00936 | [Nguồn](../reports/t14/README.md) |
 | `v6ML` | v3 | Pilot | Học thời điểm xả gió | 59612270 | COMPLETE | 0.00941 | [Nguồn](experiments/kaggle-results.md) |
 | `t12_p1` | v23c | T12 | P1 hồi nhiệt theo phòng | — | Chưa có điểm | — | [Nguồn](../reports/tracks/t12.md) |
 | `v23c_t13_n2` | v23c | T13 | Trữ lạnh theo phòng N2 | 59833911 | COMPLETE | 0.00937 | [Nguồn](../reports/tracks/t13_submission.json) |

@@ -2471,8 +2471,8 @@
       "change": "Early15",
       "kaggle": {
         "submission_id": 59849789,
-        "status": "PENDING",
-        "public": null,
+        "status": "COMPLETE",
+        "public": 0.00936,
         "notebook": "kaggle_submission/t14_1_v23c_early15.ipynb",
         "sha256": "098cf614a3817af3d08dd9652da2edd443bf6bb413e4a4ace88366e1c64b8ac9",
         "source": "reports/t14/README.md"

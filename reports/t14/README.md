@@ -2,6 +2,8 @@
 
 **Giữ [v23c](../../docs/FLOW.md) làm đối chứng. Chưa triển khai Contextual Bandit hay RL tuần tự cho một biến thời gian chung toàn tòa.** Chọn lịch theo trạng thái giúp giảm 0,2763% điểm mô phỏng tuần hai, thấp hơn mục tiêu 2%. Lợi ích tập trung ở Phoenix. Khi bỏ Phoenix, chi phí tăng 0,0090%.
 
+**Kaggle · T14.1 Early15 đạt 0,00936**, bằng điểm public hiển thị của v23c. [Phiên bản 1](https://www.kaggle.com/code/nv101010/t14-1-v23c-early15) đã được chấm xong ngày 14/12/2026, mã bài 59849789. T14.2 chỉ có kết quả mô phỏng trong báo cáo này.
+
 ## Ý tưởng và ba lần kiểm chứng
 
 v23c cập nhật ước lượng nhiệt từng phòng và tự điều chỉnh giờ khởi động. T14 đặt câu hỏi liệu có thể cải thiện thêm bằng một hiệu chỉnh nhỏ, trong khi giữ nguyên cách phân bổ lệnh HVAC. Bước đầu đo tác động của từng lựa chọn trước khi đầu tư huấn luyện một tác nhân RL.
@@ -78,4 +80,3 @@ Chạy `python reports/t14/verify.py` từ thư mục gốc với Python, pandas
 
 - [margin.csv](margin.csv) và [lead.csv](lead.csv) chứa chi phí trung bình mỗi bước của tuần đầu. [week2.csv](week2.csv) so sánh gốc và chính sách chạy liên tục. Cột actions liệt kê độ dịch yêu cầu từ thứ Hai đến thứ Sáu, dương là sớm hơn.
 - Trong [paired.csv](paired.csv), weekday bằng 0 cho thứ Hai. arm là độ dịch yêu cầu tính bằng phút, start_min là thời gian bắt đầu thực tế trước 06h. score và next_cost là tổng chi phí trong hai cửa sổ kế tiếp. Các cột delta tính ứng viên trừ gốc, nên số âm là tiết kiệm. [baseline.csv](baseline.csv) chứa mẫu số theo tuần, tòa và seed.
-- Bài Kaggle 59849789 là **T14.1 Early15**. Các bảng ở đây chỉ sử dụng điểm mô phỏng. Chưa có điểm public cho T14.2 trong báo cáo này.
