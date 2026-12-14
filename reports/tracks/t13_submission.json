@@ -1,0 +1,11 @@
+{
+  "competition": "neurips-2026-smart-buildings",
+  "kernel": "tantranmanh/v23c-t13-n2",
+  "version": 1,
+  "sha256": "31d7d5368c289421277ccd058594b9478e4c6cc6caf24da5fff3ac3b98188514",
+  "ref": 59833911,
+  "date_utc": "2026-12-14 00:00:35.583000",
+  "status": "COMPLETE",
+  "public_score": "0.00937",
+  "checked_utc": "2026-12-14T06:07:49.229862+00:00"
+}
