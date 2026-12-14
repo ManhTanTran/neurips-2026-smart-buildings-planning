@@ -26,7 +26,7 @@ Kế thừa nghĩa là dùng lại điểm của nền đã đối chiếu. Mộ
 | `v23d` | v6 | T10 | v23d H2 · ngưỡng −5 °C, trễ 4 K | 59853340 | PENDING | — | [Nguồn](../reports/refactor/dot1.md) |
 | `v6_t11` | v6 | T11 | v6 + T11 1,5 K · hồi phục | — | Chưa có điểm | — | [Nguồn](../reports/tracks/t11_recovery.md) |
 | `v23c_t11` | v23c | T11 | v23c + T11 1,5 K | 59840485 | COMPLETE | 0.00934 | [Nguồn](../reports/refactor/dot1.md) |
-| `v23d_t11` | v23d | T10 + T11 | v23d + T11 1,5 K | — | PENDING | — | [Nguồn](../reports/tracks/t10_k2p2t11.json) |
+| `v23d_t11` | v23d | T10 + T11 | v23d + T11 1,5 K | — | COMPLETE | 0.00936 | [Nguồn](../docs/experiments/kaggle-results.md) |
 | `v11` | v6 | T1 | Xung sưởi theo AHU | — | Nghiên cứu | — | [Nguồn](../reports/tracks/t1.md) |
 | `v12` | v6 | T2 | Khởi động từng AHU | — | COMPLETE | 0.00940 | [Nguồn](../docs/experiments/kaggle-results.md) |
 | `v15a` | v6 | T5 | Căn chỉnh chi phí | — | Nghiên cứu | — | [Nguồn](../reports/tracks/t5.md) |
@@ -42,7 +42,7 @@ Kế thừa nghĩa là dùng lại điểm của nền đã đối chiếu. Mộ
 | `v23c_D1` | v23c | dev14 | D1 | 59847507 | COMPLETE | 0.00935 | [Nguồn](../reports/v23c/kaggle.csv) |
 | `early15` | v23c | T14.1 | Early15 | 59849789 | PENDING | — | [Nguồn](../reports/t14/README.md) |
 | `v6ML` | v3 | Pilot | Học thời điểm xả gió | 59612270 | COMPLETE | 0.00941 | [Nguồn](../docs/experiments/kaggle-results.md) |
-| `t12_p1` | v23c | T12 | P1 hồi nhiệt theo phòng | — | Chưa có điểm | — | [Nguồn](../reports/tracks/t12.md) |
+| `t12_p1` | v23c | T12 | P1 hồi nhiệt theo phòng | — | COMPLETE | 0.00936 | [Nguồn](../docs/experiments/kaggle-results.md) |
 | `v23c_t13_n2` | v23c | T13 | Trữ lạnh theo phòng N2 | 59833911 | COMPLETE | 0.00937 | [Nguồn](../reports/tracks/t13_submission.json) |
 | `t14_lead` | v23c | T14.2 | Học lịch khởi động | — | Ứng viên | — | [Nguồn](../reports/tracks/t14_2.md) |
 | `S21` | v12 | Dò | Lưới áp suất và chi phí theo giờ | — | Chưa nộp | — | Dòng dò · 1223259 |
@@ -100,7 +100,7 @@ Mã băm tính trên byte gốc. Tệp dựng lại và tệp đối chiếu kh�
 | `v23c_D1` | [D1.ipynb](v23c/D1.ipynb) | Theo sổ Kaggle | `201fcd8878a0a09d92b916bfb206d917d721c4f65cc68d49f087ded462b6f74f` |
 | `early15` | [t14_1_v23c_early15.ipynb](t14_1_v23c_early15.ipynb) | Theo sổ Kaggle | `098cf614a3817af3d08dd9652da2edd443bf6bb413e4a4ace88366e1c64b8ac9` |
 | `v6ML` | [v6_ml.ipynb](v6_ml.ipynb) | Theo sổ Kaggle | `94ce56b7ce6e011606effcbd9d685223bd8b58fbb4379bd681ebbd6b7dc2e94c` |
-| `t12_p1` | [t12_p1_v23c.ipynb](t12_p1_v23c.ipynb) | Chưa có điểm | `ac0fa1d7252f603ea342d5d46e124d6aa91e054705daa5d8a84586fda0aa8c60` |
+| `t12_p1` | [t12_p1_v23c.ipynb](t12_p1_v23c.ipynb) | Theo sổ Kaggle | `ac0fa1d7252f603ea342d5d46e124d6aa91e054705daa5d8a84586fda0aa8c60` |
 | `v23c_t13_n2` | [v23c_t13_n2.ipynb](v23c_t13_n2.ipynb) | Theo sổ Kaggle | `31d7d5368c289421277ccd058594b9478e4c6cc6caf24da5fff3ac3b98188514` |
 | `t14_lead` | [t14_2_lead_candidate.ipynb](t14_2_lead_candidate.ipynb) | Ứng viên | `0f7ad5510da0d74b068e6a64438726c4bed5094656546a39f19e253d01641aff` |
 | `S21` | [v21_submission.ipynb](v21_submission.ipynb) | Chưa nộp | `eea73bae074b0b65846dbe3a4836fdf3a27fe5297501450e77f3038a72ca0cf1` |

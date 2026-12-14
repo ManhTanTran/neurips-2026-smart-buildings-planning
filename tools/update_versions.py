@@ -82,7 +82,7 @@ def results(history, root="."):
     remaining = [r for r in selected if r["kaggle"]["status"] != "COMPLETE"]
     baseline = rows["v6"]["kaggle"]["public"]
     titles = {
-        "v23c": "v23c · g01-02", "v23c_t13_n2": "v23c + T13-N2",
+        "v23c": "v23c · g01-02", "t12_p1": "T12 P1", "v23c_t13_n2": "v23c + T13-N2",
         "v23d": "v23d H2", "v23c_A": "v23c + A", "v23c_D1": "v23c + D1",
     }
 
@@ -90,6 +90,9 @@ def results(history, root="."):
         key = row["id"]
         name = titles.get(key, row["change"] if key.startswith("v23") or key == "early15" else key)
         book = row["kaggle"].get("notebook")
+        refs = row.get("references", [])
+        if not book and row["kaggle"]["status"] == "COMPLETE" and len(refs) == 1:
+            book = refs[0]["notebook"]
         return link(book, root, name) if book else name
 
     lines = [
@@ -165,7 +168,8 @@ def results(history, root="."):
         "<details>",
         "<summary>Nguồn điểm và cách đối chiếu</summary>",
         "",
-        "- Điểm v23c + T11 được xác nhận bằng ảnh Kaggle do chủ dự án cung cấp.",
+        "- Chủ dự án xác nhận điểm v23c + T11, T12 P1 và v23d + T11 bằng ảnh Kaggle.",
+        "- Liên kết v23d + T11 dẫn đến notebook đối chiếu K2. Ảnh xác nhận điểm, chưa xác minh SHA-256 của tệp nộp.",
         f"- H2 dùng ngưỡng −5 °C và độ trễ 4 K. Hai notebook cho cùng lệnh điều khiển. "
         f"Tệp nộp cho bài {ids(rows['v23d'])} "
         f"{rows['v23d']['kaggle'].get('notebook_status') or rows['v23d']['kaggle']['notebook']}.",
@@ -213,7 +217,7 @@ def score_table(history, root):
         if kg.get("evidence", "").endswith("@1223259"):
             ref = "Dòng dò · 1223259"
         elif source == "docs/experiments/kaggle-results.md" and root == "docs/experiments":
-            ref = "Bảng gốc bên dưới"
+            ref = kg.get("evidence") or "Bảng gốc bên dưới"
         else:
             ref = link(source, root)
         lines.append(f"| `{key}` | {row['parent'] or '—'} | {row['track']} | {row['change']} | "

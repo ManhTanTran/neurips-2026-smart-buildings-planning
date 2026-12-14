@@ -10,7 +10,7 @@ Cập nhật 14/12/2026. Điểm Kaggle càng thấp càng tốt.
 - Các bài thử với hằng số bên ngoài không nằm trong sổ này.
 - Điểm thay đổi −6,7% so với Hot Loop (0.01001).
 - Trong 40 thử nghiệm, có 20 đã kết luận hòa, loại hoặc dừng, 3 bài chờ điểm có mã nộp.
-- PENDING khi chưa có mã bài chỉ ghi nhận thiếu điểm công khai. K2 là phép đo nội bộ.
+- Dấu — ở cột mã bài nghĩa là chưa xác nhận được ID, kể cả khi đã có điểm công khai. K2 là phép đo nội bộ.
 - [Đối chiếu tập chấm và SHA-256](VERSIONS.md) · [Báo cáo T1–T15](../reports/tracks/README.md)
 
 ## Một ý tưởng đi qua những bước nào
@@ -63,8 +63,8 @@ flowchart LR
   v6_t11["<b>v6_t11</b> · v6 + T11 1,5 K"]:::dung
   v23c_t11["<b>v23c_t11</b> · v23c + T11 1,5 K<br/>0.00934"]:::nen
   v23d["<b>v23d</b> · H2 · v23c ấm và T10 lạnh<br/>PENDING"]:::cho_diem
-  v23d_t11["<b>v23d_t11</b> · v23d + T11 1,5 K<br/>PENDING"]:::thieu_diem
-  t12_p1["<b>t12_p1</b> · T12 · Dự phòng hồi nhiệt"]:::dung
+  v23d_t11["<b>v23d_t11</b> · v23d + T11 1,5 K<br/>0.00936"]:::moc
+  t12_p1["<b>t12_p1</b> · T12 · Dự phòng hồi nhiệt<br/>0.00936"]:::dung
   v23c_t13_n2["<b>v23c_t13_n2</b> · T13 · N2 theo phòng<br/>0.00937"]:::dung
   v23c_A["<b>v23c_A</b> · A · Làm mát sớm<br/>PENDING"]:::cho_diem
   v23c_D1["<b>v23c_D1</b> · D1 · Biên theo giờ<br/>0.00935"]:::moc
@@ -171,7 +171,7 @@ Các mốc theo thứ tự trình bày, chỉ lấy điểm công khai đã xác
 | **T11** · Đo trần tính trước 1–3 giờ | Thử cách khác từ cùng trạng thái, theo dõi tới sáng hôm sau | v6 | — | — | — | Chưa có kết quả | Đã có gói đo. Chưa tìm thấy kết quả chốt | [Báo cáo](../reports/tracks/t11.md) |
 | **v6_t11** · v6 + T11 1,5 K | Nới biên nóng 0,5–1,5 K ở phòng được nhận biết là trống | v6 | Hồi phục · 8 ca × 10 ngày, −0.096% so với v6 | — | — | Dừng | Dừng thử trên v6 sau 10 ngày. Dùng lại lớp nới trên hai nền khác | [Báo cáo](../reports/tracks/t11_recovery.md) |
 | **v23c_t11** · v23c + T11 1,5 K | Nới biên nóng ở phòng trống trên nền g01-02 | v23c | — | 0.00934 | 59840485 | Bản chính | Được chọn theo điểm công khai | [Báo cáo](../reports/refactor/dot1.md) |
-| **v23d_t11** · v23d + T11 1,5 K | Thêm lớp nới biên nóng vào H2 | v23d | K2 · 11 ca × 7 ngày, 0.01021239, −1.184% so với v6, −0.203% so với H2, đạt 5/5 | PENDING · chưa rõ mã bài | — | Chưa có điểm công khai | Đo riêng lợi ích của T11 trên H2 | [Báo cáo](../reports/tracks/t10_k2p2t11.md) |
+| **v23d_t11** · v23d + T11 1,5 K | Thêm lớp nới biên nóng vào H2 | v23d | K2 · 11 ca × 7 ngày, 0.01021239, −1.184% so với v6, −0.203% so với H2, đạt 5/5 | 0.00936 | — | Mốc cũ | Đo riêng lợi ích của T11 trên H2 | [Báo cáo](../reports/tracks/t10_k2p2t11.md) |
 | **T14** · T14 · Lịch khởi động | Chọn giờ theo trạng thái đầu ngày | v23c | T14.2, tuần 2 giảm chi phí 0,2763% | — | — | Dừng | Chưa triển khai học lịch toàn tòa | [Báo cáo](../reports/tracks/t14_2.md) |
 
 ### Trữ lạnh
@@ -213,7 +213,7 @@ Các mốc theo thứ tự trình bày, chỉ lấy điểm công khai đã xác
 
 | Bản | Ý tưởng | Nhánh gốc | Kết quả nội bộ | Kaggle public | Mã bài | Trạng thái | Kết luận | Nguồn |
 |---|---|---|---|---:|---|---|---|---|
-| **t12_p1** · T12 · Dự phòng hồi nhiệt | Dùng lịch sử phòng để chờ tối đa hai bước | v23c | Pilot +0.034% so với v23c | — | — | Dừng | Không cải thiện điểm gộp | [Báo cáo](../reports/tracks/t12.md) |
+| **t12_p1** · T12 · Dự phòng hồi nhiệt | Dùng lịch sử phòng để chờ tối đa hai bước | v23c | Pilot +0.034% so với v23c | 0.00936 | — | Dừng | Không cải thiện điểm gộp | [Báo cáo](../reports/tracks/t12.md) |
 
 ### Các nhánh v23c
 
