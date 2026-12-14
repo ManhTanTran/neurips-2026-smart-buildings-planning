@@ -1,0 +1,14 @@
+{
+  "kernel": "tantranmanh/smart-buildings-p5-cpu-20261205-154905",
+  "version": 2,
+  "url": "https://www.kaggle.com/code/tantranmanh/smart-buildings-p5-cpu-20261205-154905",
+  "private": true,
+  "accelerator": "cpu",
+  "scenario": "building_train_8/atlanta_1",
+  "steps": 8640,
+  "previous_version": {
+    "number": 1,
+    "status": "ERROR",
+    "reason": "uv sync --locked requires updating the existing lockfile"
+  }
+}

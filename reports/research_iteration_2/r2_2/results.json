@@ -1,0 +1,67 @@
+{
+  "task": "R2.2",
+  "decision": "PASS",
+  "full_trace_count": 3,
+  "episodes": [
+    {
+      "scenario": "building_train_1/fairbanks_1",
+      "steps": 8640,
+      "reward": -2607.412790940667,
+      "score": 0.301783887840355,
+      "historic_reward": -2607.412790940667,
+      "reward_delta_vs_p2": 0.0,
+      "p5_score": 0.2686593715527629,
+      "score_delta_vs_p5": 0.033124516287592054,
+      "wall_seconds": 778.797,
+      "artifact_sha256": {
+        "summary.json": "97d8b8d26dafabf989a7a8d324438adcc84733f491b7fc60ad65f5d63bf621ea",
+        "timeseries.csv": "c27d144628c446e362156ac17e425d8dee615222501c381d0a3eadfe59627b60",
+        "reward_components.csv": "a04f75590322b7ba327f5c0bce1fad581644e649ab56e63eb75f614221bf47f3",
+        "ahu_log.csv": "5eb6acea60272a81f350541f84f48fc3afd35c0ab11709cb0c5f4c8a19aeb3ec"
+      },
+      "output_dir": "experiments\\research-iteration-2\\r2-reference\\runs\\pid_water\\building_train_1__fairbanks_1\\attempts\\9f16c8486f8d4abab1d5c14e775ca4d6\\results\\building_train_1\\fairbanks_1\\pid_water"
+    },
+    {
+      "scenario": "building_train_8/fairbanks_8",
+      "steps": 8640,
+      "reward": -962.6514144052053,
+      "score": 0.11141798777838025,
+      "historic_reward": -962.6514144052053,
+      "reward_delta_vs_p2": 0.0,
+      "p5_score": 0.094905758145596,
+      "score_delta_vs_p5": 0.016512229632784245,
+      "wall_seconds": 461.578,
+      "artifact_sha256": {
+        "summary.json": "903e48f491359363cd2bb0cc4d1edb69a57ca1f9d00136f36ae89ec0e7a46c47",
+        "timeseries.csv": "e67607bff8629e41dc0e5f3cdf589cf2891822114ad343fd566be71f69d67e44",
+        "reward_components.csv": "8c7ff40ba53af60d3fb3388f4ae032bd63c989811a0e74298cb680f512d8803b",
+        "ahu_log.csv": "a574b1c9fc592439241f338a15b95de1dde2982d0d10f8c2404bdc9d1cd4f0c3"
+      },
+      "output_dir": "experiments\\research-iteration-2\\r2-reference\\runs\\pid_water\\building_train_8__fairbanks_8\\attempts\\1e0abfaed996429596ea230967ec455f\\results\\building_train_8\\fairbanks_8\\pid_water"
+    },
+    {
+      "scenario": "building_0500/minneapolis_1",
+      "steps": 8640,
+      "reward": -1544.4973761982983,
+      "score": 0.17876127039332157,
+      "historic_reward": null,
+      "reward_delta_vs_p2": null,
+      "p5_score": 0.15956191597201133,
+      "score_delta_vs_p5": 0.01919935442131024,
+      "wall_seconds": 3387.391,
+      "artifact_sha256": {
+        "summary.json": "90025a383bddf1ee216cf9cd0af3291d2cf28c26b857b7f955518be5052be734",
+        "timeseries.csv": "93e28cd58186b3155d98655900710cb007b51b4f10cb8d62edda702454e73d62",
+        "reward_components.csv": "f5813c8e96cf5db4524d737a7ae1948e3fa9cf8cf9a780a99752eb24947f3471",
+        "ahu_log.csv": "24e2a6fab2359fbcd870a37d7c402cb2bf951e49b15db4f7152fc52dba5e38eb"
+      },
+      "output_dir": "experiments\\research-iteration-2\\r2-reference\\runs\\pid_water\\building_0500__minneapolis_1\\attempts\\11973c7b6a024595bfe910a04acee5fe\\results\\building_0500\\minneapolis_1\\pid_water"
+    }
+  ],
+  "source_sha256": {
+    "experiments\\research-iteration-2\\r2-reference\\manifest.json": "d6fed43c9dadc26346bd9549375aacf9493afa7fb6467bc486869fcfeefe0350",
+    "experiments\\research-iteration-2\\r2-reference\\results.json": "fe97241bf4e1bfb59340504322f89e6ac12430ca9bd46fcdfcb33466e6c71a27",
+    "./reports/baselines/baseline-reference-30x8640-v1-summary/episode_results.csv": "5b44c454117318e3fd83d68e4599041a8ffd5801cb5093a0e36a6cecf97135cf",
+    "./reports/research_iteration_2/r1_1/coverage.json": "621b4b5094bba4607ad5a17eaf663c8ea8c8ef06c3b75a3ea17f9c544674c59d"
+  }
+}

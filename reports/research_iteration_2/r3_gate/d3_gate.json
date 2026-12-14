@@ -1,0 +1,928 @@
+{
+  "phase": "R3.2",
+  "group": "D3",
+  "validated_episodes": 90,
+  "pair_count": 30,
+  "steps": 8640,
+  "manifest_sha256": "10cdeb45b7dcf3839c8b5aa9b2c2f27b9c4f49332dab921f1e2c49480aab98d1",
+  "results_sha256": "1d7e4fca564b61b3245f9020a0c9c9a767d39224dc59a3c94acb1f730935b0ea",
+  "split_sha256": "12bdf4e66048d4077c9b1f713e2da9688d347d8e2bfda206b69a2fef3c838b21",
+  "group_gate_pass": false,
+  "references": {
+    "incumbent": {
+      "group": "D3",
+      "candidate": {
+        "mean": 0.04566423142655018,
+        "median": 0.03946624974403053,
+        "p90": 0.06888160676513373,
+        "worst": 0.1143311931352434
+      },
+      "reference": {
+        "mean": 0.05126469981906264,
+        "median": 0.05080215649086639,
+        "p90": 0.06261833790295496,
+        "worst": 0.10429648467347002
+      },
+      "gates": {
+        "mean": true,
+        "p90": false,
+        "worst": true
+      },
+      "paired": {
+        "deltas": {
+          "building_0610/denver_1": 0.0065147147027796865,
+          "building_0610/minneapolis_5": -0.014266158143522244,
+          "building_0610/phoenix_7": -0.014468306022284758,
+          "building_0611/denver_1": 0.0064736308558247385,
+          "building_0611/minneapolis_5": -0.001211205962723172,
+          "building_0611/phoenix_7": -0.001357913800248467,
+          "building_0613/denver_1": 0.0018592564174401485,
+          "building_0613/minneapolis_5": -0.01558323377993552,
+          "building_0613/phoenix_7": -0.015357202866676675,
+          "building_0615/denver_1": 0.0020128252636124194,
+          "building_0615/minneapolis_5": -0.015283616650495546,
+          "building_0615/phoenix_7": -0.015442928906205848,
+          "building_0616/denver_1": 0.008285606633876341,
+          "building_0616/minneapolis_5": -0.014531378145811819,
+          "building_0616/phoenix_7": -0.01424506382431364,
+          "building_0617/denver_1": 0.00039916791334328183,
+          "building_0617/minneapolis_5": -0.015671224464504183,
+          "building_0617/phoenix_7": -0.01568118470205701,
+          "building_0720/denver_1": 0.008482982623853441,
+          "building_0720/minneapolis_5": -0.010718634805061786,
+          "building_0720/phoenix_7": -0.011327234114740271,
+          "building_0721/denver_1": -9.53029076674293e-05,
+          "building_0721/minneapolis_5": -0.0020187286579784885,
+          "building_0721/phoenix_7": -0.0019499107486997472,
+          "building_0722/denver_1": 0.010034708461773373,
+          "building_0722/minneapolis_5": -0.01328400998504612,
+          "building_0722/phoenix_7": -0.012816942183972231,
+          "building_0723/denver_1": 0.0034049203505160386,
+          "building_0723/minneapolis_5": -0.004966327896949577,
+          "building_0723/phoenix_7": -0.005205356429498632
+        },
+        "mean_delta": -0.005600468392512456,
+        "building_cluster_bootstrap_95": [
+          -0.007837712065956076,
+          -0.0032976049972337634
+        ]
+      },
+      "pass": false
+    },
+    "zone_p_only": {
+      "group": "D3",
+      "candidate": {
+        "mean": 0.04566423142655018,
+        "median": 0.03946624974403053,
+        "p90": 0.06888160676513373,
+        "worst": 0.1143311931352434
+      },
+      "reference": {
+        "mean": 0.05338166903085766,
+        "median": 0.051881157154956115,
+        "p90": 0.07069590156444909,
+        "worst": 0.11576953811925418
+      },
+      "gates": {
+        "mean": true,
+        "p90": true,
+        "worst": true
+      },
+      "paired": {
+        "deltas": {
+          "building_0610/denver_1": -0.0019636841679913364,
+          "building_0610/minneapolis_5": -0.014265084976852062,
+          "building_0610/phoenix_7": -0.014468306022284758,
+          "building_0611/denver_1": -3.7329328461052635e-05,
+          "building_0611/minneapolis_5": -0.0011995093266894963,
+          "building_0611/phoenix_7": -0.001352363825784332,
+          "building_0613/denver_1": -0.0031027953786178855,
+          "building_0613/minneapolis_5": -0.01557597242660072,
+          "building_0613/phoenix_7": -0.015357202866676675,
+          "building_0615/denver_1": -0.0025818476925981784,
+          "building_0615/minneapolis_5": -0.015278657475555603,
+          "building_0615/phoenix_7": -0.015442928906205848,
+          "building_0616/denver_1": -0.0005457243838531273,
+          "building_0616/minneapolis_5": -0.01452500016766236,
+          "building_0616/phoenix_7": -0.01424197125670585,
+          "building_0617/denver_1": -0.0033133634493171665,
+          "building_0617/minneapolis_5": -0.015673301694360896,
+          "building_0617/phoenix_7": -0.01568118470205701,
+          "building_0720/denver_1": -0.0004697904812316078,
+          "building_0720/minneapolis_5": -0.01070476910849505,
+          "building_0720/phoenix_7": -0.0113295701564112,
+          "building_0721/denver_1": -0.001399447160507928,
+          "building_0721/minneapolis_5": -0.0020187286579784885,
+          "building_0721/phoenix_7": -0.0019499107486997472,
+          "building_0722/denver_1": -0.0014383449840107837,
+          "building_0722/minneapolis_5": -0.013278920616578468,
+          "building_0722/phoenix_7": -0.012820761136787984,
+          "building_0723/denver_1": -0.0013450233203773018,
+          "building_0723/minneapolis_5": -0.0049562772803731225,
+          "building_0723/phoenix_7": -0.005205356429498632
+        },
+        "mean_delta": -0.00771743760430749,
+        "building_cluster_bootstrap_95": [
+          -0.009992880820953119,
+          -0.0052938040645728246
+        ]
+      },
+      "pass": true
+    }
+  },
+  "score_by_case": {
+    "incumbent": {
+      "building_0610/denver_1": 0.062123808960284854,
+      "building_0610/minneapolis_5": 0.06203408711711223,
+      "building_0610/phoenix_7": 0.06290603049042316,
+      "building_0611/denver_1": 0.05824612003564661,
+      "building_0611/minneapolis_5": 0.03346420444827487,
+      "building_0611/phoenix_7": 0.03364550320071442,
+      "building_0613/denver_1": 0.057344876894537974,
+      "building_0613/minneapolis_5": 0.060204007133749037,
+      "building_0613/phoenix_7": 0.06055706793270714,
+      "building_0615/denver_1": 0.0577289399055964,
+      "building_0615/minneapolis_5": 0.054653771042906224,
+      "building_0615/phoenix_7": 0.05500527400185622,
+      "building_0616/denver_1": 0.07566801531995596,
+      "building_0616/minneapolis_5": 0.04583004413306918,
+      "building_0616/phoenix_7": 0.046152159521568384,
+      "building_0617/denver_1": 0.038863273892636024,
+      "building_0617/minneapolis_5": 0.04690040579878598,
+      "building_0617/phoenix_7": 0.04695054193882655,
+      "building_0720/denver_1": 0.06258637205990293,
+      "building_0720/minneapolis_5": 0.03849358650010425,
+      "building_0720/phoenix_7": 0.03853310545170298,
+      "building_0721/denver_1": 0.023338693499090367,
+      "building_0721/minneapolis_5": 0.038183255064706274,
+      "building_0721/phoenix_7": 0.03827292914061418,
+      "building_0722/denver_1": 0.10429648467347002,
+      "building_0722/minneapolis_5": 0.05783964335175582,
+      "building_0722/phoenix_7": 0.05780266134985115,
+      "building_0723/denver_1": 0.04436355877105261,
+      "building_0723/minneapolis_5": 0.03795953387460919,
+      "building_0723/phoenix_7": 0.0379930390663679
+    },
+    "zone_p_only": {
+      "building_0610/denver_1": 0.07060220783105588,
+      "building_0610/minneapolis_5": 0.06203301395044205,
+      "building_0610/phoenix_7": 0.06290603049042316,
+      "building_0611/denver_1": 0.0647570802199324,
+      "building_0611/minneapolis_5": 0.0334525078122412,
+      "building_0611/phoenix_7": 0.03363995322625028,
+      "building_0613/denver_1": 0.06230692869059601,
+      "building_0613/minneapolis_5": 0.060196745780414236,
+      "building_0613/phoenix_7": 0.06055706793270714,
+      "building_0615/denver_1": 0.062323612861807,
+      "building_0615/minneapolis_5": 0.05464881186796628,
+      "building_0615/phoenix_7": 0.05500527400185622,
+      "building_0616/denver_1": 0.08449934633768542,
+      "building_0616/minneapolis_5": 0.04582366615491972,
+      "building_0616/phoenix_7": 0.046149066953960594,
+      "building_0617/denver_1": 0.04257580525529647,
+      "building_0617/minneapolis_5": 0.046902483028642694,
+      "building_0617/phoenix_7": 0.04695054193882655,
+      "building_0720/denver_1": 0.07153914516498798,
+      "building_0720/minneapolis_5": 0.038479720803537516,
+      "building_0720/phoenix_7": 0.03853544149337391,
+      "building_0721/denver_1": 0.024642837751930866,
+      "building_0721/minneapolis_5": 0.038183255064706274,
+      "building_0721/phoenix_7": 0.03827292914061418,
+      "building_0722/denver_1": 0.11576953811925418,
+      "building_0722/minneapolis_5": 0.05783455398328817,
+      "building_0722/phoenix_7": 0.057806480302666906,
+      "building_0723/denver_1": 0.04911350244194595,
+      "building_0723/minneapolis_5": 0.03794948325803273,
+      "building_0723/phoenix_7": 0.0379930390663679
+    },
+    "zone_pi_antiwindup": {
+      "building_0610/denver_1": 0.06863852366306454,
+      "building_0610/minneapolis_5": 0.04776792897358999,
+      "building_0610/phoenix_7": 0.048437724468138404,
+      "building_0611/denver_1": 0.06471975089147135,
+      "building_0611/minneapolis_5": 0.0322529984855517,
+      "building_0611/phoenix_7": 0.03228758940046595,
+      "building_0613/denver_1": 0.05920413331197812,
+      "building_0613/minneapolis_5": 0.044620773353813516,
+      "building_0613/phoenix_7": 0.045199865066030465,
+      "building_0615/denver_1": 0.05974176516920882,
+      "building_0615/minneapolis_5": 0.03937015439241068,
+      "building_0615/phoenix_7": 0.039562345095650375,
+      "building_0616/denver_1": 0.0839536219538323,
+      "building_0616/minneapolis_5": 0.03129866598725736,
+      "building_0616/phoenix_7": 0.03190709569725474,
+      "building_0617/denver_1": 0.039262441805979306,
+      "building_0617/minneapolis_5": 0.0312291813342818,
+      "building_0617/phoenix_7": 0.03126935723676954,
+      "building_0720/denver_1": 0.07106935468375637,
+      "building_0720/minneapolis_5": 0.027774951695042467,
+      "building_0720/phoenix_7": 0.027205871336962707,
+      "building_0721/denver_1": 0.023243390591422938,
+      "building_0721/minneapolis_5": 0.036164526406727786,
+      "building_0721/phoenix_7": 0.03632301839191443,
+      "building_0722/denver_1": 0.1143311931352434,
+      "building_0722/minneapolis_5": 0.0445556333667097,
+      "building_0722/phoenix_7": 0.04498571916587892,
+      "building_0723/denver_1": 0.04776847912156865,
+      "building_0723/minneapolis_5": 0.03299320597765961,
+      "building_0723/phoenix_7": 0.032787682636869264
+    }
+  },
+  "components_by_case": {
+    "incumbent": {
+      "building_0610/denver_1": {
+        "comfort": 0.03772633713828529,
+        "energy_cost": 0.00950946898408869,
+        "carbon": 0.014888002809693508,
+        "short_reversals_per_1000_ahu_steps": 68.99801587301587
+      },
+      "building_0610/minneapolis_5": {
+        "comfort": 0.04355975729849888,
+        "energy_cost": 0.01498993730103528,
+        "carbon": 0.0034843925355281264,
+        "short_reversals_per_1000_ahu_steps": 1.2731481481481481
+      },
+      "building_0610/phoenix_7": {
+        "comfort": 0.04456851947095452,
+        "energy_cost": 0.014830094743498463,
+        "carbon": 0.003507416284879852,
+        "short_reversals_per_1000_ahu_steps": 1.4054232804232805
+      },
+      "building_0611/denver_1": {
+        "comfort": 0.02340305477600648,
+        "energy_cost": 0.013179974713504669,
+        "carbon": 0.021663090554915793,
+        "short_reversals_per_1000_ahu_steps": 140.1298868312757
+      },
+      "building_0611/minneapolis_5": {
+        "comfort": 0.02293990241344242,
+        "energy_cost": 0.008510781291007624,
+        "carbon": 0.0020135207391068534,
+        "short_reversals_per_1000_ahu_steps": 101.50462962962963
+      },
+      "building_0611/phoenix_7": {
+        "comfort": 0.022954983829274876,
+        "energy_cost": 0.00862440095902978,
+        "carbon": 0.0020661183930586603,
+        "short_reversals_per_1000_ahu_steps": 104.79681069958848
+      },
+      "building_0613/denver_1": {
+        "comfort": 0.03102701679145689,
+        "energy_cost": 0.009756161183838602,
+        "carbon": 0.01656169892555058,
+        "short_reversals_per_1000_ahu_steps": 112.03703703703704
+      },
+      "building_0613/minneapolis_5": {
+        "comfort": 0.037604673137280366,
+        "energy_cost": 0.01832575641166504,
+        "carbon": 0.004273577576301183,
+        "short_reversals_per_1000_ahu_steps": 1.0802469135802468
+      },
+      "building_0613/phoenix_7": {
+        "comfort": 0.03794845521699042,
+        "energy_cost": 0.018271903558311434,
+        "carbon": 0.004336709202605696,
+        "short_reversals_per_1000_ahu_steps": 2.3919753086419755
+      },
+      "building_0615/denver_1": {
+        "comfort": 0.031346072956027156,
+        "energy_cost": 0.010221242902416971,
+        "carbon": 0.01616162405709592,
+        "short_reversals_per_1000_ahu_steps": 87.96296296296296
+      },
+      "building_0615/minneapolis_5": {
+        "comfort": 0.03809010557916432,
+        "energy_cost": 0.013437144372270645,
+        "carbon": 0.0031265210509380486,
+        "short_reversals_per_1000_ahu_steps": 4.305555555555555
+      },
+      "building_0615/phoenix_7": {
+        "comfort": 0.03855095196664075,
+        "energy_cost": 0.013303515425661857,
+        "carbon": 0.00315080654401072,
+        "short_reversals_per_1000_ahu_steps": 10.092592592592593
+      },
+      "building_0616/denver_1": {
+        "comfort": 0.029606339198637414,
+        "energy_cost": 0.017298329654720335,
+        "carbon": 0.028763346445524873,
+        "short_reversals_per_1000_ahu_steps": 122.28835978835978
+      },
+      "building_0616/minneapolis_5": {
+        "comfort": 0.029955723354966417,
+        "energy_cost": 0.01284045824780995,
+        "carbon": 0.0030338625129815214,
+        "short_reversals_per_1000_ahu_steps": 24.66931216931217
+      },
+      "building_0616/phoenix_7": {
+        "comfort": 0.03018148168059674,
+        "energy_cost": 0.012899346583920567,
+        "carbon": 0.003071331257670796,
+        "short_reversals_per_1000_ahu_steps": 29.1005291005291
+      },
+      "building_0617/denver_1": {
+        "comfort": 0.024191449731847062,
+        "energy_cost": 0.005722198249993232,
+        "carbon": 0.008949625941672064,
+        "short_reversals_per_1000_ahu_steps": 108.61625514403292
+      },
+      "building_0617/minneapolis_5": {
+        "comfort": 0.0315792422490065,
+        "energy_cost": 0.012428041240722328,
+        "carbon": 0.002893122326109076,
+        "short_reversals_per_1000_ahu_steps": 43.016975308641975
+      },
+      "building_0617/phoenix_7": {
+        "comfort": 0.03168162604586945,
+        "energy_cost": 0.012341780055246545,
+        "carbon": 0.002927135870633248,
+        "short_reversals_per_1000_ahu_steps": 48.45679012345679
+      },
+      "building_0720/denver_1": {
+        "comfort": 0.027170003765172118,
+        "energy_cost": 0.01324190328513177,
+        "carbon": 0.0221744650040561,
+        "short_reversals_per_1000_ahu_steps": 129.77109053497944
+      },
+      "building_0720/minneapolis_5": {
+        "comfort": 0.026618843944872624,
+        "energy_cost": 0.009612035533338852,
+        "carbon": 0.0022627070373461376,
+        "short_reversals_per_1000_ahu_steps": 48.81687242798354
+      },
+      "building_0720/phoenix_7": {
+        "comfort": 0.02669248905233366,
+        "energy_cost": 0.009565604881300647,
+        "carbon": 0.0022750114709096446,
+        "short_reversals_per_1000_ahu_steps": 53.94804526748971
+      },
+      "building_0721/denver_1": {
+        "comfort": 0.018016296670118916,
+        "energy_cost": 0.0025214735315581428,
+        "carbon": 0.002800923313713518,
+        "short_reversals_per_1000_ahu_steps": 113.51996527777777
+      },
+      "building_0721/minneapolis_5": {
+        "comfort": 0.026271397489215104,
+        "energy_cost": 0.009667177232920073,
+        "carbon": 0.002244680360671257,
+        "short_reversals_per_1000_ahu_steps": 126.73611111111111
+      },
+      "building_0721/phoenix_7": {
+        "comfort": 0.026585661451810867,
+        "energy_cost": 0.009449497252681434,
+        "carbon": 0.0022377704684330034,
+        "short_reversals_per_1000_ahu_steps": 126.22251157407408
+      },
+      "building_0722/denver_1": {
+        "comfort": 0.038275066512028895,
+        "energy_cost": 0.02472788504404889,
+        "carbon": 0.041293533128960176,
+        "short_reversals_per_1000_ahu_steps": 111.54513888888889
+      },
+      "building_0722/minneapolis_5": {
+        "comfort": 0.03734599136760355,
+        "energy_cost": 0.01658795911585769,
+        "carbon": 0.003905692859406608,
+        "short_reversals_per_1000_ahu_steps": 2.8645833333333335
+      },
+      "building_0722/phoenix_7": {
+        "comfort": 0.03719207576734738,
+        "energy_cost": 0.016661558070723424,
+        "carbon": 0.003949027421975997,
+        "short_reversals_per_1000_ahu_steps": 4.600694444444445
+      },
+      "building_0723/denver_1": {
+        "comfort": 0.023174514911814992,
+        "energy_cost": 0.007910208775092879,
+        "carbon": 0.013278835079797184,
+        "short_reversals_per_1000_ahu_steps": 99.66931216931216
+      },
+      "building_0723/minneapolis_5": {
+        "comfort": 0.026180946444381133,
+        "energy_cost": 0.009549085313745213,
+        "carbon": 0.0022295020982084713,
+        "short_reversals_per_1000_ahu_steps": 58.91203703703704
+      },
+      "building_0723/phoenix_7": {
+        "comfort": 0.026368326213818766,
+        "energy_cost": 0.009396073288844387,
+        "carbon": 0.0022286395540691553,
+        "short_reversals_per_1000_ahu_steps": 65.75727513227513
+      }
+    },
+    "zone_p_only": {
+      "building_0610/denver_1": {
+        "comfort": 0.04047201468777428,
+        "energy_cost": 0.0121572404164504,
+        "carbon": 0.017972952727865827,
+        "short_reversals_per_1000_ahu_steps": 38.4755291005291
+      },
+      "building_0610/minneapolis_5": {
+        "comfort": 0.043560102452304114,
+        "energy_cost": 0.014989173420649928,
+        "carbon": 0.003483738096009869,
+        "short_reversals_per_1000_ahu_steps": 1.2235449735449735
+      },
+      "building_0610/phoenix_7": {
+        "comfort": 0.04456851947095452,
+        "energy_cost": 0.014830094743498463,
+        "carbon": 0.003507416284879852,
+        "short_reversals_per_1000_ahu_steps": 1.4054232804232805
+      },
+      "building_0611/denver_1": {
+        "comfort": 0.0238227559095766,
+        "energy_cost": 0.01588139334469209,
+        "carbon": 0.02505293096349196,
+        "short_reversals_per_1000_ahu_steps": 123.8425925925926
+      },
+      "building_0611/minneapolis_5": {
+        "comfort": 0.02293505623309304,
+        "energy_cost": 0.008506757818200237,
+        "carbon": 0.0020106937464975595,
+        "short_reversals_per_1000_ahu_steps": 101.54963991769547
+      },
+      "building_0611/phoenix_7": {
+        "comfort": 0.022953341861268402,
+        "energy_cost": 0.008622442741931172,
+        "carbon": 0.002064168618264788,
+        "short_reversals_per_1000_ahu_steps": 104.80324074074075
+      },
+      "building_0613/denver_1": {
+        "comfort": 0.031759758496635995,
+        "energy_cost": 0.011496314002204735,
+        "carbon": 0.019050856189830184,
+        "short_reversals_per_1000_ahu_steps": 89.96913580246914
+      },
+      "building_0613/minneapolis_5": {
+        "comfort": 0.03759988593127976,
+        "energy_cost": 0.018324498562634225,
+        "carbon": 0.00427236125933649,
+        "short_reversals_per_1000_ahu_steps": 1.0030864197530864
+      },
+      "building_0613/phoenix_7": {
+        "comfort": 0.03794845521699042,
+        "energy_cost": 0.018271903558311434,
+        "carbon": 0.004336709202605696,
+        "short_reversals_per_1000_ahu_steps": 2.3919753086419755
+      },
+      "building_0615/denver_1": {
+        "comfort": 0.03226543424385859,
+        "energy_cost": 0.011843107757140725,
+        "carbon": 0.018215070883135454,
+        "short_reversals_per_1000_ahu_steps": 61.13425925925926
+      },
+      "building_0615/minneapolis_5": {
+        "comfort": 0.03808646727605568,
+        "energy_cost": 0.013436427741405054,
+        "carbon": 0.0031259167980530727,
+        "short_reversals_per_1000_ahu_steps": 4.2592592592592595
+      },
+      "building_0615/phoenix_7": {
+        "comfort": 0.03855095196664075,
+        "energy_cost": 0.013303515425661857,
+        "carbon": 0.00315080654401072,
+        "short_reversals_per_1000_ahu_steps": 10.092592592592593
+      },
+      "building_0616/denver_1": {
+        "comfort": 0.030871053217690337,
+        "energy_cost": 0.020677744070858522,
+        "carbon": 0.03295054903281232,
+        "short_reversals_per_1000_ahu_steps": 90.34391534391534
+      },
+      "building_0616/minneapolis_5": {
+        "comfort": 0.029958084445768484,
+        "energy_cost": 0.012836069376665352,
+        "carbon": 0.003029512340423842,
+        "short_reversals_per_1000_ahu_steps": 24.68584656084656
+      },
+      "building_0616/phoenix_7": {
+        "comfort": 0.030179444223144353,
+        "energy_cost": 0.012898667387356934,
+        "carbon": 0.003070955331820558,
+        "short_reversals_per_1000_ahu_steps": 29.11706349206349
+      },
+      "building_0617/denver_1": {
+        "comfort": 0.024583009088075616,
+        "energy_cost": 0.007115910967690138,
+        "carbon": 0.010876885206231337,
+        "short_reversals_per_1000_ahu_steps": 94.26440329218107
+      },
+      "building_0617/minneapolis_5": {
+        "comfort": 0.031582410835479906,
+        "energy_cost": 0.012427512094490386,
+        "carbon": 0.0028925600784209904,
+        "short_reversals_per_1000_ahu_steps": 43.00411522633745
+      },
+      "building_0617/phoenix_7": {
+        "comfort": 0.03168162604586945,
+        "energy_cost": 0.012341780055246545,
+        "carbon": 0.002927135870633248,
+        "short_reversals_per_1000_ahu_steps": 48.45679012345679
+      },
+      "building_0720/denver_1": {
+        "comfort": 0.02931097536807,
+        "energy_cost": 0.016356939440953552,
+        "carbon": 0.02587123040118404,
+        "short_reversals_per_1000_ahu_steps": 110.10802469135803
+      },
+      "building_0720/minneapolis_5": {
+        "comfort": 0.026610995054684786,
+        "energy_cost": 0.00960882680542051,
+        "carbon": 0.0022598989773023365,
+        "short_reversals_per_1000_ahu_steps": 49.17695473251029
+      },
+      "building_0720/phoenix_7": {
+        "comfort": 0.02669849228391993,
+        "energy_cost": 0.009563664238107568,
+        "carbon": 0.002273284933574847,
+        "short_reversals_per_1000_ahu_steps": 53.94804526748971
+      },
+      "building_0721/denver_1": {
+        "comfort": 0.018284356535295955,
+        "energy_cost": 0.0029356745649187764,
+        "carbon": 0.0034228066699392495,
+        "short_reversals_per_1000_ahu_steps": 110.79282407407408
+      },
+      "building_0721/minneapolis_5": {
+        "comfort": 0.026271397489215104,
+        "energy_cost": 0.009667177232920073,
+        "carbon": 0.002244680360671257,
+        "short_reversals_per_1000_ahu_steps": 126.73611111111111
+      },
+      "building_0721/phoenix_7": {
+        "comfort": 0.026585661451810867,
+        "energy_cost": 0.009449497252681434,
+        "carbon": 0.0022377704684330034,
+        "short_reversals_per_1000_ahu_steps": 126.22251157407408
+      },
+      "building_0722/denver_1": {
+        "comfort": 0.040948264688583244,
+        "energy_cost": 0.028786656938090918,
+        "carbon": 0.04603461644401132,
+        "short_reversals_per_1000_ahu_steps": 61.48726851851852
+      },
+      "building_0722/minneapolis_5": {
+        "comfort": 0.037349781649342426,
+        "energy_cost": 0.016583529343221458,
+        "carbon": 0.0039012430103800267,
+        "short_reversals_per_1000_ahu_steps": 2.9224537037037037
+      },
+      "building_0722/phoenix_7": {
+        "comfort": 0.03719663636086302,
+        "energy_cost": 0.01666128591970804,
+        "carbon": 0.003948557945399006,
+        "short_reversals_per_1000_ahu_steps": 4.600694444444445
+      },
+      "building_0723/denver_1": {
+        "comfort": 0.024313651823164643,
+        "energy_cost": 0.009442095228533719,
+        "carbon": 0.015357755388607714,
+        "short_reversals_per_1000_ahu_steps": 83.79629629629629
+      },
+      "building_0723/minneapolis_5": {
+        "comfort": 0.026172207855108556,
+        "energy_cost": 0.009548376210999276,
+        "carbon": 0.0022288992197600577,
+        "short_reversals_per_1000_ahu_steps": 58.7962962962963
+      },
+      "building_0723/phoenix_7": {
+        "comfort": 0.026368326213818766,
+        "energy_cost": 0.009396073288844387,
+        "carbon": 0.0022286395540691553,
+        "short_reversals_per_1000_ahu_steps": 65.75727513227513
+      }
+    },
+    "zone_pi_antiwindup": {
+      "building_0610/denver_1": {
+        "comfort": 0.03690533699308515,
+        "energy_cost": 0.01270487961188438,
+        "carbon": 0.01902830707293072,
+        "short_reversals_per_1000_ahu_steps": 51.3723544973545
+      },
+      "building_0610/minneapolis_5": {
+        "comfort": 0.030081825184645115,
+        "energy_cost": 0.014345382781615358,
+        "carbon": 0.003340720993656945,
+        "short_reversals_per_1000_ahu_steps": 4.894179894179894
+      },
+      "building_0610/phoenix_7": {
+        "comfort": 0.030868955041514705,
+        "energy_cost": 0.014203761665172347,
+        "carbon": 0.0033650077305605918,
+        "short_reversals_per_1000_ahu_steps": 5.654761904761905
+      },
+      "building_0611/denver_1": {
+        "comfort": 0.02290419183852565,
+        "energy_cost": 0.016136186305495223,
+        "carbon": 0.02567937270736071,
+        "short_reversals_per_1000_ahu_steps": 141.01723251028807
+      },
+      "building_0611/minneapolis_5": {
+        "comfort": 0.02134216478422685,
+        "energy_cost": 0.008823589060354109,
+        "carbon": 0.0020872446370895064,
+        "short_reversals_per_1000_ahu_steps": 165.3099279835391
+      },
+      "building_0611/phoenix_7": {
+        "comfort": 0.021263090855031298,
+        "energy_cost": 0.008892798991450988,
+        "carbon": 0.0021316995572062034,
+        "short_reversals_per_1000_ahu_steps": 167.79835390946502
+      },
+      "building_0613/denver_1": {
+        "comfort": 0.028372771014494192,
+        "energy_cost": 0.01139400901834624,
+        "carbon": 0.019437353310360644,
+        "short_reversals_per_1000_ahu_steps": 94.9074074074074
+      },
+      "building_0613/minneapolis_5": {
+        "comfort": 0.02335553656384743,
+        "energy_cost": 0.01723991372063488,
+        "carbon": 0.004025323088873038,
+        "short_reversals_per_1000_ahu_steps": 7.098765432098766
+      },
+      "building_0613/phoenix_7": {
+        "comfort": 0.023905156891366155,
+        "energy_cost": 0.01720587023062632,
+        "carbon": 0.004088837949695382,
+        "short_reversals_per_1000_ahu_steps": 8.641975308641975
+      },
+      "building_0615/denver_1": {
+        "comfort": 0.029033335815442516,
+        "energy_cost": 0.011948704672982717,
+        "carbon": 0.018759724676458773,
+        "short_reversals_per_1000_ahu_steps": 73.49537037037037
+      },
+      "building_0615/minneapolis_5": {
+        "comfort": 0.023613316759765437,
+        "energy_cost": 0.012778857151289649,
+        "carbon": 0.0029779804831329146,
+        "short_reversals_per_1000_ahu_steps": 12.98611111111111
+      },
+      "building_0615/phoenix_7": {
+        "comfort": 0.023908362122537153,
+        "energy_cost": 0.012652184299676838,
+        "carbon": 0.003001798652201581,
+        "short_reversals_per_1000_ahu_steps": 19.46759259259259
+      },
+      "building_0616/denver_1": {
+        "comfort": 0.029059033856804792,
+        "energy_cost": 0.020998559675218634,
+        "carbon": 0.03389602851132504,
+        "short_reversals_per_1000_ahu_steps": 99.85119047619048
+      },
+      "building_0616/minneapolis_5": {
+        "comfort": 0.01639678382858013,
+        "energy_cost": 0.012051195061019834,
+        "carbon": 0.0028506871291450286,
+        "short_reversals_per_1000_ahu_steps": 35.33399470899471
+      },
+      "building_0616/phoenix_7": {
+        "comfort": 0.016801443840118332,
+        "energy_cost": 0.012193289917866263,
+        "carbon": 0.002912361954251655,
+        "short_reversals_per_1000_ahu_steps": 38.45899470899471
+      },
+      "building_0617/denver_1": {
+        "comfort": 0.021598387569861693,
+        "energy_cost": 0.006842449609658043,
+        "carbon": 0.010821604609403006,
+        "short_reversals_per_1000_ahu_steps": 113.15586419753086
+      },
+      "building_0617/minneapolis_5": {
+        "comfort": 0.01702873674273077,
+        "energy_cost": 0.011517976592808989,
+        "carbon": 0.0026824680089656025,
+        "short_reversals_per_1000_ahu_steps": 57.20164609053498
+      },
+      "building_0617/phoenix_7": {
+        "comfort": 0.017120628402400244,
+        "energy_cost": 0.011434853120426136,
+        "carbon": 0.0027138757214092697,
+        "short_reversals_per_1000_ahu_steps": 59.50360082304527
+      },
+      "building_0720/denver_1": {
+        "comfort": 0.02817725217231782,
+        "energy_cost": 0.01649015038397044,
+        "carbon": 0.02640195211732808,
+        "short_reversals_per_1000_ahu_steps": 121.28343621399176
+      },
+      "building_0720/minneapolis_5": {
+        "comfort": 0.016319320852312053,
+        "energy_cost": 0.009270283145184187,
+        "carbon": 0.0021853476890433083,
+        "short_reversals_per_1000_ahu_steps": 75.21862139917695
+      },
+      "building_0720/phoenix_7": {
+        "comfort": 0.015798299809555626,
+        "energy_cost": 0.009212611864429681,
+        "carbon": 0.002194959631368184,
+        "short_reversals_per_1000_ahu_steps": 77.75205761316873
+      },
+      "building_0721/denver_1": {
+        "comfort": 0.016971223163095097,
+        "energy_cost": 0.0028573618843193817,
+        "carbon": 0.003414805539704781,
+        "short_reversals_per_1000_ahu_steps": 121.20225694444444
+      },
+      "building_0721/minneapolis_5": {
+        "comfort": 0.023708020199961637,
+        "energy_cost": 0.010108492351812465,
+        "carbon": 0.0023480138312040964,
+        "short_reversals_per_1000_ahu_steps": 187.6953125
+      },
+      "building_0721/phoenix_7": {
+        "comfort": 0.024110215826804053,
+        "energy_cost": 0.009873846893209191,
+        "carbon": 0.0023389557210910226,
+        "short_reversals_per_1000_ahu_steps": 188.57783564814815
+      },
+      "building_0722/denver_1": {
+        "comfort": 0.03753279612009162,
+        "energy_cost": 0.029194233346998874,
+        "carbon": 0.04760416368671435,
+        "short_reversals_per_1000_ahu_steps": 76.1863425925926
+      },
+      "building_0722/minneapolis_5": {
+        "comfort": 0.024880421081325037,
+        "energy_cost": 0.015920254689884353,
+        "carbon": 0.0037549576122437936,
+        "short_reversals_per_1000_ahu_steps": 10.734953703703704
+      },
+      "building_0722/phoenix_7": {
+        "comfort": 0.02510841913029758,
+        "energy_cost": 0.016061701269050033,
+        "carbon": 0.0038155987565729717,
+        "short_reversals_per_1000_ahu_steps": 15.277777777777779
+      },
+      "building_0723/denver_1": {
+        "comfort": 0.022341985715118223,
+        "energy_cost": 0.009623137568494847,
+        "carbon": 0.015803355839502056,
+        "short_reversals_per_1000_ahu_steps": 92.80753968253968
+      },
+      "building_0723/minneapolis_5": {
+        "comfort": 0.020962318076647835,
+        "energy_cost": 0.009753305042932654,
+        "carbon": 0.002277582841165516,
+        "short_reversals_per_1000_ahu_steps": 122.12301587301587
+      },
+      "building_0723/phoenix_7": {
+        "comfort": 0.020969476781206645,
+        "energy_cost": 0.009551627482582413,
+        "carbon": 0.0022665783959596583,
+        "short_reversals_per_1000_ahu_steps": 123.2308201058201
+      }
+    }
+  },
+  "score_metrics": {
+    "incumbent": {
+      "mean": 0.05126469981906264,
+      "median": 0.05080215649086639,
+      "p90": 0.06261833790295496,
+      "worst": 0.10429648467347002
+    },
+    "zone_p_only": {
+      "mean": 0.05338166903085766,
+      "median": 0.051881157154956115,
+      "p90": 0.07069590156444909,
+      "worst": 0.11576953811925418
+    },
+    "zone_pi_antiwindup": {
+      "mean": 0.04566423142655018,
+      "median": 0.03946624974403053,
+      "p90": 0.06888160676513373,
+      "worst": 0.1143311931352434
+    }
+  },
+  "score_metrics_by_weather": {
+    "denver_1": {
+      "incumbent": {
+        "mean": 0.05845601440121737,
+        "median": 0.05798752997062151,
+        "p90": 0.07853086225530735,
+        "worst": 0.10429648467347002
+      },
+      "zone_p_only": {
+        "mean": 0.06481300046744921,
+        "median": 0.06354034654086971,
+        "p90": 0.08762636551584228,
+        "worst": 0.11576953811925418
+      },
+      "zone_pi_antiwindup": {
+        "mean": 0.06319326543275258,
+        "median": 0.06223075803034009,
+        "p90": 0.0869913790719734,
+        "worst": 0.1143311931352434
+      }
+    },
+    "minneapolis_5": {
+      "incumbent": {
+        "mean": 0.047556253846507315,
+        "median": 0.046365224965927584,
+        "p90": 0.06038701513208536,
+        "worst": 0.06203408711711223
+      },
+      "zone_p_only": {
+        "mean": 0.04755042417041909,
+        "median": 0.04636307459178121,
+        "p90": 0.06038037259741702,
+        "worst": 0.06203301395044205
+      },
+      "zone_pi_antiwindup": {
+        "mean": 0.03680280199730446,
+        "median": 0.0345788661921937,
+        "p90": 0.04493548891579116,
+        "worst": 0.04776792897358999
+      }
+    },
+    "phoenix_7": {
+      "incumbent": {
+        "mean": 0.04778183120946321,
+        "median": 0.04655135073019746,
+        "p90": 0.06079196418847874,
+        "worst": 0.06290603049042316
+      },
+      "zone_p_only": {
+        "mean": 0.04778158245470468,
+        "median": 0.046549804446393575,
+        "p90": 0.06079196418847874,
+        "worst": 0.06290603049042316
+      },
+      "zone_pi_antiwindup": {
+        "mean": 0.03699662684959347,
+        "median": 0.03455535051439185,
+        "p90": 0.045523651006241256,
+        "worst": 0.048437724468138404
+      }
+    }
+  },
+  "components_by_weather": {
+    "denver_1": {
+      "incumbent": {
+        "comfort": 0.02839361524513952,
+        "energy_cost": 0.011408884632439418,
+        "carbon": 0.018653514526097974,
+        "short_reversals_per_1000_ahu_steps": 109.45380245076426
+      },
+      "zone_p_only": {
+        "comfort": 0.029663127405872524,
+        "energy_cost": 0.013669307673153358,
+        "carbon": 0.02148056539071094,
+        "short_reversals_per_1000_ahu_steps": 86.42142489711935
+      },
+      "zone_pi_antiwindup": {
+        "comfort": 0.027289631425883677,
+        "energy_cost": 0.01381896720773688,
+        "carbon": 0.022084666807108817,
+        "short_reversals_per_1000_ahu_steps": 98.52789948927102
+      }
+    },
+    "minneapolis_5": {
+      "incumbent": {
+        "comfort": 0.03201465832784313,
+        "energy_cost": 0.01259483760603727,
+        "carbon": 0.002946757909659728,
+        "short_reversals_per_1000_ahu_steps": 41.317947163433274
+      },
+      "zone_p_only": {
+        "comfort": 0.03201263892223318,
+        "energy_cost": 0.012592834860660651,
+        "carbon": 0.00294495038868555,
+        "short_reversals_per_1000_ahu_steps": 41.33573082010582
+      },
+      "zone_pi_antiwindup": {
+        "comfort": 0.021768844407404227,
+        "energy_cost": 0.012180924959753647,
+        "carbon": 0.002853032631451975,
+        "short_reversals_per_1000_ahu_steps": 67.85965286963551
+      }
+    },
+    "phoenix_7": {
+      "incumbent": {
+        "comfort": 0.03227245706956374,
+        "energy_cost": 0.012534377481921854,
+        "carbon": 0.0029749966468246773,
+        "short_reversals_per_1000_ahu_steps": 44.677264752351554
+      },
+      "zone_p_only": {
+        "comfort": 0.03227314550952805,
+        "energy_cost": 0.012533892461134783,
+        "carbon": 0.0029745444753690874,
+        "short_reversals_per_1000_ahu_steps": 44.679561195620224
+      },
+      "zone_pi_antiwindup": {
+        "comfort": 0.02198540487008318,
+        "energy_cost": 0.01212825457344902,
+        "carbon": 0.002882967407031652,
+        "short_reversals_per_1000_ahu_steps": 70.43637703924162
+      }
+    }
+  },
+  "worst_cases": {
+    "incumbent": "building_0722/denver_1",
+    "zone_p_only": "building_0722/denver_1",
+    "zone_pi_antiwindup": "building_0722/denver_1"
+  }
+}

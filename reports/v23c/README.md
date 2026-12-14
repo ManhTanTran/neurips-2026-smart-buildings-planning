@@ -10,8 +10,10 @@ Mốc [v23c g01-02](../../docs/FLOW.md) có điểm public **0,00936**. Điểm 
 | Bản | Mã bài nộp | Trạng thái | Điểm public | Δ so với v23c |
 |---|---|---|---:|---:|
 | [A](https://www.kaggle.com/code/tantranmanh/v23c-a-dev14/versions/1) | 59854779 | PENDING | — | — |
-| [D1](https://www.kaggle.com/code/tantranmanh/v23c-d1-dev14/versions/1) | 59847507 | PENDING | — | — |
+| [D1](https://www.kaggle.com/code/tantranmanh/v23c-d1-dev14/versions/1) | 59847507 | COMPLETE | 0,00935 | -0,1068% |
 <!-- scores:end -->
+
+**D1** đạt 0,00935 trên Kaggle, thấp hơn 0,00001 (0,1068%) so với v23c theo điểm public hiển thị. Trên dev_14, D1 giảm 0,0660% so với cùng bản nền. Hai tập chấm khác nhau nên chỉ có thể kết luận mức thay đổi cùng chiều.
 
 [Danh sách bài nộp](https://www.kaggle.com/competitions/neurips-2026-smart-buildings/submissions) · [Dữ liệu đối chiếu](kaggle.csv) · [Notebook A](../../kaggle_submission/v23c/A.ipynb) · [Notebook D1](../../kaggle_submission/v23c/D1.ipynb)
 

@@ -1,0 +1,157 @@
+{
+  "split_sha256": "12bdf4e66048d4077c9b1f713e2da9688d347d8e2bfda206b69a2fef3c838b21",
+  "group": "D3",
+  "subset": "pairs",
+  "scenarios": {
+    "building_0610/denver_1": {
+      "config.gin": "3206660e1a25c46845f2b884c0e6051d2a0185e541f776be7d9ad1c7301ff25d",
+      "floor_plan.npy": "f48da85ba44570a833d8e0e04ed55862dfe78fd12a9e90c332d16e8be0140533",
+      "zone_map.npy": "fa0f10163e2d71b31792e64cee3913ce26efaec22371ba7f2abf83fc28e1ed30"
+    },
+    "building_0610/phoenix_7": {
+      "config.gin": "7a87a66a0cfbcf9978e2156979c61bf2839831bba69f9a62c0cdc242838db7d2",
+      "floor_plan.npy": "f48da85ba44570a833d8e0e04ed55862dfe78fd12a9e90c332d16e8be0140533",
+      "zone_map.npy": "fa0f10163e2d71b31792e64cee3913ce26efaec22371ba7f2abf83fc28e1ed30"
+    },
+    "building_0610/minneapolis_5": {
+      "config.gin": "00a901eb5eabc9ba8019cfd6fce9bd3500b8a48e8ecd78c8f73106488eb29a32",
+      "floor_plan.npy": "f48da85ba44570a833d8e0e04ed55862dfe78fd12a9e90c332d16e8be0140533",
+      "zone_map.npy": "fa0f10163e2d71b31792e64cee3913ce26efaec22371ba7f2abf83fc28e1ed30"
+    },
+    "building_0611/denver_1": {
+      "config.gin": "4c0217be70d45ca99a589ee42e7d656079463b551cb02fddd1d24b9036973c01",
+      "floor_plan.npy": "38c44ffdc7aeb85cfd3cef6e737d6d348d60f27850b0b10c0e25657590b7364d",
+      "zone_map.npy": "799fe9791128928036bb7f601b89dd02bde31d5686f34e6ff8167af187bdad59"
+    },
+    "building_0611/phoenix_7": {
+      "config.gin": "9bd85517ea49514671f1f76a856b80e1100f0cf8c9cf196fc110a623f4d06e2b",
+      "floor_plan.npy": "38c44ffdc7aeb85cfd3cef6e737d6d348d60f27850b0b10c0e25657590b7364d",
+      "zone_map.npy": "799fe9791128928036bb7f601b89dd02bde31d5686f34e6ff8167af187bdad59"
+    },
+    "building_0611/minneapolis_5": {
+      "config.gin": "22d27b4c14b1f1517886bf58d30a2b5a76f5b45c54823b0d3d2ad23753bb700f",
+      "floor_plan.npy": "38c44ffdc7aeb85cfd3cef6e737d6d348d60f27850b0b10c0e25657590b7364d",
+      "zone_map.npy": "799fe9791128928036bb7f601b89dd02bde31d5686f34e6ff8167af187bdad59"
+    },
+    "building_0720/denver_1": {
+      "config.gin": "4604dbf9ccbd4cf3363195e0ed0e6fd2d796b3220e306ed43aa9cd536a3d6f67",
+      "floor_plan.npy": "6157eb00a3fc89c1061eeb1f73e3e142de30658e1f243fb4a96b053c105024c2",
+      "zone_map.npy": "08a65ed53d693c1b6081b157af3c6a0ea215e4495336f0a80cc66416fd53de87"
+    },
+    "building_0720/phoenix_7": {
+      "config.gin": "34702c1c93466dd98c610160fcaf4bf32ac64ac7a84572e48e0bb0e26897106e",
+      "floor_plan.npy": "6157eb00a3fc89c1061eeb1f73e3e142de30658e1f243fb4a96b053c105024c2",
+      "zone_map.npy": "08a65ed53d693c1b6081b157af3c6a0ea215e4495336f0a80cc66416fd53de87"
+    },
+    "building_0720/minneapolis_5": {
+      "config.gin": "9f253efe3bab63dd643653ad89f9b8921796a565bf9de1c900990795790be4db",
+      "floor_plan.npy": "6157eb00a3fc89c1061eeb1f73e3e142de30658e1f243fb4a96b053c105024c2",
+      "zone_map.npy": "08a65ed53d693c1b6081b157af3c6a0ea215e4495336f0a80cc66416fd53de87"
+    },
+    "building_0613/denver_1": {
+      "config.gin": "693f1006c115b2828dd6f6a746a470b717ed789f0e8fd338a16b96c2664eb33b",
+      "floor_plan.npy": "4b414b29268bc9c8c9bafe0dbfaf6db52a4639c068ce59139d624f56e80895de",
+      "zone_map.npy": "a31c8717a0c2c07e2cef4f35b1211e39e7a978695298fa8219520cb1fae10cc1"
+    },
+    "building_0613/phoenix_7": {
+      "config.gin": "09f480f9c6dc078b427bd34356df8528f90c1b90b54c05246a0042c3f732f852",
+      "floor_plan.npy": "4b414b29268bc9c8c9bafe0dbfaf6db52a4639c068ce59139d624f56e80895de",
+      "zone_map.npy": "a31c8717a0c2c07e2cef4f35b1211e39e7a978695298fa8219520cb1fae10cc1"
+    },
+    "building_0613/minneapolis_5": {
+      "config.gin": "22a48012cae7f27231a42df169c28b93f360a462615cdc36d20b281a3460fe35",
+      "floor_plan.npy": "4b414b29268bc9c8c9bafe0dbfaf6db52a4639c068ce59139d624f56e80895de",
+      "zone_map.npy": "a31c8717a0c2c07e2cef4f35b1211e39e7a978695298fa8219520cb1fae10cc1"
+    },
+    "building_0721/denver_1": {
+      "config.gin": "91951d8518520f727cc153947684c6a464bc14f12d93c3cfe724b6d51903b755",
+      "floor_plan.npy": "cd871f7256f2eada8df972dd3390604f5efd273fe5ea0b76369f22d1f7deeeb4",
+      "zone_map.npy": "18358006e1ef10789a359571d4b0a39e99e7bb6846a1de0c74c4679254bef933"
+    },
+    "building_0721/phoenix_7": {
+      "config.gin": "cf835bf6ff902131f26926553d0856a8c68be1c1e1acc4a19a7966d1277bbe7d",
+      "floor_plan.npy": "cd871f7256f2eada8df972dd3390604f5efd273fe5ea0b76369f22d1f7deeeb4",
+      "zone_map.npy": "18358006e1ef10789a359571d4b0a39e99e7bb6846a1de0c74c4679254bef933"
+    },
+    "building_0721/minneapolis_5": {
+      "config.gin": "0256587a915577ae7159474f8ed933b15ad04affd2117086f48f78e109ecc628",
+      "floor_plan.npy": "cd871f7256f2eada8df972dd3390604f5efd273fe5ea0b76369f22d1f7deeeb4",
+      "zone_map.npy": "18358006e1ef10789a359571d4b0a39e99e7bb6846a1de0c74c4679254bef933"
+    },
+    "building_0615/denver_1": {
+      "config.gin": "5a067a2e87d21fd1e652219f588e4ae27b508262953045ca75bf46ddc52c162b",
+      "floor_plan.npy": "37703df9752b296bebe0fd22a6681ac0d45aca7c4c763892e719b7056bffedd2",
+      "zone_map.npy": "27130204a85f6970af0f87625da44f3a25b9fa619f1f13d2405246ffcae93d4c"
+    },
+    "building_0615/phoenix_7": {
+      "config.gin": "964982ff660b06559f6b3061501879fca0b24e7254871bdee9fe7c3615c0abdf",
+      "floor_plan.npy": "37703df9752b296bebe0fd22a6681ac0d45aca7c4c763892e719b7056bffedd2",
+      "zone_map.npy": "27130204a85f6970af0f87625da44f3a25b9fa619f1f13d2405246ffcae93d4c"
+    },
+    "building_0615/minneapolis_5": {
+      "config.gin": "10178d370f8cc0699b6a15bcb88b580014de00a372a6d7a3a7fd72fb7830ddbe",
+      "floor_plan.npy": "37703df9752b296bebe0fd22a6681ac0d45aca7c4c763892e719b7056bffedd2",
+      "zone_map.npy": "27130204a85f6970af0f87625da44f3a25b9fa619f1f13d2405246ffcae93d4c"
+    },
+    "building_0616/denver_1": {
+      "config.gin": "5f6eb4ed13c67ef921d9ef40b132f62e4a73eb154891c68cadbab8bc228631cc",
+      "floor_plan.npy": "90cb332fd0167b4f74f97bef7dd1fb0f91358efd1b5cb1846711f18f855b35c7",
+      "zone_map.npy": "144cd5f04972b426e931e07ff799ff9172fdf937586b60ed8193621a36ef60c6"
+    },
+    "building_0616/phoenix_7": {
+      "config.gin": "277f6df731c5e0e8df0b4c1c4dcac2da7d571c79d124965ce7eeae2e7aa26aaf",
+      "floor_plan.npy": "90cb332fd0167b4f74f97bef7dd1fb0f91358efd1b5cb1846711f18f855b35c7",
+      "zone_map.npy": "144cd5f04972b426e931e07ff799ff9172fdf937586b60ed8193621a36ef60c6"
+    },
+    "building_0616/minneapolis_5": {
+      "config.gin": "806a41628cef795d9ad47738913ed1d47d0ff0e80d01c6469eca32254e2bf682",
+      "floor_plan.npy": "90cb332fd0167b4f74f97bef7dd1fb0f91358efd1b5cb1846711f18f855b35c7",
+      "zone_map.npy": "144cd5f04972b426e931e07ff799ff9172fdf937586b60ed8193621a36ef60c6"
+    },
+    "building_0617/denver_1": {
+      "config.gin": "b2185d42ac8ada6dd3c6d6aa033c63ce36ca5aadfac3dabdf1ac3fe50b0dc17a",
+      "floor_plan.npy": "50e491255e26ff8063da573021cfe8a51b78f0e9a9abd48dcb1956c1e0704f55",
+      "zone_map.npy": "d898311ceb37805f278b0e83ead20c9e94e61620dd8670cf6fb68bf926b5a3f3"
+    },
+    "building_0617/phoenix_7": {
+      "config.gin": "79e8b6d0bfb6ca536a777b2b102e0d54a0ae69e5f4318d6bec7246dd22b139ce",
+      "floor_plan.npy": "50e491255e26ff8063da573021cfe8a51b78f0e9a9abd48dcb1956c1e0704f55",
+      "zone_map.npy": "d898311ceb37805f278b0e83ead20c9e94e61620dd8670cf6fb68bf926b5a3f3"
+    },
+    "building_0617/minneapolis_5": {
+      "config.gin": "5f5a6f09d0103beb8efbc9cecb355a89ee279182a619bc1198a7f4744d7291d8",
+      "floor_plan.npy": "50e491255e26ff8063da573021cfe8a51b78f0e9a9abd48dcb1956c1e0704f55",
+      "zone_map.npy": "d898311ceb37805f278b0e83ead20c9e94e61620dd8670cf6fb68bf926b5a3f3"
+    },
+    "building_0722/denver_1": {
+      "config.gin": "80f9e40f40fec1ca9340fb8fadcf04392ab938c69fd322deab3cc58909f7c968",
+      "floor_plan.npy": "8280503edcb4e4331f1e897e8ae4f3e313f6d6cacf36dbcb26f2f5dd55ae9ed8",
+      "zone_map.npy": "6156ec08e0c82e527fc194b6435dca199e1a1365d282b4068046a5b59235b7f9"
+    },
+    "building_0722/phoenix_7": {
+      "config.gin": "01875deff9d92a37c1427802e8c6c6d48c67e9aa488ef0647fe96d3d8e6fe3eb",
+      "floor_plan.npy": "8280503edcb4e4331f1e897e8ae4f3e313f6d6cacf36dbcb26f2f5dd55ae9ed8",
+      "zone_map.npy": "6156ec08e0c82e527fc194b6435dca199e1a1365d282b4068046a5b59235b7f9"
+    },
+    "building_0722/minneapolis_5": {
+      "config.gin": "15e606ddf6243c1763398058468fb7f6856d2fd45af48a66f94927425cf28efb",
+      "floor_plan.npy": "8280503edcb4e4331f1e897e8ae4f3e313f6d6cacf36dbcb26f2f5dd55ae9ed8",
+      "zone_map.npy": "6156ec08e0c82e527fc194b6435dca199e1a1365d282b4068046a5b59235b7f9"
+    },
+    "building_0723/denver_1": {
+      "config.gin": "ef653ea68a6877eb6f134613e740b13e14ef8df5e4828e152559f45830ab98f9",
+      "floor_plan.npy": "e3ebcf041b7aa964a32aa67335a5766d8208d1e3c30abc37c7ff4597392a3ef7",
+      "zone_map.npy": "478962feca85d62817d7ac46a81d7ccbfd7641bba34a0befa4999f24387849a4"
+    },
+    "building_0723/phoenix_7": {
+      "config.gin": "90f36d17d8d0c6de89ff846ec935ac1c0e40008ea704d4551be125cc91716194",
+      "floor_plan.npy": "e3ebcf041b7aa964a32aa67335a5766d8208d1e3c30abc37c7ff4597392a3ef7",
+      "zone_map.npy": "478962feca85d62817d7ac46a81d7ccbfd7641bba34a0befa4999f24387849a4"
+    },
+    "building_0723/minneapolis_5": {
+      "config.gin": "2a2341182e838392e523d08ed7b680ea582183618a0cd3e295050e616e6c2d46",
+      "floor_plan.npy": "e3ebcf041b7aa964a32aa67335a5766d8208d1e3c30abc37c7ff4597392a3ef7",
+      "zone_map.npy": "478962feca85d62817d7ac46a81d7ccbfd7641bba34a0befa4999f24387849a4"
+    }
+  }
+}

@@ -1,0 +1,190 @@
+{
+  "run_id": "hybrid-m4-grouped-holdout-v1",
+  "completed_at_utc": "2026-12-01T12:17:57+00:00",
+  "metric": "mean(abs(total_reward / 8640))",
+  "lower_is_better": true,
+  "steps_per_episode": 8640,
+  "episode_count": 54,
+  "validated_episode_count": 54,
+  "cohorts": {
+    "leave_building_group_out": {
+      "scenario_count": 6,
+      "scores": {
+        "hybrid_p4_default": 0.05663932782872238,
+        "hybrid_p5_selected": 0.05326507469410991,
+        "pid_water": 0.06986152613984084
+      },
+      "per_building": {
+        "hybrid_p4_default": {
+          "building_0501": 0.05524685452416454,
+          "building_0502": 0.05621002913073643,
+          "building_0504": 0.058461099831266156
+        },
+        "hybrid_p5_selected": {
+          "building_0501": 0.05138427729928663,
+          "building_0502": 0.05286581210909102,
+          "building_0504": 0.0555451346739521
+        },
+        "pid_water": {
+          "building_0501": 0.0837495370283835,
+          "building_0502": 0.06536512333674667,
+          "building_0504": 0.06046991805439235
+        }
+      },
+      "per_weather_strip": {
+        "hybrid_p4_default": {
+          "fairbanks_3": 0.06208404804030248,
+          "phoenix_2": 0.051194607617142285
+        },
+        "hybrid_p5_selected": {
+          "fairbanks_3": 0.05533312972572183,
+          "phoenix_2": 0.051197019662498004
+        },
+        "pid_water": {
+          "fairbanks_3": 0.10254668998255999,
+          "phoenix_2": 0.0371763622971217
+        }
+      }
+    },
+    "leave_weather_station_group_out": {
+      "scenario_count": 12,
+      "scores": {
+        "hybrid_p4_default": 0.05655744301872856,
+        "hybrid_p5_selected": 0.048442353643976276,
+        "pid_water": 0.06329479838790007
+      },
+      "per_building": {
+        "hybrid_p4_default": {
+          "building_train_1": 0.05307613829892072,
+          "building_train_2": 0.04495646704267781,
+          "building_train_4": 0.041971720759587036,
+          "building_train_5": 0.06525100154980926,
+          "building_train_7": 0.07780555481381292,
+          "building_train_8": 0.05628377564756359
+        },
+        "hybrid_p5_selected": {
+          "building_train_1": 0.042148400022835986,
+          "building_train_2": 0.0394451494051367,
+          "building_train_4": 0.03647365464882423,
+          "building_train_5": 0.05550674391875805,
+          "building_train_7": 0.06955828698002599,
+          "building_train_8": 0.04752188688827669
+        },
+        "pid_water": {
+          "building_train_1": 0.0559474971968841,
+          "building_train_2": 0.06109809791000766,
+          "building_train_4": 0.056540605575117364,
+          "building_train_5": 0.06595593952300824,
+          "building_train_7": 0.08337313908429143,
+          "building_train_8": 0.05685351103809168
+        }
+      },
+      "per_weather_strip": {
+        "hybrid_p4_default": {
+          "minneapolis_2": 0.08240006454276468,
+          "minneapolis_3": 0.030714821494692433
+        },
+        "hybrid_p5_selected": {
+          "minneapolis_2": 0.06771453089111142,
+          "minneapolis_3": 0.029170176396841132
+        },
+        "pid_water": {
+          "minneapolis_2": 0.08434658014016505,
+          "minneapolis_3": 0.042243016635635115
+        }
+      }
+    }
+  },
+  "m4_gate": {
+    "acceptance_rule": "P4 default score must be lower than pid_water in each of the two holdout cohorts.",
+    "checks_p4_beats_pid_water": {
+      "leave_building_group_out": true,
+      "leave_weather_station_group_out": true
+    },
+    "p4_relative_improvement_percent": {
+      "leave_building_group_out": 18.926294688512492,
+      "leave_weather_station_group_out": 10.644406081968782
+    },
+    "passed": true
+  },
+  "p5_vs_p4_secondary": {
+    "checks_p5_no_worse_than_p4": {
+      "leave_building_group_out": true,
+      "leave_weather_station_group_out": true
+    },
+    "p5_relative_improvement_vs_p4_percent": {
+      "leave_building_group_out": 5.957438521898117,
+      "leave_weather_station_group_out": 14.348402158253574
+    },
+    "improves_both_cohorts": true
+  },
+  "worst_scenarios": {
+    "hybrid_p4_default": [
+      {
+        "scenario": "building_train_7/minneapolis_2",
+        "score": 0.11215940223163738
+      },
+      {
+        "scenario": "building_train_5/minneapolis_2",
+        "score": 0.09728695646974672
+      },
+      {
+        "scenario": "building_train_8/minneapolis_2",
+        "score": 0.08245771705233909
+      },
+      {
+        "scenario": "building_train_1/minneapolis_2",
+        "score": 0.07900229210191793
+      },
+      {
+        "scenario": "building_0501/fairbanks_3",
+        "score": 0.07637066134060307
+      }
+    ],
+    "hybrid_p5_selected": [
+      {
+        "scenario": "building_train_7/minneapolis_2",
+        "score": 0.09895508438278032
+      },
+      {
+        "scenario": "building_train_5/minneapolis_2",
+        "score": 0.0788089072527378
+      },
+      {
+        "scenario": "building_0501/fairbanks_3",
+        "score": 0.06863827075478007
+      },
+      {
+        "scenario": "building_train_8/minneapolis_2",
+        "score": 0.06603391445072222
+      },
+      {
+        "scenario": "building_0504/phoenix_2",
+        "score": 0.06486660488602301
+      }
+    ],
+    "pid_water": [
+      {
+        "scenario": "building_0501/fairbanks_3",
+        "score": 0.13573300856467801
+      },
+      {
+        "scenario": "building_train_7/minneapolis_2",
+        "score": 0.11314609547162373
+      },
+      {
+        "scenario": "building_0502/fairbanks_3",
+        "score": 0.09403354370377125
+      },
+      {
+        "scenario": "building_train_5/minneapolis_2",
+        "score": 0.0900712700588917
+      },
+      {
+        "scenario": "building_train_2/minneapolis_2",
+        "score": 0.08066186932633762
+      }
+    ]
+  },
+  "prior_transfer_excluded": "building_0500/minneapolis_1"
+}

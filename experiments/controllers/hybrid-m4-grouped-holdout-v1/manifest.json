@@ -1,0 +1,191 @@
+{
+  "schema_version": 1,
+  "run_id": "hybrid-m4-grouped-holdout-v1",
+  "status": "complete",
+  "prepared_at_utc": "2026-12-01T02:38:52+00:00",
+  "protocol_sha256": "ea7427adb03565414385db55633b68b8a83174b5071a60f12562cfd0f298769a",
+  "starter_kit_commit": "1fb75606d12e016463fbc63de704967c5b2bf9d5",
+  "starter_kit_working_tree_porcelain": "?? smart_buildings/baselines/hybrid_policy.py\n?? smart_buildings/baselines/hybrid_policy_test.py\n?? smart_buildings/baselines/policy_features.py\n?? smart_buildings/baselines/policy_features_test.py\n?? smart_buildings/buildings/building_0500.yaml\n?? smart_buildings/training_scenarios/building_0500/",
+  "p4_config": {
+    "kp": 0.5,
+    "ki": 0.02,
+    "kd": 0.1,
+    "integral_limit": 10.0,
+    "zone_damper_full_k": 2.0,
+    "reheat_full_k": 2.0,
+    "water_reset_full_k": 4.0,
+    "aggregation": "mean",
+    "reheat_mode": "proportional",
+    "hysteresis_enabled": true,
+    "hysteresis_on_k": 0.25,
+    "hysteresis_off_k": 0.1,
+    "mode_switch_margin_k": 0.25,
+    "predictive_enabled": false,
+    "prediction_horizon_steps": 6
+  },
+  "p5_selected_trial_id": "trial-01-reheat_mode-binary",
+  "p5_config": {
+    "kp": 0.5,
+    "ki": 0.02,
+    "kd": 0.1,
+    "integral_limit": 10.0,
+    "zone_damper_full_k": 2.0,
+    "reheat_full_k": 2.0,
+    "water_reset_full_k": 4.0,
+    "aggregation": "mean",
+    "reheat_mode": "binary",
+    "hysteresis_enabled": true,
+    "hysteresis_on_k": 0.25,
+    "hysteresis_off_k": 0.1,
+    "mode_switch_margin_k": 0.25,
+    "predictive_enabled": false,
+    "prediction_horizon_steps": 6
+  },
+  "policies": [
+    {
+      "policy_id": "hybrid_p4_default",
+      "policy_key": "hybrid",
+      "config_source": "experiments/controllers/hybrid-p4-v1/manifest.json",
+      "config_key": "policy.config"
+    },
+    {
+      "policy_id": "hybrid_p5_selected",
+      "policy_key": "hybrid",
+      "config_source": "configs/controllers/hybrid-p5-v1-selected.yaml",
+      "config_key": "controller"
+    },
+    {
+      "policy_id": "pid_water",
+      "policy_key": "pid_water",
+      "config_source": "starter-kit/smart_buildings/baselines/pid_plus.py"
+    }
+  ],
+  "scenario_inventory": [
+    {
+      "cohort": "leave_building_group_out",
+      "scenario": "building_0501/fairbanks_3"
+    },
+    {
+      "cohort": "leave_building_group_out",
+      "scenario": "building_0501/phoenix_2"
+    },
+    {
+      "cohort": "leave_building_group_out",
+      "scenario": "building_0502/fairbanks_3"
+    },
+    {
+      "cohort": "leave_building_group_out",
+      "scenario": "building_0502/phoenix_2"
+    },
+    {
+      "cohort": "leave_building_group_out",
+      "scenario": "building_0504/fairbanks_3"
+    },
+    {
+      "cohort": "leave_building_group_out",
+      "scenario": "building_0504/phoenix_2"
+    },
+    {
+      "cohort": "leave_weather_station_group_out",
+      "scenario": "building_train_1/minneapolis_2"
+    },
+    {
+      "cohort": "leave_weather_station_group_out",
+      "scenario": "building_train_1/minneapolis_3"
+    },
+    {
+      "cohort": "leave_weather_station_group_out",
+      "scenario": "building_train_2/minneapolis_2"
+    },
+    {
+      "cohort": "leave_weather_station_group_out",
+      "scenario": "building_train_2/minneapolis_3"
+    },
+    {
+      "cohort": "leave_weather_station_group_out",
+      "scenario": "building_train_4/minneapolis_2"
+    },
+    {
+      "cohort": "leave_weather_station_group_out",
+      "scenario": "building_train_4/minneapolis_3"
+    },
+    {
+      "cohort": "leave_weather_station_group_out",
+      "scenario": "building_train_5/minneapolis_2"
+    },
+    {
+      "cohort": "leave_weather_station_group_out",
+      "scenario": "building_train_5/minneapolis_3"
+    },
+    {
+      "cohort": "leave_weather_station_group_out",
+      "scenario": "building_train_7/minneapolis_2"
+    },
+    {
+      "cohort": "leave_weather_station_group_out",
+      "scenario": "building_train_7/minneapolis_3"
+    },
+    {
+      "cohort": "leave_weather_station_group_out",
+      "scenario": "building_train_8/minneapolis_2"
+    },
+    {
+      "cohort": "leave_weather_station_group_out",
+      "scenario": "building_train_8/minneapolis_3"
+    }
+  ],
+  "scenario_config_sha256": {
+    "building_0501/fairbanks_3": "88ad1568255906ba443ed493a79e2b674f0e3e7915c82b3f60f80bf764c6fc34",
+    "building_0501/phoenix_2": "985b5be15f4cd6e0217c3dca2ebd4d81353f67d70e81584a1df7ef3f5752101a",
+    "building_0502/fairbanks_3": "343dc90e9023978ce763fc7c2f7304e5cef26db40f167001c827f362bd493b7a",
+    "building_0502/phoenix_2": "486cd4fcd744bf84b5503b1bfc442eb254e6ac03700bfa07df9c5b3d7214d474",
+    "building_0504/fairbanks_3": "6e63b98bbada9905faae16c1e13a89adae1921a842d814a4f221b7b637d41a20",
+    "building_0504/phoenix_2": "c0c931bbf06b452720a23b7fb398a37b6b2a37e870d3cc39c6e5863523564b9c",
+    "building_train_1/minneapolis_2": "d842ab007782697cab4e01ea62c9481d447e69b6de9fbf715c3600b0cee2d82f",
+    "building_train_1/minneapolis_3": "3f7471d63330c02c5e41fa9e3746738ff3060a762eced04d30fd733369b5404a",
+    "building_train_2/minneapolis_2": "461c452c57d44e895b8c874983e57eeb23fce0f892bc192740e6f3c1b2b2d5e3",
+    "building_train_2/minneapolis_3": "067139a8a2392a61e34cc614c3ba676f074d1abd2ad69677e6330102de6aaf64",
+    "building_train_4/minneapolis_2": "e6924b27dbf1de3ace9e1d4196c9a9bdea6529cff03e3cc108ba02f120f356a2",
+    "building_train_4/minneapolis_3": "109cbaacf59b52f11c18a301220d401584fb35b2225a73b0774cd04336c102c8",
+    "building_train_5/minneapolis_2": "5ba60f28d76dc1e8a4df546e87b35e59e9abfb8bde6a7b4a8abec8994f9466cd",
+    "building_train_5/minneapolis_3": "c244e84b6f936c152d419e4fdd82eddba2d90949a4848c30a86fc3ddd1823aa1",
+    "building_train_7/minneapolis_2": "db4170edab731eb428eff15288e7830adff725d6d4750050737ccef5458a49f2",
+    "building_train_7/minneapolis_3": "405629b4866fa4e3e4c14a1f6a3707c72912d05eb286c5ba4921ad1bd4241dde",
+    "building_train_8/minneapolis_2": "59b8e2c1ba384dedc5c3ad5df490d8340a48dc6937f959b0ec179d29160c7b95",
+    "building_train_8/minneapolis_3": "60d5903997e92451156b10428b63bdf844af78b1049d9ae829059c97c4e68b2d"
+  },
+  "generated_building_sha256": {
+    "building_0501.yaml": "788dd73c13d3fbe1ec45507409e15b294c6f07d9f913336c0bf28e04e562f01c",
+    "building_0502.yaml": "1dc5a7a622fa55332785ce0d968af49da3c02301ef88de27dbe7d4d6950d3e54",
+    "building_0504.yaml": "52e0696f492bf364751c5ee46e4e8ce012091016a0ef0819c7b6fb02c754bd78"
+  },
+  "source_sha256": {
+    "configs\\controllers\\hybrid-p5-v1-selected.yaml": "ed0e8b1cbe2de1bc166f91fbc377bf0fbbee6fe0480cd66a72b04668a9cfb010",
+    "configs\\m4-grouped-holdout-v1.yaml": "ea7427adb03565414385db55633b68b8a83174b5071a60f12562cfd0f298769a",
+    "experiments\\controllers\\hybrid-p4-v1\\manifest.json": "451c1c9cbedf0f987c4bfa1c5a942349a2a59d8ae39de765ca77ab32b79ae9ed",
+    "research\\baselines\\evaluate_hybrid.py": "24c4eae99459ed8c9cb9bb52921599a4d78a93e97523ad1fd8c62d3f1d24504c",
+    "research\\controllers\\run_hybrid.py": "2acb697f3d336fdb8c731d70e236788aa0e04669131105c476377b72131676ca",
+    "research\\controllers\\run_m4_grouped_holdout.py": "116cbdd2a9e25928351bd70d4014f81fe0647ff7f91c4edde13d9fcfbdd04a48",
+    "starter-kit\\smart_buildings\\baselines\\hybrid_policy.py": "d1b1791da2d17c6aaa1aadf94df12f8d8b0b5331277e7981d77ae49f194dd54f",
+    "starter-kit\\smart_buildings\\baselines\\pid.py": "0b938394e2afef0186775afb5dd8215369732fbe4af1f9829b8bc05a6166eeff",
+    "starter-kit\\smart_buildings\\baselines\\pid_plus.py": "327ae4b72867c77899aaabbec0308934cb7b174a9033f44fe3466dfec9642ed9",
+    "starter-kit\\smart_buildings\\evaluate.py": "a2f396b4531fee7e842a403344401f698e2e3cc6ec775d6c6d2194efd71a1c85",
+    "starter-kit\\smart_buildings\\run_floor_generator.py": "93bc1af16fb60e0dad2a7b2efc0502065ce6cca9bddab8852c2c3e638732f73f",
+    "starter-kit\\smart_buildings\\run_scenario_generator.py": "a9c6ab512bbd7cbf977b51d220e2bb03cd00072d3f749da2c536ad7277aa12f1",
+    "starter-kit\\smart_buildings\\smart_control\\utils\\scenario_generator.py": "db19359c50879156ff48761c0925460f01a1c42e1cc329d4ef401563dc96c128",
+    "starter-kit\\smart_buildings\\training_set.yaml": "2af1656ef29b062c52698e60afbd3baada1f26541840466153f32f8d706d8188",
+    "starter-kit\\smart_buildings\\weather\\csv\\fairbanks.csv": "6afb9c6c2aabc35734e9399982699c4aa6e2db9a509fd8a274014cff84ec9d46",
+    "starter-kit\\smart_buildings\\weather\\csv\\minneapolis.csv": "d9bcee725631054802e075dca472833f65980fa511814c00cf1c7d87412834e0",
+    "starter-kit\\smart_buildings\\weather\\csv\\phoenix.csv": "49823d1b405ee604cb84a3f158f8ef1d9e5b1107a27d7e2426a17f960ce36f79",
+    "starter-kit\\smart_buildings\\weather\\fairbanks_3.yaml": "b1f91e79e674849d1fa1fecec8f941c1fbeaee5348877e811c880aec78284faf",
+    "starter-kit\\smart_buildings\\weather\\minneapolis_2.yaml": "8224a38f619df36b80cfac7cf2b8dd272cd9b4c3d549a041752a3387ceefa505",
+    "starter-kit\\smart_buildings\\weather\\minneapolis_3.yaml": "0ca30611b87d8c2e049df8a1574ecc2c30e982f3d87b208ce3a47e1afb8f902e",
+    "starter-kit\\smart_buildings\\weather\\phoenix_2.yaml": "a4841d931b8902e0f98e180e2bbab652cfd32c7d4f57995176a159d30790968d"
+  },
+  "generated_gin_path_replacements": 540,
+  "steps_per_episode": 8640,
+  "run_started_at_utc": "2026-12-01T02:41:54+00:00",
+  "workers": 2,
+  "completed_at_utc": "2026-12-01T12:17:57+00:00",
+  "results_sha256": "a3869c9498d87d1999cff21aa56946967bb5f1ef99f23e6751db10f068808d28"
+}

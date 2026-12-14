@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "task": "R0.1",
+  "recorded_at_utc": "2026-12-02T03:08:49.0968710+00:00",
+  "status": "PASS",
+  "starter_kit": {
+    "path": "./starter-kit",
+    "remote": "https://github.com/smart-buildings-2026/starter-kit.git",
+    "commit": "1fb75606d12e016463fbc63de704967c5b2bf9d5",
+    "branch": "codex/local-dev",
+    "tracked_files_match_head": true,
+    "status_porcelain": [
+      "?? smart_buildings/baselines/hybrid_policy.py",
+      "?? smart_buildings/baselines/hybrid_policy_test.py",
+      "?? smart_buildings/baselines/policy_features.py",
+      "?? smart_buildings/baselines/policy_features_test.py",
+      "?? smart_buildings/buildings/building_0500.yaml",
+      "?? smart_buildings/training_scenarios/building_0500/"
+    ],
+    "uv_lock_sha256": "890e43495d82b0b6cc3495f8b96f54473c1dc9a2e3940b9a458f7259f2733b07",
+    "overlay_files": {
+      "policy_features.py": {
+        "starter_sha256": "ab4b32213c735f4a16905376108ff1be1a9d61bff144d06644afe4354cca7060",
+        "project_sha256": "64e7a81e41d832900ba54104037c43d58722e51115311f766468085ae5952d68",
+        "equal_ignoring_cr_at_eol": true
+      },
+      "hybrid_policy.py": {
+        "starter_sha256": "d1b1791da2d17c6aaa1aadf94df12f8d8b0b5331277e7981d77ae49f194dd54f",
+        "project_sha256": "0cfba14fa6205f429302937e291d32b85f35146d703315667472ce71629a2420",
+        "equal_ignoring_cr_at_eol": true
+      },
+      "policy_features_test.py": {
+        "starter_sha256": "cafd7eeb63cc4b1eb62714d59b3de722a624e991cdca6c8d6fa0d6e0788f9017",
+        "project_sha256": "a8b2d2f89138d58c423857053d1e489a53e6bcbd9401e42e041c6f98a535937d",
+        "equal_ignoring_cr_at_eol": true
+      },
+      "hybrid_policy_test.py": {
+        "starter_sha256": "0ebdd32bab5179b02b59a69406bc4b6ff134f4e9b11848e2f4cd3a79d3afdf9f",
+        "project_sha256": "b6a6f539ccce383babc1e90090945a0becba181832e483d88412e62624b595f2",
+        "equal_ignoring_cr_at_eol": true
+      }
+    }
+  },
+  "runtime": {
+    "executable": "../.venv-r2/Scripts/python.exe",
+    "version": "Python 3.12.13",
+    "uv_version": "uv 0.11.0 (1f31f0e9f 2026-03-23 x86_64-pc-windows-msvc)",
+    "sync_command": "uv sync --project starter-kit --frozen --python 3.12.13 --extra dev",
+    "freeze_file": "requirements.freeze.txt",
+    "package_compatibility_check": "PASS",
+    "packages_checked": 79
+  },
+  "data": {
+    "root": "starter-kit/smart_buildings",
+    "building_dir": "starter-kit/smart_buildings/buildings",
+    "weather_dir": "starter-kit/smart_buildings/weather",
+    "scenario_dir": "starter-kit/smart_buildings/training_scenarios",
+    "interface_inventory": "reports/eda/interface_inventory.json",
+    "p5_config": "configs/controllers/hybrid-p5-v1-selected.yaml",
+    "p5_config_file_sha256": "ed0e8b1cbe2de1bc166f91fbc377bf0fbbee6fe0480cd66a72b04668a9cfb010"
+  },
+  "checks": {
+    "pytest": {
+      "passed": 42,
+      "exit_code": 0,
+      "files": [
+        "hybrid_policy_test.py",
+        "policy_features_test.py"
+      ]
+    },
+    "imports": [
+      "smart_buildings.evaluate",
+      "smart_buildings.baselines.hybrid_policy"
+    ],
+    "policies": [
+      "pid_water",
+      "hybrid_p5"
+    ],
+    "interface": "env.reset(), initialize_policy(metadata, spec), get_action(obs), validate keys, shape, finite values and spec.contains",
+    "scenarios": [
+      {
+        "id": "building_train_8/atlanta_1",
+        "zones": 30,
+        "ahus": 3,
+        "observation_size": 283,
+        "discrete_actions": 4,
+        "continuous_actions": 71,
+        "status": "PASS"
+      },
+      {
+        "id": "building_train_2/atlanta_3",
+        "zones": 85,
+        "ahus": 9,
+        "observation_size": 703,
+        "discrete_actions": 10,
+        "continuous_actions": 199,
+        "status": "PASS"
+      }
+    ],
+    "env_step_calls": 0
+  }
+}

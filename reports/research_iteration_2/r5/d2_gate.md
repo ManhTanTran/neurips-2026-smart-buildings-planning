@@ -15,4 +15,4 @@
 - **R5.3** có lệnh nước nóng thay đổi. Trên bốn ca Minneapolis thuộc nhóm lạnh đã khóa, điểm trung bình giảm từ 0,044821 xuống 0,044798, khoảng 0,053%. P90 khởi động giữ ở 0,187929. Cả điểm tổng lẫn điểm nhóm lạnh đều giảm dưới ngưỡng 5%.
 - **R5.4** kết thúc khi cả ba thành phần trượt gate. Ngân sách chạy sâu D3/D4 của R5 được giữ lại.
 
-[Quyết định và gate từng biến thể](decision.json) · [Manifest D2](../../../experiments/research-iteration-2/r5/d2/manifest.json) · [Kết quả D2](../../../experiments/research-iteration-2/r5/d2/results.json)
+[Quyết định và gate từng biến thể](decision.json) · Manifest D2 (ngoài kho, `experiments/research-iteration-2/r5/d2/manifest.json`) · Kết quả D2 (ngoài kho, `experiments/research-iteration-2/r5/d2/results.json`)

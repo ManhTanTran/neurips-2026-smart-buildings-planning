@@ -1,0 +1,15 @@
+{
+  "parameters": 1640,
+  "parameter_bytes": 6560,
+  "iterations_per_topology": 200,
+  "benchmarks": {
+    "building_train_8/atlanta_1": {
+      "median_ms": 0.5297,
+      "p95_ms": 0.6571
+    },
+    "building_train_2/atlanta_3": {
+      "median_ms": 1.2915999999999999,
+      "p95_ms": 1.4955
+    }
+  }
+}

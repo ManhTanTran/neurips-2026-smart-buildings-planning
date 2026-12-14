@@ -1,0 +1,453 @@
+{
+  "manifest_sha256": "6e9e65cb162afc27ad0aec9b005989e5631adb6b1593753d6dafd5b7af3f6fba",
+  "results_sha256": "ba2ac5ca3f64c79d4e2afc6fe04f60ef42eaabffe7146f16760e03f2d5ba9e2e",
+  "full_steps": 8640,
+  "paired_case_count": 8,
+  "method": "Độ lệch ngoài dải setpoint tính theo K trên mọi zone tại bước có occupancy tòa nhà dương trong comfort mode. Mỗi ca có trọng số bằng nhau. Tần suất đảo chiều nhanh của lệnh AHU tính trên 1.000 bước-AHU.",
+  "metrics": {
+    "incumbent": {
+      "mean": 0.052024867307854675,
+      "p90": 0.07063705633892833,
+      "worst": 0.07723409080046224
+    },
+    "zone_p_only": {
+      "mean": 0.05204388685265991,
+      "p90": 0.07063705633892833,
+      "worst": 0.07723409080046224
+    },
+    "zone_pi_antiwindup": {
+      "mean": 0.041207692196540385,
+      "p90": 0.05372502486594577,
+      "worst": 0.06043637877124523
+    }
+  },
+  "recipes": {
+    "incumbent": {
+      "family": "hybrid",
+      "recipe": {
+        "base": {
+          "kp": 0.5,
+          "ki": 0.02,
+          "kd": 0.1,
+          "integral_limit": 10.0,
+          "zone_damper_full_k": 2.0,
+          "reheat_full_k": 2.0,
+          "water_reset_full_k": 4.0,
+          "aggregation": "mean",
+          "reheat_mode": "binary",
+          "hysteresis_enabled": true,
+          "hysteresis_on_k": 0.25,
+          "hysteresis_off_k": 0.1,
+          "mode_switch_margin_k": 0.25,
+          "predictive_enabled": false,
+          "prediction_horizon_steps": 6
+        }
+      }
+    },
+    "zone_p_only": {
+      "family": "hybrid",
+      "recipe": {
+        "base": {
+          "kp": 0.5,
+          "ki": 0.02,
+          "kd": 0.1,
+          "integral_limit": 10.0,
+          "zone_damper_full_k": 2.0,
+          "reheat_full_k": 2.0,
+          "water_reset_full_k": 4.0,
+          "aggregation": "mean",
+          "reheat_mode": "binary",
+          "hysteresis_enabled": true,
+          "hysteresis_on_k": 0.25,
+          "hysteresis_off_k": 0.1,
+          "mode_switch_margin_k": 0.25,
+          "predictive_enabled": false,
+          "prediction_horizon_steps": 6
+        },
+        "r3": {
+          "kind": "zone_p_only",
+          "parameters": {}
+        }
+      }
+    },
+    "zone_pi_antiwindup": {
+      "family": "hybrid",
+      "recipe": {
+        "base": {
+          "kp": 0.5,
+          "ki": 0.02,
+          "kd": 0.1,
+          "integral_limit": 10.0,
+          "zone_damper_full_k": 2.0,
+          "reheat_full_k": 2.0,
+          "water_reset_full_k": 4.0,
+          "aggregation": "mean",
+          "reheat_mode": "binary",
+          "hysteresis_enabled": true,
+          "hysteresis_on_k": 0.25,
+          "hysteresis_off_k": 0.1,
+          "mode_switch_margin_k": 0.25,
+          "predictive_enabled": false,
+          "prediction_horizon_steps": 6
+        },
+        "r3": {
+          "kind": "zone_pi_antiwindup",
+          "parameters": {
+            "ki_per_step": 0.04
+          }
+        }
+      }
+    }
+  },
+  "case_means": {
+    "incumbent": {
+      "score": 0.05202486730785468,
+      "weighted_comfort_loss": 0.03269170532922746,
+      "weighted_energy_loss": 0.015560047985006455,
+      "weighted_carbon_loss": 0.003773113992400544,
+      "p90_zone_deviation_k": 1.199444158351359,
+      "worst_zone_deviation_k": 2.553889606805612,
+      "short_ahu_reversals_per_1000_ahu_steps": 43.4792696934624
+    },
+    "zone_p_only": {
+      "score": 0.05204388685265991,
+      "weighted_comfort_loss": 0.03269771688757929,
+      "weighted_energy_loss": 0.015565761651018712,
+      "weighted_carbon_loss": 0.0037804083113323877,
+      "p90_zone_deviation_k": 1.199270409103233,
+      "worst_zone_deviation_k": 2.4918366340349323,
+      "short_ahu_reversals_per_1000_ahu_steps": 43.12045147657127
+    },
+    "zone_pi_antiwindup": {
+      "score": 0.04120769219654039,
+      "weighted_comfort_loss": 0.022474711267346313,
+      "weighted_energy_loss": 0.0150606641840588,
+      "weighted_carbon_loss": 0.0036723167369315597,
+      "p90_zone_deviation_k": 1.0251537108700532,
+      "worst_zone_deviation_k": 2.6915720210850935,
+      "short_ahu_reversals_per_1000_ahu_steps": 72.94270833333334
+    }
+  },
+  "episodes": [
+    {
+      "scenario": "building_0700/atlanta_4",
+      "config_sha256": "b8862fa5bba0c1ac448c4881484974cb76bb76d8caaf3bad73b66c03d38a6bdf",
+      "incumbent": {
+        "score": 0.07723409080046224,
+        "zone_count": 49,
+        "occupied_comfort_steps": 1368,
+        "p90_zone_deviation_k": 1.4045131645866207,
+        "worst_zone_deviation_k": 1.9802100390775195,
+        "short_ahu_reversals": 55,
+        "short_ahu_reversals_per_1000_ahu_steps": 1.2731481481481481,
+        "weighted_comfort_loss": 0.04303326695898754,
+        "weighted_energy_loss": 0.027729013166745316,
+        "weighted_carbon_loss": 0.006471810655043135
+      },
+      "zone_p_only": {
+        "score": 0.07723409080046224,
+        "zone_count": 49,
+        "occupied_comfort_steps": 1368,
+        "p90_zone_deviation_k": 1.4045131645866207,
+        "worst_zone_deviation_k": 1.9802100390775195,
+        "short_ahu_reversals": 55,
+        "short_ahu_reversals_per_1000_ahu_steps": 1.2731481481481481,
+        "weighted_comfort_loss": 0.04303326695898754,
+        "weighted_energy_loss": 0.027729013166745316,
+        "weighted_carbon_loss": 0.006471810655043135
+      },
+      "zone_pi_antiwindup": {
+        "score": 0.06043637877124523,
+        "zone_count": 49,
+        "occupied_comfort_steps": 1368,
+        "p90_zone_deviation_k": 1.0570430445221521,
+        "worst_zone_deviation_k": 2.223474197932603,
+        "short_ahu_reversals": 389,
+        "short_ahu_reversals_per_1000_ahu_steps": 9.00462962962963,
+        "weighted_comfort_loss": 0.027596039785227424,
+        "weighted_energy_loss": 0.02662181388624542,
+        "weighted_carbon_loss": 0.00621852505496143
+      }
+    },
+    {
+      "scenario": "building_0700/minneapolis_4",
+      "config_sha256": "f41b1e5bc75d99cf37d955a5902ae9f5cfa095d6e950fc4a7051471e4e9dac1d",
+      "incumbent": {
+        "score": 0.056207500459717084,
+        "zone_count": 49,
+        "occupied_comfort_steps": 1440,
+        "p90_zone_deviation_k": 1.2601306534368348,
+        "worst_zone_deviation_k": 2.5483619843261067,
+        "short_ahu_reversals": 166,
+        "short_ahu_reversals_per_1000_ahu_steps": 3.8425925925925926,
+        "weighted_comfort_loss": 0.03595730038637864,
+        "weighted_energy_loss": 0.016056435321580548,
+        "weighted_carbon_loss": 0.004193764686218924
+      },
+      "zone_p_only": {
+        "score": 0.05629422254828358,
+        "zone_count": 49,
+        "occupied_comfort_steps": 1440,
+        "p90_zone_deviation_k": 1.2594490629206574,
+        "worst_zone_deviation_k": 2.542386189038325,
+        "short_ahu_reversals": 119,
+        "short_ahu_reversals_per_1000_ahu_steps": 2.7546296296296298,
+        "weighted_comfort_loss": 0.03598678555163335,
+        "weighted_energy_loss": 0.01608357370564184,
+        "weighted_carbon_loss": 0.004223863249495076
+      },
+      "zone_pi_antiwindup": {
+        "score": 0.04171583738071694,
+        "zone_count": 49,
+        "occupied_comfort_steps": 1440,
+        "p90_zone_deviation_k": 0.8930992345557627,
+        "worst_zone_deviation_k": 2.535033306769094,
+        "short_ahu_reversals": 390,
+        "short_ahu_reversals_per_1000_ahu_steps": 9.027777777777779,
+        "weighted_comfort_loss": 0.022572454971778927,
+        "weighted_energy_loss": 0.015117692116670245,
+        "weighted_carbon_loss": 0.004025690316921436
+      }
+    },
+    {
+      "scenario": "building_0601/atlanta_4",
+      "config_sha256": "d438f13c52b5e5c5ed2c01222634a46cce3f53ebef2ee18867f286c3b60b96a0",
+      "incumbent": {
+        "score": 0.0678097558554138,
+        "zone_count": 74,
+        "occupied_comfort_steps": 1368,
+        "p90_zone_deviation_k": 1.4490809773490356,
+        "worst_zone_deviation_k": 2.244207432011251,
+        "short_ahu_reversals": 424,
+        "short_ahu_reversals_per_1000_ahu_steps": 6.1342592592592595,
+        "weighted_comfort_loss": 0.03955637876642868,
+        "weighted_energy_loss": 0.022914056546720716,
+        "weighted_carbon_loss": 0.005339320543553186
+      },
+      "zone_p_only": {
+        "score": 0.0678097558554138,
+        "zone_count": 74,
+        "occupied_comfort_steps": 1368,
+        "p90_zone_deviation_k": 1.4490809773490356,
+        "worst_zone_deviation_k": 2.244207432011251,
+        "short_ahu_reversals": 424,
+        "short_ahu_reversals_per_1000_ahu_steps": 6.1342592592592595,
+        "weighted_comfort_loss": 0.03955637876642868,
+        "weighted_energy_loss": 0.022914056546720716,
+        "weighted_carbon_loss": 0.005339320543553186
+      },
+      "zone_pi_antiwindup": {
+        "score": 0.05084873033510315,
+        "zone_count": 74,
+        "occupied_comfort_steps": 1368,
+        "p90_zone_deviation_k": 1.0773402942063686,
+        "worst_zone_deviation_k": 2.5685646799180972,
+        "short_ahu_reversals": 1811,
+        "short_ahu_reversals_per_1000_ahu_steps": 26.200810185185187,
+        "weighted_comfort_loss": 0.02413935094942442,
+        "weighted_energy_loss": 0.021661024379285878,
+        "weighted_carbon_loss": 0.005048354963811714
+      }
+    },
+    {
+      "scenario": "building_0601/minneapolis_4",
+      "config_sha256": "e9b32f97e32a1750091ffdcbe92a2cbd059aca0ddd6c9e6b523ceecebc464524",
+      "incumbent": {
+        "score": 0.05229435559298702,
+        "zone_count": 74,
+        "occupied_comfort_steps": 1440,
+        "p90_zone_deviation_k": 1.3500005264741446,
+        "worst_zone_deviation_k": 2.1081983393451083,
+        "short_ahu_reversals": 809,
+        "short_ahu_reversals_per_1000_ahu_steps": 11.704282407407407,
+        "weighted_comfort_loss": 0.03477044997902542,
+        "weighted_energy_loss": 0.014016927412500078,
+        "weighted_carbon_loss": 0.003506978261412533
+      },
+      "zone_p_only": {
+        "score": 0.05231007719653125,
+        "zone_count": 74,
+        "occupied_comfort_steps": 1440,
+        "p90_zone_deviation_k": 1.3501421620558234,
+        "worst_zone_deviation_k": 2.1081983393370933,
+        "short_ahu_reversals": 775,
+        "short_ahu_reversals_per_1000_ahu_steps": 11.21238425925926,
+        "weighted_comfort_loss": 0.034771149468765035,
+        "weighted_energy_loss": 0.014023511506724857,
+        "weighted_carbon_loss": 0.0035154162514413655
+      },
+      "zone_pi_antiwindup": {
+        "score": 0.037154607466021936,
+        "zone_count": 74,
+        "occupied_comfort_steps": 1440,
+        "p90_zone_deviation_k": 0.9896040987395622,
+        "worst_zone_deviation_k": 2.374234008924816,
+        "short_ahu_reversals": 1455,
+        "short_ahu_reversals_per_1000_ahu_steps": 21.05034722222222,
+        "weighted_comfort_loss": 0.02097682922968589,
+        "weighted_energy_loss": 0.012904159182515822,
+        "weighted_carbon_loss": 0.0032736190581649513
+      }
+    },
+    {
+      "scenario": "building_0701/atlanta_4",
+      "config_sha256": "ea90e9143751ade536524974d3125a15bff7f04dd85afc8245b5deb479412e6d",
+      "incumbent": {
+        "score": 0.04147538651797886,
+        "zone_count": 106,
+        "occupied_comfort_steps": 1368,
+        "p90_zone_deviation_k": 1.0778143593809262,
+        "worst_zone_deviation_k": 2.1721227144844306,
+        "short_ahu_reversals": 12633,
+        "short_ahu_reversals_per_1000_ahu_steps": 132.9229797979798,
+        "weighted_comfort_loss": 0.026536988383935145,
+        "weighted_energy_loss": 0.012114887900489254,
+        "weighted_carbon_loss": 0.002823510191780214
+      },
+      "zone_p_only": {
+        "score": 0.04147538651797886,
+        "zone_count": 106,
+        "occupied_comfort_steps": 1368,
+        "p90_zone_deviation_k": 1.0778143593809262,
+        "worst_zone_deviation_k": 2.1721227144844306,
+        "short_ahu_reversals": 12633,
+        "short_ahu_reversals_per_1000_ahu_steps": 132.9229797979798,
+        "weighted_comfort_loss": 0.026536988383935145,
+        "weighted_energy_loss": 0.012114887900489254,
+        "weighted_carbon_loss": 0.002823510191780214
+      },
+      "zone_pi_antiwindup": {
+        "score": 0.04215706877018743,
+        "zone_count": 106,
+        "occupied_comfort_steps": 1368,
+        "p90_zone_deviation_k": 1.3137077987048884,
+        "worst_zone_deviation_k": 2.4334059855711416,
+        "short_ahu_reversals": 19880,
+        "short_ahu_reversals_per_1000_ahu_steps": 209.17508417508418,
+        "weighted_comfort_loss": 0.026115461698380183,
+        "weighted_energy_loss": 0.01300856528248488,
+        "weighted_carbon_loss": 0.003033041807574364
+      }
+    },
+    {
+      "scenario": "building_0701/minneapolis_4",
+      "config_sha256": "7ec42e0ddb2c9fde24b45ae3ce741faa30498a5267dd1c5723200442723265b1",
+      "incumbent": {
+        "score": 0.032082431001290164,
+        "zone_count": 106,
+        "occupied_comfort_steps": 1440,
+        "p90_zone_deviation_k": 0.9187362886799918,
+        "worst_zone_deviation_k": 2.4393060601488514,
+        "short_ahu_reversals": 8207,
+        "short_ahu_reversals_per_1000_ahu_steps": 86.35311447811448,
+        "weighted_comfort_loss": 0.022926032505864793,
+        "weighted_energy_loss": 0.007315896579584902,
+        "weighted_carbon_loss": 0.0018405019034645632
+      },
+      "zone_p_only": {
+        "score": 0.03210424502057647,
+        "zone_count": 106,
+        "occupied_comfort_steps": 1440,
+        "p90_zone_deviation_k": 0.9182905378642545,
+        "worst_zone_deviation_k": 2.3210730909572135,
+        "short_ahu_reversals": 8165,
+        "short_ahu_reversals_per_1000_ahu_steps": 85.91119528619528,
+        "weighted_comfort_loss": 0.022938869723778527,
+        "weighted_energy_loss": 0.007319271333667751,
+        "weighted_carbon_loss": 0.0018461039693266283
+      },
+      "zone_pi_antiwindup": {
+        "score": 0.03117044847285318,
+        "zone_count": 106,
+        "occupied_comfort_steps": 1440,
+        "p90_zone_deviation_k": 1.1747361250057338,
+        "worst_zone_deviation_k": 2.316537959293214,
+        "short_ahu_reversals": 15562,
+        "short_ahu_reversals_per_1000_ahu_steps": 163.7415824915825,
+        "weighted_comfort_loss": 0.021443880003007506,
+        "weighted_energy_loss": 0.007770744444488782,
+        "weighted_carbon_loss": 0.0019558240256595093
+      }
+    },
+    {
+      "scenario": "building_0603/atlanta_4",
+      "config_sha256": "b93cb7fc1316af0b4ca144d96a336960ce5daed38598bec41da38d01a5d08fe3",
+      "incumbent": {
+        "score": 0.05039423962935245,
+        "zone_count": 115,
+        "occupied_comfort_steps": 1368,
+        "p90_zone_deviation_k": 1.1320033754789847,
+        "worst_zone_deviation_k": 2.3894383388764027,
+        "short_ahu_reversals": 6770,
+        "short_ahu_reversals_per_1000_ahu_steps": 65.29706790123457,
+        "weighted_comfort_loss": 0.03140889705145835,
+        "weighted_energy_loss": 0.015395450760957741,
+        "weighted_carbon_loss": 0.003589891867273465
+      },
+      "zone_p_only": {
+        "score": 0.05039423962935245,
+        "zone_count": 115,
+        "occupied_comfort_steps": 1368,
+        "p90_zone_deviation_k": 1.1320033754789847,
+        "worst_zone_deviation_k": 2.3894383388764027,
+        "short_ahu_reversals": 6770,
+        "short_ahu_reversals_per_1000_ahu_steps": 65.29706790123457,
+        "weighted_comfort_loss": 0.03140889705145835,
+        "weighted_energy_loss": 0.015395450760957741,
+        "weighted_carbon_loss": 0.003589891867273465
+      },
+      "zone_pi_antiwindup": {
+        "score": 0.039866914545227734,
+        "zone_count": 115,
+        "occupied_comfort_steps": 1368,
+        "p90_zone_deviation_k": 0.9999290522043909,
+        "worst_zone_deviation_k": 2.547867966234321,
+        "short_ahu_reversals": 9910,
+        "short_ahu_reversals_per_1000_ahu_steps": 95.58256172839506,
+        "weighted_comfort_loss": 0.02117766787466179,
+        "weighted_energy_loss": 0.015152571266406737,
+        "weighted_carbon_loss": 0.003536675356481662
+      }
+    },
+    {
+      "scenario": "building_0603/minneapolis_4",
+      "config_sha256": "3e9591205580af2b64921edaf4ac253bd651cf05132f357b893da5ecfbd6aed9",
+      "incumbent": {
+        "score": 0.03870117860563582,
+        "zone_count": 115,
+        "occupied_comfort_steps": 1440,
+        "p90_zone_deviation_k": 1.003273921424335,
+        "worst_zone_deviation_k": 4.5492719461752245,
+        "short_ahu_reversals": 4179,
+        "short_ahu_reversals_per_1000_ahu_steps": 40.30671296296296,
+        "weighted_comfort_loss": 0.027344328601741127,
+        "weighted_energy_loss": 0.008937716191473084,
+        "weighted_carbon_loss": 0.002419133830458333
+      },
+      "zone_p_only": {
+        "score": 0.03872907725268065,
+        "zone_count": 115,
+        "occupied_comfort_steps": 1440,
+        "p90_zone_deviation_k": 1.0028696331895617,
+        "worst_zone_deviation_k": 4.1770569284972225,
+        "short_ahu_reversals": 4091,
+        "short_ahu_reversals_per_1000_ahu_steps": 39.457947530864196,
+        "weighted_comfort_loss": 0.027349399195647692,
+        "weighted_energy_loss": 0.00894632828720222,
+        "weighted_carbon_loss": 0.002433349762746031
+      },
+      "zone_pi_antiwindup": {
+        "score": 0.026311551830967516,
+        "zone_count": 115,
+        "occupied_comfort_steps": 1440,
+        "p90_zone_deviation_k": 0.6957700390215679,
+        "worst_zone_deviation_k": 4.533458064037461,
+        "short_ahu_reversals": 5159,
+        "short_ahu_reversals_per_1000_ahu_steps": 49.75887345679013,
+        "weighted_comfort_loss": 0.015776005626604375,
+        "weighted_energy_loss": 0.008248742914372638,
+        "weighted_carbon_loss": 0.002286803311877411
+      }
+    }
+  ]
+}

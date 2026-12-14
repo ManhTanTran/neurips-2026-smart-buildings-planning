@@ -1,0 +1,276 @@
+{
+  "schema_version": 1,
+  "run_id": "hybrid-p5-v1",
+  "created_at_utc": "2026-11-30T10:01:27+00:00",
+  "status": "complete",
+  "python_version": "3.12.13",
+  "uv_version": "0.11.0",
+  "starter_kit_commit": "1fb75606d12e016463fbc63de704967c5b2bf9d5",
+  "split_id": "smart-buildings-grouped-v1",
+  "folds_sha256": "80bbfbc9cdec660e9fe81b49ac779f4ebf1bb0217d472d821cd7d6422b488a50",
+  "config_sha256": "e8ba44ed640f7a4298e4da41a19c179b1b418f3ab743d6fe9643715a4ea084cf",
+  "source_sha256": {
+    "configs\\controllers\\hybrid-p5-v1.yaml": "e8ba44ed640f7a4298e4da41a19c179b1b418f3ab743d6fe9643715a4ea084cf",
+    "configs\\validation_folds_v1.yaml": "80bbfbc9cdec660e9fe81b49ac779f4ebf1bb0217d472d821cd7d6422b488a50",
+    "experiments\\controllers\\hybrid-p4-v1\\manifest.json": "451c1c9cbedf0f987c4bfa1c5a942349a2a59d8ae39de765ca77ab32b79ae9ed",
+    "experiments\\controllers\\hybrid-p4-v1\\manifest.sha256": "4b47b00071cd2241569dc9c86930e9a908946b0b01a5cf80e4f2a39dac5ab36e",
+    "reports\\controllers\\hybrid-p4-v1-scenarios.csv": "67723c8cf9817b2e1d76a6e673b56959eb6dab093e11c11ef454aa31e2b35ecb",
+    "research\\controllers\\prepare_validation_folds.py": "a28a5dc68b0aff53b7f2c9363dea695d098c49328800ec6ffc4ad3b6487f6d63",
+    "research\\controllers\\tune_controller.py": "0481e4a119573071fdd5e4e503fe320b2900bc009dec6e1c143fd400e8fbad87",
+    "research\\baselines\\evaluate_hybrid.py": "24c4eae99459ed8c9cb9bb52921599a4d78a93e97523ad1fd8c62d3f1d24504c",
+    "starter-kit\\smart_buildings\\baselines\\hybrid_policy.py": "d1b1791da2d17c6aaa1aadf94df12f8d8b0b5331277e7981d77ae49f194dd54f",
+    "starter-kit\\smart_buildings\\baselines\\policy_features.py": "ab4b32213c735f4a16905376108ff1be1a9d61bff144d06644afe4354cca7060",
+    "starter-kit\\smart_buildings\\evaluate.py": "947c968ce3a891da8334b7504ac0e7b45bd14fe13400f0136df49825d5247792",
+    "starter-kit\\smart_buildings\\training_set.yaml": "d3b7d54345f3534d93b9b7feef3d0a608ccda43ce54c35fdaa31be15bb0379f2",
+    "starter-kit\\score_leaderboard.py": "0c0d1f7f8b28037a119c480731609ad2163817ccb84211de885b63110fb02a57",
+    "experiments\\controllers\\hybrid-p4-v1\\execution\\measured_baseline_returns.json": "a36c426ff00d2751dec667601723aa7b9c97792c6031e4f9fc8dea8062abef00"
+  },
+  "search_strategy": "seeded_one_factor_random",
+  "seed": 123,
+  "scenario_count": 30,
+  "steps_per_episode": 8640,
+  "metric": "mean(abs(total_reward / 8640))",
+  "baseline_score": 0.046534138882777486,
+  "trials": [
+    {
+      "trial_id": "trial-01-reheat_mode-binary",
+      "changed_field": "reheat_mode",
+      "changed_value": "binary",
+      "config": {
+        "kp": 0.5,
+        "ki": 0.02,
+        "kd": 0.1,
+        "integral_limit": 10.0,
+        "zone_damper_full_k": 2.0,
+        "reheat_full_k": 2.0,
+        "water_reset_full_k": 4.0,
+        "aggregation": "mean",
+        "reheat_mode": "binary",
+        "hysteresis_enabled": true,
+        "hysteresis_on_k": 0.25,
+        "hysteresis_off_k": 0.1,
+        "mode_switch_margin_k": 0.25,
+        "predictive_enabled": false,
+        "prediction_horizon_steps": 6
+      }
+    },
+    {
+      "trial_id": "trial-02-ki-0p03",
+      "changed_field": "ki",
+      "changed_value": 0.03,
+      "config": {
+        "kp": 0.5,
+        "ki": 0.03,
+        "kd": 0.1,
+        "integral_limit": 10.0,
+        "zone_damper_full_k": 2.0,
+        "reheat_full_k": 2.0,
+        "water_reset_full_k": 4.0,
+        "aggregation": "mean",
+        "reheat_mode": "proportional",
+        "hysteresis_enabled": true,
+        "hysteresis_on_k": 0.25,
+        "hysteresis_off_k": 0.1,
+        "mode_switch_margin_k": 0.25,
+        "predictive_enabled": false,
+        "prediction_horizon_steps": 6
+      }
+    },
+    {
+      "trial_id": "trial-03-water_reset_full_k-3p0",
+      "changed_field": "water_reset_full_k",
+      "changed_value": 3.0,
+      "config": {
+        "kp": 0.5,
+        "ki": 0.02,
+        "kd": 0.1,
+        "integral_limit": 10.0,
+        "zone_damper_full_k": 2.0,
+        "reheat_full_k": 2.0,
+        "water_reset_full_k": 3.0,
+        "aggregation": "mean",
+        "reheat_mode": "proportional",
+        "hysteresis_enabled": true,
+        "hysteresis_on_k": 0.25,
+        "hysteresis_off_k": 0.1,
+        "mode_switch_margin_k": 0.25,
+        "predictive_enabled": false,
+        "prediction_horizon_steps": 6
+      }
+    },
+    {
+      "trial_id": "trial-04-aggregation-p90",
+      "changed_field": "aggregation",
+      "changed_value": "p90",
+      "config": {
+        "kp": 0.5,
+        "ki": 0.02,
+        "kd": 0.1,
+        "integral_limit": 10.0,
+        "zone_damper_full_k": 2.0,
+        "reheat_full_k": 2.0,
+        "water_reset_full_k": 4.0,
+        "aggregation": "p90",
+        "reheat_mode": "proportional",
+        "hysteresis_enabled": true,
+        "hysteresis_on_k": 0.25,
+        "hysteresis_off_k": 0.1,
+        "mode_switch_margin_k": 0.25,
+        "predictive_enabled": false,
+        "prediction_horizon_steps": 6
+      }
+    },
+    {
+      "trial_id": "trial-05-kd-0p05",
+      "changed_field": "kd",
+      "changed_value": 0.05,
+      "config": {
+        "kp": 0.5,
+        "ki": 0.02,
+        "kd": 0.05,
+        "integral_limit": 10.0,
+        "zone_damper_full_k": 2.0,
+        "reheat_full_k": 2.0,
+        "water_reset_full_k": 4.0,
+        "aggregation": "mean",
+        "reheat_mode": "proportional",
+        "hysteresis_enabled": true,
+        "hysteresis_on_k": 0.25,
+        "hysteresis_off_k": 0.1,
+        "mode_switch_margin_k": 0.25,
+        "predictive_enabled": false,
+        "prediction_horizon_steps": 6
+      }
+    },
+    {
+      "trial_id": "trial-06-zone_damper_full_k-2p5",
+      "changed_field": "zone_damper_full_k",
+      "changed_value": 2.5,
+      "config": {
+        "kp": 0.5,
+        "ki": 0.02,
+        "kd": 0.1,
+        "integral_limit": 10.0,
+        "zone_damper_full_k": 2.5,
+        "reheat_full_k": 2.0,
+        "water_reset_full_k": 4.0,
+        "aggregation": "mean",
+        "reheat_mode": "proportional",
+        "hysteresis_enabled": true,
+        "hysteresis_on_k": 0.25,
+        "hysteresis_off_k": 0.1,
+        "mode_switch_margin_k": 0.25,
+        "predictive_enabled": false,
+        "prediction_horizon_steps": 6
+      }
+    },
+    {
+      "trial_id": "trial-07-hysteresis_on_k-0p3",
+      "changed_field": "hysteresis_on_k",
+      "changed_value": 0.3,
+      "config": {
+        "kp": 0.5,
+        "ki": 0.02,
+        "kd": 0.1,
+        "integral_limit": 10.0,
+        "zone_damper_full_k": 2.0,
+        "reheat_full_k": 2.0,
+        "water_reset_full_k": 4.0,
+        "aggregation": "mean",
+        "reheat_mode": "proportional",
+        "hysteresis_enabled": true,
+        "hysteresis_on_k": 0.3,
+        "hysteresis_off_k": 0.1,
+        "mode_switch_margin_k": 0.25,
+        "predictive_enabled": false,
+        "prediction_horizon_steps": 6
+      }
+    },
+    {
+      "trial_id": "trial-08-reheat_full_k-1p5",
+      "changed_field": "reheat_full_k",
+      "changed_value": 1.5,
+      "config": {
+        "kp": 0.5,
+        "ki": 0.02,
+        "kd": 0.1,
+        "integral_limit": 10.0,
+        "zone_damper_full_k": 2.0,
+        "reheat_full_k": 1.5,
+        "water_reset_full_k": 4.0,
+        "aggregation": "mean",
+        "reheat_mode": "proportional",
+        "hysteresis_enabled": true,
+        "hysteresis_on_k": 0.25,
+        "hysteresis_off_k": 0.1,
+        "mode_switch_margin_k": 0.25,
+        "predictive_enabled": false,
+        "prediction_horizon_steps": 6
+      }
+    },
+    {
+      "trial_id": "trial-09-kp-0p35",
+      "changed_field": "kp",
+      "changed_value": 0.35,
+      "config": {
+        "kp": 0.35,
+        "ki": 0.02,
+        "kd": 0.1,
+        "integral_limit": 10.0,
+        "zone_damper_full_k": 2.0,
+        "reheat_full_k": 2.0,
+        "water_reset_full_k": 4.0,
+        "aggregation": "mean",
+        "reheat_mode": "proportional",
+        "hysteresis_enabled": true,
+        "hysteresis_on_k": 0.25,
+        "hysteresis_off_k": 0.1,
+        "mode_switch_margin_k": 0.25,
+        "predictive_enabled": false,
+        "prediction_horizon_steps": 6
+      }
+    }
+  ],
+  "updated_at_utc": "2026-11-30T19:30:34+00:00",
+  "source_revisions": [
+    {
+      "recorded_at_utc": "2026-11-30T10:09:46+00:00",
+      "file": "research\\controllers\\tune_controller.py",
+      "previous_sha256": "222ce7a08f504e27095cf169afcfa3b7264fb41af274665727845a37bc38aea6",
+      "new_sha256": "c6a787ea670fee9965185b1391f4fca61807c6e9d0771df9003b100c601e99c3",
+      "reason": "Sửa hậu xử lý trial; policy và simulator không đổi."
+    },
+    {
+      "recorded_at_utc": "2026-11-30T12:42:39+00:00",
+      "file": "research\\controllers\\tune_controller.py",
+      "previous_sha256": "c6a787ea670fee9965185b1391f4fca61807c6e9d0771df9003b100c601e99c3",
+      "new_sha256": "d446a850b97d167812843ed919f24e57b8a25446191ebdc9a7a66aa1e17337ed",
+      "reason": "Cập nhật orchestration P5; policy, simulator và protocol thí nghiệm không đổi."
+    },
+    {
+      "recorded_at_utc": "2026-11-30T18:49:47+00:00",
+      "file": "research\\controllers\\tune_controller.py",
+      "previous_sha256": "d446a850b97d167812843ed919f24e57b8a25446191ebdc9a7a66aa1e17337ed",
+      "new_sha256": "0481e4a119573071fdd5e4e503fe320b2900bc009dec6e1c143fd400e8fbad87",
+      "reason": "Cập nhật orchestration P5; policy, simulator và protocol thí nghiệm không đổi."
+    }
+  ],
+  "post_run_source_changes": [
+    {
+      "recorded_at_utc": "2026-11-30T19:40:04+00:00",
+      "file": "research\\controllers\\tune_controller.py",
+      "previous_sha256": "0481e4a119573071fdd5e4e503fe320b2900bc009dec6e1c143fd400e8fbad87",
+      "new_sha256": "fb89158f8dd339d6920ea90aff232e523890795cf0f0c7566c9c8e80610f444c",
+      "applies_to_completed_results": false,
+      "reason": "Cấu hình stdout/stderr UTF-8 để CLI in tiếng Việt trên Windows; không đổi policy, simulator, protocol hoặc kết quả đã hoàn tất."
+    },
+    {
+      "recorded_at_utc": "2026-11-30T19:40:04+00:00",
+      "file": "research\\controllers\\prepare_validation_folds.py",
+      "previous_sha256": "a28a5dc68b0aff53b7f2c9363dea695d098c49328800ec6ffc4ad3b6487f6d63",
+      "new_sha256": "225f7829de8b7a2559f50cbc95e2f2ffa322bc3464a2db29d1c60dd0c0054a2e",
+      "applies_to_completed_results": false,
+      "reason": "Cấu hình stdout/stderr UTF-8 để CLI in tiếng Việt trên Windows; không đổi folds đã freeze hoặc kết quả đã hoàn tất."
+    }
+  ]
+}

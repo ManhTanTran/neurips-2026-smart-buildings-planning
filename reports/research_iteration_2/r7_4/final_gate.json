@@ -1,0 +1,347 @@
+{
+  "common_identity": {
+    "training_manifest_sha256": "d4a229faf3e2ca69777e6a2438b22e98f711f3b83f5f1e57d4a09a7e3abfd3eb",
+    "split_sha256": "12bdf4e66048d4077c9b1f713e2da9688d347d8e2bfda206b69a2fef3c838b21",
+    "locked_base_sha256": "b868a1bbd6a904c3b6cdb83c744147a1d19078fbbead9aba63037f26e3989a7f",
+    "receipt_sha256": "0a8e55d137425c22536a457b8b0c374d796e253cdc73c8f6ad83fcdfacd1fef8",
+    "evaluator_sha256": "ed614afbbdb233638d54258aab6c75c2ff7a377eb5f22af9ed7bbcb292e56aff"
+  },
+  "episodes": {
+    "base_zero": {
+      "building_0721/denver_1": {
+        "identity": {
+          "training_manifest_sha256": "d4a229faf3e2ca69777e6a2438b22e98f711f3b83f5f1e57d4a09a7e3abfd3eb",
+          "split_sha256": "12bdf4e66048d4077c9b1f713e2da9688d347d8e2bfda206b69a2fef3c838b21",
+          "locked_base_sha256": "b868a1bbd6a904c3b6cdb83c744147a1d19078fbbead9aba63037f26e3989a7f",
+          "receipt_sha256": "0a8e55d137425c22536a457b8b0c374d796e253cdc73c8f6ad83fcdfacd1fef8",
+          "evaluator_sha256": "ed614afbbdb233638d54258aab6c75c2ff7a377eb5f22af9ed7bbcb292e56aff",
+          "scenario": "building_0721/denver_1",
+          "policy": "base_zero",
+          "weight_sha256": null,
+          "config_sha256": "91951d8518520f727cc153947684c6a464bc14f12d93c3cfe724b6d51903b755"
+        },
+        "scenario": "building_0721/denver_1",
+        "steps": 8640,
+        "score": 0.023338693499090367,
+        "mean_reward_components": {
+          "total_normalized_productivity_regret": -0.030027161116864858,
+          "total_normalized_energy_cost": 0.012607367657790712,
+          "total_normalized_carbon_emission": 0.01400461656856759
+        },
+        "wall_seconds": 3277.339977900003,
+        "artifacts": {
+          "summary.json": "af968ec17c041d55a35a106536fc281d37380b6a056cc5bc9943f4549fb85a7b",
+          "timeseries.csv": "a65eb70bc0f209e6418982fd98795dff8871dd8aba3d4e3934595bece9904c7c",
+          "reward_components.csv": "cd8f5e14cfa6b06965d9afb95a7147cb3a8310f69baf345798c7c28c51563602",
+          "ahu_log.csv": "0c614563e63c9f3403c8ab7d2244e575c22c72ebc6e2de425caeedde00a5853d"
+        }
+      },
+      "building_0615/phoenix_7": {
+        "identity": {
+          "training_manifest_sha256": "d4a229faf3e2ca69777e6a2438b22e98f711f3b83f5f1e57d4a09a7e3abfd3eb",
+          "split_sha256": "12bdf4e66048d4077c9b1f713e2da9688d347d8e2bfda206b69a2fef3c838b21",
+          "locked_base_sha256": "b868a1bbd6a904c3b6cdb83c744147a1d19078fbbead9aba63037f26e3989a7f",
+          "receipt_sha256": "0a8e55d137425c22536a457b8b0c374d796e253cdc73c8f6ad83fcdfacd1fef8",
+          "evaluator_sha256": "ed614afbbdb233638d54258aab6c75c2ff7a377eb5f22af9ed7bbcb292e56aff",
+          "scenario": "building_0615/phoenix_7",
+          "policy": "base_zero",
+          "weight_sha256": null,
+          "config_sha256": "964982ff660b06559f6b3061501879fca0b24e7254871bdee9fe7c3615c0abdf"
+        },
+        "scenario": "building_0615/phoenix_7",
+        "steps": 8640,
+        "score": 0.05500527400185622,
+        "mean_reward_components": {
+          "total_normalized_productivity_regret": -0.0642515866110679,
+          "total_normalized_energy_cost": 0.06651757712830927,
+          "total_normalized_carbon_emission": 0.0157540327200536
+        },
+        "wall_seconds": 1279.029064000002,
+        "artifacts": {
+          "summary.json": "4fe022843c545ede69bf7adca1a235e3ac48b0c6a36e7a2c687bcc5d9403d210",
+          "timeseries.csv": "c440e25012a523bfd16bd640b974b8e7ed82e2b9888662b5d4329b5b6007c508",
+          "reward_components.csv": "b8d47366348975976f6d9ab7e2ac430db04969891ed41ff39de64fef48e68027",
+          "ahu_log.csv": "f41c40edbaae0dc70368dfd31a471a532a0911caab4e60b4f1e47d2b55a4780c"
+        }
+      }
+    },
+    "seed_11": {
+      "building_0721/denver_1": {
+        "identity": {
+          "training_manifest_sha256": "d4a229faf3e2ca69777e6a2438b22e98f711f3b83f5f1e57d4a09a7e3abfd3eb",
+          "split_sha256": "12bdf4e66048d4077c9b1f713e2da9688d347d8e2bfda206b69a2fef3c838b21",
+          "locked_base_sha256": "b868a1bbd6a904c3b6cdb83c744147a1d19078fbbead9aba63037f26e3989a7f",
+          "receipt_sha256": "0a8e55d137425c22536a457b8b0c374d796e253cdc73c8f6ad83fcdfacd1fef8",
+          "evaluator_sha256": "ed614afbbdb233638d54258aab6c75c2ff7a377eb5f22af9ed7bbcb292e56aff",
+          "scenario": "building_0721/denver_1",
+          "policy": "seed_11",
+          "weight_sha256": "342b5c82f4dc3d01ba541b5624675503819d816a20fd25e5ec130dfb796e841c",
+          "config_sha256": "91951d8518520f727cc153947684c6a464bc14f12d93c3cfe724b6d51903b755"
+        },
+        "scenario": "building_0721/denver_1",
+        "steps": 8640,
+        "score": 0.023300120511645952,
+        "mean_reward_components": {
+          "total_normalized_productivity_regret": -0.029979380602405094,
+          "total_normalized_energy_cost": 0.012590507384149734,
+          "total_normalized_carbon_emission": 0.013971953329780507
+        },
+        "wall_seconds": 3700.2819083000068,
+        "artifacts": {
+          "summary.json": "6732838ecec788a54f19d5c76096cdab3f0408f41aba4474daa62b20837c1018",
+          "timeseries.csv": "595b120a5841f7484ef86fe8bf72033ac4f27f9b5b962c2829a775b6cbdc0be0",
+          "reward_components.csv": "f49a0d8b09ea82b5b8dec8fcabad92c86cea23a2a7489f36ad0ecdd8bf53c590",
+          "ahu_log.csv": "a069e4087b62deae2816a89cc64041bc4b2d1951e83ca5ade29a7850f4ec67b8"
+        }
+      },
+      "building_0615/phoenix_7": {
+        "identity": {
+          "training_manifest_sha256": "d4a229faf3e2ca69777e6a2438b22e98f711f3b83f5f1e57d4a09a7e3abfd3eb",
+          "split_sha256": "12bdf4e66048d4077c9b1f713e2da9688d347d8e2bfda206b69a2fef3c838b21",
+          "locked_base_sha256": "b868a1bbd6a904c3b6cdb83c744147a1d19078fbbead9aba63037f26e3989a7f",
+          "receipt_sha256": "0a8e55d137425c22536a457b8b0c374d796e253cdc73c8f6ad83fcdfacd1fef8",
+          "evaluator_sha256": "ed614afbbdb233638d54258aab6c75c2ff7a377eb5f22af9ed7bbcb292e56aff",
+          "scenario": "building_0615/phoenix_7",
+          "policy": "seed_11",
+          "weight_sha256": "342b5c82f4dc3d01ba541b5624675503819d816a20fd25e5ec130dfb796e841c",
+          "config_sha256": "964982ff660b06559f6b3061501879fca0b24e7254871bdee9fe7c3615c0abdf"
+        },
+        "scenario": "building_0615/phoenix_7",
+        "steps": 8640,
+        "score": 0.054651158427217884,
+        "mean_reward_components": {
+          "total_normalized_productivity_regret": -0.0638380349830388,
+          "total_normalized_energy_cost": 0.06608893637367777,
+          "total_normalized_carbon_emission": 0.015652750646561932
+        },
+        "wall_seconds": 1256.7745635000174,
+        "artifacts": {
+          "summary.json": "32bb4258b9d1e0677b933ae7d00c775e4f9541090f70fa4e3a9d66feb33356f3",
+          "timeseries.csv": "f2126cf16624a4f178c5ed6cc7cba931faa0fc1b996c58be3be0946c8f361f74",
+          "reward_components.csv": "24ae8a704f49fce69f192d58f98d2dde939126ba311e55ba57fc1f2f29c5daa5",
+          "ahu_log.csv": "75b19e75b73cc71ce32b6634caa3c8064253ddc11987b5110632bf4d626c1b9d"
+        }
+      }
+    },
+    "seed_23": {
+      "building_0721/denver_1": {
+        "identity": {
+          "training_manifest_sha256": "d4a229faf3e2ca69777e6a2438b22e98f711f3b83f5f1e57d4a09a7e3abfd3eb",
+          "split_sha256": "12bdf4e66048d4077c9b1f713e2da9688d347d8e2bfda206b69a2fef3c838b21",
+          "locked_base_sha256": "b868a1bbd6a904c3b6cdb83c744147a1d19078fbbead9aba63037f26e3989a7f",
+          "receipt_sha256": "0a8e55d137425c22536a457b8b0c374d796e253cdc73c8f6ad83fcdfacd1fef8",
+          "evaluator_sha256": "ed614afbbdb233638d54258aab6c75c2ff7a377eb5f22af9ed7bbcb292e56aff",
+          "scenario": "building_0721/denver_1",
+          "policy": "seed_23",
+          "weight_sha256": "fa39849f56399782c8d721daa8b147e7a6babb87605d80b8ca8f0c20b4ea3a35",
+          "config_sha256": "91951d8518520f727cc153947684c6a464bc14f12d93c3cfe724b6d51903b755"
+        },
+        "scenario": "building_0721/denver_1",
+        "steps": 8640,
+        "score": 0.0231239340443789,
+        "mean_reward_components": {
+          "total_normalized_productivity_regret": -0.029950147787571445,
+          "total_normalized_energy_cost": 0.012177354902954634,
+          "total_normalized_carbon_emission": 0.013591871997040159
+        },
+        "wall_seconds": 3296.1640418999887,
+        "artifacts": {
+          "summary.json": "5b5e3ff7b21de1d5b79ecd02f3fe667901e0d99b752762b1af8da789dd775f77",
+          "timeseries.csv": "dc15a33aa957190ede5720dc92288dfc83d354f74f1d5764aa86e63a2a33b1e0",
+          "reward_components.csv": "39e1182096e9db2322f2ee17ea868bc89a48fe31c1dd00dbe3f2cb5b7c589f33",
+          "ahu_log.csv": "a6807ff3a2e7ffc57bf75ae89e0b4cf67da70a5c194418f40972584879aeeba7"
+        }
+      },
+      "building_0615/phoenix_7": {
+        "identity": {
+          "training_manifest_sha256": "d4a229faf3e2ca69777e6a2438b22e98f711f3b83f5f1e57d4a09a7e3abfd3eb",
+          "split_sha256": "12bdf4e66048d4077c9b1f713e2da9688d347d8e2bfda206b69a2fef3c838b21",
+          "locked_base_sha256": "b868a1bbd6a904c3b6cdb83c744147a1d19078fbbead9aba63037f26e3989a7f",
+          "receipt_sha256": "0a8e55d137425c22536a457b8b0c374d796e253cdc73c8f6ad83fcdfacd1fef8",
+          "evaluator_sha256": "ed614afbbdb233638d54258aab6c75c2ff7a377eb5f22af9ed7bbcb292e56aff",
+          "scenario": "building_0615/phoenix_7",
+          "policy": "seed_23",
+          "weight_sha256": "fa39849f56399782c8d721daa8b147e7a6babb87605d80b8ca8f0c20b4ea3a35",
+          "config_sha256": "964982ff660b06559f6b3061501879fca0b24e7254871bdee9fe7c3615c0abdf"
+        },
+        "scenario": "building_0615/phoenix_7",
+        "steps": 8640,
+        "score": 0.05470119002001226,
+        "mean_reward_components": {
+          "total_normalized_productivity_regret": -0.0640151672267907,
+          "total_normalized_energy_cost": 0.06586111481837646,
+          "total_normalized_carbon_emission": 0.015599333692058213
+        },
+        "wall_seconds": 1252.351301799994,
+        "artifacts": {
+          "summary.json": "3acef0752366e3939b15ff00a90023e943657ced023ff8a435194ef5d57ce7f0",
+          "timeseries.csv": "dde51b7ef720efebfd25322451696e74f3aa8ee43bfd0bc80ddbe407347dc074",
+          "reward_components.csv": "21dc9fe3a1d0344692c70a9f9544fe99ec68d1eb5a787782fcb0adca43f684de",
+          "ahu_log.csv": "9231c6d7f4f77f90b7cd486a9f8f849e065c15cb1fc752d58bfb01557e566124"
+        }
+      }
+    },
+    "seed_47": {
+      "building_0721/denver_1": {
+        "identity": {
+          "training_manifest_sha256": "d4a229faf3e2ca69777e6a2438b22e98f711f3b83f5f1e57d4a09a7e3abfd3eb",
+          "split_sha256": "12bdf4e66048d4077c9b1f713e2da9688d347d8e2bfda206b69a2fef3c838b21",
+          "locked_base_sha256": "b868a1bbd6a904c3b6cdb83c744147a1d19078fbbead9aba63037f26e3989a7f",
+          "receipt_sha256": "0a8e55d137425c22536a457b8b0c374d796e253cdc73c8f6ad83fcdfacd1fef8",
+          "evaluator_sha256": "ed614afbbdb233638d54258aab6c75c2ff7a377eb5f22af9ed7bbcb292e56aff",
+          "scenario": "building_0721/denver_1",
+          "policy": "seed_47",
+          "weight_sha256": "f9b67f70d496ea56b10347d5da3d8c59e79f84fcfebf30f843a64cbae7802136",
+          "config_sha256": "91951d8518520f727cc153947684c6a464bc14f12d93c3cfe724b6d51903b755"
+        },
+        "scenario": "building_0721/denver_1",
+        "steps": 8640,
+        "score": 0.02344052795212932,
+        "mean_reward_components": {
+          "total_normalized_productivity_regret": -0.030209424040475386,
+          "total_normalized_energy_cost": 0.0126024198911384,
+          "total_normalized_carbon_emission": 0.013971947757557843
+        },
+        "wall_seconds": 3269.511216600018,
+        "artifacts": {
+          "summary.json": "817290b947b259fd132f48df465da11d98e17ae6ecbfd94c843ddf4900d36872",
+          "timeseries.csv": "d42d95bf7e91afe3bd918262ddf3ef135697a38b5473c39634a928f2a17e60ea",
+          "reward_components.csv": "47bf555c8b64f05226b82a9174d147a817dc3487e01b9b6f9d616e8398677783",
+          "ahu_log.csv": "ddd268e4805183f074faf9802356c6361de903e925533abc88cba96dd8cd668a"
+        }
+      },
+      "building_0615/phoenix_7": {
+        "identity": {
+          "training_manifest_sha256": "d4a229faf3e2ca69777e6a2438b22e98f711f3b83f5f1e57d4a09a7e3abfd3eb",
+          "split_sha256": "12bdf4e66048d4077c9b1f713e2da9688d347d8e2bfda206b69a2fef3c838b21",
+          "locked_base_sha256": "b868a1bbd6a904c3b6cdb83c744147a1d19078fbbead9aba63037f26e3989a7f",
+          "receipt_sha256": "0a8e55d137425c22536a457b8b0c374d796e253cdc73c8f6ad83fcdfacd1fef8",
+          "evaluator_sha256": "ed614afbbdb233638d54258aab6c75c2ff7a377eb5f22af9ed7bbcb292e56aff",
+          "scenario": "building_0615/phoenix_7",
+          "policy": "seed_47",
+          "weight_sha256": "f9b67f70d496ea56b10347d5da3d8c59e79f84fcfebf30f843a64cbae7802136",
+          "config_sha256": "964982ff660b06559f6b3061501879fca0b24e7254871bdee9fe7c3615c0abdf"
+        },
+        "scenario": "building_0615/phoenix_7",
+        "steps": 8640,
+        "score": 0.05575063701848177,
+        "mean_reward_components": {
+          "total_normalized_productivity_regret": -0.06524304044357483,
+          "total_normalized_energy_cost": 0.06712600909551451,
+          "total_normalized_carbon_emission": 0.015898054523832646
+        },
+        "wall_seconds": 1305.3074458999909,
+        "artifacts": {
+          "summary.json": "29a59badec868b5f7eb00ac09554e3aec4713912d871c6836d28529ea7e93684",
+          "timeseries.csv": "98aa65d1eb1ee7a405e5b81b541abd83453667115f47efcd3b05288a65a62545",
+          "reward_components.csv": "3cac4a80f868e3754a61e4bb36ecb3b225c8d963d05176d9f30896ab9ff3b3c4",
+          "ahu_log.csv": "9e52b4f8e329d784b8d6b5a8e324cc7346adbb1d57a1f2b9ca63114b3d4d8f7b"
+        }
+      }
+    }
+  },
+  "gate": {
+    "status": "STOP",
+    "group": "D3",
+    "selected_seed_policy": null,
+    "every_seed_improves_and_respects_tails": false,
+    "seed_comparisons": {
+      "seed_11": {
+        "group": "D3",
+        "candidate": {
+          "mean": 0.038975639469431916,
+          "median": 0.038975639469431916,
+          "p90": 0.05151605463566069,
+          "worst": 0.054651158427217884
+        },
+        "reference": {
+          "mean": 0.039171983750473295,
+          "median": 0.039171983750473295,
+          "p90": 0.05183861595157964,
+          "worst": 0.05500527400185622
+        },
+        "gates": {
+          "mean": false,
+          "p90": true,
+          "worst": true
+        },
+        "paired": {
+          "deltas": {
+            "building_0615/phoenix_7": -0.000354115574638339,
+            "building_0721/denver_1": -3.8572987444415036e-05
+          },
+          "mean_delta": -0.000196344281041377,
+          "building_cluster_bootstrap_95": [
+            -0.000354115574638339,
+            -3.8572987444415036e-05
+          ]
+        },
+        "pass": false
+      },
+      "seed_23": {
+        "group": "D3",
+        "candidate": {
+          "mean": 0.03891256203219558,
+          "median": 0.03891256203219558,
+          "p90": 0.05154346442244892,
+          "worst": 0.05470119002001226
+        },
+        "reference": {
+          "mean": 0.039171983750473295,
+          "median": 0.039171983750473295,
+          "p90": 0.05183861595157964,
+          "worst": 0.05500527400185622
+        },
+        "gates": {
+          "mean": false,
+          "p90": true,
+          "worst": true
+        },
+        "paired": {
+          "deltas": {
+            "building_0615/phoenix_7": -0.0003040839818439639,
+            "building_0721/denver_1": -0.00021475945471146826
+          },
+          "mean_delta": -0.0002594217182777161,
+          "building_cluster_bootstrap_95": [
+            -0.0003040839818439639,
+            -0.00021475945471146826
+          ]
+        },
+        "pass": false
+      },
+      "seed_47": {
+        "group": "D3",
+        "candidate": {
+          "mean": 0.03959558248530554,
+          "median": 0.03959558248530554,
+          "p90": 0.052519626111846525,
+          "worst": 0.05575063701848177
+        },
+        "reference": {
+          "mean": 0.039171983750473295,
+          "median": 0.039171983750473295,
+          "p90": 0.05183861595157964,
+          "worst": 0.05500527400185622
+        },
+        "gates": {
+          "mean": false,
+          "p90": true,
+          "worst": true
+        },
+        "paired": {
+          "deltas": {
+            "building_0615/phoenix_7": 0.000745363016625547,
+            "building_0721/denver_1": 0.00010183445303895214
+          },
+          "mean_delta": 0.0004235987348322496,
+          "building_cluster_bootstrap_95": [
+            0.00010183445303895214,
+            0.000745363016625547
+          ]
+        },
+        "pass": false
+      }
+    }
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "policy_sha256": "eb3530ffb88603428689bb2b78b0c87bb0d83f63f2aefe317d4bda1473eaead2",
+  "starter_commit": "1fb75606d12e016463fbc63de704967c5b2bf9d5",
+  "buildings": [
+    1,
+    2,
+    4,
+    5,
+    7,
+    8
+  ],
+  "climates": [
+    "phoenix",
+    "fairbanks"
+  ],
+  "steps_per_case": 288,
+  "discarded_steps": 12,
+  "num_shuffles": 99,
+  "first_shuffle_seed": 1701,
+  "forecasts": 178296,
+  "fit": "MAE, các ca cùng trọng số",
+  "gain_limit": 0.1,
+  "feature_limit_k": 2.0,
+  "hot_loop_mae": 0.011915525021267123,
+  "wall_mae": 0.011915525021267123,
+  "persistence_mae": 0.05228279679882847,
+  "diff_mae": 0.0,
+  "improvement_pct": 0.0,
+  "shuffled_mae_median": 0.011915525021267123,
+  "shuffled_q05_q95": [
+    0.011915525021267123,
+    0.011915525021267123
+  ],
+  "shuffles_tied_or_better": 99,
+  "buildings_improved": 0,
+  "scenarios_improved": 0,
+  "exploratory_signed": {
+    "wall_mae": 0.0118943835506259,
+    "improvement_pct": 0.1774279404683332,
+    "shuffled_mae_median": 0.01189470707516529,
+    "shuffles_tied_or_better": 42,
+    "gain_by_building": {
+      "1": -0.0002005431026361748,
+      "2": -0.000246648686129447,
+      "4": -0.00022317921721053764,
+      "5": -0.00022184156270554922,
+      "7": -0.0002201386142669693,
+      "8": -0.0001918058342198492
+    }
+  },
+  "per_building": [
+    {
+      "building": 1,
+      "hot_loop_mae": 0.009694279375357034,
+      "wall_mae": 0.009694279375357034,
+      "delta_mae": 0.0,
+      "gain": 0.0
+    },
+    {
+      "building": 2,
+      "hot_loop_mae": 0.023910126276774343,
+      "wall_mae": 0.023910126276774343,
+      "delta_mae": 0.0,
+      "gain": 0.0
+    },
+    {
+      "building": 4,
+      "hot_loop_mae": 0.006091602465734134,
+      "wall_mae": 0.006091602465734134,
+      "delta_mae": 0.0,
+      "gain": 0.0
+    },
+    {
+      "building": 5,
+      "hot_loop_mae": 0.004612745443893116,
+      "wall_mae": 0.004612745443893116,
+      "delta_mae": 0.0,
+      "gain": 0.0
+    },
+    {
+      "building": 7,
+      "hot_loop_mae": 0.007468647453292222,
+      "wall_mae": 0.007468647453292222,
+      "delta_mae": 0.0,
+      "gain": 0.0
+    },
+    {
+      "building": 8,
+      "hot_loop_mae": 0.019715749112551886,
+      "wall_mae": 0.019715749112551886,
+      "delta_mae": 0.0,
+      "gain": 0.0
+    }
+  ],
+  "trace_sha256": {
+    "building_train_1-phoenix_5.npz": "a053f779baf41b1d65112322d4f2fb9a3adf3b64d11ce44b60b2f7cc94f2d960",
+    "building_train_1-fairbanks_1.npz": "f23ce4d78d9d6fd50d7e36913141970ff8309589ef75168b058eaa62ce2afb88",
+    "building_train_2-phoenix_6.npz": "b30181ed229592fe26a5ebd98c795e87d6722662ed2a5683c7fa9ba5f8bd8869",
+    "building_train_2-fairbanks_2.npz": "ce38a308d8384cb1ca7b5e50560bbda586f9b4c3256efd884f3591e4bb165b80",
+    "building_train_4-phoenix_8.npz": "8ad1e528c5c911ca75e2db7fa3c6880f8773d9e18d07bd9a2057acf3ec47fab5",
+    "building_train_4-fairbanks_4.npz": "dd86683b9747ecdb50fca3aa39bfe04929c6321e70b2e6e140066c8fe444b923",
+    "building_train_5-phoenix_1.npz": "a5b2780e95f353d05d019c38ef9abaae17ff6e5089cef7ecebab12c87ae4bfc7",
+    "building_train_5-fairbanks_5.npz": "3fe7e49b45de09ef190982959fc9dd2e1f1ca9109882f4d32ca001ab5030299d",
+    "building_train_7-phoenix_3.npz": "47aa4663652945fe21b7d313078ae03e2b94840d728e0c36e3e22683ddaa08a3",
+    "building_train_7-fairbanks_7.npz": "83a5716bf6fe8faf8b765794eba5c5939b4e787fcda68598b5cf589c81d9d06d",
+    "building_train_8-phoenix_4.npz": "c839a1be119893f87ace258606c4f3b0e2e70988437b69ff34d4c70ed7c033cc",
+    "building_train_8-fairbanks_8.npz": "57e0eb71e78e6f1fb77c3f080e00c217b6db3b2536e1c5cf96cd092575ca0967"
+  }
+}

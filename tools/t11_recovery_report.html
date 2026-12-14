@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hiệu quả và hồi phục của T11</title>
+<style>
+*{box-sizing:border-box}
+body{background:#f4f7fa;color:#162d42;font:15px/1.55 'Segoe UI',Arial,sans-serif;margin:0;font-variant-numeric:tabular-nums}
+main{width:min(1100px,95%);margin:auto;padding:35px 0}
+h1,h2,p{margin:0}h1{font-size:clamp(23px,4vw,35px);letter-spacing:-.7px}h2{font-size:19px;margin-bottom:3px}p{color:#485f71}
+small{font-size:13px}a{color:#145493}strong{color:#006650}
+.kicker{font-size:12px;color:#006650;font-weight:700;letter-spacing:1.6px}
+section{background:white;border-radius:12px;padding:20px 23px;margin:15px 0;border:1px solid #dbe4ec}
+header,.legend,#read{display:flex;align-items:center;gap:12px 18px;flex-wrap:wrap}
+header{margin:16px 0;justify-content:space-between}select,button{padding:8px 11px;color:inherit;background:#fff;font:inherit;border:1px solid #adc0d0;border-radius:7px;max-width:100%}
+button,select{cursor:pointer}button[aria-pressed=true]{background:#17384e;color:white}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #428fc4}
+.scroll{overflow:auto}table{font-size:14px;border-collapse:collapse;text-align:right;min-width:100%;white-space:nowrap;margin:12px 0}
+th,td{padding:9px 11px;border-bottom:1px solid #e1e8ee}th{color:#364f61;background:#f4f7fa;font-weight:600}
+td:first-child,th:first-child{text-align:left}.good{color:#00654f;background:#e6f5ef;font-weight:600}.bad{color:#a04023;background:#fff1ea}
+.legend{font-size:13px;margin:13px 0 6px;color:#38556a}.sw{display:inline-block;width:18px;height:10px;margin-right:6px;background:var(--color)}
+#graph{width:100%;min-width:740px;display:block;cursor:crosshair;touch-action:pan-y}
+#read{font-size:14px;margin-top:10px}#hour{width:100%;accent-color:#106552;cursor:ew-resize}
+@media(max-width:640px){section{padding:12px}main{padding:16px 0}select,button{font-size:14px}}
+</style>
+<main>
+<div class="kicker">SMART BUILDINGS &nbsp; / &nbsp; KAGGLE CPU &nbsp; / &nbsp; SEED 74112</div>
+<h1>T11 1,5 K · Theo dõi 131 giờ sau khi ngừng nới</h1>
+<p>Tám tòa nhà mới, bốn khí hậu, mười ngày. T11 chỉ can thiệp vào bốn buổi chiều của tuần đầu. Điểm càng thấp càng tốt.</p>
+<header>
+<select id="building" aria-label="Chọn tòa nhà"><option value="-1">Tất cả tám tòa nhà</option></select>
+<div><button id="old" aria-pressed="false">Chốt ngày 6</button> <button id="long" aria-pressed="true">Chốt ngày 10</button></div>
+</header>
+<section>
+<h2 id="summary" aria-live="polite"></h2>
+<p id="context"></p>
+<div class="scroll"><table>
+<thead><tr><th>Chính sách</th><th>Điểm trung bình</th><th>So với nền</th><th>Năng lượng + carbon</th><th>Phạt tiện nghi</th><th>Nới nhầm / lượt nới</th></tr></thead>
+<tbody id="metrics"></tbody>
+</table></div>
+<p><small>Nền đối chiếu là v6. v23a được đo riêng. Năng lượng, carbon và tiện nghi tính theo điểm trung bình mỗi bước.</small></p>
+</section>
+<section>
+<h2>Phần điểm tích lũy do T11 thay đổi</h2>
+<p>Tổng điểm của T11 trừ tổng điểm của nền. Đường dưới 0 cho thấy T11 đang có lợi. Đường đi lên khi chi phí của T11 cao hơn trong khoảng đó.</p>
+<div class="legend"><span><i class="sw" style="--color:#b9e6d3"></i>Cửa sổ nới 13h–19h</span><span><i class="sw" style="--color:#ffdfb0"></i>Bốn ngày theo dõi thêm</span><span><i class="sw" style="--color:#135da2"></i>Chênh lệch tích lũy</span></div>
+<div class="scroll"><svg id="graph" viewBox="0 0 1000 280" role="img" aria-label="Chênh lệch tổng điểm theo giờ"></svg></div>
+<div id="read"></div><input type="range" min="0" max="240" id="hour" step="1" aria-label="Giờ đọc kết quả">
+<p><small>Di chuột lên đồ thị hoặc kéo thanh theo từng giờ. Bảng bên dưới hiển thị đủ mười ngày.</small></p>
+</section>
+<section>
+<h2>Mức chênh nhiệt trong giai đoạn hồi phục</h2>
+<div class="scroll"><table><thead><tr><th>Mốc</th><th>Đổi điểm lũy kế</th><th>Δ tổng điểm từ mốc trước</th><th>Lệch lớn nhất</th><th>Tòa lệch &gt; 0,1 K</th></tr></thead><tbody id="windows"></tbody></table></div>
+<p><small>Chênh nhiệt là trị tuyệt đối của chênh lệch nhiệt độ phòng hoặc bồn so với nền cùng thời điểm. Chỉ số này dùng để xem hai nhánh đã trở về gần nhau đến đâu.</small></p>
+</section>
+<section>
+<h2>Kết quả từng tòa</h2>
+<div class="scroll"><table><thead><tr><th>Tòa / chuỗi thời tiết</th><th>So với nền ngày 6</th><th>So với nền ngày 10</th><th>Δ tổng điểm 4 ngày thêm</th><th>Lệch ngày 6</th><th>Lệch ngày 10</th></tr></thead><tbody id="details"></tbody></table></div>
+<p><small>Giá trị âm ở cột chênh điểm nghĩa là T11 tiết kiệm điểm. Số liệu chỉ áp dụng cho tám tòa và seed này. Phép thử hồi phục tắt can thiệp trong tuần sau.</small></p>
+</section>
+<p id="links"></p>
+</main>
+<script>
+"use strict";
+const data=/*DATA*/null;
+const $=id=>document.getElementById(id);
+const num=(x,n=4)=>x.toLocaleString("vi-VN",{minimumFractionDigits:n,maximumFractionDigits:n});
+const sig=(x,n=4)=>(x>0?"+":"")+num(x,n);
+const pct=(b,a)=>a?sig((b/a-1)*100)+"%":"—";
+const cell=(x,text)=>'<td class="'+(x<0?"good":x>0?"bad":"")+'">'+text+'</td>';
+const day=["CN","T2","T3","T4","T5","T6","T7"];
+const clock=h=>day[Math.floor((h+6)/24)%7]+(h>=162?" tuần sau":"")+" · "+String((h+6)%24).padStart(2,"0")+"h";
+const ids=data.cases.map((_,i)=>i);
+const name=i=>data.cases[i].replace("building_","").replace("/"," / ");
+ids.forEach(i=>$("building").add(new Option(name(i),i)));
+$("links").innerHTML="Phiên Kaggle riêng tư &nbsp; "+Object.keys(data.arms).map(k=>'<a href="https://www.kaggle.com/code/tantranmanh/t11-recovery-'+k+'/versions/1">'+data.labels[k]+'</a>').join(" &nbsp; · &nbsp; ");
+let end=240,left,right,delta;
+const x=h=>90+875*h/240;
+function cursor(t){
+ const h=Math.max(0,Math.min(240,Math.round(t)));
+ $("guide").setAttribute("x1",x(h));$("guide").setAttribute("x2",x(h));
+ $("hour").value=h;$("hour").setAttribute("aria-valuetext",clock(h));
+ $("read").innerHTML="<b>"+clock(h)+"</b><span>Δ tổng điểm &nbsp; "+sig(delta[h],6)+"</span><span>So với nền &nbsp; "+pct(right[h],left[h])+"</span>";
+}
+function draw(){
+ let low=Math.min(...delta),high=Math.max(...delta);if(high===low){low=-.005;high=.005}
+ const gap=.08*(high-low);low-=gap;high+=gap;
+ const y=v=>17+220*(high-v)/(high-low);
+ let svg='<g font-size="13" fill="#496073"><rect x="'+x(144)+'" y="17" width="'+(x(240)-x(144))+'" height="220" fill="#fff1db"/>';
+ for(const h of [31,55,79,103])svg+='<rect x="'+x(h)+'" y="17" width="'+(x(h+6)-x(h))+'" height="220" fill="#d8f2e7"/>';
+ for(let j=0;j<5;j++){
+  const v=low+(high-low)*j/4;
+  svg+='<path d="M90 '+y(v)+'H965" stroke="#d4dfe6"/><text x="79" y="'+(y(v)+4)+'" text-anchor="end">'+num(v,high-low<.01?6:4)+'</text>';
+ }
+ for(let j=0;j<=10;j++)svg+='<text x="'+x(j*24)+'" y="260" text-anchor="middle">'+day[j%7]+' 06h</text>';
+ svg+='<path d="M90 '+y(0)+'H965" stroke="#496073" stroke-dasharray="5 4"/>';
+ svg+='<polyline fill="none" stroke="#135da2" stroke-width="2.7" stroke-linejoin="round" points="'+delta.map((v,h)=>x(h)+","+y(v)).join(" ")+'"/>';
+ $("graph").innerHTML=svg+'<line id="guide" y1="17" y2="237" stroke="#172a39"/></g>';
+ cursor(end);
+}
+function update(){
+ const id=Number($("building").value),sel=id<0?ids:[id],n=sel.length;
+ const a="v6",b="v6-t11",tags=Object.keys(data.arms),sets=tags.map(k=>sel.map(i=>data.arms[k][i]));
+ const total=(set,fn)=>set.reduce((s,c)=>s+fn(c),0);
+ const pos=data.stops.indexOf(end);
+ [left,right]=sets.map(set=>Array.from({length:241},(_,h)=>total(set,t=>t.score[h])));
+ delta=right.map((v,h)=>v-left[h]);
+ $("old").setAttribute("aria-pressed",String(end===144));$("long").setAttribute("aria-pressed",String(end===240));
+ $("summary").textContent=data.labels[b]+" so với "+a+" sau "+(end/24)+" ngày · "+pct(right[end],left[end]);
+ $("context").textContent=$("building").selectedOptions[0].text+" · Chốt vào "+clock(end)+" · "+num(end*12,0)+" bước mỗi tòa";
+ $("metrics").innerHTML=sets.map((set,j)=>{
+  const s=total(set,t=>t.score[end]);
+  return '<tr><td>'+data.labels[tags[j]]+'</td><td>'+num(s/(n*end*12),8)+'</td>'+(j?cell(s-left[end],pct(s,left[end])):"<td>—</td>")+'<td>'+num(total(set,t=>t.energy[pos])/n,8)+'</td><td>'+num(total(set,t=>t.comfort[pos])/n,8)+'</td><td>'+(j===1?num(total(set,t=>t.errors),0)+" / "+num(total(set,t=>t.relaxed),0):"—")+'</td></tr>';
+ }).join("");
+ $("windows").innerHTML=data.stops.map((h,k)=>{
+  const prev=k?data.stops[k-1]:0,gaps=sets[1].map(t=>t.gap[k]);
+  return "<tr><td>"+data.ticks[k]+"</td>"+cell(delta[h],pct(right[h],left[h]))+"<td>"+sig(delta[h]-delta[prev],6)+"</td><td>"+num(Math.max(...gaps),4)+" K</td><td>"+gaps.filter(v=>v>.1).length+" / "+n+"</td></tr>";
+ }).join("");
+ $("details").innerHTML=sel.map(i=>{
+  const u=data.arms[a][i].score,q=data.arms[b][i],v=q.score;
+  return "<tr><td>"+name(i)+"</td>"+[144,240].map(h=>cell(v[h]-u[h],pct(v[h],u[h]))).join("")+"<td>"+sig(v[240]-u[240]-v[144]+u[144],6)+"</td><td>"+num(q.gap[2],4)+" K</td><td>"+num(q.gap[6],4)+" K</td></tr>";
+ }).join("");
+ draw();
+}
+$("building").onchange=update;
+$("old").onclick=()=>{end=144;update()};$("long").onclick=()=>{end=240;update()};
+$("hour").oninput=e=>cursor(Number(e.target.value));
+$("graph").onpointermove=e=>{const r=e.currentTarget.getBoundingClientRect();cursor(((e.clientX-r.left)*1000/r.width-90)*240/875)};
+update();
+</script></html>

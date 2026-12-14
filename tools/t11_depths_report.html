@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Thử nghiệm T11 trên nền v6</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f4f6f8;color:#14293b;font:15px/1.5 "Segoe UI",Arial,sans-serif;font-variant-numeric:tabular-nums}
+main{width:min(1120px,96%);margin:auto;padding:30px 0 36px}
+h1,h2,p{margin:0}h1{font-size:clamp(25px,4vw,36px);letter-spacing:-.8px;line-height:1.3;margin:4px 0 6px}
+h2{font-size:19px;letter-spacing:-.2px;margin-bottom:4px}
+p,footer{color:#496073}.kicker{letter-spacing:1.5px;font-weight:700;font-size:12px;color:#16655c}
+section{background:white;border:1px solid #dae2e8;border-radius:12px;margin-top:15px;padding:20px 24px}
+header,.controls,.key,.legend{display:flex;align-items:center;flex-wrap:wrap;gap:10px}
+header{justify-content:space-between;margin:18px 0 10px}
+select,button{font:inherit;color:inherit;padding:8px 12px;background:white;border:1px solid #bac9d2;border-radius:7px;cursor:pointer}
+button[aria-pressed=true]{background:#143349;color:#fff;border-color:#143349}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #58a5ca}
+.controls{gap:6px}.scroll{overflow-x:auto;margin:10px 0 0}
+table{border-collapse:collapse;width:100%;font-size:14px;text-align:right;white-space:nowrap}
+td,th{padding:10px 12px;border-bottom:1px solid #e6edf1}
+th{font-weight:600;color:#435c6e;background:#f6f8fa}
+td:first-child,th:first-child{text-align:left}tr:last-child td{border:0}
+.best{background:#e4f5ee;color:#005847;font-weight:700}
+.dot,.shade{display:inline-block;background:var(--c);width:10px;height:10px;border-radius:50%;margin-right:7px}
+.shade{width:20px;height:12px;border-radius:2px;vertical-align:-1px}
+.legend{gap:18px;margin-top:16px;font-weight:600;font-size:14px}
+.key{gap:16px;font-size:13px;margin:4px 0 10px;color:#496073}
+svg{display:block;width:100%;touch-action:pan-y;cursor:crosshair}
+#graph{min-width:650px}#hour{width:100%;accent-color:#1b4c68;cursor:ew-resize;margin:6px 0}
+#readout{display:flex;gap:6px 20px;flex-wrap:wrap;min-height:24px;margin-bottom:6px}
+.small,footer{font-size:13px}footer{margin:18px 6px}a{color:#075784}
+@media(max-width:600px){main{padding:16px 0}section{padding:15px 12px}select{max-width:100%}button{font-size:14px}header{margin-top:12px}.controls{gap:5px}.legend{gap:10px}}
+@media print{body{background:white}section{break-inside:avoid}#hour{display:none}table{font-size:11px}td,th{padding:6px}}
+</style>
+</head>
+<body>
+<main>
+<div class="kicker">KAGGLE CPU &nbsp; / &nbsp; 13.12.2026 &nbsp; / &nbsp; SEED {{SEED}}</div>
+<h1>T11 trên nền v6 · Nới biên nóng ở phòng trống</h1>
+<p>Tám tòa nhà, bốn khí hậu, mỗi bước 5 phút. Điểm càng thấp càng tốt. Số âm ở cột so sánh nghĩa là giảm điểm.</p>
+<header>
+<select id="case" aria-label="Chọn tòa nhà"><option value="-1">Tất cả 8 tòa nhà</option></select>
+<div role="group" aria-label="Mốc chốt điểm" class="controls">
+<button id="full" aria-pressed="true">Toàn kỳ</button>
+<button id="early" aria-pressed="false">Đến 13h thứ Sáu</button>
+</div>
+</header>
+<section>
+<h2 id="title" aria-live="polite"></h2>
+<p id="summary"></p>
+<div class="scroll"><table>
+<thead><tr><th>Chính sách</th><th>Điểm trung bình</th><th>So với v6</th><th>So với {{REF}}</th><th>Δ phạt tiện nghi × 10⁶</th><th>Nới nhầm / lượt nới</th><th>Lệch lớn nhất</th></tr></thead>
+<tbody id="overview"></tbody>
+</table></div>
+<p class="small">Δ phạt tiện nghi so với v6, dương là xấu đi. Lệch lớn nhất tính theo nhiệt độ phòng hoặc bồn so với v6 tại mốc chốt. Một lượt nới tương ứng một phòng trong một bước.</p>
+</section>
+<section>
+<h2>Chênh lệch tổng điểm tích lũy so với v6</h2>
+<p>Đường đi xuống khi T11 ghi ít điểm hơn v6 trong khoảng đó. Đường đi lên khi T11 ghi nhiều điểm hơn.</p>
+<div class="legend" id="legend"></div>
+<div class="scroll"><svg id="graph" viewBox="0 0 1000 282" role="img" aria-label="Đồ thị chênh lệch tổng điểm T11 trừ v6, theo giờ"></svg></div>
+<div class="key"><span><i class="shade" style="--c:#dcefea"></i>13h–19h thứ Hai đến thứ Năm</span><span><i class="shade" style="--c:#fcead5"></i>Sau 13h thứ Sáu</span></div>
+<div id="readout"></div>
+<input type="range" id="hour" min="0" step="1" aria-label="Xem chênh lệch theo từng giờ">
+<p class="small">Di chuột trên đồ thị hoặc kéo thanh để đọc kết quả mỗi giờ. Đồ thị cộng dồn điểm thô từ 06h Chủ nhật, bảng trên chia cho tổng số bước của các tòa được chọn.</p>
+</section>
+<section>
+<h2>Thay đổi điểm từng tòa so với v6</h2>
+<p id="detail"></p>
+<div class="scroll"><table><thead><tr><th>Ca</th><th>Điểm v6</th>{{COLUMNS}}<th>Điểm thấp nhất</th></tr></thead><tbody id="buildings"></tbody></table></div>
+</section>
+<footer>
+T11 chỉ nới khi tòa còn ít nhất 5 người quan sát được. Các mức dùng chung 8 lượt v6 của cùng seed. Thử nghiệm trên một seed, chưa đo trên bảng xếp hạng.<br>
+Kaggle phiên bản 1 &nbsp; {{LINKS}}
+</footer>
+</main>
+<script>
+"use strict";
+const data=/*DATA*/null;
+const el=id=>document.getElementById(id), colors=["#506274","#1762ae","#b64a00","#04705a"];
+const day=["Chủ nhật","Thứ Hai","Thứ Ba","Thứ Tư","Thứ Năm","Thứ Sáu","Thứ Bảy"];
+const num=(x,k=4)=>x.toLocaleString("vi-VN",{minimumFractionDigits:k,maximumFractionDigits:k});
+const signed=(x,k=4)=>(x>0?"+":"")+num(x,k);
+const pct=(v,b)=>b?signed(100*(v/b-1))+"%":"—";
+const badge=i=>'<i class="dot" style="--c:'+colors[i]+'"></i>'+data.metrics[i].label;
+const sum=a=>a.reduce((v,w)=>v+w,0);
+const clock=h=>String((h+6)%24).padStart(2,"0")+"h "+day[Math.floor((h+6)/24)].toLowerCase();
+const indices=data.cases.map((_,i)=>i);
+const name=i=>data.cases[i].replace("building_","").replace("/"," / ");
+let mode=1,end,curves;
+const x=h=>84+883*h/end;
+indices.forEach(i=>el("case").add(new Option(name(i),i)));
+el("legend").innerHTML=data.metrics.map((c,i)=>'<span>'+badge(i)+'</span>').join("");
+function cursor(hour){
+  const h=Math.max(0,Math.min(end,Math.round(hour)));
+  el("hour").value=h;
+  el("hour").setAttribute("aria-valuetext",clock(h));
+  el("guide").setAttribute("x1",x(h));el("guide").setAttribute("x2",x(h));
+  el("readout").innerHTML="<b>"+clock(h)+"</b>"+curves.map((s,i)=>i?
+    '<span style="color:'+colors[i]+'">'+data.metrics[i].label+" &nbsp; <b>"+signed(s[h]-curves[0][h],5)+"</b></span>":"").join("");
+}
+function draw(){
+  const gaps=curves.map(c=>c.map((v,h)=>v-curves[0][h]));
+  let lo=Math.min(...gaps.flat()),hi=Math.max(...gaps.flat());
+  if(lo===hi){lo=-.01;hi=.01}
+  const margin=(hi-lo)*.09;lo-=margin;hi+=margin;
+  const y=v=>18+225*(hi-v)/(hi-lo);
+  let svg='<g font-size="14" fill="#496073">';
+  for(const h of [31,55,79,103,127]){
+    if(h<end)svg+='<rect x="'+x(h)+'" y="18" width="'+(x(h===127?end:h+6)-x(h))+'" height="225" fill="'+(h===127?"#fcead5":"#dcefea")+'"/>';
+  }
+  for(let k=0;k<=4;k++){
+    const v=lo+(hi-lo)*k/4;
+    svg+='<path d="M84 '+y(v)+'H967" stroke="#d3dde3"/><text x="74" y="'+(y(v)+5)+'" text-anchor="end">'+num(v,hi-lo<.1?4:3)+'</text>';
+  }
+  for(let h=0;h<=end;h+=24){
+    const t=["CN","T2","T3","T4","T5","T6","T7"][h/24];
+    svg+='<text x="'+x(h)+'" y="267" text-anchor="middle">'+t+' 06h</text>';
+  }
+  if(!mode)svg+='<text x="967" y="267" text-anchor="middle">13h</text>';
+  svg+='<path d="M84 '+y(0)+'H967" stroke="'+colors[0]+'" stroke-width="1.6" stroke-dasharray="5 5"/>';
+  gaps.forEach((c,i)=>{
+    if(i)svg+='<polyline fill="none" stroke="'+colors[i]+'" stroke-width="2.6" stroke-linejoin="round" points="'+c.map((v,h)=>x(h)+","+y(v)).join(" ")+'"/>';
+  });
+  el("graph").innerHTML=svg+'<line id="guide" y1="18" y2="243" stroke="#16324a" stroke-opacity=".65"/></g>';
+  el("hour").max=end;cursor(end);
+}
+function update(){
+  const selected=Number(el("case").value),ids=selected<0?indices:[selected];
+  end=data.hours[mode];
+  el("full").setAttribute("aria-pressed",String(mode===1));
+  el("early").setAttribute("aria-pressed",String(mode===0));
+  const sets=data.metrics.map(m=>ids.map(i=>m.cases[i]));
+  curves=sets.map(set=>Array.from({length:end+1},(_,h)=>sum(set.map(c=>c.scores[h]))));
+  const means=curves.map(s=>s[end]/(end*12*ids.length));
+  const comfort=sets.map(set=>sum(set.map(c=>c.comfort[mode]))/ids.length);
+  const low=Math.min(...means),best=means.indexOf(low),tie=means.filter(v=>v===low).length>1;
+  el("title").textContent=tie?"Có nhiều mức cùng điểm thấp nhất":data.metrics[best].label+" có điểm thấp nhất";
+  el("summary").textContent=el("case").selectedOptions[0].text+" · "+num(end*12,0)+" bước mỗi tòa · Chốt lúc "+clock(end)+".";
+  el("overview").innerHTML=sets.map((set,i)=>{
+    const errors=sum(set.map(s=>s.errors)), count=sum(set.map(s=>s.relaxed)), gap=Math.max(...set.map(s=>s.gaps[mode]));
+    return '<tr><td>'+badge(i)+'</td><td class="'+(means[i]===low&&!tie?"best":"")+'">'+num(means[i],8)+'</td><td>'+(i?pct(means[i],means[0]):"—")+'</td><td>'+(i===1?"—":pct(means[i],means[1]))+'</td><td>'+(i?signed((comfort[i]-comfort[0])*1e6,3):"—")+'</td><td>'+(i?num(errors,0)+" / "+num(count,0):"—")+'</td><td>'+(i?num(gap,3)+" K":"—")+'</td></tr>';
+  }).join("");
+  el("detail").textContent="Tính đến "+clock(end)+". Ô xanh đánh dấu mức cho điểm thấp nhất ở mỗi tòa.";
+  el("buildings").innerHTML=ids.map(i=>{
+    const totals=data.metrics.map(m=>m.cases[i].scores[end]),min=Math.min(...totals);
+    const winners=totals.filter(v=>v===min).length;
+    return '<tr><td>'+name(i)+'</td>'+totals.map((v,j)=>'<td class="'+(min===v&&winners===1?"best":"")+'">'+(j?pct(v,totals[0]):num(v/(end*12),8))+'</td>').join("")+'<td>'+(winners===1?data.metrics[totals.indexOf(min)].label:"Đồng hạng")+'</td></tr>';
+  }).join("");
+  draw();
+}
+el("case").onchange=update;
+el("full").onclick=()=>{mode=1;update()};
+el("early").onclick=()=>{mode=0;update()};
+el("hour").oninput=e=>cursor(Number(e.target.value));
+el("graph").onpointermove=e=>{
+  const r=e.currentTarget.getBoundingClientRect();
+  cursor(end*((e.clientX-r.left)*1000/r.width-84)/883);
+};
+update();
+</script>
+</body></html>

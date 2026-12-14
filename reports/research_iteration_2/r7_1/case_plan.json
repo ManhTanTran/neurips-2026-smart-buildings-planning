@@ -1,0 +1,21 @@
+{
+  "task": "R7.1",
+  "locked_base_sha256": "b868a1bbd6a904c3b6cdb83c744147a1d19078fbbead9aba63037f26e3989a7f",
+  "policy_id": "hybrid_p5_selected",
+  "comparison_manifest_sha256": "68a97c1686068b5b87538648ed435268f9f4870bd6c4b8968b8972a702623e9a",
+  "comparison_results_sha256": "ba082ce2eac09dc5efa592aa2dca66c1eef349b2cb37b967b55f61770704cd2c",
+  "cases": [
+    {
+      "scenario": "building_0613/phoenix_7",
+      "zones": 27,
+      "ahus": 3,
+      "trace_sha256": "13354d93a2915c9ea0a54138992488bd9f258a10c3f67ce32da93115b19b3508"
+    },
+    {
+      "scenario": "building_0611/denver_1",
+      "zones": 179,
+      "ahus": 18,
+      "trace_sha256": "72ee2439fe564cada4bdaa761002919071eead23509c6ba593544449f4ebe505"
+    }
+  ]
+}

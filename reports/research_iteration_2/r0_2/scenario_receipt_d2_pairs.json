@@ -1,0 +1,47 @@
+{
+  "split_sha256": "12bdf4e66048d4077c9b1f713e2da9688d347d8e2bfda206b69a2fef3c838b21",
+  "group": "D2",
+  "subset": "pairs",
+  "scenarios": {
+    "building_0700/atlanta_4": {
+      "config.gin": "b8862fa5bba0c1ac448c4881484974cb76bb76d8caaf3bad73b66c03d38a6bdf",
+      "floor_plan.npy": "1b27cfcfe5c8217136354de83a6df6628961edea2aa1a05f8104a84a3b144070",
+      "zone_map.npy": "2ef62d051dcbd3250ad0a0f66c15a8ddaeff1c74c874480f0fac05fa651a8227"
+    },
+    "building_0700/minneapolis_4": {
+      "config.gin": "f41b1e5bc75d99cf37d955a5902ae9f5cfa095d6e950fc4a7051471e4e9dac1d",
+      "floor_plan.npy": "1b27cfcfe5c8217136354de83a6df6628961edea2aa1a05f8104a84a3b144070",
+      "zone_map.npy": "2ef62d051dcbd3250ad0a0f66c15a8ddaeff1c74c874480f0fac05fa651a8227"
+    },
+    "building_0601/atlanta_4": {
+      "config.gin": "d438f13c52b5e5c5ed2c01222634a46cce3f53ebef2ee18867f286c3b60b96a0",
+      "floor_plan.npy": "6eb5d816d0568be9a524ef00d2e708e217bf9a16bb4680f33517d20d0219810e",
+      "zone_map.npy": "4b1c441884ad41f8422fb108040c28c7b0445271404932ac19165c6d5f062abc"
+    },
+    "building_0601/minneapolis_4": {
+      "config.gin": "e9b32f97e32a1750091ffdcbe92a2cbd059aca0ddd6c9e6b523ceecebc464524",
+      "floor_plan.npy": "6eb5d816d0568be9a524ef00d2e708e217bf9a16bb4680f33517d20d0219810e",
+      "zone_map.npy": "4b1c441884ad41f8422fb108040c28c7b0445271404932ac19165c6d5f062abc"
+    },
+    "building_0701/atlanta_4": {
+      "config.gin": "ea90e9143751ade536524974d3125a15bff7f04dd85afc8245b5deb479412e6d",
+      "floor_plan.npy": "d8355bf67bfba7c9cc616ee31f850cc6b1e0cb326afd944c8599f1c899fc8581",
+      "zone_map.npy": "b29a7e8a603adbbebbd00bfaabab0c473dfc8aa6aaa125e0faae098c4d013093"
+    },
+    "building_0701/minneapolis_4": {
+      "config.gin": "7ec42e0ddb2c9fde24b45ae3ce741faa30498a5267dd1c5723200442723265b1",
+      "floor_plan.npy": "d8355bf67bfba7c9cc616ee31f850cc6b1e0cb326afd944c8599f1c899fc8581",
+      "zone_map.npy": "b29a7e8a603adbbebbd00bfaabab0c473dfc8aa6aaa125e0faae098c4d013093"
+    },
+    "building_0603/atlanta_4": {
+      "config.gin": "b93cb7fc1316af0b4ca144d96a336960ce5daed38598bec41da38d01a5d08fe3",
+      "floor_plan.npy": "3e3e98f5cdfeb0f80534d5ff36a193a16f444657f269d17668d0327ca583fbc5",
+      "zone_map.npy": "d591a473321240fccf71ae9a79168be3d5ca84daf4f0210ab36278ca621a3a56"
+    },
+    "building_0603/minneapolis_4": {
+      "config.gin": "3e9591205580af2b64921edaf4ac253bd651cf05132f357b893da5ecfbd6aed9",
+      "floor_plan.npy": "3e3e98f5cdfeb0f80534d5ff36a193a16f444657f269d17668d0327ca583fbc5",
+      "zone_map.npy": "d591a473321240fccf71ae9a79168be3d5ca84daf4f0210ab36278ca621a3a56"
+    }
+  }
+}

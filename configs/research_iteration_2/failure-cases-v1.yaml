@@ -1,0 +1,10 @@
+cases:
+  - building_train_1/fairbanks_1
+  - building_train_8/fairbanks_8
+  - building_0501/phoenix_2
+  - building_0502/phoenix_2
+  - building_0504/phoenix_2
+  - building_train_7/minneapolis_2
+  - building_0500/minneapolis_1
+policies: [hybrid_p5_selected, hybrid_p4_default, pid_water]
+steps: 8640

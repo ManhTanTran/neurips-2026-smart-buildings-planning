@@ -6,13 +6,13 @@ import json
 import numpy as np
 from threadpoolctl import threadpool_limits
 
-from research.occupancy.base_policy import STARTER
-from research.occupancy.expand_p3 import expanded_episodes
-from research.occupancy.features import P2
 from research.submission.validate_notebook import install_inference_server_stub
 
 
 def p2_samples():
+    from research.occupancy.expand_p3 import expanded_episodes
+    from research.occupancy.features import P2
+
     plan = json.loads((P2 / "plan.json").read_text(encoding="utf-8"))
     train, selection = expanded_episodes()
     largest = max(train + selection, key=lambda row: row["rooms"])
@@ -36,6 +36,8 @@ def notebook_policy(book):
 
 
 def verify_actions(reference, candidates, sample):
+    from research.occupancy.base_policy import STARTER
+    from research.occupancy.features import P2
     from smart_buildings import evaluate
 
     with np.load(P2 / sample["path"], allow_pickle=False) as episode, threadpool_limits(1), chdir(STARTER):

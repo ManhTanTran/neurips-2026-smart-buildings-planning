@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "notebook": "neurips_2026_smart_buildings_hybrid_p5.ipynb",
+  "policy_run_id": "hybrid-p5-v1",
+  "selected_trial_id": "trial-01-reheat_mode-binary",
+  "selected_score": 0.04311,
+  "selected_config_sha256": "ed0e8b1cbe2de1bc166f91fbc377bf0fbbee6fe0480cd66a72b04668a9cfb010",
+  "config": {
+    "kp": 0.5,
+    "ki": 0.02,
+    "kd": 0.1,
+    "integral_limit": 10.0,
+    "zone_damper_full_k": 2.0,
+    "reheat_full_k": 2.0,
+    "water_reset_full_k": 4.0,
+    "aggregation": "mean",
+    "reheat_mode": "binary",
+    "hysteresis_enabled": true,
+    "hysteresis_on_k": 0.25,
+    "hysteresis_off_k": 0.1,
+    "mode_switch_margin_k": 0.25,
+    "predictive_enabled": false,
+    "prediction_horizon_steps": 6
+  },
+  "embedded_sources": {
+    "policy_features.py": {
+      "sha256": "ab4b32213c735f4a16905376108ff1be1a9d61bff144d06644afe4354cca7060",
+      "bytes": 34823
+    },
+    "hybrid_policy.py": {
+      "sha256": "d1b1791da2d17c6aaa1aadf94df12f8d8b0b5331277e7981d77ae49f194dd54f",
+      "bytes": 33285
+    }
+  },
+  "notebook_sha256": "ad9f5db3a38a827db56eaa9869895e36ddb48f4942566a2074711a645a8cb3fd"
+}

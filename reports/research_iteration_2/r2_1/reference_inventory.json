@@ -1,0 +1,59 @@
+[
+  {
+    "ref": "danielwuu/cpu-a-alpha075-control-20261022",
+    "version": 1,
+    "source_sha256": "64baa9145936362e8ab8cc149d51f357f2d49c8fdba4550653cd0f53af92d9c7",
+    "internet_enabled_at_last_version": true,
+    "gpu_enabled_at_last_version": false,
+    "dataset_sources": [],
+    "license_declared_in_metadata": null,
+    "cells": 6,
+    "code_cells": 5
+  },
+  {
+    "ref": "danielwuu/cpu-b-conditional-hotwater-20261022",
+    "version": 1,
+    "source_sha256": "35d902392b95d6e513013dc7070cbaaae861c459c56e89563d096b0838d72176",
+    "internet_enabled_at_last_version": true,
+    "gpu_enabled_at_last_version": false,
+    "dataset_sources": [],
+    "license_declared_in_metadata": null,
+    "cells": 6,
+    "code_cells": 5
+  },
+  {
+    "ref": "penguin069/smart-buildings-hot-loop-full-nov14",
+    "version": 1,
+    "source_sha256": "036faa08959a9579ae121ba80542a2e703930dd73f3434d3e7bdbf317206d094",
+    "internet_enabled_at_last_version": false,
+    "gpu_enabled_at_last_version": false,
+    "dataset_sources": [],
+    "license_declared_in_metadata": null,
+    "cells": 4,
+    "code_cells": 3
+  },
+  {
+    "ref": "malyshevdanil/smart-buildings-probe-zt-best",
+    "version": 3,
+    "source_sha256": "b65217da80ae2ce1669b0f699244eab558c8da779b8afc49bf41d6a74f341c63",
+    "internet_enabled_at_last_version": false,
+    "gpu_enabled_at_last_version": false,
+    "dataset_sources": [],
+    "license_declared_in_metadata": null,
+    "cells": 15,
+    "code_cells": 9
+  },
+  {
+    "ref": "alexchilton/yes-rl-can-run-a-building-residual-ppo",
+    "version": 34,
+    "source_sha256": "fd1cecd3e602f3c8fe9978228940d700008c13eb2665f9d2f8c8d4d723a3bab2",
+    "internet_enabled_at_last_version": false,
+    "gpu_enabled_at_last_version": false,
+    "dataset_sources": [
+      "alexchilton/smart-buildings-residual-rl"
+    ],
+    "license_declared_in_metadata": null,
+    "cells": 33,
+    "code_cells": 16
+  }
+]

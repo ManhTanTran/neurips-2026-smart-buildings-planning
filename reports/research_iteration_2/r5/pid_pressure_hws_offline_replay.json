@@ -1,0 +1,50 @@
+{
+  "tasks": [
+    "R5.2",
+    "R5.3"
+  ],
+  "status": "PASS",
+  "cases": [
+    {
+      "scenario": "building_train_8/atlanta_1",
+      "steps": 8640,
+      "zones": 30,
+      "trace_sha256": "7dadbfb6c5d611e74f677cf14e0fd824c440ba24bb22d76fe4ee57b0603bb7d8",
+      "policy": "airside_reset",
+      "changed_steps": 0,
+      "changed_slots": 0,
+      "max_normalized_delta": 0.0
+    },
+    {
+      "scenario": "building_train_8/atlanta_1",
+      "steps": 8640,
+      "zones": 30,
+      "trace_sha256": "7dadbfb6c5d611e74f677cf14e0fd824c440ba24bb22d76fe4ee57b0603bb7d8",
+      "policy": "hws_reset",
+      "changed_steps": 918,
+      "changed_slots": 918,
+      "max_normalized_delta": 0.15000081062316895
+    },
+    {
+      "scenario": "building_train_2/fairbanks_2",
+      "steps": 8640,
+      "zones": 85,
+      "trace_sha256": "b5d38c3d1a6584238451c100621f3366fa4ccd4127bac7d08729d91fae23889d",
+      "policy": "airside_reset",
+      "changed_steps": 0,
+      "changed_slots": 0,
+      "max_normalized_delta": 0.0
+    },
+    {
+      "scenario": "building_train_2/fairbanks_2",
+      "steps": 8640,
+      "zones": 85,
+      "trace_sha256": "b5d38c3d1a6584238451c100621f3366fa4ccd4127bac7d08729d91fae23889d",
+      "policy": "hws_reset",
+      "changed_steps": 6244,
+      "changed_slots": 6244,
+      "max_normalized_delta": 0.1500009298324585
+    }
+  ],
+  "source_sha256": "d5223ccd74901caf873043a3b1506ffa6821af4c0952e4591acbf71b7bcb82b1"
+}

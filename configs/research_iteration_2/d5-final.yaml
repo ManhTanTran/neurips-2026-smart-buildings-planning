@@ -1,0 +1,193 @@
+schema_version: 1
+task: R8.1
+group: D5
+split_sha256: 12bdf4e66048d4077c9b1f713e2da9688d347d8e2bfda206b69a2fef3c838b21
+scope: held_out_building_and_weather_time_strip
+all_weather_stations_unseen: false
+weather_station_count: 4
+pair_count: 30
+steps_per_pair: 8640
+building_seeds:
+- 760
+- 651
+- 652
+- 761
+- 654
+- 763
+weather_strips:
+- atlanta_7
+- denver_4
+- minneapolis_7
+- minneapolis_8
+- singapore_5
+pairs:
+- building_0760/atlanta_7
+- building_0760/denver_4
+- building_0760/minneapolis_7
+- building_0760/minneapolis_8
+- building_0760/singapore_5
+- building_0651/atlanta_7
+- building_0651/denver_4
+- building_0651/minneapolis_7
+- building_0651/minneapolis_8
+- building_0651/singapore_5
+- building_0652/atlanta_7
+- building_0652/denver_4
+- building_0652/minneapolis_7
+- building_0652/minneapolis_8
+- building_0652/singapore_5
+- building_0761/atlanta_7
+- building_0761/denver_4
+- building_0761/minneapolis_7
+- building_0761/minneapolis_8
+- building_0761/singapore_5
+- building_0654/atlanta_7
+- building_0654/denver_4
+- building_0654/minneapolis_7
+- building_0654/minneapolis_8
+- building_0654/singapore_5
+- building_0763/atlanta_7
+- building_0763/denver_4
+- building_0763/minneapolis_7
+- building_0763/minneapolis_8
+- building_0763/singapore_5
+scenario_source_receipt_sha256: 57e5462574fa58e55985617a068180f914aaa997d006e95053771ac7215be368
+weather_source_sha256:
+  starter-kit/smart_buildings/weather/atlanta_7.yaml: b4fa812dd69dd42ec18bb81b5f14863275296c91a7f28da839cc302828b3f4b3
+  starter-kit/smart_buildings/weather/csv/atlanta.csv: cc52b44e6748b16517cae805c040ff03827dce13530d22d5b55cb015c286a746
+  starter-kit/smart_buildings/weather/denver_4.yaml: c7fa49898b520b62022733833212ac9898af0a5dbc97611205ad367de9e9989c
+  starter-kit/smart_buildings/weather/csv/denver.csv: 07cfd7c330d2121b6c91c863d5d62236e42834c2f0cd7443c5d7ec10093b3b86
+  starter-kit/smart_buildings/weather/minneapolis_7.yaml: 91bb111c536a28f1ceb115511097005eca5aa1fc92f39c5091ce8996c5f1527c
+  starter-kit/smart_buildings/weather/csv/minneapolis.csv: d9bcee725631054802e075dca472833f65980fa511814c00cf1c7d87412834e0
+  starter-kit/smart_buildings/weather/minneapolis_8.yaml: 2b5d3a68805d525792268ca03433fd93feb74649bad36c661a23a3bbdc9456d0
+  starter-kit/smart_buildings/weather/singapore_5.yaml: 2287ebb0fc6ddf2f57ac16490e357ab137418d3c12a6b2a1adbf4ff325b8d6c7
+  starter-kit/smart_buildings/weather/csv/singapore.csv: 8bd8a168ee194d70215c2969b90383692bae6ee19bec5da2ca605a71ef382a92
+building_geometry_sha256:
+  building_0760: a7031f62f847189b1f24d95bc3c4674b6c2673c4ce1e052b6b75708b343f5eba
+  building_0651: 97fbc04750af8d5d8f7ea6cc0b4dbbbac4796c4f2ce7ec0f703ff3055d7d6209
+  building_0652: 6bfe0030f040302f78086602f1a5fdbdc5b033b79a18648fa8ef055e16c79742
+  building_0761: e53021e49810dae3eefb7d829616c89244a5baf6262526d475559e79d81835bb
+  building_0654: 949e7ab621bedc8c166dee1f34202da102d21cda04dedc829412af6b0bf47c98
+  building_0763: 00b988e3a6ecd870040cbd017c459b1a32988823999c13bee054d86a7999cd38
+starter_kit_license_sha256: 3ddf9be5c28fe27dad143a5dc76eea25222ad1dd68934a047064e56ed2fa40c5
+scenario_artifacts:
+  building_0760/atlanta_7:
+    config.gin: 5f64b36a32cfaf0e4dadd2df712824305ba6b28662135812929cfab7c8c5920d
+    floor_plan.npy: aed96ad06af1c53a4a61ab651cc3643b9b14e3e9d83ec168d0b3e6a9ce66c7e0
+    zone_map.npy: 6fbb4fc27af81e9da94982572b46aba6f53da2304560ef9f1eb6efa959e48d30
+  building_0760/denver_4:
+    config.gin: f26be724045d189e72d6b06ba0bacfa6ee866cd70b8c54ea15faf2a4578e062f
+    floor_plan.npy: aed96ad06af1c53a4a61ab651cc3643b9b14e3e9d83ec168d0b3e6a9ce66c7e0
+    zone_map.npy: 6fbb4fc27af81e9da94982572b46aba6f53da2304560ef9f1eb6efa959e48d30
+  building_0760/minneapolis_7:
+    config.gin: f90fcb2b2816c0bae97d75c0a3981f4420c42badd4c1029e872c06052dba17b2
+    floor_plan.npy: aed96ad06af1c53a4a61ab651cc3643b9b14e3e9d83ec168d0b3e6a9ce66c7e0
+    zone_map.npy: 6fbb4fc27af81e9da94982572b46aba6f53da2304560ef9f1eb6efa959e48d30
+  building_0760/minneapolis_8:
+    config.gin: 27ff88830a3e7d9724e764946d7f3303dc41d494c4b251ba505d3b262519ece6
+    floor_plan.npy: aed96ad06af1c53a4a61ab651cc3643b9b14e3e9d83ec168d0b3e6a9ce66c7e0
+    zone_map.npy: 6fbb4fc27af81e9da94982572b46aba6f53da2304560ef9f1eb6efa959e48d30
+  building_0760/singapore_5:
+    config.gin: 8d444af1acd78c52c0fb52e3af7a9ecaab1e91142d9eac58dbd8822618d4ec19
+    floor_plan.npy: aed96ad06af1c53a4a61ab651cc3643b9b14e3e9d83ec168d0b3e6a9ce66c7e0
+    zone_map.npy: 6fbb4fc27af81e9da94982572b46aba6f53da2304560ef9f1eb6efa959e48d30
+  building_0651/atlanta_7:
+    config.gin: 8584d891c07fa7e3aea4ad350093fa841463c63d7860cce17ac1842afd3b3185
+    floor_plan.npy: d709bac7b56b5b19f955abfd0f3cd5781806f272f946879b24ccc6dbc93d17f0
+    zone_map.npy: c0bcf7ef119200bac894396607567f28409d23ed3f05b48b5c4a4ead1b206a13
+  building_0651/denver_4:
+    config.gin: 25f30809d5ed2a6482efef66652c23d037eab4b81dbdddf658a454091dcc863d
+    floor_plan.npy: d709bac7b56b5b19f955abfd0f3cd5781806f272f946879b24ccc6dbc93d17f0
+    zone_map.npy: c0bcf7ef119200bac894396607567f28409d23ed3f05b48b5c4a4ead1b206a13
+  building_0651/minneapolis_7:
+    config.gin: 8012b59dc2b756b0765312c8b6740b9fd71065ba248b28c3a19f4b73f3a6cc99
+    floor_plan.npy: d709bac7b56b5b19f955abfd0f3cd5781806f272f946879b24ccc6dbc93d17f0
+    zone_map.npy: c0bcf7ef119200bac894396607567f28409d23ed3f05b48b5c4a4ead1b206a13
+  building_0651/minneapolis_8:
+    config.gin: 42f2783bf2ea3c985a6d169a4bd85c8282eeff0b238ef391a0733d15daa68a77
+    floor_plan.npy: d709bac7b56b5b19f955abfd0f3cd5781806f272f946879b24ccc6dbc93d17f0
+    zone_map.npy: c0bcf7ef119200bac894396607567f28409d23ed3f05b48b5c4a4ead1b206a13
+  building_0651/singapore_5:
+    config.gin: 2bd38c67cfc942273f67d91c8e0c727366614b1078378d5e68d70c604d221647
+    floor_plan.npy: d709bac7b56b5b19f955abfd0f3cd5781806f272f946879b24ccc6dbc93d17f0
+    zone_map.npy: c0bcf7ef119200bac894396607567f28409d23ed3f05b48b5c4a4ead1b206a13
+  building_0652/atlanta_7:
+    config.gin: 74fbef0b32b0682126b05207b69ec4281a7fa8c0c2eb39c83be56df15d6a056a
+    floor_plan.npy: 226320b859956e56166f030b8c0dd937ce477f706d3b33b831b2e08ddef4deaa
+    zone_map.npy: d232e5a346ed28f5bef13263533e2bb403296f4153091a26976140b71f4190eb
+  building_0652/denver_4:
+    config.gin: b40bbcb8fadb691c889ad8708f4a2bb5c11da8d5f37e8cdca90f8e0460152750
+    floor_plan.npy: 226320b859956e56166f030b8c0dd937ce477f706d3b33b831b2e08ddef4deaa
+    zone_map.npy: d232e5a346ed28f5bef13263533e2bb403296f4153091a26976140b71f4190eb
+  building_0652/minneapolis_7:
+    config.gin: ccbdcc93a816e0182ec585a0e4b4f0457690d3a68512f9ca267c75b06a652c2a
+    floor_plan.npy: 226320b859956e56166f030b8c0dd937ce477f706d3b33b831b2e08ddef4deaa
+    zone_map.npy: d232e5a346ed28f5bef13263533e2bb403296f4153091a26976140b71f4190eb
+  building_0652/minneapolis_8:
+    config.gin: a2e40432d0bc9f9cea1d0501b6faff50f77f5ad193c8686dfdb621bb47985851
+    floor_plan.npy: 226320b859956e56166f030b8c0dd937ce477f706d3b33b831b2e08ddef4deaa
+    zone_map.npy: d232e5a346ed28f5bef13263533e2bb403296f4153091a26976140b71f4190eb
+  building_0652/singapore_5:
+    config.gin: e090089dd2cf1f89004d9ad115c615671b74f03272c65407d8e8407e2eac5d10
+    floor_plan.npy: 226320b859956e56166f030b8c0dd937ce477f706d3b33b831b2e08ddef4deaa
+    zone_map.npy: d232e5a346ed28f5bef13263533e2bb403296f4153091a26976140b71f4190eb
+  building_0761/atlanta_7:
+    config.gin: 2a781f74f9ea8257a9bbdbd86b26b3f68745253f5ce92644bd4b427c39c41e53
+    floor_plan.npy: 7f1c4b7cdbef77db52aebfc0f0990de2a40c4481288e132a4f8bf153e4b54bae
+    zone_map.npy: 9127123638630487c1cc5b8e2ec7e1eb931dccd779da3856038e0ae52a425c57
+  building_0761/denver_4:
+    config.gin: 37cf5919d5d3c0eff9bc7187d24327d871a13c6ef628aa45359fd098255f886a
+    floor_plan.npy: 7f1c4b7cdbef77db52aebfc0f0990de2a40c4481288e132a4f8bf153e4b54bae
+    zone_map.npy: 9127123638630487c1cc5b8e2ec7e1eb931dccd779da3856038e0ae52a425c57
+  building_0761/minneapolis_7:
+    config.gin: 89f592c0c7fb67208403e293dc4d16045a48fb11b16346848199aef9756ffa43
+    floor_plan.npy: 7f1c4b7cdbef77db52aebfc0f0990de2a40c4481288e132a4f8bf153e4b54bae
+    zone_map.npy: 9127123638630487c1cc5b8e2ec7e1eb931dccd779da3856038e0ae52a425c57
+  building_0761/minneapolis_8:
+    config.gin: 10b9888d947ad40595cecb3d34d39e1ac23e695d0bfa200e8eb1c40f94f7170d
+    floor_plan.npy: 7f1c4b7cdbef77db52aebfc0f0990de2a40c4481288e132a4f8bf153e4b54bae
+    zone_map.npy: 9127123638630487c1cc5b8e2ec7e1eb931dccd779da3856038e0ae52a425c57
+  building_0761/singapore_5:
+    config.gin: 5f580f163d1615ca966c437cee79c30f1420bc5069ab11b73cc33acb805f82b0
+    floor_plan.npy: 7f1c4b7cdbef77db52aebfc0f0990de2a40c4481288e132a4f8bf153e4b54bae
+    zone_map.npy: 9127123638630487c1cc5b8e2ec7e1eb931dccd779da3856038e0ae52a425c57
+  building_0654/atlanta_7:
+    config.gin: 3037fc52f06283657cd39f77248fee22b40485e7ed1a5c55971bf0113589768a
+    floor_plan.npy: 960472f4503ed8f18f7e56d4499139aff51b2f3c033f64e06d84646c8f2ee5f4
+    zone_map.npy: 057b61144a089608fee392bdf4b56f3a3558104e561e9d529ffa3ea8ca70b841
+  building_0654/denver_4:
+    config.gin: 6c442184d30db613f7e5908c40fd4aaf10dcdb71f823146f3815044e300e821e
+    floor_plan.npy: 960472f4503ed8f18f7e56d4499139aff51b2f3c033f64e06d84646c8f2ee5f4
+    zone_map.npy: 057b61144a089608fee392bdf4b56f3a3558104e561e9d529ffa3ea8ca70b841
+  building_0654/minneapolis_7:
+    config.gin: ac910438769420cfc3501d5fde225cd4e5e04bedc65cd08a7f0f1c8dba336c95
+    floor_plan.npy: 960472f4503ed8f18f7e56d4499139aff51b2f3c033f64e06d84646c8f2ee5f4
+    zone_map.npy: 057b61144a089608fee392bdf4b56f3a3558104e561e9d529ffa3ea8ca70b841
+  building_0654/minneapolis_8:
+    config.gin: 746f81ce55e3d0438ddbc90e3e288e194e1788e2e94a560cc490f169cb0ddc02
+    floor_plan.npy: 960472f4503ed8f18f7e56d4499139aff51b2f3c033f64e06d84646c8f2ee5f4
+    zone_map.npy: 057b61144a089608fee392bdf4b56f3a3558104e561e9d529ffa3ea8ca70b841
+  building_0654/singapore_5:
+    config.gin: 2326d07a5b845d9313ab418931f4520426d6123cc785e684a0dbb48e40600b6f
+    floor_plan.npy: 960472f4503ed8f18f7e56d4499139aff51b2f3c033f64e06d84646c8f2ee5f4
+    zone_map.npy: 057b61144a089608fee392bdf4b56f3a3558104e561e9d529ffa3ea8ca70b841
+  building_0763/atlanta_7:
+    config.gin: ee63e37b077a2f3cddb197290352cfe3e3922b172fbff7d92794ee21ce184665
+    floor_plan.npy: 8ce465b8d8f7b96880312db0828b0137e7c71e1263b53e0f40021e18815ee930
+    zone_map.npy: 02c0a28e31f204ceca2b84da87bcfcd41f08d11105fb5f270115d86383bf7be9
+  building_0763/denver_4:
+    config.gin: 75a4dd5c770c79e2d6216c180d465a5c395761b28169c2e95c0974c8407a3f02
+    floor_plan.npy: 8ce465b8d8f7b96880312db0828b0137e7c71e1263b53e0f40021e18815ee930
+    zone_map.npy: 02c0a28e31f204ceca2b84da87bcfcd41f08d11105fb5f270115d86383bf7be9
+  building_0763/minneapolis_7:
+    config.gin: e061feb558be965860148b9e02bb289a78c7b7f1bf3f1cd8a88be6a9af6fe8b6
+    floor_plan.npy: 8ce465b8d8f7b96880312db0828b0137e7c71e1263b53e0f40021e18815ee930
+    zone_map.npy: 02c0a28e31f204ceca2b84da87bcfcd41f08d11105fb5f270115d86383bf7be9
+  building_0763/minneapolis_8:
+    config.gin: ce087924c63b358a61389385f84fdeeb2645753628d2ac7f13701d709f8dee1e
+    floor_plan.npy: 8ce465b8d8f7b96880312db0828b0137e7c71e1263b53e0f40021e18815ee930
+    zone_map.npy: 02c0a28e31f204ceca2b84da87bcfcd41f08d11105fb5f270115d86383bf7be9
+  building_0763/singapore_5:
+    config.gin: 574ffad653ca810d0230ed89fb9dd0adb7131114c7b8da5fd17c8ec1e351fb85
+    floor_plan.npy: 8ce465b8d8f7b96880312db0828b0137e7c71e1263b53e0f40021e18815ee930
+    zone_map.npy: 02c0a28e31f204ceca2b84da87bcfcd41f08d11105fb5f270115d86383bf7be9

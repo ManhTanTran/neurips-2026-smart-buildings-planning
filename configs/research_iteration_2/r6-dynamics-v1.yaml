@@ -1,0 +1,20 @@
+schema_version: 1
+dataset: experiments/model/dynamics-p6-v1/manifest.json
+train_stride_steps: 12
+rollout_start_stride_steps: 72
+rollout_horizons_steps: [1, 3, 6, 12, 24]
+rollout_context: measured_forcing_with_logged_action_replay
+reference_results_context: closed_loop_not_claimed
+folds:
+  - id: leave_building_r6
+    held_out_building: building_train_4
+  - id: leave_weather_r6
+    held_out_station: fairbanks
+feature_names:
+  - outdoor_delta_k
+  - supply_delta_by_airflow_proxy
+  - water_delta_by_reheat_and_airflow_proxy
+  - intercept
+coefficient_lower: [0.0, 0.0, 0.0, -0.2]
+coefficient_upper: [0.25, 2.0, 0.25, 0.2]
+minimum_six_step_gain: 0.05

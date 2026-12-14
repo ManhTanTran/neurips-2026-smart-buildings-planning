@@ -1,0 +1,497 @@
+{
+  "manifest_sha256": "6e9e65cb162afc27ad0aec9b005989e5631adb6b1593753d6dafd5b7af3f6fba",
+  "results_sha256": "ba2ac5ca3f64c79d4e2afc6fe04f60ef42eaabffe7146f16760e03f2d5ba9e2e",
+  "full_steps": 8640,
+  "paired_case_count": 8,
+  "method": "Độ lệch ngoài dải setpoint tính theo K trên mọi zone tại bước có occupancy tòa nhà dương trong comfort mode. Mỗi ca có trọng số bằng nhau. Tần suất đảo chiều nhanh của lệnh AHU tính trên 1.000 bước-AHU.",
+  "metrics": {
+    "incumbent": {
+      "mean": 0.052024867307854675,
+      "p90": 0.07063705633892833,
+      "worst": 0.07723409080046224
+    },
+    "zone_p_only": {
+      "mean": 0.05204388685265991,
+      "p90": 0.07063705633892833,
+      "worst": 0.07723409080046224
+    }
+  },
+  "episodes": [
+    {
+      "scenario": "building_0700/atlanta_4",
+      "config_sha256": "b8862fa5bba0c1ac448c4881484974cb76bb76d8caaf3bad73b66c03d38a6bdf",
+      "incumbent": {
+        "score": 0.07723409080046224,
+        "zone_count": 49,
+        "occupied_comfort_steps": 1368,
+        "p90_zone_deviation_k": 1.4045131645866207,
+        "worst_zone_deviation_k": 1.9802100390775195,
+        "short_ahu_reversals": 55,
+        "short_ahu_reversals_per_1000_ahu_steps": 1.2731481481481481
+      },
+      "zone_p_only": {
+        "score": 0.07723409080046224,
+        "zone_count": 49,
+        "occupied_comfort_steps": 1368,
+        "p90_zone_deviation_k": 1.4045131645866207,
+        "worst_zone_deviation_k": 1.9802100390775195,
+        "short_ahu_reversals": 55,
+        "short_ahu_reversals_per_1000_ahu_steps": 1.2731481481481481
+      }
+    },
+    {
+      "scenario": "building_0700/minneapolis_4",
+      "config_sha256": "f41b1e5bc75d99cf37d955a5902ae9f5cfa095d6e950fc4a7051471e4e9dac1d",
+      "incumbent": {
+        "score": 0.056207500459717084,
+        "zone_count": 49,
+        "occupied_comfort_steps": 1440,
+        "p90_zone_deviation_k": 1.2601306534368348,
+        "worst_zone_deviation_k": 2.5483619843261067,
+        "short_ahu_reversals": 166,
+        "short_ahu_reversals_per_1000_ahu_steps": 3.8425925925925926
+      },
+      "zone_p_only": {
+        "score": 0.05629422254828358,
+        "zone_count": 49,
+        "occupied_comfort_steps": 1440,
+        "p90_zone_deviation_k": 1.2594490629206574,
+        "worst_zone_deviation_k": 2.542386189038325,
+        "short_ahu_reversals": 119,
+        "short_ahu_reversals_per_1000_ahu_steps": 2.7546296296296298
+      }
+    },
+    {
+      "scenario": "building_0601/atlanta_4",
+      "config_sha256": "d438f13c52b5e5c5ed2c01222634a46cce3f53ebef2ee18867f286c3b60b96a0",
+      "incumbent": {
+        "score": 0.0678097558554138,
+        "zone_count": 74,
+        "occupied_comfort_steps": 1368,
+        "p90_zone_deviation_k": 1.4490809773490356,
+        "worst_zone_deviation_k": 2.244207432011251,
+        "short_ahu_reversals": 424,
+        "short_ahu_reversals_per_1000_ahu_steps": 6.1342592592592595
+      },
+      "zone_p_only": {
+        "score": 0.0678097558554138,
+        "zone_count": 74,
+        "occupied_comfort_steps": 1368,
+        "p90_zone_deviation_k": 1.4490809773490356,
+        "worst_zone_deviation_k": 2.244207432011251,
+        "short_ahu_reversals": 424,
+        "short_ahu_reversals_per_1000_ahu_steps": 6.1342592592592595
+      }
+    },
+    {
+      "scenario": "building_0601/minneapolis_4",
+      "config_sha256": "e9b32f97e32a1750091ffdcbe92a2cbd059aca0ddd6c9e6b523ceecebc464524",
+      "incumbent": {
+        "score": 0.05229435559298702,
+        "zone_count": 74,
+        "occupied_comfort_steps": 1440,
+        "p90_zone_deviation_k": 1.3500005264741446,
+        "worst_zone_deviation_k": 2.1081983393451083,
+        "short_ahu_reversals": 809,
+        "short_ahu_reversals_per_1000_ahu_steps": 11.704282407407407
+      },
+      "zone_p_only": {
+        "score": 0.05231007719653125,
+        "zone_count": 74,
+        "occupied_comfort_steps": 1440,
+        "p90_zone_deviation_k": 1.3501421620558234,
+        "worst_zone_deviation_k": 2.1081983393370933,
+        "short_ahu_reversals": 775,
+        "short_ahu_reversals_per_1000_ahu_steps": 11.21238425925926
+      }
+    },
+    {
+      "scenario": "building_0701/atlanta_4",
+      "config_sha256": "ea90e9143751ade536524974d3125a15bff7f04dd85afc8245b5deb479412e6d",
+      "incumbent": {
+        "score": 0.04147538651797886,
+        "zone_count": 106,
+        "occupied_comfort_steps": 1368,
+        "p90_zone_deviation_k": 1.0778143593809262,
+        "worst_zone_deviation_k": 2.1721227144844306,
+        "short_ahu_reversals": 12633,
+        "short_ahu_reversals_per_1000_ahu_steps": 132.9229797979798
+      },
+      "zone_p_only": {
+        "score": 0.04147538651797886,
+        "zone_count": 106,
+        "occupied_comfort_steps": 1368,
+        "p90_zone_deviation_k": 1.0778143593809262,
+        "worst_zone_deviation_k": 2.1721227144844306,
+        "short_ahu_reversals": 12633,
+        "short_ahu_reversals_per_1000_ahu_steps": 132.9229797979798
+      }
+    },
+    {
+      "scenario": "building_0701/minneapolis_4",
+      "config_sha256": "7ec42e0ddb2c9fde24b45ae3ce741faa30498a5267dd1c5723200442723265b1",
+      "incumbent": {
+        "score": 0.032082431001290164,
+        "zone_count": 106,
+        "occupied_comfort_steps": 1440,
+        "p90_zone_deviation_k": 0.9187362886799918,
+        "worst_zone_deviation_k": 2.4393060601488514,
+        "short_ahu_reversals": 8207,
+        "short_ahu_reversals_per_1000_ahu_steps": 86.35311447811448
+      },
+      "zone_p_only": {
+        "score": 0.03210424502057647,
+        "zone_count": 106,
+        "occupied_comfort_steps": 1440,
+        "p90_zone_deviation_k": 0.9182905378642545,
+        "worst_zone_deviation_k": 2.3210730909572135,
+        "short_ahu_reversals": 8165,
+        "short_ahu_reversals_per_1000_ahu_steps": 85.91119528619528
+      }
+    },
+    {
+      "scenario": "building_0603/atlanta_4",
+      "config_sha256": "b93cb7fc1316af0b4ca144d96a336960ce5daed38598bec41da38d01a5d08fe3",
+      "incumbent": {
+        "score": 0.05039423962935245,
+        "zone_count": 115,
+        "occupied_comfort_steps": 1368,
+        "p90_zone_deviation_k": 1.1320033754789847,
+        "worst_zone_deviation_k": 2.3894383388764027,
+        "short_ahu_reversals": 6770,
+        "short_ahu_reversals_per_1000_ahu_steps": 65.29706790123457
+      },
+      "zone_p_only": {
+        "score": 0.05039423962935245,
+        "zone_count": 115,
+        "occupied_comfort_steps": 1368,
+        "p90_zone_deviation_k": 1.1320033754789847,
+        "worst_zone_deviation_k": 2.3894383388764027,
+        "short_ahu_reversals": 6770,
+        "short_ahu_reversals_per_1000_ahu_steps": 65.29706790123457
+      }
+    },
+    {
+      "scenario": "building_0603/minneapolis_4",
+      "config_sha256": "3e9591205580af2b64921edaf4ac253bd651cf05132f357b893da5ecfbd6aed9",
+      "incumbent": {
+        "score": 0.03870117860563582,
+        "zone_count": 115,
+        "occupied_comfort_steps": 1440,
+        "p90_zone_deviation_k": 1.003273921424335,
+        "worst_zone_deviation_k": 4.5492719461752245,
+        "short_ahu_reversals": 4179,
+        "short_ahu_reversals_per_1000_ahu_steps": 40.30671296296296
+      },
+      "zone_p_only": {
+        "score": 0.03872907725268065,
+        "zone_count": 115,
+        "occupied_comfort_steps": 1440,
+        "p90_zone_deviation_k": 1.0028696331895617,
+        "worst_zone_deviation_k": 4.1770569284972225,
+        "short_ahu_reversals": 4091,
+        "short_ahu_reversals_per_1000_ahu_steps": 39.457947530864196
+      }
+    }
+  ],
+  "smoke": {
+    "manifest_sha256": "db3e868ec20bec7b75efd4cf88a00c1b6aaf2a1357bc267a1e6989fcf1355a41",
+    "results_sha256": "04c1f0a7722f638efa4b56a7f45c477a0b2b771594abf3a8e1d5428252f62da0",
+    "episodes": [
+      {
+        "scenario": "building_train_2/fairbanks_2",
+        "steps": 12,
+        "zone_count": 85
+      },
+      {
+        "scenario": "building_train_8/atlanta_1",
+        "steps": 12,
+        "zone_count": 30
+      }
+    ]
+  },
+  "action_reason_probes": {
+    "method": "Ghi đầu vào và đầu ra ngay tại local_effort của recipe D2 trên observation fixture của starter kit. So action AHU/HWS với Hybrid P5 trên cùng observation.",
+    "zone_demand_source_sha256": "80d9a2866aaad16784ff34eb7ced31151d4e3532f7a0488132b3a818641e843a",
+    "observations": [
+      {
+        "zone_temperatures_k": [
+          293.0,
+          295.0
+        ],
+        "same_ahu_and_hot_water_actions": true,
+        "zones": [
+          {
+            "reason": "Nhu cầu sưởi theo tỷ lệ",
+            "ahu_mode": "HEATING",
+            "demand_k": 1.0000000298023224,
+            "damper_unclipped_fraction": 0.5000000149011612,
+            "reheat_unclipped_fraction": 0.5000000149011612,
+            "damper_fraction": 0.5000000149011612,
+            "reheat_fraction": 0.5000000149011612,
+            "zone": "VAV_1",
+            "supply_air_damper_percentage_command_normalized": 2.9802322387695312e-08,
+            "reheat_valve_percentage_command_normalized": 2.9802322387695312e-08
+          },
+          {
+            "reason": "Zone không có nhu cầu theo chế độ AHU",
+            "ahu_mode": "HEATING",
+            "demand_k": 0.0,
+            "damper_unclipped_fraction": 0.0,
+            "reheat_unclipped_fraction": 0.0,
+            "damper_fraction": 0.0,
+            "reheat_fraction": 0.0,
+            "zone": "VAV_2",
+            "supply_air_damper_percentage_command_normalized": -1.0,
+            "reheat_valve_percentage_command_normalized": -1.0
+          }
+        ]
+      },
+      {
+        "zone_temperatures_k": [
+          289.0,
+          295.0
+        ],
+        "same_ahu_and_hot_water_actions": true,
+        "zones": [
+          {
+            "reason": "Nhu cầu sưởi theo tỷ lệ",
+            "ahu_mode": "HEATING",
+            "demand_k": 5.000000238418579,
+            "damper_unclipped_fraction": 2.5000001192092896,
+            "reheat_unclipped_fraction": 2.5000001192092896,
+            "damper_fraction": 1.0,
+            "reheat_fraction": 1.0,
+            "zone": "VAV_1",
+            "supply_air_damper_percentage_command_normalized": 1.0,
+            "reheat_valve_percentage_command_normalized": 1.0
+          },
+          {
+            "reason": "Zone không có nhu cầu theo chế độ AHU",
+            "ahu_mode": "HEATING",
+            "demand_k": 0.0,
+            "damper_unclipped_fraction": 0.0,
+            "reheat_unclipped_fraction": 0.0,
+            "damper_fraction": 0.0,
+            "reheat_fraction": 0.0,
+            "zone": "VAV_2",
+            "supply_air_damper_percentage_command_normalized": -1.0,
+            "reheat_valve_percentage_command_normalized": -1.0
+          }
+        ]
+      },
+      {
+        "zone_temperatures_k": [
+          301.0,
+          295.0
+        ],
+        "same_ahu_and_hot_water_actions": true,
+        "zones": [
+          {
+            "reason": "Nhu cầu làm mát theo tỷ lệ",
+            "ahu_mode": "COOLING",
+            "demand_k": 5.000000238418579,
+            "damper_unclipped_fraction": 2.5000001192092896,
+            "reheat_unclipped_fraction": 0.0,
+            "damper_fraction": 1.0,
+            "reheat_fraction": 0.0,
+            "zone": "VAV_1",
+            "supply_air_damper_percentage_command_normalized": 1.0,
+            "reheat_valve_percentage_command_normalized": -1.0
+          },
+          {
+            "reason": "Zone không có nhu cầu theo chế độ AHU",
+            "ahu_mode": "COOLING",
+            "demand_k": 0.0,
+            "damper_unclipped_fraction": 0.0,
+            "reheat_unclipped_fraction": 0.0,
+            "damper_fraction": 0.0,
+            "reheat_fraction": 0.0,
+            "zone": "VAV_2",
+            "supply_air_damper_percentage_command_normalized": -1.0,
+            "reheat_valve_percentage_command_normalized": -1.0
+          }
+        ]
+      },
+      {
+        "zone_temperatures_k": [
+          295.0,
+          295.0
+        ],
+        "same_ahu_and_hot_water_actions": true,
+        "zones": [
+          {
+            "reason": "AHU nghỉ",
+            "ahu_mode": "IDLE",
+            "demand_k": 0.0,
+            "damper_unclipped_fraction": 0.0,
+            "reheat_unclipped_fraction": 0.0,
+            "damper_fraction": 0.0,
+            "reheat_fraction": 0.0,
+            "zone": "VAV_1",
+            "supply_air_damper_percentage_command_normalized": -1.0,
+            "reheat_valve_percentage_command_normalized": -1.0
+          },
+          {
+            "reason": "AHU nghỉ",
+            "ahu_mode": "IDLE",
+            "demand_k": 0.0,
+            "damper_unclipped_fraction": 0.0,
+            "reheat_unclipped_fraction": 0.0,
+            "damper_fraction": 0.0,
+            "reheat_fraction": 0.0,
+            "zone": "VAV_2",
+            "supply_air_damper_percentage_command_normalized": -1.0,
+            "reheat_valve_percentage_command_normalized": -1.0
+          }
+        ]
+      }
+    ]
+  },
+  "reheat_telemetry": {
+    "building_0601/atlanta_4": {
+      "incumbent": {
+        "samples": 639360,
+        "at_min": 639360,
+        "at_max": 0,
+        "min": -1.0,
+        "max": -1.0,
+        "between_limits": 0
+      },
+      "zone_p_only": {
+        "samples": 639360,
+        "at_min": 639360,
+        "at_max": 0,
+        "min": -1.0,
+        "max": -1.0,
+        "between_limits": 0
+      }
+    },
+    "building_0601/minneapolis_4": {
+      "incumbent": {
+        "samples": 639360,
+        "at_min": 637503,
+        "at_max": 1857,
+        "min": -1.0,
+        "max": 1.0,
+        "between_limits": 0
+      },
+      "zone_p_only": {
+        "samples": 639360,
+        "at_min": 636794,
+        "at_max": 402,
+        "min": -1.0,
+        "max": 1.0,
+        "between_limits": 2164
+      }
+    },
+    "building_0603/atlanta_4": {
+      "incumbent": {
+        "samples": 993600,
+        "at_min": 993600,
+        "at_max": 0,
+        "min": -1.0,
+        "max": -1.0,
+        "between_limits": 0
+      },
+      "zone_p_only": {
+        "samples": 993600,
+        "at_min": 993600,
+        "at_max": 0,
+        "min": -1.0,
+        "max": -1.0,
+        "between_limits": 0
+      }
+    },
+    "building_0603/minneapolis_4": {
+      "incumbent": {
+        "samples": 993600,
+        "at_min": 989252,
+        "at_max": 4348,
+        "min": -1.0,
+        "max": 1.0,
+        "between_limits": 0
+      },
+      "zone_p_only": {
+        "samples": 993600,
+        "at_min": 987626,
+        "at_max": 1017,
+        "min": -1.0,
+        "max": 1.0,
+        "between_limits": 4957
+      }
+    },
+    "building_0700/atlanta_4": {
+      "incumbent": {
+        "samples": 423360,
+        "at_min": 423360,
+        "at_max": 0,
+        "min": -1.0,
+        "max": -1.0,
+        "between_limits": 0
+      },
+      "zone_p_only": {
+        "samples": 423360,
+        "at_min": 423360,
+        "at_max": 0,
+        "min": -1.0,
+        "max": -1.0,
+        "between_limits": 0
+      }
+    },
+    "building_0700/minneapolis_4": {
+      "incumbent": {
+        "samples": 423360,
+        "at_min": 421121,
+        "at_max": 2239,
+        "min": -1.0,
+        "max": 1.0,
+        "between_limits": 0
+      },
+      "zone_p_only": {
+        "samples": 423360,
+        "at_min": 419937,
+        "at_max": 304,
+        "min": -1.0,
+        "max": 1.0,
+        "between_limits": 3119
+      }
+    },
+    "building_0701/atlanta_4": {
+      "incumbent": {
+        "samples": 915840,
+        "at_min": 915840,
+        "at_max": 0,
+        "min": -1.0,
+        "max": -1.0,
+        "between_limits": 0
+      },
+      "zone_p_only": {
+        "samples": 915840,
+        "at_min": 915840,
+        "at_max": 0,
+        "min": -1.0,
+        "max": -1.0,
+        "between_limits": 0
+      }
+    },
+    "building_0701/minneapolis_4": {
+      "incumbent": {
+        "samples": 915840,
+        "at_min": 914159,
+        "at_max": 1681,
+        "min": -1.0,
+        "max": 1.0,
+        "between_limits": 0
+      },
+      "zone_p_only": {
+        "samples": 915840,
+        "at_min": 913333,
+        "at_max": 274,
+        "min": -1.0,
+        "max": 1.0,
+        "between_limits": 2233
+      }
+    }
+  }
+}

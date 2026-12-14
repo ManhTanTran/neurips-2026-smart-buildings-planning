@@ -1,0 +1,164 @@
+{
+  "schema_version": 1,
+  "generated_at_utc": "2026-12-02T02:24:20+00:00",
+  "project_status": "phases_1_to_8_implemented; user Kaggle submission succeeded",
+  "phase_decisions": {
+    "phase_6": "complete; held-out dynamics gate FAIL",
+    "phase_7": "complete; STOP MPC and retain P5",
+    "phase_8": "complete; local validation passed and user-reported Kaggle submission succeeded"
+  },
+  "selected_controller": {
+    "run_id": "hybrid-p5-v1",
+    "trial_id": "trial-01-reheat_mode-binary",
+    "score": 0.04311,
+    "metric": "mean(abs(total_reward / 8640)); lower is better",
+    "public_scenarios": 30,
+    "steps_per_scenario": 8640,
+    "total_steps": 259200,
+    "sum_of_per_scenario_evaluator_seconds": 21920.36,
+    "p4_default_score": 0.0465341389,
+    "pid_water_score": 0.05787,
+    "selected_config_sha256": "ed0e8b1cbe2de1bc166f91fbc377bf0fbbee6fe0480cd66a72b04668a9cfb010",
+    "embedded_policy_sources": {
+      "policy_features.py": {
+        "sha256": "ab4b32213c735f4a16905376108ff1be1a9d61bff144d06644afe4354cca7060",
+        "bytes": 34823
+      },
+      "hybrid_policy.py": {
+        "sha256": "d1b1791da2d17c6aaa1aadf94df12f8d8b0b5331277e7981d77ae49f194dd54f",
+        "bytes": 33285
+      }
+    }
+  },
+  "m4_grouped_holdout": {
+    "status": "PASS",
+    "leave_building_out": {
+      "scenario_pairs": 6,
+      "p4_default": 0.05663933,
+      "p5_selected": 0.05326507,
+      "pid_water": 0.06986153
+    },
+    "leave_weather_station_out": {
+      "scenario_pairs": 12,
+      "p4_default": 0.05655744,
+      "p5_selected": 0.04844235,
+      "pid_water": 0.0632948
+    },
+    "report": "reports/controllers/hybrid-m4-grouped-holdout-v1.md"
+  },
+  "phase_6_dynamics": {
+    "run_id": "dynamics-p6-v1",
+    "collection_status": "complete",
+    "completed_episodes": 30,
+    "failed_episodes": 0,
+    "steps_per_episode": 8640,
+    "total_transition_steps": 259200,
+    "total_zone_transition_targets": 13953600,
+    "policy_mix": {
+      "hybrid_p5_selected": 15,
+      "pid_water": 15
+    },
+    "coverage": {
+      "building_groups": [
+        "building_train_1",
+        "building_train_2",
+        "building_train_4",
+        "building_train_5",
+        "building_train_7",
+        "building_train_8"
+      ],
+      "weather_stations": [
+        "atlanta",
+        "denver",
+        "fairbanks",
+        "phoenix",
+        "singapore"
+      ],
+      "zone_count_min_max": [
+        30,
+        85
+      ],
+      "ahu_count_min_max": [
+        3,
+        9
+      ],
+      "continuous_action_length_min_max": [
+        71,
+        199
+      ],
+      "discrete_action_length_min_max": [
+        4,
+        10
+      ],
+      "transition_file_checksums_validated": 30
+    },
+    "acceptance_gate_pass": false,
+    "p7_mpc_decision": "stop_mpc_no_heldout_dynamics_gate",
+    "training_wall_seconds": 727.006,
+    "fold_metrics": {
+      "leave_building_group_out": {
+        "one_step_mae_k_equal_scenario_weight": {
+          "persistence": 0.4886087439633956,
+          "ridge": 0.4219142869435169,
+          "hist_gradient_boosting": 0.2550406470129487
+        },
+        "six_step_rollout_mae_k_equal_scenario_weight": {
+          "persistence": 0.7135957780690578,
+          "ridge": 1.4771255036569717,
+          "hist_gradient_boosting": 0.795276564093669
+        },
+        "one_step_beats_persistence_and_ridge": true,
+        "six_step_rollout_beats_persistence_and_ridge": false,
+        "gate_pass": false
+      },
+      "leave_weather_station_group_out": {
+        "one_step_mae_k_equal_scenario_weight": {
+          "persistence": 0.5202619389613646,
+          "ridge": 0.3552697002372849,
+          "hist_gradient_boosting": 0.17433584645228728
+        },
+        "six_step_rollout_mae_k_equal_scenario_weight": {
+          "persistence": 0.47802071688165376,
+          "ridge": 1.2178959109830692,
+          "hist_gradient_boosting": 0.48414351904959735
+        },
+        "one_step_beats_persistence_and_ridge": true,
+        "six_step_rollout_beats_persistence_and_ridge": false,
+        "gate_pass": false
+      }
+    },
+    "dataset_manifest_sha256": "593eec60fb5aa8ddf51c283cc761156ced342a10cb5b5b3f963b4fa479adf542",
+    "protocol_sha256": "e37d07ea183d3c30e38a2878370720533d7893d951baee40eb866e0ac16b2412",
+    "trainer_sha256": "5a9a90807e9f5a76944aec9f1b096f9427a7e78b0686b62e0cc269e52355fb3d",
+    "collection_manifest_sha256": "593eec60fb5aa8ddf51c283cc761156ced342a10cb5b5b3f963b4fa479adf542",
+    "report": "reports/model/dynamics_validation.md"
+  },
+  "submission_notebook": {
+    "path": "kaggle_submission/neurips_2026_smart_buildings_hybrid_p5.ipynb",
+    "sha256": "ad9f5db3a38a827db56eaa9869895e36ddb48f4942566a2074711a645a8cb3fd",
+    "local_validation_passed": true,
+    "compiled_code_cells": 3,
+    "scenarios_checked": 8,
+    "kaggle_uploaded": true,
+    "kaggle_submission_attempted": true,
+    "submitted_by_user": true,
+    "kaggle_submission": {
+      "title": "Machine learning - Version 2",
+      "status": "Succeeded",
+      "score_shown": 0.05893,
+      "notebook_file_sha256": "de057b5c64d1d9cddf72b2570f2d0e49f4ca0a4f68a38cf3865deffbca45a893",
+      "matches_locked_p5_policy_sources": true,
+      "evidence_source": "User-provided Kaggle submissions screenshot and submitted notebook file"
+    }
+  },
+  "limitations": [
+    "P6 free-rollout replays observed future actions and exogenous context; it is not a closed-loop policy evaluation.",
+    "The Kaggle score is recorded from the user's successful-submission screenshot; Kaggle API logs and per-scenario hidden-evaluation results were not available for independent verification.",
+    "Local P5 evaluator time is a sum of per-scenario measurements and does not guarantee Kaggle runtime on different hardware."
+  ],
+  "reports": {
+    "submission": "reports/submission/final.md",
+    "interface": "reports/submission/interface.md",
+    "generalization": "reports/generalization.md"
+  }
+}
