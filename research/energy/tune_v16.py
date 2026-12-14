@@ -7,7 +7,6 @@ from dataclasses import asdict, dataclass
 from hashlib import sha256
 import json
 import math
-import msvcrt
 import os
 from pathlib import Path
 import subprocess
@@ -65,9 +64,14 @@ def freeze(path, data):
 def exclusive(path):
     path.parent.mkdir(parents=True, exist_ok=True)
     with path.open("a+b") as lock:
-        lock.seek(0)
         try:
-            msvcrt.locking(lock.fileno(), msvcrt.LK_NBLCK, 1)
+            if os.name == "nt":
+                import msvcrt
+                lock.seek(0)
+                msvcrt.locking(lock.fileno(), msvcrt.LK_NBLCK, 1)
+            else:
+                import fcntl
+                fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
         except OSError as err:
             raise RuntimeError(f"Một tiến trình T6 khác đang giữ {path.name}.") from err
         yield
@@ -103,7 +107,13 @@ def training_jobs(days):
     manifest = read_json(MANIFEST)
     selected = training_set(manifest)
     starter = starter_root()
-    starter_commit = subprocess.check_output(["git", "-C", str(starter), "rev-parse", "HEAD"], text=True).strip()
+    snapshot = starter / ".t6-starter-commit"
+    if os.name != "nt" and snapshot.is_file():
+        starter_commit = snapshot.read_text(encoding="utf-8").strip()
+    else:
+        starter_commit = subprocess.check_output(
+            ["git", "-C", str(starter), "rev-parse", "HEAD"], text=True,
+        ).strip()
     if starter_commit != manifest["starter_commit"]:
         raise ValueError("Commit starter kit không khớp nguồn sinh tòa.")
     public = starter / "smart_buildings"
@@ -192,14 +202,17 @@ def run_one(job, base, params):
     parent = registry_base(base)
     # Tái sử dụng bộ đo dự án. Starter kit được đọc từ checkout cài trong môi trường Python.
     from . import breakdown
-    from research.occupancy.make_dataset import wait_for_memory
+    if os.name == "nt":
+        from research.occupancy.make_dataset import wait_for_memory
 
-    while True:
-        wait_for_memory(4 * 1024 ** 3)
-        if other_simulators() < 3:
-            break
-        print("Chờ còn chỗ trong giới hạn ba tiến trình mô phỏng.", flush=True)
-        time.sleep(20)
+        while True:
+            wait_for_memory(4 * 1024 ** 3)
+            if other_simulators() < 3:
+                break
+            print("Chờ còn chỗ trong giới hạn ba tiến trình mô phỏng.", flush=True)
+            time.sleep(20)
+    else:
+        wait_for_linux_memory(4 * 1024 ** 3)
     policy = type("V16Policy", (parent,), params) if params else parent
     breakdown.STARTER = starter_root()
     trace, metadata = breakdown.run(job.config, job.steps, job.seed, policy)
@@ -233,6 +246,21 @@ def verify_cached(row, job, token):
     return row
 
 
+def wait_for_linux_memory(required):
+    while True:
+        with Path("/proc/meminfo").open(encoding="ascii") as stream:
+            available = next(int(line.split()[1]) * 1024 for line in stream if line.startswith("MemAvailable:"))
+        cgroup = Path("/sys/fs/cgroup")
+        if (cgroup / "memory.max").is_file():
+            limit = (cgroup / "memory.max").read_text(encoding="ascii").strip()
+            if limit != "max":
+                available = min(available, int(limit) - int((cgroup / "memory.current").read_text(encoding="ascii")))
+        if available >= required:
+            return
+        print(f"Chờ RAM trống: hiện {available / 2**20:.0f} MiB, cần {required / 2**20:.0f} MiB.", flush=True)
+        time.sleep(30)
+
+
 def batch(folder, label, base, params, jobs):
     spec = dict(base=base, params=params)
     freeze(folder / "candidates" / (label + ".json"), spec)
@@ -243,8 +271,15 @@ def batch(folder, label, base, params, jobs):
         if not result_path.exists():
             env = dict(os.environ, OMP_NUM_THREADS="1", OPENBLAS_NUM_THREADS="1", MKL_NUM_THREADS="1",
                        WRAPT_DISABLE_EXTENSIONS="true")
-            subprocess.run([sys.executable, "-X", "utf8", "-B", "-m", __spec__.name, "worker",
-                            str(folder), label, job.key], env=env, cwd=ROOT, check=True)
+            command = [sys.executable, "-X", "utf8", "-B", "-m", __spec__.name,
+                       "worker", str(folder), label, job.key]
+            deadline = env.get("T6_SESSION_DEADLINE")
+            timeout = max(0, float(deadline) - time.time()) if deadline else None
+            try:
+                subprocess.run(command, env=env, cwd=ROOT, check=True, timeout=timeout)
+            except subprocess.TimeoutExpired:
+                print("Đã hết thời gian phiên. Biên nhận hoàn chỉnh được giữ để chạy tiếp.", flush=True)
+                raise SystemExit(75) from None
         output.append(verify_cached(read_json(result_path), job, token))
     return output
 

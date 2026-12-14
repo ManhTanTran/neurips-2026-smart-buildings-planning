@@ -1,0 +1,227 @@
+version: "v1_2026-12-07"
+
+notes:
+  - "All validation splits group by full episode (building_id, weather_strip). Never split timesteps randomly."
+  - "Public occupancy seed 17321 is strictly excluded from dev/val tuning."
+  - "OOD final holdout must remain locked until Phase 6 single evaluation gate."
+
+occupancy_seeds:
+  dev_val: 72001
+  ood_final: 73001
+  excluded_public: 17321
+
+official_30:
+  - building: building_train_1
+    weather: atlanta_2
+  - building: building_train_1
+    weather: denver_7
+  - building: building_train_1
+    weather: fairbanks_1
+  - building: building_train_1
+    weather: phoenix_5
+  - building: building_train_1
+    weather: singapore_8
+  - building: building_train_2
+    weather: atlanta_3
+  - building: building_train_2
+    weather: denver_8
+  - building: building_train_2
+    weather: fairbanks_2
+  - building: building_train_2
+    weather: phoenix_6
+  - building: building_train_2
+    weather: singapore_1
+  - building: building_train_4
+    weather: atlanta_5
+  - building: building_train_4
+    weather: denver_2
+  - building: building_train_4
+    weather: fairbanks_4
+  - building: building_train_4
+    weather: phoenix_8
+  - building: building_train_4
+    weather: singapore_3
+  - building: building_train_5
+    weather: atlanta_6
+  - building: building_train_5
+    weather: denver_3
+  - building: building_train_5
+    weather: fairbanks_5
+  - building: building_train_5
+    weather: phoenix_1
+  - building: building_train_5
+    weather: singapore_4
+  - building: building_train_7
+    weather: atlanta_8
+  - building: building_train_7
+    weather: denver_5
+  - building: building_train_7
+    weather: fairbanks_7
+  - building: building_train_7
+    weather: phoenix_3
+  - building: building_train_7
+    weather: singapore_6
+  - building: building_train_8
+    weather: atlanta_1
+  - building: building_train_8
+    weather: denver_6
+  - building: building_train_8
+    weather: fairbanks_8
+  - building: building_train_8
+    weather: phoenix_4
+  - building: building_train_8
+    weather: singapore_7
+
+dev_fast_5:
+  steps: 1440
+  scenarios:
+    - building: building_train_8
+      weather: atlanta_1
+    - building: building_train_8
+      weather: denver_6
+    - building: building_train_8
+      weather: fairbanks_8
+    - building: building_train_8
+      weather: phoenix_4
+    - building: building_train_8
+      weather: singapore_7
+
+dev_full_5:
+  steps: 8640
+  scenarios:
+    - building: building_train_8
+      weather: atlanta_1
+    - building: building_train_8
+      weather: denver_6
+    - building: building_train_8
+      weather: fairbanks_8
+    - building: building_train_8
+      weather: phoenix_4
+    - building: building_train_8
+      weather: singapore_7
+
+lobo_folds:
+  fold_b1:
+    holdout_building: building_train_1
+    holdout_scenarios:
+      - building_train_1/atlanta_2
+      - building_train_1/denver_7
+      - building_train_1/fairbanks_1
+      - building_train_1/phoenix_5
+      - building_train_1/singapore_8
+  fold_b2:
+    holdout_building: building_train_2
+    holdout_scenarios:
+      - building_train_2/atlanta_3
+      - building_train_2/denver_8
+      - building_train_2/fairbanks_2
+      - building_train_2/phoenix_6
+      - building_train_2/singapore_1
+  fold_b4:
+    holdout_building: building_train_4
+    holdout_scenarios:
+      - building_train_4/atlanta_5
+      - building_train_4/denver_2
+      - building_train_4/fairbanks_4
+      - building_train_4/phoenix_8
+      - building_train_4/singapore_3
+  fold_b5:
+    holdout_building: building_train_5
+    holdout_scenarios:
+      - building_train_5/atlanta_6
+      - building_train_5/denver_3
+      - building_train_5/fairbanks_5
+      - building_train_5/phoenix_1
+      - building_train_5/singapore_4
+  fold_b7:
+    holdout_building: building_train_7
+    holdout_scenarios:
+      - building_train_7/atlanta_8
+      - building_train_7/denver_5
+      - building_train_7/fairbanks_7
+      - building_train_7/phoenix_3
+      - building_train_7/singapore_6
+  fold_b8:
+    holdout_building: building_train_8
+    holdout_scenarios:
+      - building_train_8/atlanta_1
+      - building_train_8/denver_6
+      - building_train_8/fairbanks_8
+      - building_train_8/phoenix_4
+      - building_train_8/singapore_7
+
+lowo_folds:
+  fold_atlanta:
+    holdout_station: atlanta
+    holdout_scenarios:
+      - building_train_1/atlanta_2
+      - building_train_2/atlanta_3
+      - building_train_4/atlanta_5
+      - building_train_5/atlanta_6
+      - building_train_7/atlanta_8
+      - building_train_8/atlanta_1
+  fold_denver:
+    holdout_station: denver
+    holdout_scenarios:
+      - building_train_1/denver_7
+      - building_train_2/denver_8
+      - building_train_4/denver_2
+      - building_train_5/denver_3
+      - building_train_7/denver_5
+      - building_train_8/denver_6
+  fold_fairbanks:
+    holdout_station: fairbanks
+    holdout_scenarios:
+      - building_train_1/fairbanks_1
+      - building_train_2/fairbanks_2
+      - building_train_4/fairbanks_4
+      - building_train_5/fairbanks_5
+      - building_train_7/fairbanks_7
+      - building_train_8/fairbanks_8
+  fold_phoenix:
+    holdout_station: phoenix
+    holdout_scenarios:
+      - building_train_1/phoenix_5
+      - building_train_2/phoenix_6
+      - building_train_4/phoenix_8
+      - building_train_5/phoenix_1
+      - building_train_7/phoenix_3
+      - building_train_8/phoenix_4
+  fold_singapore:
+    holdout_station: singapore
+    holdout_scenarios:
+      - building_train_1/singapore_8
+      - building_train_2/singapore_1
+      - building_train_4/singapore_3
+      - building_train_5/singapore_4
+      - building_train_7/singapore_6
+      - building_train_8/singapore_7
+
+unused_train_station_strips:
+  - atlanta_4
+  - atlanta_7
+  - denver_1
+  - denver_4
+  - fairbanks_3
+  - fairbanks_6
+  - phoenix_2
+  - phoenix_7
+  - singapore_2
+  - singapore_5
+
+ood_final:
+  locked: true
+  steps: 8640
+  occupancy_seed: 73001
+  generator_command: "python -m smart_buildings.run_floor_generator --start-seed 500 --count 4 --output-dir ../experiments/ood_scenarios/buildings --no-pdf"
+  start_seed: 500
+  count: 4
+  weathers:
+    - minneapolis_1
+    - minneapolis_4
+    - minneapolis_7
+    - atlanta_4
+    - denver_1
+    - fairbanks_3
+    - phoenix_2
+    - singapore_2

@@ -1,0 +1,525 @@
+{
+  "group": "D3",
+  "split_sha256": "12bdf4e66048d4077c9b1f713e2da9688d347d8e2bfda206b69a2fef3c838b21",
+  "pair_count": 12,
+  "input_sha256": {
+    "./experiments/research-iteration-2/r2-d3-baseline-matrix/manifest.json": "68a97c1686068b5b87538648ed435268f9f4870bd6c4b8968b8972a702623e9a",
+    "./experiments/research-iteration-2/r2-d3-baseline-matrix/results.json": "ba082ce2eac09dc5efa592aa2dca66c1eef349b2cb37b967b55f61770704cd2c"
+  },
+  "metrics": {
+    "hybrid_p5_selected": {
+      "mean": 0.052511564185430036,
+      "median": 0.059225063584697826,
+      "p90": 0.06254011574994113,
+      "worst": 0.06290603049042316
+    },
+    "pid_water": {
+      "mean": 0.057799421280040196,
+      "median": 0.04156112261641438,
+      "p90": 0.11138702607108475,
+      "worst": 0.11784325304312727
+    },
+    "reference_zone_pi": {
+      "mean": 0.05676277136516391,
+      "median": 0.03981026052281554,
+      "p90": 0.11089591410675921,
+      "worst": 0.11724264108108719
+    },
+    "zone_pi_offhours": {
+      "mean": 0.05676061330997997,
+      "median": 0.03980187065669219,
+      "p90": 0.11089591410675921,
+      "worst": 0.11724264108108719
+    }
+  },
+  "per_scenario": {
+    "hybrid_p5_selected": {
+      "building_0610/denver_1": 0.062123808960284854,
+      "building_0610/phoenix_7": 0.06290603049042316,
+      "building_0610/minneapolis_5": 0.06203408711711223,
+      "building_0611/denver_1": 0.05824612003564661,
+      "building_0611/phoenix_7": 0.03364550320071442,
+      "building_0611/minneapolis_5": 0.03346420444827487,
+      "building_0720/denver_1": 0.06258637205990293,
+      "building_0720/phoenix_7": 0.03853310545170298,
+      "building_0720/minneapolis_5": 0.03849358650010425,
+      "building_0613/denver_1": 0.057344876894537974,
+      "building_0613/phoenix_7": 0.06055706793270714,
+      "building_0613/minneapolis_5": 0.060204007133749037
+    },
+    "pid_water": {
+      "building_0610/denver_1": 0.0937725023216358,
+      "building_0610/phoenix_7": 0.042433131011463635,
+      "building_0610/minneapolis_5": 0.04155258294438532,
+      "building_0611/denver_1": 0.11784325304312727,
+      "building_0611/phoenix_7": 0.026046676379618237,
+      "building_0611/minneapolis_5": 0.024964641736040485,
+      "building_0720/denver_1": 0.09180380870154498,
+      "building_0720/phoenix_7": 0.030286832667078118,
+      "building_0720/minneapolis_5": 0.029111370082873123,
+      "building_0613/denver_1": 0.11334419537657907,
+      "building_0613/phoenix_7": 0.041569662288443436,
+      "building_0613/minneapolis_5": 0.040864398807692874
+    },
+    "reference_zone_pi": {
+      "building_0610/denver_1": 0.09268984362954492,
+      "building_0610/phoenix_7": 0.04041178370258533,
+      "building_0610/minneapolis_5": 0.03958552206507559,
+      "building_0611/denver_1": 0.11724264108108719,
+      "building_0611/phoenix_7": 0.025676946420160152,
+      "building_0611/minneapolis_5": 0.024513909294331906,
+      "building_0720/denver_1": 0.09095159653558295,
+      "building_0720/phoenix_7": 0.029527774344341052,
+      "building_0720/minneapolis_5": 0.028409613656330344,
+      "building_0613/denver_1": 0.11291881082644968,
+      "building_0613/phoenix_7": 0.040034998980555486,
+      "building_0613/minneapolis_5": 0.039189815845922266
+    },
+    "zone_pi_offhours": {
+      "building_0610/denver_1": 0.09268984362954492,
+      "building_0610/phoenix_7": 0.04041178370258533,
+      "building_0610/minneapolis_5": 0.03958552206507559,
+      "building_0611/denver_1": 0.11724264108108719,
+      "building_0611/phoenix_7": 0.025677851480100704,
+      "building_0611/minneapolis_5": 0.024514389785869613,
+      "building_0720/denver_1": 0.09095159653558295,
+      "building_0720/phoenix_7": 0.029529053163327667,
+      "building_0720/minneapolis_5": 0.02841433970743397,
+      "building_0613/denver_1": 0.11291881082644968,
+      "building_0613/phoenix_7": 0.0400182192483088,
+      "building_0613/minneapolis_5": 0.03917330849439319
+    }
+  },
+  "paired_vs_p5": {
+    "pid_water": {
+      "deltas": {
+        "building_0610/denver_1": 0.03164869336135094,
+        "building_0610/minneapolis_5": -0.020481504172726914,
+        "building_0610/phoenix_7": -0.020472899478959528,
+        "building_0611/denver_1": 0.059597133007480665,
+        "building_0611/minneapolis_5": -0.008499562712234388,
+        "building_0611/phoenix_7": -0.00759882682109618,
+        "building_0613/denver_1": 0.055999318482041094,
+        "building_0613/minneapolis_5": -0.019339608326056162,
+        "building_0613/phoenix_7": -0.018987405644263704,
+        "building_0720/denver_1": 0.029217436641642044,
+        "building_0720/minneapolis_5": -0.00938221641723113,
+        "building_0720/phoenix_7": -0.00824627278462486
+      },
+      "mean_delta": 0.005287857094610156,
+      "building_cluster_bootstrap_95": [
+        -0.0008537355299404395,
+        0.011840431488519695
+      ]
+    },
+    "reference_zone_pi": {
+      "deltas": {
+        "building_0610/denver_1": 0.03056603466926007,
+        "building_0610/minneapolis_5": -0.022448565052036643,
+        "building_0610/phoenix_7": -0.022494246787837832,
+        "building_0611/denver_1": 0.05899652104544058,
+        "building_0611/minneapolis_5": -0.008950295153942966,
+        "building_0611/phoenix_7": -0.007968556780554265,
+        "building_0613/denver_1": 0.055573933931911706,
+        "building_0613/minneapolis_5": -0.02101419128782677,
+        "building_0613/phoenix_7": -0.020522068952151654,
+        "building_0720/denver_1": 0.028365224475680018,
+        "building_0720/minneapolis_5": -0.010083972843773908,
+        "building_0720/phoenix_7": -0.009005331107361927
+      },
+      "mean_delta": 0.004251207179733867,
+      "building_cluster_bootstrap_95": [
+        -0.002424388151659161,
+        0.011292410654781183
+      ]
+    },
+    "zone_pi_offhours": {
+      "deltas": {
+        "building_0610/denver_1": 0.03056603466926007,
+        "building_0610/minneapolis_5": -0.022448565052036643,
+        "building_0610/phoenix_7": -0.022494246787837832,
+        "building_0611/denver_1": 0.05899652104544058,
+        "building_0611/minneapolis_5": -0.00894981466240526,
+        "building_0611/phoenix_7": -0.007967651720613714,
+        "building_0613/denver_1": 0.055573933931911706,
+        "building_0613/minneapolis_5": -0.021030698639355846,
+        "building_0613/phoenix_7": -0.020538848684398342,
+        "building_0720/denver_1": 0.028365224475680018,
+        "building_0720/minneapolis_5": -0.010079246792670284,
+        "building_0720/phoenix_7": -0.009004052288375312
+      },
+      "mean_delta": 0.004249049124549928,
+      "building_cluster_bootstrap_95": [
+        -0.0024271620753071412,
+        0.0112932574484916
+      ]
+    }
+  },
+  "paired_vs_pid_water": {
+    "reference_zone_pi": {
+      "deltas": {
+        "building_0610/denver_1": -0.001082658692090871,
+        "building_0610/minneapolis_5": -0.001967060879309729,
+        "building_0610/phoenix_7": -0.0020213473088783046,
+        "building_0611/denver_1": -0.0006006119620400874,
+        "building_0611/minneapolis_5": -0.00045073244170857826,
+        "building_0611/phoenix_7": -0.0003697299594580851,
+        "building_0613/denver_1": -0.00042538455012938736,
+        "building_0613/minneapolis_5": -0.0016745829617706084,
+        "building_0613/phoenix_7": -0.0015346633078879499,
+        "building_0720/denver_1": -0.0008522121659620269,
+        "building_0720/minneapolis_5": -0.0007017564265427781,
+        "building_0720/phoenix_7": -0.0007590583227370662
+      },
+      "mean_delta": -0.0010366499148762893,
+      "building_cluster_bootstrap_95": [
+        -0.0014605189630065487,
+        -0.0006223502130747703
+      ]
+    },
+    "zone_pi_offhours": {
+      "deltas": {
+        "building_0610/denver_1": -0.001082658692090871,
+        "building_0610/minneapolis_5": -0.001967060879309729,
+        "building_0610/phoenix_7": -0.0020213473088783046,
+        "building_0611/denver_1": -0.0006006119620400874,
+        "building_0611/minneapolis_5": -0.0004502519501708713,
+        "building_0611/phoenix_7": -0.0003688248995175336,
+        "building_0613/denver_1": -0.00042538455012938736,
+        "building_0613/minneapolis_5": -0.001691090313299684,
+        "building_0613/phoenix_7": -0.0015514430401346382,
+        "building_0720/denver_1": -0.0008522121659620269,
+        "building_0720/minneapolis_5": -0.0006970303754391532,
+        "building_0720/phoenix_7": -0.0007577795037504512
+      },
+      "mean_delta": -0.0010388079700602282,
+      "building_cluster_bootstrap_95": [
+        -0.0014600185571656953,
+        -0.0006211184761466872
+      ]
+    }
+  },
+  "evidence": {
+    "hybrid_p5_selected": {
+      "config": {
+        "key": "hybrid",
+        "config": {
+          "kp": 0.5,
+          "ki": 0.02,
+          "kd": 0.1,
+          "integral_limit": 10.0,
+          "zone_damper_full_k": 2.0,
+          "reheat_full_k": 2.0,
+          "water_reset_full_k": 4.0,
+          "aggregation": "mean",
+          "reheat_mode": "binary",
+          "hysteresis_enabled": true,
+          "hysteresis_on_k": 0.25,
+          "hysteresis_off_k": 0.1,
+          "mode_switch_margin_k": 0.25,
+          "predictive_enabled": false,
+          "prediction_horizon_steps": 6
+        }
+      },
+      "mean_components_per_step": {
+        "total_normalized_productivity_regret": -0.05308528289369008,
+        "total_normalized_energy_cost": 0.06184084285239619,
+        "total_normalized_carbon_emission": 0.04146112938914672
+      },
+      "total_wall_seconds": 14873.407
+    },
+    "pid_water": {
+      "config": {
+        "key": "pid_water",
+        "config": null
+      },
+      "mean_components_per_step": {
+        "total_normalized_productivity_regret": -0.0711160754000234,
+        "total_normalized_energy_cost": 0.04544013676511556,
+        "total_normalized_carbon_emission": 0.03020874331310244
+      },
+      "total_wall_seconds": 14569.64
+    },
+    "reference_zone_pi": {
+      "config": {
+        "key": "reference_zone_pi",
+        "config": {
+          "kp": 0.5,
+          "ki_per_step": 0.02,
+          "integral_limit": 10.0
+        },
+        "entrypoint": "pi"
+      },
+      "mean_components_per_step": {
+        "total_normalized_productivity_regret": -0.06928276122059535,
+        "total_normalized_energy_cost": 0.04557477943742694,
+        "total_normalized_carbon_emission": 0.030390793792108024
+      },
+      "total_wall_seconds": 14849.984
+    },
+    "zone_pi_offhours": {
+      "config": {
+        "key": "zone_pi_offhours",
+        "config": {
+          "kp": 0.5,
+          "ki_per_step": 0.02,
+          "integral_limit": 10.0,
+          "eco_margin_k": 0.25
+        },
+        "entrypoint": "pi"
+      },
+      "mean_components_per_step": {
+        "total_normalized_productivity_regret": -0.06928472634369136,
+        "total_normalized_energy_cost": 0.04556122472867161,
+        "total_normalized_carbon_emission": 0.03038766283456925
+      },
+      "total_wall_seconds": 14853.14,
+      "setback_diagnostics": {
+        "per_scenario": {
+          "building_0610/denver_1": {
+            "setback": 28,
+            "eco_guard": 5072,
+            "comfort_soon": 264,
+            "comfort": 3276
+          },
+          "building_0610/phoenix_7": {
+            "setback": 131,
+            "eco_guard": 4969,
+            "comfort_soon": 264,
+            "comfort": 3276
+          },
+          "building_0610/minneapolis_5": {
+            "setback": 264,
+            "eco_guard": 4836,
+            "comfort_soon": 264,
+            "comfort": 3276
+          },
+          "building_0611/denver_1": {
+            "setback": 23,
+            "eco_guard": 5077,
+            "comfort_soon": 264,
+            "comfort": 3276
+          },
+          "building_0611/phoenix_7": {
+            "setback": 237,
+            "eco_guard": 4863,
+            "comfort_soon": 264,
+            "comfort": 3276
+          },
+          "building_0611/minneapolis_5": {
+            "setback": 447,
+            "eco_guard": 4653,
+            "comfort_soon": 264,
+            "comfort": 3276
+          },
+          "building_0720/denver_1": {
+            "setback": 49,
+            "eco_guard": 5051,
+            "comfort_soon": 264,
+            "comfort": 3276
+          },
+          "building_0720/phoenix_7": {
+            "setback": 245,
+            "eco_guard": 4855,
+            "comfort_soon": 264,
+            "comfort": 3276
+          },
+          "building_0720/minneapolis_5": {
+            "setback": 513,
+            "comfort_soon": 264,
+            "comfort": 3276,
+            "eco_guard": 4587
+          },
+          "building_0613/denver_1": {
+            "setback": 46,
+            "eco_guard": 5054,
+            "comfort_soon": 264,
+            "comfort": 3276
+          },
+          "building_0613/phoenix_7": {
+            "setback": 141,
+            "eco_guard": 4959,
+            "comfort_soon": 264,
+            "comfort": 3276
+          },
+          "building_0613/minneapolis_5": {
+            "setback": 314,
+            "comfort_soon": 264,
+            "comfort": 3276,
+            "eco_guard": 4786
+          }
+        },
+        "counts": {
+          "setback": 2438,
+          "eco_guard": 58762,
+          "comfort_soon": 3168,
+          "comfort": 39312
+        },
+        "total_steps": 103680,
+        "setback_fraction": 0.02351466049382716
+      }
+    }
+  },
+  "startup_per_scenario": {
+    "hybrid_p5_selected": {
+      "building_0610/denver_1": 0.09802238100082683,
+      "building_0610/phoenix_7": 0.16706603367827713,
+      "building_0610/minneapolis_5": 0.16441165500630936,
+      "building_0611/denver_1": 0.06463181021408958,
+      "building_0611/phoenix_7": 0.09112989471205285,
+      "building_0611/minneapolis_5": 0.09033612035850562,
+      "building_0720/denver_1": 0.0808883346543307,
+      "building_0720/phoenix_7": 0.10299140755974107,
+      "building_0720/minneapolis_5": 0.10186732587744553,
+      "building_0613/denver_1": 0.07462887626989245,
+      "building_0613/phoenix_7": 0.16870746424510366,
+      "building_0613/minneapolis_5": 0.16549231809756113
+    },
+    "pid_water": {
+      "building_0610/denver_1": 0.19794209651503017,
+      "building_0610/phoenix_7": 0.11262178982031483,
+      "building_0610/minneapolis_5": 0.11147612949744573,
+      "building_0611/denver_1": 0.24343059833313058,
+      "building_0611/phoenix_7": 0.0649195769995761,
+      "building_0611/minneapolis_5": 0.06301464174785426,
+      "building_0720/denver_1": 0.1721870934032643,
+      "building_0720/phoenix_7": 0.07966919525504287,
+      "building_0720/minneapolis_5": 0.07593511901463243,
+      "building_0613/denver_1": 0.24613695220637416,
+      "building_0613/phoenix_7": 0.11370311649183606,
+      "building_0613/minneapolis_5": 0.11148869929953459
+    },
+    "reference_zone_pi": {
+      "building_0610/denver_1": 0.19495308454266735,
+      "building_0610/phoenix_7": 0.10593776387118155,
+      "building_0610/minneapolis_5": 0.10417764941378242,
+      "building_0611/denver_1": 0.24222994187850475,
+      "building_0611/phoenix_7": 0.064725805724424,
+      "building_0611/minneapolis_5": 0.06233145251485795,
+      "building_0720/denver_1": 0.17049905414912953,
+      "building_0720/phoenix_7": 0.07781494877556155,
+      "building_0720/minneapolis_5": 0.07381716134379586,
+      "building_0613/denver_1": 0.24638818021094988,
+      "building_0613/phoenix_7": 0.10701959449539165,
+      "building_0613/minneapolis_5": 0.10431373756035184
+    },
+    "zone_pi_offhours": {
+      "building_0610/denver_1": 0.19495308454266735,
+      "building_0610/phoenix_7": 0.10593776387118155,
+      "building_0610/minneapolis_5": 0.10417764941378242,
+      "building_0611/denver_1": 0.24222994187850475,
+      "building_0611/phoenix_7": 0.06474551003396743,
+      "building_0611/minneapolis_5": 0.06233273768827078,
+      "building_0720/denver_1": 0.17049905414912953,
+      "building_0720/phoenix_7": 0.07786455944213747,
+      "building_0720/minneapolis_5": 0.07389153120669696,
+      "building_0613/denver_1": 0.24638818021094988,
+      "building_0613/phoenix_7": 0.10703245192093565,
+      "building_0613/minneapolis_5": 0.10441892592343573
+    }
+  },
+  "paired_offhours_vs_pi": {
+    "deltas": {
+      "building_0610/denver_1": 0.0,
+      "building_0610/minneapolis_5": 0.0,
+      "building_0610/phoenix_7": 0.0,
+      "building_0611/denver_1": 0.0,
+      "building_0611/minneapolis_5": 4.804915377069896e-07,
+      "building_0611/phoenix_7": 9.050599405514836e-07,
+      "building_0613/denver_1": 0.0,
+      "building_0613/minneapolis_5": -1.650735152907562e-05,
+      "building_0613/phoenix_7": -1.6779732246688384e-05,
+      "building_0720/denver_1": 0.0,
+      "building_0720/minneapolis_5": 4.72605110362484e-06,
+      "building_0720/phoenix_7": 1.2788189866150268e-06
+    },
+    "mean_delta": -2.1580551839388055e-06,
+    "building_cluster_bootstrap_95": [
+      -8.206308320752795e-06,
+      1.5012175225599667e-06
+    ]
+  },
+  "startup_offhours_vs_pi": {
+    "pair_count": 12,
+    "p90_pi": 0.23750225614492101,
+    "p90_offhours": 0.23750225614492101,
+    "max_relative_regression": 0.1,
+    "pass": true
+  },
+  "gates": {
+    "pid_water": {
+      "mean": false,
+      "p90": false,
+      "worst": false
+    },
+    "reference_zone_pi": {
+      "mean": false,
+      "p90": false,
+      "worst": false
+    },
+    "zone_pi_offhours": {
+      "mean": false,
+      "p90": false,
+      "worst": false,
+      "startup_p90_vs_pi": true
+    }
+  },
+  "selected_policy": "hybrid_p5_selected",
+  "selected_source_sha256": {
+    "./configs/controllers/hybrid-p5-v1-selected.yaml": "ed0e8b1cbe2de1bc166f91fbc377bf0fbbee6fe0480cd66a72b04668a9cfb010",
+    "./configs/research_iteration_2/reference_zone_pi-v1.yaml": "1bbc8e95d1e3f2590cc532efe0a5aeb7eabc1c83556a3ecc384bc37dbc1626ba",
+    "./configs/research_iteration_2/splits-v2.sha256": "6c85a79668dc91e19f00c46022cf03bbce2ea1815cc79eec9c7694492f90d2e1",
+    "./configs/research_iteration_2/splits-v2.yaml": "12bdf4e66048d4077c9b1f713e2da9688d347d8e2bfda206b69a2fef3c838b21",
+    "./configs/research_iteration_2/zone_pi_offhours-v1.yaml": "54824e63a75b7bcf1d4576d74e466f5e4ff63d8f07475c2d662f1d8b190c06fe",
+    "./experiments/research-iteration-2/scenario-preflight-v1/scenarios/building_0610/denver_1/config.gin": "3206660e1a25c46845f2b884c0e6051d2a0185e541f776be7d9ad1c7301ff25d",
+    "./experiments/research-iteration-2/scenario-preflight-v1/scenarios/building_0610/denver_1/floor_plan.npy": "f48da85ba44570a833d8e0e04ed55862dfe78fd12a9e90c332d16e8be0140533",
+    "./experiments/research-iteration-2/scenario-preflight-v1/scenarios/building_0610/denver_1/zone_map.npy": "fa0f10163e2d71b31792e64cee3913ce26efaec22371ba7f2abf83fc28e1ed30",
+    "./experiments/research-iteration-2/scenario-preflight-v1/scenarios/building_0610/minneapolis_5/config.gin": "00a901eb5eabc9ba8019cfd6fce9bd3500b8a48e8ecd78c8f73106488eb29a32",
+    "./experiments/research-iteration-2/scenario-preflight-v1/scenarios/building_0610/minneapolis_5/floor_plan.npy": "f48da85ba44570a833d8e0e04ed55862dfe78fd12a9e90c332d16e8be0140533",
+    "./experiments/research-iteration-2/scenario-preflight-v1/scenarios/building_0610/minneapolis_5/zone_map.npy": "fa0f10163e2d71b31792e64cee3913ce26efaec22371ba7f2abf83fc28e1ed30",
+    "./experiments/research-iteration-2/scenario-preflight-v1/scenarios/building_0610/phoenix_7/config.gin": "7a87a66a0cfbcf9978e2156979c61bf2839831bba69f9a62c0cdc242838db7d2",
+    "./experiments/research-iteration-2/scenario-preflight-v1/scenarios/building_0610/phoenix_7/floor_plan.npy": "f48da85ba44570a833d8e0e04ed55862dfe78fd12a9e90c332d16e8be0140533",
+    "./experiments/research-iteration-2/scenario-preflight-v1/scenarios/building_0610/phoenix_7/zone_map.npy": "fa0f10163e2d71b31792e64cee3913ce26efaec22371ba7f2abf83fc28e1ed30",
+    "./experiments/research-iteration-2/scenario-preflight-v1/scenarios/building_0611/denver_1/config.gin": "4c0217be70d45ca99a589ee42e7d656079463b551cb02fddd1d24b9036973c01",
+    "./experiments/research-iteration-2/scenario-preflight-v1/scenarios/building_0611/denver_1/floor_plan.npy": "38c44ffdc7aeb85cfd3cef6e737d6d348d60f27850b0b10c0e25657590b7364d",
+    "./experiments/research-iteration-2/scenario-preflight-v1/scenarios/building_0611/denver_1/zone_map.npy": "799fe9791128928036bb7f601b89dd02bde31d5686f34e6ff8167af187bdad59",
+    "./experiments/research-iteration-2/scenario-preflight-v1/scenarios/building_0611/minneapolis_5/config.gin": "22d27b4c14b1f1517886bf58d30a2b5a76f5b45c54823b0d3d2ad23753bb700f",
+    "./experiments/research-iteration-2/scenario-preflight-v1/scenarios/building_0611/minneapolis_5/floor_plan.npy": "38c44ffdc7aeb85cfd3cef6e737d6d348d60f27850b0b10c0e25657590b7364d",
+    "./experiments/research-iteration-2/scenario-preflight-v1/scenarios/building_0611/minneapolis_5/zone_map.npy": "799fe9791128928036bb7f601b89dd02bde31d5686f34e6ff8167af187bdad59",
+    "./experiments/research-iteration-2/scenario-preflight-v1/scenarios/building_0611/phoenix_7/config.gin": "9bd85517ea49514671f1f76a856b80e1100f0cf8c9cf196fc110a623f4d06e2b",
+    "./experiments/research-iteration-2/scenario-preflight-v1/scenarios/building_0611/phoenix_7/floor_plan.npy": "38c44ffdc7aeb85cfd3cef6e737d6d348d60f27850b0b10c0e25657590b7364d",
+    "./experiments/research-iteration-2/scenario-preflight-v1/scenarios/building_0611/phoenix_7/zone_map.npy": "799fe9791128928036bb7f601b89dd02bde31d5686f34e6ff8167af187bdad59",
+    "./experiments/research-iteration-2/scenario-preflight-v1/scenarios/building_0613/denver_1/config.gin": "693f1006c115b2828dd6f6a746a470b717ed789f0e8fd338a16b96c2664eb33b",
+    "./experiments/research-iteration-2/scenario-preflight-v1/scenarios/building_0613/denver_1/floor_plan.npy": "4b414b29268bc9c8c9bafe0dbfaf6db52a4639c068ce59139d624f56e80895de",
+    "./experiments/research-iteration-2/scenario-preflight-v1/scenarios/building_0613/denver_1/zone_map.npy": "a31c8717a0c2c07e2cef4f35b1211e39e7a978695298fa8219520cb1fae10cc1",
+    "./experiments/research-iteration-2/scenario-preflight-v1/scenarios/building_0613/minneapolis_5/config.gin": "22a48012cae7f27231a42df169c28b93f360a462615cdc36d20b281a3460fe35",
+    "./experiments/research-iteration-2/scenario-preflight-v1/scenarios/building_0613/minneapolis_5/floor_plan.npy": "4b414b29268bc9c8c9bafe0dbfaf6db52a4639c068ce59139d624f56e80895de",
+    "./experiments/research-iteration-2/scenario-preflight-v1/scenarios/building_0613/minneapolis_5/zone_map.npy": "a31c8717a0c2c07e2cef4f35b1211e39e7a978695298fa8219520cb1fae10cc1",
+    "./experiments/research-iteration-2/scenario-preflight-v1/scenarios/building_0613/phoenix_7/config.gin": "09f480f9c6dc078b427bd34356df8528f90c1b90b54c05246a0042c3f732f852",
+    "./experiments/research-iteration-2/scenario-preflight-v1/scenarios/building_0613/phoenix_7/floor_plan.npy": "4b414b29268bc9c8c9bafe0dbfaf6db52a4639c068ce59139d624f56e80895de",
+    "./experiments/research-iteration-2/scenario-preflight-v1/scenarios/building_0613/phoenix_7/zone_map.npy": "a31c8717a0c2c07e2cef4f35b1211e39e7a978695298fa8219520cb1fae10cc1",
+    "./experiments/research-iteration-2/scenario-preflight-v1/scenarios/building_0720/denver_1/config.gin": "4604dbf9ccbd4cf3363195e0ed0e6fd2d796b3220e306ed43aa9cd536a3d6f67",
+    "./experiments/research-iteration-2/scenario-preflight-v1/scenarios/building_0720/denver_1/floor_plan.npy": "6157eb00a3fc89c1061eeb1f73e3e142de30658e1f243fb4a96b053c105024c2",
+    "./experiments/research-iteration-2/scenario-preflight-v1/scenarios/building_0720/denver_1/zone_map.npy": "08a65ed53d693c1b6081b157af3c6a0ea215e4495336f0a80cc66416fd53de87",
+    "./experiments/research-iteration-2/scenario-preflight-v1/scenarios/building_0720/minneapolis_5/config.gin": "9f253efe3bab63dd643653ad89f9b8921796a565bf9de1c900990795790be4db",
+    "./experiments/research-iteration-2/scenario-preflight-v1/scenarios/building_0720/minneapolis_5/floor_plan.npy": "6157eb00a3fc89c1061eeb1f73e3e142de30658e1f243fb4a96b053c105024c2",
+    "./experiments/research-iteration-2/scenario-preflight-v1/scenarios/building_0720/minneapolis_5/zone_map.npy": "08a65ed53d693c1b6081b157af3c6a0ea215e4495336f0a80cc66416fd53de87",
+    "./experiments/research-iteration-2/scenario-preflight-v1/scenarios/building_0720/phoenix_7/config.gin": "34702c1c93466dd98c610160fcaf4bf32ac64ac7a84572e48e0bb0e26897106e",
+    "./experiments/research-iteration-2/scenario-preflight-v1/scenarios/building_0720/phoenix_7/floor_plan.npy": "6157eb00a3fc89c1061eeb1f73e3e142de30658e1f243fb4a96b053c105024c2",
+    "./experiments/research-iteration-2/scenario-preflight-v1/scenarios/building_0720/phoenix_7/zone_map.npy": "08a65ed53d693c1b6081b157af3c6a0ea215e4495336f0a80cc66416fd53de87",
+    "./research/baselines/evaluate_hybrid.py": "24c4eae99459ed8c9cb9bb52921599a4d78a93e97523ad1fd8c62d3f1d24504c",
+    "./research/controllers/evaluate_iteration2.py": "405aceaa4210d2c9026fef1892a525934897d138d0a434501e5e005ab1bffb1e",
+    "./research/controllers/iteration2_policy_entrypoint.py": "4963ffa26ee77e03468f3bcfb5a0742aae4a5ddd80cc78216491010e0dc3b150",
+    "./research/controllers/reference_zone_pi.py": "ac3a77526354aea5ab07c407326610051a25e574bbebd588abc769bfc296bc33",
+    "./research/controllers/run_hybrid.py": "2acb697f3d336fdb8c731d70e236788aa0e04669131105c476377b72131676ca",
+    "./research/controllers/zone_pi_offhours.py": "5d4e9e54c2d64375c9ebdd7a64017267a9936834c1c7e4f0ed5ad6ea3f37e294",
+    "./starter-kit/score_leaderboard.py": "2a0a0f03d5e39de44c8bc644f9bed29357c1b7a11c804bb45a0188a0010404fb",
+    "./starter-kit/smart_buildings/baselines/hybrid_policy.py": "d1b1791da2d17c6aaa1aadf94df12f8d8b0b5331277e7981d77ae49f194dd54f",
+    "./starter-kit/smart_buildings/baselines/policy_features.py": "ab4b32213c735f4a16905376108ff1be1a9d61bff144d06644afe4354cca7060",
+    "./starter-kit/smart_buildings/evaluate.py": "a2f396b4531fee7e842a403344401f698e2e3cc6ec775d6c6d2194efd71a1c85",
+    "./starter-kit/smart_buildings/weather/csv/denver.csv": "07cfd7c330d2121b6c91c863d5d62236e42834c2f0cd7443c5d7ec10093b3b86",
+    "./starter-kit/smart_buildings/weather/csv/minneapolis.csv": "d9bcee725631054802e075dca472833f65980fa511814c00cf1c7d87412834e0",
+    "./starter-kit/smart_buildings/weather/csv/phoenix.csv": "49823d1b405ee604cb84a3f158f8ef1d9e5b1107a27d7e2426a17f960ce36f79",
+    "./starter-kit/uv.lock": "890e43495d82b0b6cc3495f8b96f54473c1dc9a2e3940b9a458f7259f2733b07"
+  }
+}

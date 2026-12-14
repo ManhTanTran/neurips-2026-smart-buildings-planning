@@ -7,16 +7,14 @@ import json
 from sys import stdlib_module_names
 
 from hvac.registry import ROOT, policy_type, version
-from research.energy import package
-from research.energy.study import file_sha
-from research.occupancy.benchmark_p0 import write_json
-
-from .parity import notebook_policy, p2_samples, verify_actions
-from .update_versions import update
 
 
 def notebook_path(version_id):
-    return ROOT / "kaggle_submission" / f"{version(version_id)['folder']}.ipynb"
+    row = version(version_id)
+    # Tách đầu ra dựng lại khỏi các notebook gốc đã khóa, kể cả khi trùng tên.
+    if row.get("notebook_locked"):
+        return ROOT / "experiments/hvac/notebooks" / f"{row['folder']}.ipynb"
+    return ROOT / "kaggle_submission" / f"{row['folder']}.ipynb"
 
 
 def source_cells(entry):
@@ -68,11 +66,16 @@ def validate_imports(source, allowed):
 
 
 def make_notebook(version_id):
+    from research.energy import package
+
     row = version(version_id)
     reference = policy_type(version_id)
     book = package.make_notebook("hbd", policy_type("v0"))
     intro, setup, _, _, serve, license_cell = book["cells"]
     attribution = "".join(intro["source"]).split("\n\n")[-1]
+    if row.get("notebook_locked"):
+        attribution += ("\n\nHBD của nmindui theo Apache 2.0. Giấy phép notebook của "
+                        "une-vie-à-viber CHƯA XÁC MINH. Không công khai trước khi làm rõ.")
     heading = f"# Smart Buildings 2026 — {row['folder']}\n\n{row['change']}.\n\n{attribution}\n"
     intro["source"] = heading.splitlines(keepends=True)
     entry = ("from kaggle_evaluation import smart_buildings_inference_server\n\n\n"
@@ -87,7 +90,72 @@ def make_notebook(version_id):
     return book
 
 
+def _code_cell(source):
+    compile(source, "policy", "exec")
+    return dict(cell_type="code", source=source.splitlines(keepends=True),
+                execution_count=None, metadata={}, outputs=[])
+
+
+def _extend(base, heading, sources):
+    """Chèn ngay trước ô phục vụ và giữ nguyên mọi ô giấy phép phía sau."""
+    intro, *cells = base["cells"]
+    serve = max(i for i, cell in enumerate(cells) if cell["cell_type"] == "code")
+    cells[serve:serve] = [_code_cell(source) for source in sources]
+    for cell in cells:
+        if cell["cell_type"] == "code":
+            validate_imports("".join(cell["source"]), stdlib_module_names | {"numpy", "kaggle_evaluation"})
+    return {**base, "cells": [{**intro, "source": heading.splitlines(keepends=True)}, *cells]}
+
+
+def extend_module(book, mixin_module, mixin_name, title, description):
+    """T1 chèn cả mô-đun mixin vào nền."""
+    from copy import deepcopy
+    from inspect import getsource
+
+    attribution = "".join(book["cells"][0]["source"])
+    heading = (f"# Smart Buildings 2026 · {title}\n\n{description}\n\n"
+               "## Notebook nền và nguồn gốc\n\n" + attribution)
+    entry = f"\n\nclass SubmissionPolicy({mixin_name}, SubmissionPolicy):\n    pass\n"
+    return _extend(deepcopy(book), heading, [getsource(mixin_module) + entry])
+
+
+def extend_policy(base, policy_path, policy_name, heading):
+    """Nhúng một lớp Python lên notebook nền và giữ nguyên các ô chạy của nền."""
+    source = policy_path.read_text(encoding="utf-8")
+    lines = source.splitlines(keepends=True)
+    internal = [node for node in ast.parse(source).body if isinstance(node, ast.ImportFrom) and node.level]
+    if (len(internal) != 1 or len(internal[0].names) != 1 or internal[0].names[0].asname is not None):
+        raise ValueError("Lớp mở rộng phải có đúng một import nội bộ để nhận lớp nền.")
+    base_import = internal[0]
+    lines[base_import.lineno - 1:base_import.end_lineno] = [
+        f"{base_import.names[0].name} = SubmissionPolicy\n"
+    ]
+    extension = "".join(lines) + f"\n\nclass SubmissionPolicy({policy_name}):\n    pass\n"
+    compile(extension, str(policy_path), "exec")
+    return _extend(base, heading, [extension])
+
+
+def extend_component(base, component, version_id, description):
+    """Đóng gói một mixin bên trên lớp SubmissionPolicy của notebook nền."""
+    cells = base["cells"]
+    last_code = max(i for i, cell in enumerate(cells) if cell["cell_type"] == "code")
+    if cells[0]["cell_type"] != "markdown" or "InferenceServer(SubmissionPolicy)" not in "".join(cells[last_code]["source"]):
+        raise ValueError("Notebook nền thiếu phần giới thiệu hoặc điểm gọi SubmissionPolicy.")
+    heading = (f"# Smart Buildings 2026 · {version_id}\n\n{description}\n\n"
+               + "".join(cells[0]["source"]))
+    entry = ("BaseV6RulePolicy = SubmissionPolicy\n\n\n"
+             f"class SubmissionPolicy({component.__name__}, BaseV6RulePolicy):\n"
+             "    pass\n")
+    modules = source_cells(component.__module__)
+    return _extend(base, heading, [*modules.values(), entry])
+
+
 def build(version_id):
+    from research.energy.study import file_sha
+    from research.occupancy.benchmark_p0 import write_json
+    from .parity import notebook_policy, p2_samples, verify_actions
+    from .update_versions import update
+
     book = make_notebook(version_id)
     reference = policy_type(version_id)
     sample = p2_samples()[1]
@@ -98,6 +166,7 @@ def build(version_id):
         candidates[previous] = notebook_policy(old_book)
     checked = verify_actions(reference, candidates, sample)
     path = notebook_path(version_id)
+    path.parent.mkdir(parents=True, exist_ok=True)
     write_json(path, book)
     checked.update(notebook=path.relative_to(ROOT).as_posix(), sha256=file_sha(path), ok=True,
                    against=[f"policy Python {version_id}", *(name for name in candidates if name != version_id)])

@@ -1,0 +1,20 @@
+{
+  "scenario": "building_train_8/atlanta_1",
+  "policy": "hybrid_p5_selected",
+  "starter_kit_commit": "1fb75606d12e016463fbc63de704967c5b2bf9d5",
+  "config_sha256": "e1226241c67cdaeaa56fbb37e57659a09a083a6f37cef7ec089201a859a6cd2d",
+  "source_sha256": {
+    "starter-kit/smart_buildings/evaluate.py": "947c968ce3a891da8334b7504ac0e7b45bd14fe13400f0136df49825d5247792",
+    "starter-kit/smart_buildings/baselines/hybrid_policy.py": "d1b1791da2d17c6aaa1aadf94df12f8d8b0b5331277e7981d77ae49f194dd54f",
+    "starter-kit/smart_buildings/baselines/policy_features.py": "ab4b32213c735f4a16905376108ff1be1a9d61bff144d06644afe4354cca7060"
+  },
+  "python": "3.12.13",
+  "steps": 8640,
+  "zones": 30,
+  "total_reward": -184.42206745181466,
+  "seconds_per_step": 0.05930566881541852,
+  "rerun_wall_seconds": 559.427,
+  "host_cpu": "Intel Core i7-12700F",
+  "source_summary": "experiments/tuning/hybrid-p5-v1/runs/trial-01-reheat_mode-binary/finalist/building_train_8__atlanta_1/attempts/20261201T005908-1ce5459c/results/building_train_8/atlanta_1/hybrid/summary.json",
+  "source_summary_sha256": "c260600b4314f936c49a2b25eaa4761eb452b5cf4144fc56628b1d4efbeda02d"
+}

@@ -72,4 +72,4 @@ Không còn phase nào trong implementation plan hiện tại. Các điểm cầ
 - [P8 submission report](submission/final.md)
 - [Kaggle screenshot/notebook evidence record](submission/kaggle_result.json)
 - [Consolidated machine-readable manifest](submission/final_results.json)
-- [Phase checklist](../docs/implementation_plan.md)
+- [Phase checklist](../docs/archive/implementation_plan.md)

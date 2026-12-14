@@ -1,0 +1,42 @@
+{
+  "scenario": "building_train_7/minneapolis_2",
+  "config_sha256": "db4170edab731eb428eff15288e7830adff725d6d4750050737ccef5458a49f2",
+  "policies": {
+    "hybrid_p5_selected": {
+      "trace_sha256": "9631fa34d11437426b2628f556eeaaf977b81cf93f91666e5ac7f471ad670a38",
+      "occupied_comfort_steps": 1272,
+      "building_mixed_steps": 1076,
+      "within_ahu_mixed_steps": 988,
+      "within_ahu_by_device": {
+        "ahu_1": 336,
+        "ahu_2": 750,
+        "ahu_3": 340,
+        "ahu_4": 273
+      }
+    },
+    "hybrid_p4_default": {
+      "trace_sha256": "6ec6cce397a25086a3efce026bb8030664817e405eccd5f122fb48505c6c4f46",
+      "occupied_comfort_steps": 1272,
+      "building_mixed_steps": 587,
+      "within_ahu_mixed_steps": 519,
+      "within_ahu_by_device": {
+        "ahu_1": 25,
+        "ahu_2": 477,
+        "ahu_3": 18,
+        "ahu_4": 37
+      }
+    },
+    "pid_water": {
+      "trace_sha256": "1eb24b440038212c67bc01ca893fb5b6161ecead8171d2d326cdd40112479883",
+      "occupied_comfort_steps": 1272,
+      "building_mixed_steps": 1077,
+      "within_ahu_mixed_steps": 1065,
+      "within_ahu_by_device": {
+        "ahu_1": 12,
+        "ahu_2": 1024,
+        "ahu_3": 162,
+        "ahu_4": 233
+      }
+    }
+  }
+}

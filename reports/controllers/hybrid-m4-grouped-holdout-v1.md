@@ -81,6 +81,6 @@ Artifacts và ledger:
 - Manifest: [`experiments/controllers/hybrid-m4-grouped-holdout-v1/manifest.json`](../../experiments/controllers/hybrid-m4-grouped-holdout-v1/manifest.json)
 - Aggregate results: [`experiments/controllers/hybrid-m4-grouped-holdout-v1/results.json`](../../experiments/controllers/hybrid-m4-grouped-holdout-v1/results.json)
 - Per-scenario scores and wall time: [`experiments/controllers/hybrid-m4-grouped-holdout-v1/per_scenario.csv`](../../experiments/controllers/hybrid-m4-grouped-holdout-v1/per_scenario.csv)
-- Execution events: [`experiments/controllers/hybrid-m4-grouped-holdout-v1/execution/events.jsonl`](../../experiments/controllers/hybrid-m4-grouped-holdout-v1/execution/events.jsonl)
+- Execution events: `experiments/controllers/hybrid-m4-grouped-holdout-v1/execution/events.jsonl` (ngoài kho, `experiments/controllers/hybrid-m4-grouped-holdout-v1/execution/events.jsonl`)
 
 M4 grouped-holdout gate đã đóng với kết quả PASS. Phase 6.1 dynamics-data collection là công việc tiếp theo trong implementation plan; phase đó chưa được thực hiện trong run M4 này.

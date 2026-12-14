@@ -1,0 +1,57 @@
+schema_version: 1
+run_id: dynamics-p6-v1
+created_on: 2026-12-01
+starter_kit_commit: 1fb75606d12e016463fbc63de704967c5b2bf9d5
+
+collection:
+  scenario_source: experiments/tuning/hybrid-p5-v1/finalist_results.json
+  scenario_count: 30
+  steps_per_scenario: 8640
+  policies:
+    hybrid_p5_selected: 15
+    pid_water: 15
+  policy_assignment: parity_of_sorted_building_index_and_weather_station_index
+  action_bounds_checked: true
+  record_every_step: true
+
+validation:
+  grouped_folds:
+    - id: leave_building_group_out
+      held_out_building: building_train_8
+    - id: leave_weather_station_group_out
+      held_out_station: singapore
+  no_random_timestep_split: true
+
+features:
+  target: next_zone_temperature_delta_kelvin
+  input: normalized_observation_current_action_and_topology_metadata
+  exclude_building_and_weather_identity: true
+  build_metadata: [zone_count, ahu_count, zones_per_ahu, relative_zone_index]
+  train_stride_steps: 12
+  one_step_eval_stride_steps: 6
+  rollout_start_stride_steps: 72
+
+models:
+  candidates: [persistence, ridge, hist_gradient_boosting]
+  ridge_alpha: 2.0
+  hist_gradient_boosting:
+    learning_rate: 0.08
+    max_iter: 100
+    max_leaf_nodes: 31
+    max_bins: 64
+    min_samples_leaf: 50
+    l2_regularization: 1.0
+    early_stopping: false
+    random_state: 123
+
+rollout:
+  horizons_steps: [1, 3, 6, 12, 24]
+  exogenous_context: replay_observed_future_weather_schedule_and_actions
+
+acceptance_gate:
+  criterion: >-
+    HistGradientBoosting must beat persistence and Ridge in one-step MAE and
+    6-step free-rollout temperature MAE on both grouped holdout cohorts.
+  require_both_cohorts: true
+  require_both_baselines: true
+  p7_mpc_allowed_only_if_gate_passes: true

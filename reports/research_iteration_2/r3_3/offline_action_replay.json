@@ -1,0 +1,40 @@
+{
+  "task": "R3.3",
+  "mode": "offline_action_replay",
+  "status": "PASS",
+  "p5_yaml_sha256": "ed0e8b1cbe2de1bc166f91fbc377bf0fbbee6fe0480cd66a72b04668a9cfb010",
+  "cases": [
+    {
+      "scenario": "building_train_8/denver_6",
+      "trace_sha256": "964c5639224581be80ccc7476f534c33054b09d267d66532f024056cc2ddfc4d",
+      "steps": 8640,
+      "zones": 30,
+      "ahus": 3,
+      "changed_action_steps": {
+        "capacity_weighted": 0,
+        "max": 6955,
+        "mean": 0,
+        "mean_p90_blend": 4864,
+        "p90": 5324,
+        "top_quartile": 5509
+      },
+      "capacity_weighted_fallback_ahu_steps": 0
+    },
+    {
+      "scenario": "building_train_2/denver_8",
+      "trace_sha256": "39834c310e1384b78c5641fceddf8a75c0faa60dd3dc6befabe2ccb2e9c3a44d",
+      "steps": 8640,
+      "zones": 85,
+      "ahus": 9,
+      "changed_action_steps": {
+        "capacity_weighted": 0,
+        "max": 8416,
+        "mean": 0,
+        "mean_p90_blend": 7376,
+        "p90": 7636,
+        "top_quartile": 7789
+      },
+      "capacity_weighted_fallback_ahu_steps": 0
+    }
+  ]
+}

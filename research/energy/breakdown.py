@@ -9,13 +9,18 @@ from time import perf_counter
 
 import numpy as np
 
-from research.occupancy.base_policy import ColdTankPolicy, ROOT, STARTER
-
+ROOT = Path(__file__).resolve().parents[2]
+STARTER = ROOT / "starter-kit"
 OUTPUT = ROOT / "experiments/energy/breakdown"
 
 
-def run(config, steps, seed, policy_type=ColdTankPolicy, observe=None, record=None):
+def run(config, steps, seed, policy_type=None, observe=None, record=None):
     from smart_buildings import evaluate
+
+    if policy_type is None:
+        from research.occupancy.base_policy import ColdTankPolicy
+
+        policy_type = ColdTankPolicy
 
     if seed == 17321:
         raise ValueError("Không dùng seed người công khai khi chấm.")
@@ -93,7 +98,7 @@ if __name__ == "__main__":
     parser.add_argument("--seed", type=int, default=72001)
     parser.add_argument("--policy", default="cold_tank", help="cold_tank hoặc module:Class")
     args = parser.parse_args()
-    policy = ColdTankPolicy
+    policy = None
     if args.policy != "cold_tank":
         import importlib
 

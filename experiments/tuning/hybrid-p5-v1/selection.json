@@ -1,0 +1,36 @@
+{
+  "selected_at_utc": "2026-11-30T18:48:19+00:00",
+  "selected_trial_id": "trial-01-reheat_mode-binary",
+  "selected_config": {
+    "kp": 0.5,
+    "ki": 0.02,
+    "kd": 0.1,
+    "integral_limit": 10.0,
+    "zone_damper_full_k": 2.0,
+    "reheat_full_k": 2.0,
+    "water_reset_full_k": 4.0,
+    "aggregation": "mean",
+    "reheat_mode": "binary",
+    "hysteresis_enabled": true,
+    "hysteresis_on_k": 0.25,
+    "hysteresis_off_k": 0.1,
+    "mode_switch_margin_k": 0.25,
+    "predictive_enabled": false,
+    "prediction_horizon_steps": 6
+  },
+  "selected_score": 0.04311,
+  "p4_default_score": 0.046534138882777486,
+  "candidate_improved_primary_metric": true,
+  "finalist_scores": [
+    {
+      "trial_id": "trial-01-reheat_mode-binary",
+      "score": 0.04311
+    },
+    {
+      "trial_id": "trial-06-zone_damper_full_k-2p5",
+      "score": 0.04457
+    }
+  ],
+  "selection_rule": "Chọn score official nhỏ nhất; giữ P4 default nếu mọi finalist không cải thiện.",
+  "final_transfer_check_used_for_selection": false
+}

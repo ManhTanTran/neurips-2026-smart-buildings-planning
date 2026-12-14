@@ -1,0 +1,416 @@
+{
+  "phase": "R4",
+  "selected_policy": "incumbent",
+  "selected_definition": {
+    "family": "hybrid",
+    "recipe": {
+      "base": {
+        "kp": 0.5,
+        "ki": 0.02,
+        "kd": 0.1,
+        "integral_limit": 10.0,
+        "zone_damper_full_k": 2.0,
+        "reheat_full_k": 2.0,
+        "water_reset_full_k": 4.0,
+        "aggregation": "mean",
+        "reheat_mode": "binary",
+        "hysteresis_enabled": true,
+        "hysteresis_on_k": 0.25,
+        "hysteresis_off_k": 0.1,
+        "mode_switch_margin_k": 0.25,
+        "predictive_enabled": false,
+        "prediction_horizon_steps": 6
+      }
+    }
+  },
+  "prior_definition": {
+    "family": "hybrid",
+    "recipe": {
+      "base": {
+        "kp": 0.5,
+        "ki": 0.02,
+        "kd": 0.1,
+        "integral_limit": 10.0,
+        "zone_damper_full_k": 2.0,
+        "reheat_full_k": 2.0,
+        "water_reset_full_k": 4.0,
+        "aggregation": "mean",
+        "reheat_mode": "binary",
+        "hysteresis_enabled": true,
+        "hysteresis_on_k": 0.25,
+        "hysteresis_off_k": 0.1,
+        "mode_switch_margin_k": 0.25,
+        "predictive_enabled": false,
+        "prediction_horizon_steps": 6
+      }
+    }
+  },
+  "policy_definitions": {
+    "schedule_precondition": {
+      "family": "hybrid",
+      "recipe": {
+        "base": {
+          "kp": 0.5,
+          "ki": 0.02,
+          "kd": 0.1,
+          "integral_limit": 10.0,
+          "zone_damper_full_k": 2.0,
+          "reheat_full_k": 2.0,
+          "water_reset_full_k": 4.0,
+          "aggregation": "mean",
+          "reheat_mode": "binary",
+          "hysteresis_enabled": true,
+          "hysteresis_on_k": 0.25,
+          "hysteresis_off_k": 0.1,
+          "mode_switch_margin_k": 0.25,
+          "predictive_enabled": false,
+          "prediction_horizon_steps": 6
+        },
+        "r4": {
+          "kind": "schedule_precondition",
+          "parameters": {}
+        }
+      }
+    },
+    "offhours_setback": {
+      "family": "hybrid",
+      "recipe": {
+        "base": {
+          "kp": 0.5,
+          "ki": 0.02,
+          "kd": 0.1,
+          "integral_limit": 10.0,
+          "zone_damper_full_k": 2.0,
+          "reheat_full_k": 2.0,
+          "water_reset_full_k": 4.0,
+          "aggregation": "mean",
+          "reheat_mode": "binary",
+          "hysteresis_enabled": true,
+          "hysteresis_on_k": 0.25,
+          "hysteresis_off_k": 0.1,
+          "mode_switch_margin_k": 0.25,
+          "predictive_enabled": false,
+          "prediction_horizon_steps": 6
+        },
+        "r4": {
+          "kind": "offhours_setback",
+          "parameters": {
+            "eco_margin_k": 0.25
+          }
+        }
+      }
+    },
+    "bounded_trend_rule": {
+      "family": "hybrid",
+      "recipe": {
+        "base": {
+          "kp": 0.5,
+          "ki": 0.02,
+          "kd": 0.1,
+          "integral_limit": 10.0,
+          "zone_damper_full_k": 2.0,
+          "reheat_full_k": 2.0,
+          "water_reset_full_k": 4.0,
+          "aggregation": "mean",
+          "reheat_mode": "binary",
+          "hysteresis_enabled": true,
+          "hysteresis_on_k": 0.25,
+          "hysteresis_off_k": 0.1,
+          "mode_switch_margin_k": 0.25,
+          "predictive_enabled": false,
+          "prediction_horizon_steps": 6
+        },
+        "r4": {
+          "kind": "bounded_trend_rule",
+          "parameters": {}
+        }
+      }
+    }
+  },
+  "ablation_definitions": {},
+  "stopped_before_d2": {},
+  "screen": {
+    "finalists": [],
+    "deep_policies": [],
+    "comparisons": {
+      "schedule_precondition": {
+        "incumbent": {
+          "group": "D2",
+          "candidate": {
+            "mean": 0.05129044541927374,
+            "median": 0.05062373486362612,
+            "p90": 0.07007620339858485,
+            "worst": 0.07667588042537408
+          },
+          "reference": {
+            "mean": 0.052024867307854675,
+            "median": 0.05134429761116974,
+            "p90": 0.07063705633892833,
+            "worst": 0.07723409080046224
+          },
+          "gates": {
+            "mean": false,
+            "p90": true,
+            "worst": true
+          },
+          "paired": {
+            "deltas": {
+              "building_0601/atlanta_4": -0.0005619854683100445,
+              "building_0601/minneapolis_4": -0.0006724899763625031,
+              "building_0603/atlanta_4": -0.0007686355187247404,
+              "building_0603/minneapolis_4": -0.0007431666503618581,
+              "building_0700/atlanta_4": -0.0005582103750881584,
+              "building_0700/minneapolis_4": -0.0005620501101176456,
+              "building_0701/atlanta_4": -0.0011619072872476321,
+              "building_0701/minneapolis_4": -0.0008469297224349484
+            },
+            "mean_delta": -0.0007344218885809413,
+            "building_cluster_bootstrap_95": [
+              -0.0009076233092150362,
+              -0.0005886839824695879
+            ]
+          },
+          "pass": false
+        },
+        "ablation": {
+          "group": "D2",
+          "candidate": {
+            "mean": 0.05129044541927374,
+            "median": 0.05062373486362612,
+            "p90": 0.07007620339858485,
+            "worst": 0.07667588042537408
+          },
+          "reference": {
+            "mean": 0.052024867307854675,
+            "median": 0.05134429761116974,
+            "p90": 0.07063705633892833,
+            "worst": 0.07723409080046224
+          },
+          "gates": {
+            "mean": false,
+            "p90": true,
+            "worst": true
+          },
+          "paired": {
+            "deltas": {
+              "building_0601/atlanta_4": -0.0005619854683100445,
+              "building_0601/minneapolis_4": -0.0006724899763625031,
+              "building_0603/atlanta_4": -0.0007686355187247404,
+              "building_0603/minneapolis_4": -0.0007431666503618581,
+              "building_0700/atlanta_4": -0.0005582103750881584,
+              "building_0700/minneapolis_4": -0.0005620501101176456,
+              "building_0701/atlanta_4": -0.0011619072872476321,
+              "building_0701/minneapolis_4": -0.0008469297224349484
+            },
+            "mean_delta": -0.0007344218885809413,
+            "building_cluster_bootstrap_95": [
+              -0.0009076233092150362,
+              -0.0005886839824695879
+            ]
+          },
+          "pass": false
+        },
+        "ablation_reference": "incumbent"
+      },
+      "offhours_setback": {
+        "incumbent": {
+          "group": "D2",
+          "candidate": {
+            "mean": 0.052026139674985976,
+            "median": 0.051345974662081434,
+            "p90": 0.07063705633892833,
+            "worst": 0.07723409080046224
+          },
+          "reference": {
+            "mean": 0.052024867307854675,
+            "median": 0.05134429761116974,
+            "p90": 0.07063705633892833,
+            "worst": 0.07723409080046224
+          },
+          "gates": {
+            "mean": false,
+            "p90": true,
+            "worst": true
+          },
+          "paired": {
+            "deltas": {
+              "building_0601/atlanta_4": 0.0,
+              "building_0601/minneapolis_4": 0.0,
+              "building_0603/atlanta_4": 3.354101823387079e-06,
+              "building_0603/minneapolis_4": 0.0,
+              "building_0700/atlanta_4": 0.0,
+              "building_0700/minneapolis_4": -8.111966716302377e-06,
+              "building_0701/atlanta_4": -7.057786232445018e-06,
+              "building_0701/minneapolis_4": 2.1994588175762442e-05
+            },
+            "mean_delta": 1.2723671313002657e-06,
+            "building_cluster_bootstrap_95": [
+              -2.6227247906900064e-06,
+              5.601300728744034e-06
+            ]
+          },
+          "pass": false
+        },
+        "ablation": {
+          "group": "D2",
+          "candidate": {
+            "mean": 0.052026139674985976,
+            "median": 0.051345974662081434,
+            "p90": 0.07063705633892833,
+            "worst": 0.07723409080046224
+          },
+          "reference": {
+            "mean": 0.052024867307854675,
+            "median": 0.05134429761116974,
+            "p90": 0.07063705633892833,
+            "worst": 0.07723409080046224
+          },
+          "gates": {
+            "mean": false,
+            "p90": true,
+            "worst": true
+          },
+          "paired": {
+            "deltas": {
+              "building_0601/atlanta_4": 0.0,
+              "building_0601/minneapolis_4": 0.0,
+              "building_0603/atlanta_4": 3.354101823387079e-06,
+              "building_0603/minneapolis_4": 0.0,
+              "building_0700/atlanta_4": 0.0,
+              "building_0700/minneapolis_4": -8.111966716302377e-06,
+              "building_0701/atlanta_4": -7.057786232445018e-06,
+              "building_0701/minneapolis_4": 2.1994588175762442e-05
+            },
+            "mean_delta": 1.2723671313002657e-06,
+            "building_cluster_bootstrap_95": [
+              -2.6227247906900064e-06,
+              5.601300728744034e-06
+            ]
+          },
+          "pass": false
+        },
+        "ablation_reference": "incumbent",
+        "task_gates": {
+          "startup_p90": {
+            "pass": true,
+            "pair_count": 8,
+            "incumbent": 0.18792859898466202,
+            "candidate": 0.18792859898466202,
+            "max_relative_regression": 0.1
+          }
+        }
+      },
+      "bounded_trend_rule": {
+        "incumbent": {
+          "group": "D2",
+          "candidate": {
+            "mean": 0.05180574254050875,
+            "median": 0.05109301362404458,
+            "p90": 0.07049829967011086,
+            "worst": 0.07696617053337952
+          },
+          "reference": {
+            "mean": 0.052024867307854675,
+            "median": 0.05134429761116974,
+            "p90": 0.07063705633892833,
+            "worst": 0.07723409080046224
+          },
+          "gates": {
+            "mean": false,
+            "p90": true,
+            "worst": true
+          },
+          "paired": {
+            "deltas": {
+              "building_0601/atlanta_4": -8.34008409895115e-05,
+              "building_0601/minneapolis_4": -0.0007832340847935895,
+              "building_0603/atlanta_4": 0.0002806661105432748,
+              "building_0603/minneapolis_4": -0.0007535329509307867,
+              "building_0700/atlanta_4": -0.0002679202670827219,
+              "building_0700/minneapolis_4": -0.0006228450758107504,
+              "building_0701/atlanta_4": 0.0005395793241347174,
+              "building_0701/minneapolis_4": -6.231035383807981e-05
+            },
+            "mean_delta": -0.00021912476734593095,
+            "building_cluster_bootstrap_95": [
+              -0.0004393500671691433,
+              7.064649813835148e-05
+            ]
+          },
+          "pass": false
+        },
+        "ablation": {
+          "group": "D2",
+          "candidate": {
+            "mean": 0.05180574254050875,
+            "median": 0.05109301362404458,
+            "p90": 0.07049829967011086,
+            "worst": 0.07696617053337952
+          },
+          "reference": {
+            "mean": 0.052024867307854675,
+            "median": 0.05134429761116974,
+            "p90": 0.07063705633892833,
+            "worst": 0.07723409080046224
+          },
+          "gates": {
+            "mean": false,
+            "p90": true,
+            "worst": true
+          },
+          "paired": {
+            "deltas": {
+              "building_0601/atlanta_4": -8.34008409895115e-05,
+              "building_0601/minneapolis_4": -0.0007832340847935895,
+              "building_0603/atlanta_4": 0.0002806661105432748,
+              "building_0603/minneapolis_4": -0.0007535329509307867,
+              "building_0700/atlanta_4": -0.0002679202670827219,
+              "building_0700/minneapolis_4": -0.0006228450758107504,
+              "building_0701/atlanta_4": 0.0005395793241347174,
+              "building_0701/minneapolis_4": -6.231035383807981e-05
+            },
+            "mean_delta": -0.00021912476734593095,
+            "building_cluster_bootstrap_95": [
+              -0.0004393500671691433,
+              7.064649813835148e-05
+            ]
+          },
+          "pass": false
+        },
+        "ablation_reference": "incumbent",
+        "task_gates": {
+          "ahu_short_reversals_p90": {
+            "pass": false,
+            "pair_count": 8,
+            "incumbent": 100.32407407407406,
+            "candidate": 150.51136363636363,
+            "unit": "short_reversals_per_1000_ahu_steps"
+          }
+        }
+      }
+    }
+  },
+  "d3": {},
+  "d4": {},
+  "joint_interaction_by_pair": null,
+  "candidate_count_d2": 3,
+  "finalist_count": 0,
+  "evidence": {
+    "D2": {
+      "run_directory": "./experiments/research-iteration-2/r4/d2",
+      "manifest_sha256": "3a2919c471ee1d8483c353d84e9c66716e851e50bb8d353148cee78fc4b1992d",
+      "results_sha256": "4b4239316286f6b2feb4d5a157e5bef7718523bbc3a3b7c6e885390c08bc22d0",
+      "smoke": {
+        "count": 8,
+        "manifest_sha256": "acedc44ab658c8b940673edf256ec64556f50b240a3bb1d4c6b5c82439913083",
+        "results_sha256": "13702f80229173fc17e1fb6c74e37a4f964f9de43d78dca889f367f4fb5b7131"
+      }
+    }
+  },
+  "split_sha256": "12bdf4e66048d4077c9b1f713e2da9688d347d8e2bfda206b69a2fef3c838b21",
+  "prior_lock_sha256": "74627deec931393fb42000953b4b3837d061da6a6bd9e919f18887681d0c3359",
+  "gate_source_sha256": {
+    "run_structural_phases.py": "ca4f1b0b3e2575ea58cda1855d6e4e244bfb81022a166e211d55cfa1a43366d8",
+    "structural_policy_gate.py": "8e0dc3279236af69c06174ace68af34fe81eeaef48fdc6cc3219173a8157e826"
+  }
+}

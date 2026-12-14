@@ -1,6 +1,8 @@
 # Sổ thử nghiệm HVAC
 
-Mỗi hướng có một phiếu ghi giả thuyết, đối chứng, kết quả và quyết định. Điểm Kaggle thấp hơn là tốt hơn. Bản nền cho các phép thử mới là **v6 Rule (0.00941)**. v6 ML cũng đạt 0.00941 ở độ chính xác hiển thị. v3 CMA và v8 coil cùng đạt 0.00944, v4 đạt 0.00953. [Toàn bộ lượt nộp và trạng thái Kaggle ngày 10/12](kaggle-results.md) · [Lịch sử phiên bản](../VERSIONS.md)
+[Bản chính và điểm mới nhất](../VERSIONS.md) · [Luồng thử nghiệm](../FLOW.md) · [Báo cáo T1–T15](../../reports/tracks/README.md)
+
+Các phiếu dưới đây ghi quyết định ở thời điểm thử trên v3, v4 và v6. V6 Rule là đối chứng lịch sử của các pilot. [Bảng gốc trên Kaggle](kaggle-results.md) giữ thông tin các bài nộp.
 
 ## Kết quả các phiên bản
 
@@ -11,7 +13,7 @@ Mỗi hướng có một phiếu ghi giả thuyết, đối chứng, kết quả
 |---|---|---|---:|---|
 | [v3 · Tối ưu CMA-ES](../../reports/versions/v3.md) | v2 | Dev 14 cặp −1,594% | 0.00944 | Đối chứng cho các nhánh từ v3 |
 | [v4 · Tắt AHU cuối ca](../../reports/versions/v4.md) | v3 | Dev 14 cặp −0,128% | 0.00953 | Cải thiện dev, điểm Kaggle cao hơn v3 |
-| [v6 Rule · Làm mát trước giờ](preflush.md) | v3 | Pilot Denver −2,41%; Phoenix 4 hòa | **0.00941** | **Nền cho thử nghiệm mới** |
+| [v6 Rule · Làm mát trước giờ](preflush.md) | v3 | Pilot Denver −2,41%; Phoenix 4 hòa | **0.00941** | Nền của các pilot bên dưới |
 | [v6 ML · Học thời điểm làm mát](preflush.md) | v3 | Pilot Denver −2,13%; Phoenix 4 hòa | **0.00941** | Hòa Rule ở độ chính xác hiển thị |
 | [v8 · Nước nóng theo tải coil](coil-hot-water.md) | v3 | Pilot 2 ca −0,118%; gas Atlanta −1,134% | 0.00944 | Đối chứng cho bản ghép |
 | [v9 · Áp suất quạt trung gian](fan-pressure.md) | v3 | Pilot 3 ca −0,0353%; điện quạt −0,541 kWh/ca | 0.00943 | Tốt hơn v3 0,106% |
@@ -41,13 +43,13 @@ Mỗi hướng có một phiếu ghi giả thuyết, đối chứng, kết quả
 | So hai chính sách trên cặp đã khóa | [Trần preflush 31 bước/AHU](v6-preflush-duration.md) | Chat 2 dừng vì tổng điểm tăng 0,0461% trên 5 buổi train, một ca vượt dung sai tiện nghi và dư địa chọn nhánh trên train bằng 0. Giữ v6 Rule chạy đủ, chưa mở Chat 3. Tòa 2 và 5 vẫn dành cho xác nhận. |
 | Pilot trên v6 | [RLS và prior](v6-geometry-rls.md), [áp suất quạt](v6-fan-pressure.md), [SAT sau preflush](v6-sat-midpoint.md) | Cả ba hướng đã dừng. RLS tăng điểm. Áp suất quạt vượt dung sai tiện nghi Fairbanks. SAT tăng điểm trung bình và vượt dung sai tiện nghi Denver. |
 | Dev trên v4 | [v5 xả bồn](../../reports/versions/v5.md), trung bình động, CMA-ES lượt 2 | v5 gần hòa; trung bình động tăng điểm 0,107%; CMA lượt 2 giảm 0,195% nhưng phạt tiện nghi bằng 78,71% phần tiết kiệm, vượt trần 25%. |
-| Kaggle | v6 Rule, v6 ML, v10 PW | Cùng đạt 0.00941 ở độ chính xác hiển thị. Dùng Rule làm đối chứng cho mọi phép ghép mới. |
+| Kaggle | v6 Rule, v6 ML, v10 PW | Cùng đạt 0.00941 ở độ chính xác hiển thị. Rule được dùng làm đối chứng khi ghép các pilot. |
 
-[Lịch sử các phase Hybrid, MPC, PPO và nhận biết phòng trống](../../README.md#kết-quả-từng-phase) · [Các phép thử E2–E4 và các phiên bản trước v6](../VERSIONS.md)
+[Lịch sử các phase Hybrid, MPC, PPO và nhận biết phòng trống](../PHASE_HISTORY.md#kết-quả-từng-phase) · [Các phép thử E2–E4 và các phiên bản trước v6](../VERSIONS.md)
 
-## Đang chạy và hướng tiếp theo
+## Hướng chẩn đoán trên v6
 
-[Kế hoạch v6: Chat 1 kiểm tra trace và tạo nhãn ngắn/đủ → Chat 2 thử rule → Chat 3 thử ML nếu đủ dữ liệu](ke-hoach-cai-tien-v6.md)
+[Kế hoạch v6: Chat 1 kiểm tra trace và tạo nhãn ngắn/đủ → Chat 2 thử rule → Chat 3 thử ML nếu đủ dữ liệu](../archive/ke-hoach-cai-tien-v6.md)
 
 **Giữ p05/p10 làm ca chẩn đoán.** p05 Atlanta nối dài hậu nghiệm vẫn có lợi khi tắt (0,015830 điểm tích lũy) nhưng OFF tăng phạt tiện nghi; p10 Phoenix đã được xem trên validation. Hai ca giúp giải thích cơ chế, tránh dùng để chọn ngưỡng rồi báo lại như kiểm định độc lập. [Số liệu từng buổi](../../reports/energy/world_model_preflush.md)
 
@@ -55,4 +57,4 @@ Mỗi hướng có một phiếu ghi giả thuyết, đối chứng, kết quả
 
 1. Mở đúng phiếu và thêm dòng có ngày vào nhật ký. Với kết quả local, ghi tên tập, số ca, đối chứng, chênh lệch và đường dẫn báo cáo hoặc commit khi có. Với Kaggle, ghi đúng ứng viên, phiên bản notebook, submission ID và điểm hiển thị.
 2. Ghi kết luận và việc tiếp theo trên cùng phiếu. Nếu phép thử dừng, giữ nguyên các dòng cũ để thấy lý do. Ghi riêng từng ứng viên nếu cùng một thí nghiệm có hai notebook.
-3. Khi kết quả thuộc một phiên bản đã đăng ký, cập nhật nguồn `hvac/versions.json` và chạy `python -m tools.update_versions` từ gốc repo để đồng bộ các bảng phiên bản. Thêm hướng mới bằng cách sao chép [mẫu phiếu](template.md) và thêm một dòng vào bảng tương ứng. Sau khi sửa bảng phương pháp, chạy cùng lệnh trên để đồng bộ README gốc.
+3. Ghi kết quả vào `hvac/versions.json` rồi chạy `python -m tools.update_versions` và `python -m tools.update_versions --check`. [Mẫu phiếu](template.md) dùng để giải thích thí nghiệm mới. Các bảng trong README gốc lấy điểm từ sổ phiên bản.

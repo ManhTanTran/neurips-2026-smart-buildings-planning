@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "mode": "offline_rehearsal_p5",
+  "matches_recorded_p6_actions": true,
+  "cases": [
+    {
+      "scenario": "building_train_8/denver_6",
+      "steps": 8640,
+      "zones": 30,
+      "ahus": 3,
+      "trace_sha256": "964c5639224581be80ccc7476f534c33054b09d267d66532f024056cc2ddfc4d",
+      "actions_sha256": "63f47a6f377499bd5504fd2724a0f9e975f20acae00c24914cd6e03b202ea95b",
+      "replay_wall_seconds": 29.900723100057803,
+      "replay_cpu_seconds": 28.28125
+    },
+    {
+      "scenario": "building_train_2/denver_8",
+      "steps": 8640,
+      "zones": 85,
+      "ahus": 9,
+      "trace_sha256": "39834c310e1384b78c5641fceddf8a75c0faa60dd3dc6befabe2ccb2e9c3a44d",
+      "actions_sha256": "7be408e88902f3f04907eb657ff18d582ef751aa12a4b5b2693ce3edd9094dd3",
+      "replay_wall_seconds": 68.32713300001342,
+      "replay_cpu_seconds": 62.90625
+    }
+  ]
+}

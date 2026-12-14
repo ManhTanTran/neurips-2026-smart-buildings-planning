@@ -1,0 +1,187 @@
+{
+  "schema_version": 1,
+  "run_id": "dynamics-p6-v1",
+  "created_at_utc": "2026-12-01T12:52:07+00:00",
+  "status": "complete",
+  "source": "Official simulator; P5/PID controlled policy mixture",
+  "starter_kit_commit": "1fb75606d12e016463fbc63de704967c5b2bf9d5",
+  "steps_per_scenario": 8640,
+  "scenario_count": 30,
+  "expected_episodes": 30,
+  "policy_mix": {
+    "hybrid_p5_selected": 15,
+    "pid_water": 15
+  },
+  "grouped_validation": {
+    "leave_building_out": {
+      "held_out_building": "building_train_8",
+      "scenario_count": 5
+    },
+    "leave_weather_station_out": {
+      "held_out_station": "singapore",
+      "scenario_count": 6
+    },
+    "rule": "No scenario in a held-out building/station group is used for model fitting."
+  },
+  "sampling": "Record every 5-minute transition; modeling script downsamples only the training rows with a deterministic stride.",
+  "scenarios": [
+    {
+      "building": "building_train_1",
+      "weather": "atlanta_2",
+      "policy": "hybrid_p5_selected"
+    },
+    {
+      "building": "building_train_1",
+      "weather": "denver_7",
+      "policy": "pid_water"
+    },
+    {
+      "building": "building_train_1",
+      "weather": "fairbanks_1",
+      "policy": "hybrid_p5_selected"
+    },
+    {
+      "building": "building_train_1",
+      "weather": "phoenix_5",
+      "policy": "pid_water"
+    },
+    {
+      "building": "building_train_1",
+      "weather": "singapore_8",
+      "policy": "hybrid_p5_selected"
+    },
+    {
+      "building": "building_train_2",
+      "weather": "atlanta_3",
+      "policy": "pid_water"
+    },
+    {
+      "building": "building_train_2",
+      "weather": "denver_8",
+      "policy": "hybrid_p5_selected"
+    },
+    {
+      "building": "building_train_2",
+      "weather": "fairbanks_2",
+      "policy": "pid_water"
+    },
+    {
+      "building": "building_train_2",
+      "weather": "phoenix_6",
+      "policy": "hybrid_p5_selected"
+    },
+    {
+      "building": "building_train_2",
+      "weather": "singapore_1",
+      "policy": "pid_water"
+    },
+    {
+      "building": "building_train_4",
+      "weather": "atlanta_5",
+      "policy": "hybrid_p5_selected"
+    },
+    {
+      "building": "building_train_4",
+      "weather": "denver_2",
+      "policy": "pid_water"
+    },
+    {
+      "building": "building_train_4",
+      "weather": "fairbanks_4",
+      "policy": "hybrid_p5_selected"
+    },
+    {
+      "building": "building_train_4",
+      "weather": "phoenix_8",
+      "policy": "pid_water"
+    },
+    {
+      "building": "building_train_4",
+      "weather": "singapore_3",
+      "policy": "hybrid_p5_selected"
+    },
+    {
+      "building": "building_train_5",
+      "weather": "atlanta_6",
+      "policy": "pid_water"
+    },
+    {
+      "building": "building_train_5",
+      "weather": "denver_3",
+      "policy": "hybrid_p5_selected"
+    },
+    {
+      "building": "building_train_5",
+      "weather": "fairbanks_5",
+      "policy": "pid_water"
+    },
+    {
+      "building": "building_train_5",
+      "weather": "phoenix_1",
+      "policy": "hybrid_p5_selected"
+    },
+    {
+      "building": "building_train_5",
+      "weather": "singapore_4",
+      "policy": "pid_water"
+    },
+    {
+      "building": "building_train_7",
+      "weather": "atlanta_8",
+      "policy": "hybrid_p5_selected"
+    },
+    {
+      "building": "building_train_7",
+      "weather": "denver_5",
+      "policy": "pid_water"
+    },
+    {
+      "building": "building_train_7",
+      "weather": "fairbanks_7",
+      "policy": "hybrid_p5_selected"
+    },
+    {
+      "building": "building_train_7",
+      "weather": "phoenix_3",
+      "policy": "pid_water"
+    },
+    {
+      "building": "building_train_7",
+      "weather": "singapore_6",
+      "policy": "hybrid_p5_selected"
+    },
+    {
+      "building": "building_train_8",
+      "weather": "atlanta_1",
+      "policy": "pid_water"
+    },
+    {
+      "building": "building_train_8",
+      "weather": "denver_6",
+      "policy": "hybrid_p5_selected"
+    },
+    {
+      "building": "building_train_8",
+      "weather": "fairbanks_8",
+      "policy": "pid_water"
+    },
+    {
+      "building": "building_train_8",
+      "weather": "phoenix_4",
+      "policy": "hybrid_p5_selected"
+    },
+    {
+      "building": "building_train_8",
+      "weather": "singapore_7",
+      "policy": "pid_water"
+    }
+  ],
+  "provenance_sha256": {
+    "p5_finalist_results": "76e48d99c5569eb5638a34d8f52ac8753c2c0e9d4105b8948fdd3e15d3033a4c",
+    "selected_controller_config": "ed0e8b1cbe2de1bc166f91fbc377bf0fbbee6fe0480cd66a72b04668a9cfb010",
+    "collector_source": "6b34960b8c2fcc342b2ebbcfdff8a09e7a7b756b42622c4766d05c9fb4d7a9e3"
+  },
+  "hidden_evaluation_used": false,
+  "completed_at_utc": "2026-12-01T14:43:39+00:00",
+  "completed_episode_count": 30
+}

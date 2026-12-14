@@ -1,0 +1,351 @@
+schema_version: 1
+split_id: iteration-2-building-and-weather-strip-v1
+source_sha256:
+  configs/validation_folds_v1.yaml: 80bbfbc9cdec660e9fe81b49ac779f4ebf1bb0217d472d821cd7d6422b488a50
+  experiments/controllers/hybrid-m4-grouped-holdout-v1/manifest.json: 5623e3f3a75c6245cabee8bd94fc6ed4639ea988b556f6326007e927088ec5c2
+  experiments/model/dynamics-p6-v1/manifest.json: 593eec60fb5aa8ddf51c283cc761156ced342a10cb5b5b3f963b4fa479adf542
+  reports/research_iteration_2/r0_1/runtime_manifest.json: 585ca896c874e06adbdbcc3b2b33840e8715091aa2f0742e391dbc6e9d8a196f
+  starter-kit/smart_buildings/training_set.yaml: 2af1656ef29b062c52698e60afbd3baada1f26541840466153f32f8d706d8188
+  starter-kit/smart_buildings/weather/atlanta_1.yaml: 7d5039437decca912a6930015e3b6b64f03105f43000adcabe8899727d5568ab
+  starter-kit/smart_buildings/weather/atlanta_2.yaml: b5425864f7d00ec44fc21c3cfdb59673402bd112238bd60069ef67721509cc3c
+  starter-kit/smart_buildings/weather/atlanta_3.yaml: cf10fe759675c2649e8e9351f561d38e5871be82993087dd15d7c473c9d84f9e
+  starter-kit/smart_buildings/weather/atlanta_4.yaml: 34893ad9c5887e8ecdbf1c9d6260ad77b3037a1b350995a8e55dbe3c441e5ef5
+  starter-kit/smart_buildings/weather/atlanta_5.yaml: 666a2f5d49d2bd7d32741d93c8b7b5e9133289c6b17a22b28fe27000f6894917
+  starter-kit/smart_buildings/weather/atlanta_6.yaml: 9670f531aadc2dc4ce206bae9a3fc52a2b8ebdc3cd9ea5bfdf0e85175068b313
+  starter-kit/smart_buildings/weather/atlanta_7.yaml: b4fa812dd69dd42ec18bb81b5f14863275296c91a7f28da839cc302828b3f4b3
+  starter-kit/smart_buildings/weather/atlanta_8.yaml: 4c9503efefa4ba566def35e4d270b95ba591a9c817fa0f7c0f971852fbb1e420
+  starter-kit/smart_buildings/weather/csv/atlanta.csv: cc52b44e6748b16517cae805c040ff03827dce13530d22d5b55cb015c286a746
+  starter-kit/smart_buildings/weather/csv/denver.csv: 07cfd7c330d2121b6c91c863d5d62236e42834c2f0cd7443c5d7ec10093b3b86
+  starter-kit/smart_buildings/weather/csv/fairbanks.csv: 6afb9c6c2aabc35734e9399982699c4aa6e2db9a509fd8a274014cff84ec9d46
+  starter-kit/smart_buildings/weather/csv/minneapolis.csv: d9bcee725631054802e075dca472833f65980fa511814c00cf1c7d87412834e0
+  starter-kit/smart_buildings/weather/csv/phoenix.csv: 49823d1b405ee604cb84a3f158f8ef1d9e5b1107a27d7e2426a17f960ce36f79
+  starter-kit/smart_buildings/weather/csv/singapore.csv: 8bd8a168ee194d70215c2969b90383692bae6ee19bec5da2ca605a71ef382a92
+  starter-kit/smart_buildings/weather/denver_1.yaml: 9c572adb2acdfa58619ab73f55b44400fe2ac6b119a75089b143600d6c862c60
+  starter-kit/smart_buildings/weather/denver_2.yaml: dc78e3d36967ca40c05567c3c083cf40a0b6589d6c74df972d37e894a0ae1a01
+  starter-kit/smart_buildings/weather/denver_3.yaml: dc0dd73ed522b455f8409f2bb176eb9acd489fd9e8fb8f44592d7428b8085a35
+  starter-kit/smart_buildings/weather/denver_4.yaml: c7fa49898b520b62022733833212ac9898af0a5dbc97611205ad367de9e9989c
+  starter-kit/smart_buildings/weather/denver_5.yaml: 4e8c1dc4780e96963ce8c2ab923e279ed8c44737972d7aae10cf883c81b75522
+  starter-kit/smart_buildings/weather/denver_6.yaml: 53bdbc8c7625512aafedb4147b0c0083b61f84a21b18a1a4909765044a117f25
+  starter-kit/smart_buildings/weather/denver_7.yaml: dfa383a27f7f8af9d81e191eaf601951323d7a4f2dee10f46007db74f4886b21
+  starter-kit/smart_buildings/weather/denver_8.yaml: 06ab3a4b8f4a0ee5de34ec5e5ef537f1b79ed5df4bc7c94f028c5df328adc1a9
+  starter-kit/smart_buildings/weather/fairbanks_1.yaml: ad3667cf06fa1d4e14880efa48efe81cfa3bd95d082eed5b16e28a4319072608
+  starter-kit/smart_buildings/weather/fairbanks_2.yaml: 055ab1298297c4089c6c042bbefe7a8e741d7c9be66138f10440036189e8b494
+  starter-kit/smart_buildings/weather/fairbanks_3.yaml: b1f91e79e674849d1fa1fecec8f941c1fbeaee5348877e811c880aec78284faf
+  starter-kit/smart_buildings/weather/fairbanks_4.yaml: b82729f0fe2cca089a3dc97d3004d5ac4715c5e11129c165a24cfac071bccde9
+  starter-kit/smart_buildings/weather/fairbanks_5.yaml: ead8293d7a8d922b5db0e6b9da66c225fc337a75a25fd33077d9a3c27119f0da
+  starter-kit/smart_buildings/weather/fairbanks_6.yaml: 8a05982a0b9596179745508f0369fac4d5b31777c57a67fc0943bebcf16a6e02
+  starter-kit/smart_buildings/weather/fairbanks_7.yaml: ad13876d160ed30d581205f3c53b05fb464de878dcb2b40c88b3e3eed4343aa0
+  starter-kit/smart_buildings/weather/fairbanks_8.yaml: fdde650253af688b48072486459a3f9f2f1c35534ca6c9f94807d6a90ea7d262
+  starter-kit/smart_buildings/weather/minneapolis_1.yaml: f4e0c23d9aceeec574236f025510715acae03fa8d5f086cae31bca5138fbc9f1
+  starter-kit/smart_buildings/weather/minneapolis_2.yaml: 8224a38f619df36b80cfac7cf2b8dd272cd9b4c3d549a041752a3387ceefa505
+  starter-kit/smart_buildings/weather/minneapolis_3.yaml: 0ca30611b87d8c2e049df8a1574ecc2c30e982f3d87b208ce3a47e1afb8f902e
+  starter-kit/smart_buildings/weather/minneapolis_4.yaml: cc75aea9ebf8d61d6f63f0d6b1e5c6c18f3e55ed4fcd5a6512792aa797bdc862
+  starter-kit/smart_buildings/weather/minneapolis_5.yaml: 7e8716bc0097f40b0ccfa8fbf7c304db300dd3710e175b06d7d103f8889e1d9f
+  starter-kit/smart_buildings/weather/minneapolis_6.yaml: 202bc2be54046e5b309356d2195ceea2fc510713822ef48dafffa31d6c942e99
+  starter-kit/smart_buildings/weather/minneapolis_7.yaml: 91bb111c536a28f1ceb115511097005eca5aa1fc92f39c5091ce8996c5f1527c
+  starter-kit/smart_buildings/weather/minneapolis_8.yaml: 2b5d3a68805d525792268ca03433fd93feb74649bad36c661a23a3bbdc9456d0
+  starter-kit/smart_buildings/weather/phoenix_1.yaml: 5a53538fc93212e30c987d7ce848dad92074cb803e092bdf9e89c713517c4943
+  starter-kit/smart_buildings/weather/phoenix_2.yaml: a4841d931b8902e0f98e180e2bbab652cfd32c7d4f57995176a159d30790968d
+  starter-kit/smart_buildings/weather/phoenix_3.yaml: b0580137c1c3731d6a675ca685c0bc5c348988f3ad06608f0a5cc9f00360cdb2
+  starter-kit/smart_buildings/weather/phoenix_4.yaml: 92baa46e29bdac048acfab2c1cafcbe28771b5c0c92635782832c9a89aa0ae2b
+  starter-kit/smart_buildings/weather/phoenix_5.yaml: 120cf88a1bcb5c5a69e54550d85b6048e74c17d81297883e1e55bec1f3453690
+  starter-kit/smart_buildings/weather/phoenix_6.yaml: 2ee80b14811bfb4f57440f34b52cac7b38027eeea05e1d254f756b31f3ff9517
+  starter-kit/smart_buildings/weather/phoenix_7.yaml: b09ec8e82304dcc256802ead3626c0c926b09388348041191ad4e1286ef229cf
+  starter-kit/smart_buildings/weather/phoenix_8.yaml: 0e26e743de198e947c95b3df76c7d900ea58b689f55c8632d35666f1a154eb40
+  starter-kit/smart_buildings/weather/singapore_1.yaml: a163bba2b01698dede8eed20a0bd258bab648518259d9501a863ddc9c29db2f8
+  starter-kit/smart_buildings/weather/singapore_2.yaml: 4c2f7a5ec33b33a1b5bc5788f0e20db39b1b40ac382ba7181d14621a323eeb34
+  starter-kit/smart_buildings/weather/singapore_3.yaml: 2d1ecadb22b6976be1bf02f06a6e25f50128f9a091839f499d867022287f5677
+  starter-kit/smart_buildings/weather/singapore_4.yaml: d07c16f347a9e6a1f231fdacbcdd7d9c5c9c6ce5bc6dce41834128701391345b
+  starter-kit/smart_buildings/weather/singapore_5.yaml: 2287ebb0fc6ddf2f57ac16490e357ab137418d3c12a6b2a1adbf4ff325b8d6c7
+  starter-kit/smart_buildings/weather/singapore_6.yaml: bbb7117a17836d2fd721af0355d137afebf34cf3818edc347c14294ff8e4d75a
+  starter-kit/smart_buildings/weather/singapore_7.yaml: 472bb1064430ffd7c70b8e0a730298d9675a5ae4f167c998ee6e930dc723942c
+  starter-kit/smart_buildings/weather/singapore_8.yaml: ea51a838f22c7a53b58918b99ff78a0a22cb96275ecfd82f14a5717346dd442d
+historical_pairs:
+  D0:
+  - building_train_1/atlanta_2
+  - building_train_1/denver_7
+  - building_train_1/fairbanks_1
+  - building_train_1/phoenix_5
+  - building_train_1/singapore_8
+  - building_train_2/atlanta_3
+  - building_train_2/denver_8
+  - building_train_2/fairbanks_2
+  - building_train_2/phoenix_6
+  - building_train_2/singapore_1
+  - building_train_4/atlanta_5
+  - building_train_4/denver_2
+  - building_train_4/fairbanks_4
+  - building_train_4/phoenix_8
+  - building_train_4/singapore_3
+  - building_train_5/atlanta_6
+  - building_train_5/denver_3
+  - building_train_5/fairbanks_5
+  - building_train_5/phoenix_1
+  - building_train_5/singapore_4
+  - building_train_7/atlanta_8
+  - building_train_7/denver_5
+  - building_train_7/fairbanks_7
+  - building_train_7/phoenix_3
+  - building_train_7/singapore_6
+  - building_train_8/atlanta_1
+  - building_train_8/denver_6
+  - building_train_8/fairbanks_8
+  - building_train_8/phoenix_4
+  - building_train_8/singapore_7
+  D1:
+  - building_0501/fairbanks_3
+  - building_0501/phoenix_2
+  - building_0502/fairbanks_3
+  - building_0502/phoenix_2
+  - building_0504/fairbanks_3
+  - building_0504/phoenix_2
+  - building_train_1/minneapolis_2
+  - building_train_1/minneapolis_3
+  - building_train_2/minneapolis_2
+  - building_train_2/minneapolis_3
+  - building_train_4/minneapolis_2
+  - building_train_4/minneapolis_3
+  - building_train_5/minneapolis_2
+  - building_train_5/minneapolis_3
+  - building_train_7/minneapolis_2
+  - building_train_7/minneapolis_3
+  - building_train_8/minneapolis_2
+  - building_train_8/minneapolis_3
+  P6:
+  - building_train_1/atlanta_2
+  - building_train_1/denver_7
+  - building_train_1/fairbanks_1
+  - building_train_1/phoenix_5
+  - building_train_1/singapore_8
+  - building_train_2/atlanta_3
+  - building_train_2/denver_8
+  - building_train_2/fairbanks_2
+  - building_train_2/phoenix_6
+  - building_train_2/singapore_1
+  - building_train_4/atlanta_5
+  - building_train_4/denver_2
+  - building_train_4/fairbanks_4
+  - building_train_4/phoenix_8
+  - building_train_4/singapore_3
+  - building_train_5/atlanta_6
+  - building_train_5/denver_3
+  - building_train_5/fairbanks_5
+  - building_train_5/phoenix_1
+  - building_train_5/singapore_4
+  - building_train_7/atlanta_8
+  - building_train_7/denver_5
+  - building_train_7/fairbanks_7
+  - building_train_7/phoenix_3
+  - building_train_7/singapore_6
+  - building_train_8/atlanta_1
+  - building_train_8/denver_6
+  - building_train_8/fairbanks_8
+  - building_train_8/phoenix_4
+  - building_train_8/singapore_7
+  R0_1:
+  - building_train_2/atlanta_3
+  - building_train_8/atlanta_1
+  P5_transfer:
+  - building_0500/minneapolis_1
+historical_or_rejected_seeds:
+- 500
+- 501
+- 502
+- 503
+- 504
+weather_isolation: distinct_30_day_windows_and_building_seeds
+unseen_station_claim: false
+geometry_preflight: pending_before_scored_runs
+splits:
+  D2:
+    building_seeds:
+    - 600
+    - 601
+    - 602
+    - 603
+    weather_strips:
+    - atlanta_4
+    - minneapolis_4
+    pairs:
+    - building_0600/atlanta_4
+    - building_0600/minneapolis_4
+    - building_0601/atlanta_4
+    - building_0601/minneapolis_4
+    - building_0602/atlanta_4
+    - building_0602/minneapolis_4
+    - building_0603/atlanta_4
+    - building_0603/minneapolis_4
+  D3:
+    building_seeds:
+    - 610
+    - 611
+    - 612
+    - 613
+    - 614
+    - 615
+    - 616
+    - 617
+    - 618
+    - 619
+    weather_strips:
+    - denver_1
+    - phoenix_7
+    - minneapolis_5
+    pairs:
+    - building_0610/denver_1
+    - building_0610/phoenix_7
+    - building_0610/minneapolis_5
+    - building_0611/denver_1
+    - building_0611/phoenix_7
+    - building_0611/minneapolis_5
+    - building_0612/denver_1
+    - building_0612/phoenix_7
+    - building_0612/minneapolis_5
+    - building_0613/denver_1
+    - building_0613/phoenix_7
+    - building_0613/minneapolis_5
+    - building_0614/denver_1
+    - building_0614/phoenix_7
+    - building_0614/minneapolis_5
+    - building_0615/denver_1
+    - building_0615/phoenix_7
+    - building_0615/minneapolis_5
+    - building_0616/denver_1
+    - building_0616/phoenix_7
+    - building_0616/minneapolis_5
+    - building_0617/denver_1
+    - building_0617/phoenix_7
+    - building_0617/minneapolis_5
+    - building_0618/denver_1
+    - building_0618/phoenix_7
+    - building_0618/minneapolis_5
+    - building_0619/denver_1
+    - building_0619/phoenix_7
+    - building_0619/minneapolis_5
+    r2_subset:
+    - building_0610/denver_1
+    - building_0610/phoenix_7
+    - building_0610/minneapolis_5
+    - building_0611/denver_1
+    - building_0611/phoenix_7
+    - building_0611/minneapolis_5
+    - building_0612/denver_1
+    - building_0612/phoenix_7
+    - building_0612/minneapolis_5
+    - building_0613/denver_1
+    - building_0613/phoenix_7
+    - building_0613/minneapolis_5
+    r7_subset:
+    - building_0614/denver_1
+    - building_0615/phoenix_7
+  D4:
+    building_seeds:
+    - 630
+    - 631
+    - 632
+    - 633
+    - 634
+    - 635
+    weather_strips:
+    - fairbanks_6
+    - minneapolis_6
+    - singapore_2
+    pairs:
+    - building_0630/fairbanks_6
+    - building_0630/minneapolis_6
+    - building_0630/singapore_2
+    - building_0631/fairbanks_6
+    - building_0631/minneapolis_6
+    - building_0631/singapore_2
+    - building_0632/fairbanks_6
+    - building_0632/minneapolis_6
+    - building_0632/singapore_2
+    - building_0633/fairbanks_6
+    - building_0633/minneapolis_6
+    - building_0633/singapore_2
+    - building_0634/fairbanks_6
+    - building_0634/minneapolis_6
+    - building_0634/singapore_2
+    - building_0635/fairbanks_6
+    - building_0635/minneapolis_6
+    - building_0635/singapore_2
+    r6_subset:
+    - building_0630/fairbanks_6
+    - building_0630/minneapolis_6
+    - building_0630/singapore_2
+    - building_0631/fairbanks_6
+    - building_0631/minneapolis_6
+    - building_0631/singapore_2
+    - building_0632/fairbanks_6
+    - building_0632/minneapolis_6
+    - building_0632/singapore_2
+    - building_0633/fairbanks_6
+    - building_0633/minneapolis_6
+    - building_0633/singapore_2
+    r7_subset:
+    - building_0634/fairbanks_6
+    - building_0635/minneapolis_6
+    - building_0635/singapore_2
+  D5:
+    building_seeds:
+    - 650
+    - 651
+    - 652
+    - 653
+    - 654
+    - 655
+    weather_strips:
+    - atlanta_7
+    - denver_4
+    - minneapolis_7
+    - minneapolis_8
+    - singapore_5
+    pairs:
+    - building_0650/atlanta_7
+    - building_0650/denver_4
+    - building_0650/minneapolis_7
+    - building_0650/minneapolis_8
+    - building_0650/singapore_5
+    - building_0651/atlanta_7
+    - building_0651/denver_4
+    - building_0651/minneapolis_7
+    - building_0651/minneapolis_8
+    - building_0651/singapore_5
+    - building_0652/atlanta_7
+    - building_0652/denver_4
+    - building_0652/minneapolis_7
+    - building_0652/minneapolis_8
+    - building_0652/singapore_5
+    - building_0653/atlanta_7
+    - building_0653/denver_4
+    - building_0653/minneapolis_7
+    - building_0653/minneapolis_8
+    - building_0653/singapore_5
+    - building_0654/atlanta_7
+    - building_0654/denver_4
+    - building_0654/minneapolis_7
+    - building_0654/minneapolis_8
+    - building_0654/singapore_5
+    - building_0655/atlanta_7
+    - building_0655/denver_4
+    - building_0655/minneapolis_7
+    - building_0655/minneapolis_8
+    - building_0655/singapore_5
+protocol:
+  steps_per_episode: 8640
+  minutes_per_step: 5
+  score: mean(abs(total_reward / 8640))
+  primary_min_relative_improvement: 0.05
+  p90_max_relative_regression: 0.05
+  worst_max_relative_regression: 0.1
+  max_candidate_episodes:
+    R2: 138
+    R3: 168
+    R4: 120
+    R5: 128
+    R6: 48
+    R7: 22
+    R8: 60
+  max_baseline_reruns_r3_r5: 168
+  max_r7_training_transitions: 100000
+  default_workers: 2

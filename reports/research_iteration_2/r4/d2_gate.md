@@ -15,4 +15,4 @@
 - **R4.2** áp dụng setback trong 2.076 bước. Điều kiện nhiệt độ chặn 38.724 bước ngoài giờ. P90 điểm phạt khởi động giữ ở 0,18793, trong giới hạn cho phép. Điểm tổng trung bình hầu như bằng Hybrid P5.
 - **R4.3** dùng xu hướng trong 25.627 bước. P90 số lần đảo chiều nhanh tăng từ 100,32 lên 150,51 trên mỗi 1.000 bước-AHU. Gate yêu cầu P90 này không tăng.
 
-[Quyết định và gate từng ứng viên](decision.json) · [Kết quả D2](../../../experiments/research-iteration-2/r4/d2/results.json) · [Xác minh smoke](smoke_recovery.md)
+[Quyết định và gate từng ứng viên](decision.json) · Kết quả D2 (ngoài kho, `experiments/research-iteration-2/r4/d2/results.json`) · [Xác minh smoke](smoke_recovery.md)

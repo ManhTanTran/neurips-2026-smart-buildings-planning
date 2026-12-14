@@ -1,0 +1,23 @@
+{
+  "task": "R4.3",
+  "policy_id": "hybrid_p5_selected",
+  "max_gap_steps": 3,
+  "cases": [
+    {
+      "scenario": "building_train_8/denver_6",
+      "trace_sha256": "964c5639224581be80ccc7476f534c33054b09d267d66532f024056cc2ddfc4d",
+      "steps": 8640,
+      "ahu_count": 3,
+      "short_reversals": 2678,
+      "short_reversals_per_1000_ahu_steps": 103.3179012345679
+    },
+    {
+      "scenario": "building_train_2/denver_8",
+      "trace_sha256": "39834c310e1384b78c5641fceddf8a75c0faa60dd3dc6befabe2ccb2e9c3a44d",
+      "steps": 8640,
+      "ahu_count": 9,
+      "short_reversals": 8766,
+      "short_reversals_per_1000_ahu_steps": 112.73148148148148
+    }
+  ]
+}

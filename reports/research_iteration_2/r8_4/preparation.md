@@ -6,6 +6,6 @@
 
 Notebook chưa được gửi Kaggle. Quy trình so sánh sẽ cần phiên bản finalist đã kiểm định và lượt Kaggle do người dùng chạy trong cùng điều kiện. Điểm cục bộ 0.05787 là đối chứng lịch sử trên public, chưa có điểm Kaggle matched.
 
-- [Notebook PID Water](../../../kaggle_submission/iteration2_pid_water/neurips_2026_smart_buildings_pid_water.ipynb)
+- Notebook PID Water (ngoài kho, `kaggle_submission/iteration2_pid_water/neurips_2026_smart_buildings_pid_water.ipynb`)
 - [Source manifest](../../../kaggle_submission/iteration2_pid_water/pid_water_source_manifest.json)
 - [Kết quả kiểm tra](pid_water_notebook_validation.json)

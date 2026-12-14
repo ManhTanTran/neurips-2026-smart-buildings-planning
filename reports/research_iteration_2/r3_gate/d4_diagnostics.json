@@ -1,0 +1,627 @@
+{
+  "group": "D4",
+  "scope": "full",
+  "manifest_sha256": "683e31020f90f4b373b118268822a0c4d375c28c12f4aaf7a9e05d1726a6ec43",
+  "split_sha256": "12bdf4e66048d4077c9b1f713e2da9688d347d8e2bfda206b69a2fef3c838b21",
+  "verified_runs": 54,
+  "matched_cases": 18,
+  "total_cases": 18,
+  "components": {
+    "incumbent": {
+      "score": 0.05013371555348522,
+      "comfort_loss": 0.03310126411185623,
+      "energy_cost_loss": 0.01377211613048459,
+      "carbon_loss": 0.0032603353128629583,
+      "rapid_ahu_reversals_per_1000_ahu_steps": 39.854359567901234
+    },
+    "zone_p_only": {
+      "score": 0.05013242869994756,
+      "comfort_loss": 0.033103735187479805,
+      "energy_cost_loss": 0.013770411586177068,
+      "carbon_loss": 0.00325828192734262,
+      "rapid_ahu_reversals_per_1000_ahu_steps": 39.86721965020576
+    },
+    "zone_pi_antiwindup": {
+      "score": 0.03923347090240753,
+      "comfort_loss": 0.022827531871533288,
+      "energy_cost_loss": 0.013261527635422985,
+      "carbon_loss": 0.003144411393262063,
+      "rapid_ahu_reversals_per_1000_ahu_steps": 64.51337091335162
+    }
+  },
+  "components_by_case": {
+    "building_0630/fairbanks_6": {
+      "incumbent": {
+        "score": 0.04712205333738666,
+        "comfort_loss": 0.03507569506553813,
+        "energy_cost_loss": 0.00977024305904963,
+        "carbon_loss": 0.0022761152399275657,
+        "rapid_ahu_reversals_per_1000_ahu_steps": 1.1188271604938271
+      },
+      "zone_p_only": {
+        "score": 0.04712205333738666,
+        "comfort_loss": 0.03507569506553813,
+        "energy_cost_loss": 0.00977024305904963,
+        "carbon_loss": 0.0022761152399275657,
+        "rapid_ahu_reversals_per_1000_ahu_steps": 1.1188271604938271
+      },
+      "zone_pi_antiwindup": {
+        "score": 0.03266976789370612,
+        "comfort_loss": 0.021843136130495017,
+        "energy_cost_loss": 0.008777575771543896,
+        "carbon_loss": 0.0020490560153779438,
+        "rapid_ahu_reversals_per_1000_ahu_steps": 4.128086419753086
+      }
+    },
+    "building_0630/minneapolis_6": {
+      "incumbent": {
+        "score": 0.06599572554630645,
+        "comfort_loss": 0.04246106220660901,
+        "energy_cost_loss": 0.019098102099994442,
+        "carbon_loss": 0.004436561282445837,
+        "rapid_ahu_reversals_per_1000_ahu_steps": 0.5787037037037037
+      },
+      "zone_p_only": {
+        "score": 0.06599572554630645,
+        "comfort_loss": 0.04246106220660901,
+        "energy_cost_loss": 0.019098102099994442,
+        "carbon_loss": 0.004436561282445837,
+        "rapid_ahu_reversals_per_1000_ahu_steps": 0.5787037037037037
+      },
+      "zone_pi_antiwindup": {
+        "score": 0.049933669295157725,
+        "comfort_loss": 0.02769841950185663,
+        "energy_cost_loss": 0.01803788358910593,
+        "carbon_loss": 0.004197366168877276,
+        "rapid_ahu_reversals_per_1000_ahu_steps": 1.2345679012345678
+      }
+    },
+    "building_0630/singapore_2": {
+      "incumbent": {
+        "score": 0.08495099415090009,
+        "comfort_loss": 0.05001806701430016,
+        "energy_cost_loss": 0.028240059791243485,
+        "carbon_loss": 0.006692867375761833,
+        "rapid_ahu_reversals_per_1000_ahu_steps": 1.7746913580246915
+      },
+      "zone_p_only": {
+        "score": 0.08495099415090009,
+        "comfort_loss": 0.05001806701430016,
+        "energy_cost_loss": 0.028240059791243485,
+        "carbon_loss": 0.006692867375761833,
+        "rapid_ahu_reversals_per_1000_ahu_steps": 1.7746913580246915
+      },
+      "zone_pi_antiwindup": {
+        "score": 0.0673401792115665,
+        "comfort_loss": 0.03367626878846851,
+        "energy_cost_loss": 0.0272087343589724,
+        "carbon_loss": 0.006455176018958069,
+        "rapid_ahu_reversals_per_1000_ahu_steps": 13.638117283950617
+      }
+    },
+    "building_0631/fairbanks_6": {
+      "incumbent": {
+        "score": 0.03051535930927874,
+        "comfort_loss": 0.02429252767269241,
+        "energy_cost_loss": 0.00504427400874765,
+        "carbon_loss": 0.0011785576211694342,
+        "rapid_ahu_reversals_per_1000_ahu_steps": 59.117798353909464
+      },
+      "zone_p_only": {
+        "score": 0.03051470761572693,
+        "comfort_loss": 0.024292458898788834,
+        "energy_cost_loss": 0.005044007774397499,
+        "carbon_loss": 0.0011782409228008976,
+        "rapid_ahu_reversals_per_1000_ahu_steps": 59.117798353909464
+      },
+      "zone_pi_antiwindup": {
+        "score": 0.02513202425818385,
+        "comfort_loss": 0.019182027471963212,
+        "energy_cost_loss": 0.004822858429177093,
+        "carbon_loss": 0.0011271383540929492,
+        "rapid_ahu_reversals_per_1000_ahu_steps": 107.06018518518519
+      }
+    },
+    "building_0631/minneapolis_6": {
+      "incumbent": {
+        "score": 0.03890176354416647,
+        "comfort_loss": 0.02745620368865073,
+        "energy_cost_loss": 0.009287415204723542,
+        "carbon_loss": 0.00215814462280588,
+        "rapid_ahu_reversals_per_1000_ahu_steps": 96.38631687242798
+      },
+      "zone_p_only": {
+        "score": 0.03890176354416647,
+        "comfort_loss": 0.02745620368865073,
+        "energy_cost_loss": 0.009287415204723542,
+        "carbon_loss": 0.00215814462280588,
+        "rapid_ahu_reversals_per_1000_ahu_steps": 96.38631687242798
+      },
+      "zone_pi_antiwindup": {
+        "score": 0.03565374449259285,
+        "comfort_loss": 0.023826176240032106,
+        "energy_cost_loss": 0.009597055760091407,
+        "carbon_loss": 0.0022305124756046217,
+        "rapid_ahu_reversals_per_1000_ahu_steps": 168.14557613168725
+      }
+    },
+    "building_0631/singapore_2": {
+      "incumbent": {
+        "score": 0.04775747369368751,
+        "comfort_loss": 0.031054914995523476,
+        "energy_cost_loss": 0.013501519245786393,
+        "carbon_loss": 0.0032010394596104813,
+        "rapid_ahu_reversals_per_1000_ahu_steps": 165.32921810699588
+      },
+      "zone_p_only": {
+        "score": 0.04775747369368751,
+        "comfort_loss": 0.031054914995523476,
+        "energy_cost_loss": 0.013501519245786393,
+        "carbon_loss": 0.0032010394596104813,
+        "rapid_ahu_reversals_per_1000_ahu_steps": 165.32921810699588
+      },
+      "zone_pi_antiwindup": {
+        "score": 0.04511890298436533,
+        "comfort_loss": 0.02752733167259268,
+        "energy_cost_loss": 0.014218865705910053,
+        "carbon_loss": 0.0033727055879818283,
+        "rapid_ahu_reversals_per_1000_ahu_steps": 251.08024691358025
+      }
+    },
+    "building_0632/fairbanks_6": {
+      "incumbent": {
+        "score": 0.02232976494914292,
+        "comfort_loss": 0.018687116036049296,
+        "energy_cost_loss": 0.002823256816850622,
+        "carbon_loss": 0.0008193920870965283,
+        "rapid_ahu_reversals_per_1000_ahu_steps": 47.84722222222222
+      },
+      "zone_p_only": {
+        "score": 0.02232687902100627,
+        "comfort_loss": 0.01871234749295076,
+        "energy_cost_loss": 0.0028102613908371566,
+        "carbon_loss": 0.0008042701472921003,
+        "rapid_ahu_reversals_per_1000_ahu_steps": 47.96296296296296
+      },
+      "zone_pi_antiwindup": {
+        "score": 0.019420550348840597,
+        "comfort_loss": 0.016026237925074786,
+        "energy_cost_loss": 0.002617083025462945,
+        "carbon_loss": 0.0007772293926156501,
+        "rapid_ahu_reversals_per_1000_ahu_steps": 82.95524691358025
+      }
+    },
+    "building_0632/minneapolis_6": {
+      "incumbent": {
+        "score": 0.03072173795214873,
+        "comfort_loss": 0.022184480736781323,
+        "energy_cost_loss": 0.006925197031872754,
+        "carbon_loss": 0.0016120601759674477,
+        "rapid_ahu_reversals_per_1000_ahu_steps": 57.29938271604938
+      },
+      "zone_p_only": {
+        "score": 0.03072173795214873,
+        "comfort_loss": 0.022184480736781323,
+        "energy_cost_loss": 0.006925197031872754,
+        "carbon_loss": 0.0016120601759674477,
+        "rapid_ahu_reversals_per_1000_ahu_steps": 57.29938271604938
+      },
+      "zone_pi_antiwindup": {
+        "score": 0.02962765892093436,
+        "comfort_loss": 0.020683347969903454,
+        "energy_cost_loss": 0.00725531687896263,
+        "carbon_loss": 0.0016889940782964543,
+        "rapid_ahu_reversals_per_1000_ahu_steps": 128.58024691358025
+      }
+    },
+    "building_0632/singapore_2": {
+      "incumbent": {
+        "score": 0.04632799245437093,
+        "comfort_loss": 0.029876087192161425,
+        "energy_cost_loss": 0.013293850588208802,
+        "carbon_loss": 0.00315805469314396,
+        "rapid_ahu_reversals_per_1000_ahu_steps": 202.42283950617283
+      },
+      "zone_p_only": {
+        "score": 0.04632799245437093,
+        "comfort_loss": 0.029876087192161425,
+        "energy_cost_loss": 0.013293850588208802,
+        "carbon_loss": 0.00315805469314396,
+        "rapid_ahu_reversals_per_1000_ahu_steps": 202.42283950617283
+      },
+      "zone_pi_antiwindup": {
+        "score": 0.04485327259882636,
+        "comfort_loss": 0.02784117254680799,
+        "energy_cost_loss": 0.013745934431928673,
+        "carbon_loss": 0.003266165659057168,
+        "rapid_ahu_reversals_per_1000_ahu_steps": 220.92592592592592
+      }
+    },
+    "building_0633/fairbanks_6": {
+      "incumbent": {
+        "score": 0.027155545869184214,
+        "comfort_loss": 0.02198871708827533,
+        "energy_cost_loss": 0.004052406784664239,
+        "carbon_loss": 0.001114421991667819,
+        "rapid_ahu_reversals_per_1000_ahu_steps": 16.608796296296298
+      },
+      "zone_p_only": {
+        "score": 0.027141546539382944,
+        "comfort_loss": 0.02199896117698194,
+        "energy_cost_loss": 0.004041877297705444,
+        "carbon_loss": 0.001100708061058042,
+        "rapid_ahu_reversals_per_1000_ahu_steps": 16.724537037037038
+      },
+      "zone_pi_antiwindup": {
+        "score": 0.01678939110108291,
+        "comfort_loss": 0.0123212877640132,
+        "energy_cost_loss": 0.0034810015208842906,
+        "carbon_loss": 0.0009871018180132086,
+        "rapid_ahu_reversals_per_1000_ahu_steps": 11.313657407407407
+      }
+    },
+    "building_0633/minneapolis_6": {
+      "incumbent": {
+        "score": 0.04287123962828648,
+        "comfort_loss": 0.030241188780378753,
+        "energy_cost_loss": 0.01023858744268978,
+        "carbon_loss": 0.0023914634028835316,
+        "rapid_ahu_reversals_per_1000_ahu_steps": 23.177083333333332
+      },
+      "zone_p_only": {
+        "score": 0.04287100306506814,
+        "comfort_loss": 0.030241188780378753,
+        "energy_cost_loss": 0.01023847413033751,
+        "carbon_loss": 0.0023913401522515786,
+        "rapid_ahu_reversals_per_1000_ahu_steps": 23.177083333333332
+      },
+      "zone_pi_antiwindup": {
+        "score": 0.026828236152855067,
+        "comfort_loss": 0.015177907260205958,
+        "energy_cost_loss": 0.009441948076779328,
+        "carbon_loss": 0.0022083808301418787,
+        "rapid_ahu_reversals_per_1000_ahu_steps": 18.778935185185187
+      }
+    },
+    "building_0633/singapore_2": {
+      "incumbent": {
+        "score": 0.06123567569336248,
+        "comfort_loss": 0.038294918892724024,
+        "energy_cost_loss": 0.018539527618695293,
+        "carbon_loss": 0.004401229175216822,
+        "rapid_ahu_reversals_per_1000_ahu_steps": 36.25578703703704
+      },
+      "zone_p_only": {
+        "score": 0.06123567569336248,
+        "comfort_loss": 0.038294918892724024,
+        "energy_cost_loss": 0.018539527618695293,
+        "carbon_loss": 0.004401229175216822,
+        "rapid_ahu_reversals_per_1000_ahu_steps": 36.25578703703704
+      },
+      "zone_pi_antiwindup": {
+        "score": 0.04389503629348347,
+        "comfort_loss": 0.021979633833592138,
+        "energy_cost_loss": 0.017708556906437918,
+        "carbon_loss": 0.004206845596143348,
+        "rapid_ahu_reversals_per_1000_ahu_steps": 94.32870370370371
+      }
+    },
+    "building_0740/fairbanks_6": {
+      "incumbent": {
+        "score": 0.04106510367628878,
+        "comfort_loss": 0.030173577476072955,
+        "energy_cost_loss": 0.008779588174724504,
+        "carbon_loss": 0.002111938048673673,
+        "rapid_ahu_reversals_per_1000_ahu_steps": 1.8518518518518519
+      },
+      "zone_p_only": {
+        "score": 0.04106405296090964,
+        "comfort_loss": 0.030182057485734628,
+        "energy_cost_loss": 0.008774998650605069,
+        "carbon_loss": 0.0021069968263543195,
+        "rapid_ahu_reversals_per_1000_ahu_steps": 1.8518518518518519
+      },
+      "zone_pi_antiwindup": {
+        "score": 0.030693230978666903,
+        "comfort_loss": 0.020641437022606447,
+        "energy_cost_loss": 0.008096652829997142,
+        "carbon_loss": 0.0019551410781731547,
+        "rapid_ahu_reversals_per_1000_ahu_steps": 3.587962962962963
+      }
+    },
+    "building_0740/minneapolis_6": {
+      "incumbent": {
+        "score": 0.0668983703870842,
+        "comfort_loss": 0.04116433968297012,
+        "energy_cost_loss": 0.020877897958120048,
+        "carbon_loss": 0.004856132722357298,
+        "rapid_ahu_reversals_per_1000_ahu_steps": 0.6076388888888888
+      },
+      "zone_p_only": {
+        "score": 0.0668983703870842,
+        "comfort_loss": 0.04116433968297012,
+        "energy_cost_loss": 0.020877897958120048,
+        "carbon_loss": 0.004856132722357298,
+        "rapid_ahu_reversals_per_1000_ahu_steps": 0.6076388888888888
+      },
+      "zone_pi_antiwindup": {
+        "score": 0.05170618892704426,
+        "comfort_loss": 0.02708796049413245,
+        "energy_cost_loss": 0.019965442119508067,
+        "carbon_loss": 0.004652786311858529,
+        "rapid_ahu_reversals_per_1000_ahu_steps": 0.5787037037037037
+      }
+    },
+    "building_0740/singapore_2": {
+      "incumbent": {
+        "score": 0.09674838604385574,
+        "comfort_loss": 0.05238194675805668,
+        "energy_cost_loss": 0.03585995536582577,
+        "carbon_loss": 0.008506483900349917,
+        "rapid_ahu_reversals_per_1000_ahu_steps": 2.4016203703703702
+      },
+      "zone_p_only": {
+        "score": 0.09674838604385574,
+        "comfort_loss": 0.05238194675805668,
+        "energy_cost_loss": 0.03585995536582577,
+        "carbon_loss": 0.008506483900349917,
+        "rapid_ahu_reversals_per_1000_ahu_steps": 2.4016203703703702
+      },
+      "zone_pi_antiwindup": {
+        "score": 0.07886206131548003,
+        "comfort_loss": 0.03587844475793342,
+        "energy_cost_loss": 0.03473541201869243,
+        "carbon_loss": 0.008248204534871227,
+        "rapid_ahu_reversals_per_1000_ahu_steps": 13.483796296296296
+      }
+    },
+    "building_0635/fairbanks_6": {
+      "incumbent": {
+        "score": 0.03483588905890816,
+        "comfort_loss": 0.026936453823582267,
+        "energy_cost_loss": 0.006394716444491704,
+        "carbon_loss": 0.001504718788782308,
+        "rapid_ahu_reversals_per_1000_ahu_steps": 1.9386574074074074
+      },
+      "zone_p_only": {
+        "score": 0.03483154992531741,
+        "comfort_loss": 0.02693704640344044,
+        "energy_cost_loss": 0.00639252863075045,
+        "carbon_loss": 0.001501974891150271,
+        "rapid_ahu_reversals_per_1000_ahu_steps": 1.9386574074074074
+      },
+      "zone_pi_antiwindup": {
+        "score": 0.02220945917959148,
+        "comfort_loss": 0.015313081800252095,
+        "energy_cost_loss": 0.00558074134782418,
+        "carbon_loss": 0.0013156360304051138,
+        "rapid_ahu_reversals_per_1000_ahu_steps": 4.0219907407407405
+      }
+    },
+    "building_0635/minneapolis_6": {
+      "incumbent": {
+        "score": 0.050047888887158526,
+        "comfort_loss": 0.03348049833762667,
+        "energy_cost_loss": 0.013445168244880415,
+        "carbon_loss": 0.003122222325999044,
+        "rapid_ahu_reversals_per_1000_ahu_steps": 1.9965277777777777
+      },
+      "zone_p_only": {
+        "score": 0.050047888887158526,
+        "comfort_loss": 0.03348049833762667,
+        "energy_cost_loss": 0.013445168244880415,
+        "carbon_loss": 0.003122222325999044,
+        "rapid_ahu_reversals_per_1000_ahu_steps": 1.9965277777777777
+      },
+      "zone_pi_antiwindup": {
+        "score": 0.034370761547980806,
+        "comfort_loss": 0.01898901944126313,
+        "energy_cost_loss": 0.012480762471302339,
+        "carbon_loss": 0.0029009796343387752,
+        "rapid_ahu_reversals_per_1000_ahu_steps": 5.613425925925926
+      }
+    },
+    "building_0635/singapore_2": {
+      "incumbent": {
+        "score": 0.06692591578121689,
+        "comfort_loss": 0.04005495856541933,
+        "energy_cost_loss": 0.021726324468153514,
+        "carbon_loss": 0.005144632717673867,
+        "rapid_ahu_reversals_per_1000_ahu_steps": 0.6655092592592593
+      },
+      "zone_p_only": {
+        "score": 0.06692591578121689,
+        "comfort_loss": 0.04005495856541933,
+        "energy_cost_loss": 0.021726324468153514,
+        "carbon_loss": 0.005144632717673867,
+        "rapid_ahu_reversals_per_1000_ahu_steps": 0.6655092592592593
+      },
+      "zone_pi_antiwindup": {
+        "score": 0.051098340742976915,
+        "comfort_loss": 0.025202683066405978,
+        "energy_cost_loss": 0.02093567219503303,
+        "carbon_loss": 0.004959985493909935,
+        "rapid_ahu_reversals_per_1000_ahu_steps": 31.785300925925927
+      }
+    }
+  },
+  "components_by_weather": {
+    "fairbanks_6": {
+      "n": 6,
+      "metrics": {
+        "incumbent": {
+          "score": 0.03383728603336491,
+          "comfort_loss": 0.026192347860368396,
+          "energy_cost_loss": 0.006144080881421391,
+          "carbon_loss": 0.0015008572962195547,
+          "rapid_ahu_reversals_per_1000_ahu_steps": 21.41385888203018
+        },
+        "zone_p_only": {
+          "score": 0.03383346489995497,
+          "comfort_loss": 0.02619976108723912,
+          "energy_cost_loss": 0.006138986133890874,
+          "carbon_loss": 0.0014947176814305329,
+          "rapid_ahu_reversals_per_1000_ahu_steps": 21.452439128943755
+        },
+        "zone_pi_antiwindup": {
+          "score": 0.02448573729334531,
+          "comfort_loss": 0.017554534685734126,
+          "energy_cost_loss": 0.005562652154148258,
+          "carbon_loss": 0.0013685504481130031,
+          "rapid_ahu_reversals_per_1000_ahu_steps": 35.511188271604944
+        }
+      }
+    },
+    "minneapolis_6": {
+      "n": 6,
+      "metrics": {
+        "incumbent": {
+          "score": 0.04923945432419181,
+          "comfort_loss": 0.03283129557216943,
+          "energy_cost_loss": 0.013312061330380162,
+          "carbon_loss": 0.0030960974220765065,
+          "rapid_ahu_reversals_per_1000_ahu_steps": 30.00760888203018
+        },
+        "zone_p_only": {
+          "score": 0.04923941489698875,
+          "comfort_loss": 0.03283129557216943,
+          "energy_cost_loss": 0.013312042444988119,
+          "carbon_loss": 0.0030960768803045143,
+          "rapid_ahu_reversals_per_1000_ahu_steps": 30.00760888203018
+        },
+        "zone_pi_antiwindup": {
+          "score": 0.03802004322276085,
+          "comfort_loss": 0.022243805151232286,
+          "energy_cost_loss": 0.012796401482624951,
+          "carbon_loss": 0.002979836583186256,
+          "rapid_ahu_reversals_per_1000_ahu_steps": 53.821909293552814
+        }
+      }
+    },
+    "singapore_2": {
+      "n": 6,
+      "metrics": {
+        "incumbent": {
+          "score": 0.06732440630289895,
+          "comfort_loss": 0.04028014890303085,
+          "energy_cost_loss": 0.021860206179652213,
+          "carbon_loss": 0.005184051220292813,
+          "rapid_ahu_reversals_per_1000_ahu_steps": 68.14161093964334
+        },
+        "zone_p_only": {
+          "score": 0.06732440630289895,
+          "comfort_loss": 0.04028014890303085,
+          "energy_cost_loss": 0.021860206179652213,
+          "carbon_loss": 0.005184051220292813,
+          "rapid_ahu_reversals_per_1000_ahu_steps": 68.14161093964334
+        },
+        "zone_pi_antiwindup": {
+          "score": 0.05519463219111643,
+          "comfort_loss": 0.028684255777633453,
+          "energy_cost_loss": 0.021425529269495747,
+          "carbon_loss": 0.005084847148486929,
+          "rapid_ahu_reversals_per_1000_ahu_steps": 104.20701517489711
+        }
+      }
+    }
+  },
+  "results_sha256": "767d4ac39db44b1bbd06452beccf4bd67282618d450998389a3a4a9ee698c08f",
+  "gates": {
+    "incumbent": {
+      "group": "D4",
+      "candidate": {
+        "mean": 0.03923347090240752,
+        "median": 0.03501225302028683,
+        "p90": 0.05639638601240094,
+        "worst": 0.07886206131548003
+      },
+      "reference": {
+        "mean": 0.05013371555348522,
+        "median": 0.04672502289587879,
+        "p90": 0.07233343929212185,
+        "worst": 0.09674838604385574
+      },
+      "gates": {
+        "mean": true,
+        "p90": true,
+        "worst": true
+      },
+      "paired": {
+        "deltas": {
+          "building_0630/fairbanks_6": -0.014452285443680539,
+          "building_0630/minneapolis_6": -0.016062056251148725,
+          "building_0630/singapore_2": -0.017610814939333586,
+          "building_0631/fairbanks_6": -0.005383335051094892,
+          "building_0631/minneapolis_6": -0.003248019051573618,
+          "building_0631/singapore_2": -0.002638570709322184,
+          "building_0632/fairbanks_6": -0.002909214600302322,
+          "building_0632/minneapolis_6": -0.0010940790312143692,
+          "building_0632/singapore_2": -0.001474719855544565,
+          "building_0633/fairbanks_6": -0.010366154768101304,
+          "building_0633/minneapolis_6": -0.01604300347543141,
+          "building_0633/singapore_2": -0.01734063939987901,
+          "building_0635/fairbanks_6": -0.012626429879316677,
+          "building_0635/minneapolis_6": -0.01567712733917772,
+          "building_0635/singapore_2": -0.01582757503823997,
+          "building_0740/fairbanks_6": -0.010371872697621878,
+          "building_0740/minneapolis_6": -0.015192181460039936,
+          "building_0740/singapore_2": -0.017886324728375716
+        },
+        "mean_delta": -0.010900244651077688,
+        "building_cluster_bootstrap_95": [
+          -0.015111787392700991,
+          -0.0063048660815803
+        ]
+      },
+      "pass": true
+    },
+    "zone_p_only": {
+      "group": "D4",
+      "candidate": {
+        "mean": 0.03923347090240752,
+        "median": 0.03501225302028683,
+        "p90": 0.05639638601240094,
+        "worst": 0.07886206131548003
+      },
+      "reference": {
+        "mean": 0.05013242869994756,
+        "median": 0.04672502289587879,
+        "p90": 0.07233343929212185,
+        "worst": 0.09674838604385574
+      },
+      "gates": {
+        "mean": true,
+        "p90": true,
+        "worst": true
+      },
+      "paired": {
+        "deltas": {
+          "building_0630/fairbanks_6": -0.014452285443680539,
+          "building_0630/minneapolis_6": -0.016062056251148725,
+          "building_0630/singapore_2": -0.017610814939333586,
+          "building_0631/fairbanks_6": -0.005382683357543081,
+          "building_0631/minneapolis_6": -0.003248019051573618,
+          "building_0631/singapore_2": -0.002638570709322184,
+          "building_0632/fairbanks_6": -0.0029063286721656735,
+          "building_0632/minneapolis_6": -0.0010940790312143692,
+          "building_0632/singapore_2": -0.001474719855544565,
+          "building_0633/fairbanks_6": -0.010352155438300033,
+          "building_0633/minneapolis_6": -0.016042766912213076,
+          "building_0633/singapore_2": -0.01734063939987901,
+          "building_0635/fairbanks_6": -0.012622090745725928,
+          "building_0635/minneapolis_6": -0.01567712733917772,
+          "building_0635/singapore_2": -0.01582757503823997,
+          "building_0740/fairbanks_6": -0.010370821982242737,
+          "building_0740/minneapolis_6": -0.015192181460039936,
+          "building_0740/singapore_2": -0.017886324728375716
+        },
+        "mean_delta": -0.010898957797540024,
+        "building_cluster_bootstrap_95": [
+          -0.015109723500855396,
+          -0.0063041663911399815
+        ]
+      },
+      "pass": true
+    }
+  }
+}

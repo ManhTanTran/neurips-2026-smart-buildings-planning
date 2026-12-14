@@ -17,7 +17,7 @@ workspace từ vị trí file nên không phụ thuộc current working director
 truyền đường dẫn rõ ràng:
 
 ~~~powershell
-python research/eda/inspect_data.py --starter-kit-root "D:\Work\Machine learning\starter-kit" --output "D:\Work\Machine learning\reports\eda\data_inventory.json"
+python research/eda/inspect_data.py --starter-kit-root ".\starter-kit" --output ".\reports\eda\data_inventory.json"
 ~~~
 
 Script từ chối đường dẫn output nằm bên trong starter-kit/. JSON không chứa

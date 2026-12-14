@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "policy_id": "pid_water",
+  "starter_kit_commit": "1fb75606d12e016463fbc63de704967c5b2bf9d5",
+  "notebook": "neurips_2026_smart_buildings_pid_water.ipynb",
+  "notebook_sha256": "7e5457478c9cbd75eb1c9bbda74b6c67643fefd3c2e052c6836d412534143099",
+  "embedded_sources": {
+    "pid.py": "0b938394e2afef0186775afb5dd8215369732fbe4af1f9829b8bc05a6166eeff",
+    "pid_plus.py": "327ae4b72867c77899aaabbec0308934cb7b174a9033f44fe3466dfec9642ed9"
+  },
+  "embedded_licenses": {
+    "LICENSE": "3ddf9be5c28fe27dad143a5dc76eea25222ad1dd68934a047064e56ed2fa40c5",
+    "NOTICE": "7dce49fc795f5c276ade44d4dcb9fcfe1751facef55f8d11c03e990117812e87"
+  }
+}

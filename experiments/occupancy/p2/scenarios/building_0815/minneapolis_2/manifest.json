@@ -1,0 +1,92 @@
+{
+  "suite": "fast_6",
+  "case": "building_0815/minneapolis_2",
+  "steps": 1440,
+  "occupancy_seed": 72001,
+  "building_seed": 815,
+  "building_source": "experiments/occupancy/buildings/building_0815.yaml",
+  "geometry_matches": "experiments/occupancy/p2/scenarios/building_0815/fairbanks_8",
+  "starter_kit_commit": "1fb75606d12e016463fbc63de704967c5b2bf9d5",
+  "scenario_generator": "smart_buildings.run_scenario_generator",
+  "weather_source": "starter-kit/smart_buildings/weather/minneapolis_2.yaml",
+  "weather_csv": "starter-kit/smart_buildings/weather/csv/minneapolis.csv",
+  "weather_start": "2023-02-19 06:00",
+  "weather_first_120h_mean_c": -8.74,
+  "weather_first_120h_min_c": -21.7,
+  "minneapolis_strips": {
+    "starter_kit": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "eval_suite": [
+      1,
+      4,
+      7
+    ],
+    "d5": [
+      7,
+      8
+    ],
+    "dev_14": [
+      4
+    ],
+    "eligible": [
+      2,
+      3,
+      5,
+      6
+    ]
+  },
+  "eval_suite_pairings": {
+    "commit": "b2598ab1393a0c5d476dbaf250dd0c52c183cce0",
+    "path": "research/ood/prepare_ood_scenarios.py",
+    "symbol": "OOD_WEATHERS"
+  },
+  "excluded_building_seeds": {
+    "dev_14": [
+      601,
+      603,
+      610,
+      611,
+      630,
+      631,
+      700,
+      701
+    ],
+    "d5": [
+      651,
+      652,
+      654,
+      760,
+      761,
+      763
+    ],
+    "ood": {
+      "min": 500,
+      "max": 599
+    },
+    "t6": {
+      "min": 1000,
+      "max": 1031
+    }
+  },
+  "source_sha256": {
+    "experiments/occupancy/buildings/building_0815.yaml": "556d8826f89178ebe27b64a27b9f36aff4890e7aca4d306a25e0b1a205dcedbd",
+    "starter-kit/smart_buildings/weather/minneapolis_2.yaml": "8224a38f619df36b80cfac7cf2b8dd272cd9b4c3d549a041752a3387ceefa505",
+    "starter-kit/smart_buildings/weather/csv/minneapolis.csv": "d9bcee725631054802e075dca472833f65980fa511814c00cf1c7d87412834e0",
+    "configs/research_iteration_2/splits-v2.yaml": "12bdf4e66048d4077c9b1f713e2da9688d347d8e2bfda206b69a2fef3c838b21",
+    "configs/research_iteration_2/d5-final.yaml": "eb3777f2fcc7cae0f1ae54a9d285c39ea2e4e9f533463ff559ae18d29fcac3bf"
+  },
+  "artifact_sha256": {
+    "config.gin": "dbc5933e9e00780fb22b3fbb2c5f7fa97a18f491f460013175ef590c498a4272",
+    "config.yaml": "6bb4fc1018d36e2e4d0031602e08755162541110b1909616c0eb3912592e1c40",
+    "floor_plan.npy": "cdf01e604f30d97bd46dd4e1f42c8a487cb0a8270169e27f28d684d9f50da31d",
+    "zone_map.npy": "191f978d67bf3bbd32fad3aa5db82218a6fca30e391b2e60c69e6b04fef12fda"
+  }
+}

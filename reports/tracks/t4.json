@@ -1,0 +1,280 @@
+{
+  "id": "v14",
+  "folder": "v14_occ_fix",
+  "parent": "v6",
+  "change": "Khôi phục nhận biết phòng trống sau mỗi đoạn người rời đi",
+  "description": "Đo số bước bị khóa nhận biết phòng trống và trần tiết kiệm với mức nới CMA.",
+  "screen": {
+    "cases": 6,
+    "steps": 1440,
+    "seed": 72001,
+    "mean": null,
+    "delta_vs_parent_pct": null,
+    "bootstrap_pct": null,
+    "status": "Đã phân tích 5 log nền. Thiếu ca Minneapolis trong thư mục kịch bản P2.",
+    "archived_baseline": [
+      {
+        "case": "building_train_8/atlanta_1",
+        "climate": "Atlanta",
+        "steps": 1440,
+        "trace_sha256": "8c7d9f11162dfa2243a7fab61221980510d5557278411f2f9c8d78b2fcf00eb7",
+        "fingerprint": "605671287c1366f7bd61b1735ea9e8720e95421c5435e9beb3bb13682ba56bc7",
+        "days": 6,
+        "start_hour": 6,
+        "start_weekday": 6,
+        "departures_seen": 197,
+        "measured": {
+          "score": 0.0026689020466215477,
+          "comfort": 5.574399655946157e-7,
+          "energy": 0.0009330757437560856,
+          "carbon": 0.0017352688721237223
+        },
+        "fingerprint_verified_against_t0": true,
+        "daily": {
+          "first_day": 1,
+          "last_day": 6,
+          "day_off_triggered": false,
+          "trigger_hours": [],
+          "missed_empty_room_hours": 0
+        },
+        "low_occupancy": {
+          "observed_people_min": 1,
+          "observed_people_max": 2,
+          "steps": 2,
+          "comfort_mean": 0.00020068359444849193
+        },
+        "energy_ceiling_pct": 0
+      },
+      {
+        "case": "building_train_8/denver_6",
+        "climate": "Denver",
+        "steps": 1440,
+        "trace_sha256": "4ac2bc4e583d8df976ff0ff2657d8c22665e1065fdf227163dcfb72f9977d03f",
+        "fingerprint": "72fa53274bed876d57451aa65a06f43bf158e910763bd3fd4a60fd102a9da414",
+        "days": 6,
+        "start_hour": 6,
+        "start_weekday": 6,
+        "departures_seen": 197,
+        "measured": {
+          "score": 0.0040519054579009305,
+          "comfort": 0.0000015733529676253964,
+          "energy": 0.0032812190042507917,
+          "carbon": 0.00076911309826149
+        },
+        "fingerprint_verified_against_t0": true,
+        "daily": {
+          "first_day": 1,
+          "last_day": 6,
+          "day_off_triggered": false,
+          "trigger_hours": [],
+          "missed_empty_room_hours": 0
+        },
+        "low_occupancy": {
+          "observed_people_min": 1,
+          "observed_people_max": 2,
+          "steps": 2,
+          "comfort_mean": 0.00011810302385129035
+        },
+        "energy_ceiling_pct": 0
+      },
+      {
+        "case": "building_train_8/fairbanks_8",
+        "climate": "Fairbanks",
+        "steps": 1440,
+        "trace_sha256": "5c11f6edadb1bb18618ef56caa2473f50802454220984d0ff39b133cbcb0c64e",
+        "fingerprint": "25d9bce3720c27d863ada5e951a77d57a00a555d21d056d7e86746dc5ad41695",
+        "days": 6,
+        "start_hour": 6,
+        "start_weekday": 6,
+        "departures_seen": 197,
+        "measured": {
+          "score": 0.015220100189667896,
+          "comfort": 0.000003120875450501141,
+          "energy": 0.003929631074208575,
+          "carbon": 0.01128734824727063
+        },
+        "fingerprint_verified_against_t0": true,
+        "daily": {
+          "first_day": 1,
+          "last_day": 6,
+          "day_off_triggered": false,
+          "trigger_hours": [],
+          "missed_empty_room_hours": 0
+        },
+        "low_occupancy": {
+          "observed_people_min": 1,
+          "observed_people_max": 2,
+          "steps": 2,
+          "comfort_mean": 0
+        },
+        "energy_ceiling_pct": 0
+      },
+      {
+        "case": "building_train_8/phoenix_4",
+        "climate": "Phoenix",
+        "steps": 1440,
+        "trace_sha256": "0a6628f7fe27c7aad838e727d5e0b1aeccef0f45ce63f0c97db83ea79000947c",
+        "fingerprint": "620bf51cbdf3a38c9345dbec5935150b654e1840db53252f7cdd853e84d062ce",
+        "days": 6,
+        "start_hour": 6,
+        "start_weekday": 6,
+        "departures_seen": 197,
+        "measured": {
+          "score": 0.009643314199315177,
+          "comfort": 0.0000011305214407641983,
+          "energy": 0.007836428839299414,
+          "carbon": 0.001805754806328979
+        },
+        "fingerprint_verified_against_t0": true,
+        "daily": {
+          "first_day": 1,
+          "last_day": 6,
+          "day_off_triggered": false,
+          "trigger_hours": [],
+          "missed_empty_room_hours": 0
+        },
+        "low_occupancy": {
+          "observed_people_min": 1,
+          "observed_people_max": 2,
+          "steps": 2,
+          "comfort_mean": 0
+        },
+        "energy_ceiling_pct": 0
+      },
+      {
+        "case": "building_train_8/singapore_7",
+        "climate": "Singapore",
+        "steps": 1440,
+        "trace_sha256": "6a76f7052c3e36b72911ca2ccac8a65080d6e232685f667cce755de10ece21c2",
+        "fingerprint": "3e4793f8aea11a55b15a3d5769e9c2d42c2d071a37b8fe90b711879e430d463b",
+        "days": 6,
+        "start_hour": 6,
+        "start_weekday": 6,
+        "departures_seen": 197,
+        "measured": {
+          "score": 0.0062633907283371724,
+          "comfort": 0.0000013210068425451027,
+          "energy": 0.00507589631403486,
+          "carbon": 0.0011861734093529068
+        },
+        "fingerprint_verified_against_t0": true,
+        "daily": {
+          "first_day": 1,
+          "last_day": 6,
+          "day_off_triggered": false,
+          "trigger_hours": [],
+          "missed_empty_room_hours": 0
+        },
+        "low_occupancy": {
+          "observed_people_min": 1,
+          "observed_people_max": 2,
+          "steps": 2,
+          "comfort_mean": 0
+        },
+        "energy_ceiling_pct": 0
+      }
+    ]
+  },
+  "dev": {
+    "pairs": 14,
+    "steps": 8640,
+    "seed": 71004,
+    "mean": null,
+    "delta_vs_parent_pct": null,
+    "bootstrap_pct": null,
+    "status": "Đã phân tích 2 log nền. Chưa chạy ứng viên.",
+    "archived_baseline": [
+      {
+        "case": "building_0700/atlanta_4",
+        "climate": "Atlanta",
+        "steps": 8640,
+        "trace_sha256": "67d9daf8652884e080e0c84ff3ba3ac84953eaf27b498bbde0ce5b70a5565920",
+        "fingerprint": "9da5bf080670491297ce0a532adeed1bda8010dca33e3fc5ff58bede7f8ad2bf",
+        "days": 31,
+        "start_hour": 6,
+        "start_weekday": 6,
+        "departures_seen": 726,
+        "measured": {
+          "score": 0.01605406272968663,
+          "comfort": 0.000038656434917546297,
+          "energy": 0.013005216355510588,
+          "carbon": 0.0030101899533915206
+        },
+        "fingerprint_verified_against_t0": true,
+        "daily": {
+          "first_day": 1,
+          "last_day": 31,
+          "day_off_triggered": false,
+          "trigger_hours": [],
+          "missed_empty_room_hours": 0
+        },
+        "low_occupancy": {
+          "observed_people_min": 1,
+          "observed_people_max": 2,
+          "steps": 21,
+          "comfort_mean": 0
+        },
+        "energy_ceiling_pct": 0
+      },
+      {
+        "case": "building_0700/minneapolis_4",
+        "climate": "Minneapolis",
+        "steps": 8640,
+        "trace_sha256": "edf27fc0b24ddee975fd31ea88d92f291c248f59c59c4f20b453b05c150185b6",
+        "fingerprint": "9bdd3d1172f45c9709926de9c5e493fddc3235626013bb5dd4ea9d146a2c93a8",
+        "days": 31,
+        "start_hour": 6,
+        "start_weekday": 6,
+        "departures_seen": 763,
+        "measured": {
+          "score": 0.009298241033102554,
+          "comfort": 5.052574173210662e-7,
+          "energy": 0.007056463742806213,
+          "carbon": 0.0022412720242371304
+        },
+        "fingerprint_verified_against_t0": true,
+        "daily": {
+          "first_day": 1,
+          "last_day": 31,
+          "day_off_triggered": false,
+          "trigger_hours": [],
+          "missed_empty_room_hours": 0
+        },
+        "low_occupancy": {
+          "observed_people_min": 1,
+          "observed_people_max": 2,
+          "steps": 23,
+          "comfort_mean": 0.0000014913808053793418
+        },
+        "energy_ceiling_pct": 0
+      }
+    ]
+  },
+  "decision": "dừng ở phân tích",
+  "report": "reports/tracks/t4.md",
+  "packaged": null,
+  "kaggle": null,
+  "decision_reason": "Trần bằng 0% trong bảy log nền đã kiểm tra, gồm 5 ca sàng lọc và 2 ca dev. Thiếu ca Minneapolis hợp lệ để xác nhận toàn bộ fast_6.",
+  "analysis": {
+    "baseline_folder": "v6_preflush",
+    "main_at_analysis": "7dd910f",
+    "baseline_on_main": false,
+    "archived_steps": 24480,
+    "archived_case_days": 92,
+    "locked_steps": 0,
+    "missed_empty_room_hours": 0,
+    "weighted_energy_ceiling_pct": 0,
+    "p2_scenario_counts": {
+      "atlanta": 24,
+      "denver": 26,
+      "fairbanks": 28,
+      "phoenix": 27,
+      "singapore": 26
+    },
+    "normalization_guard_activations": null,
+    "candidate_active_steps": null,
+    "candidate_ms_per_step": null,
+    "candidate_sha256": null,
+    "independent_submission_worthwhile": false
+  }
+}

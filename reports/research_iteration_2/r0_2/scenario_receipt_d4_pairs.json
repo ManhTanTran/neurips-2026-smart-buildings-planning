@@ -1,0 +1,97 @@
+{
+  "split_sha256": "12bdf4e66048d4077c9b1f713e2da9688d347d8e2bfda206b69a2fef3c838b21",
+  "group": "D4",
+  "subset": "pairs",
+  "scenarios": {
+    "building_0630/fairbanks_6": {
+      "config.gin": "3a7d58cf2093952dbb8f4236f5fe700db373f594a38b9e400312aab96a7affc2",
+      "floor_plan.npy": "dd222e88ce3cf7b89ce98e08c313c6b77ac9d8a4885ae344c928933afe526503",
+      "zone_map.npy": "0bc2d2147c70abae252ea2be5575a083b92694eb4ad355107bd6768392251a51"
+    },
+    "building_0630/minneapolis_6": {
+      "config.gin": "49ec5f45de065168a7377fad44b2aeb33f81098096b9f1946328f6a674074fb3",
+      "floor_plan.npy": "dd222e88ce3cf7b89ce98e08c313c6b77ac9d8a4885ae344c928933afe526503",
+      "zone_map.npy": "0bc2d2147c70abae252ea2be5575a083b92694eb4ad355107bd6768392251a51"
+    },
+    "building_0630/singapore_2": {
+      "config.gin": "9336b0998a5dc303313910737e2eda38eed18ed335c4dfdebce3137193791b4e",
+      "floor_plan.npy": "dd222e88ce3cf7b89ce98e08c313c6b77ac9d8a4885ae344c928933afe526503",
+      "zone_map.npy": "0bc2d2147c70abae252ea2be5575a083b92694eb4ad355107bd6768392251a51"
+    },
+    "building_0631/fairbanks_6": {
+      "config.gin": "2715033d3693ec80cd3fb4e6c3495b26645c918bb76f6bd1506ee5ce4bed9e37",
+      "floor_plan.npy": "a978cbad755b65947f4d2612badd0b846717eec1205c6795eef52f370a3b6fd0",
+      "zone_map.npy": "d89fb014516db60037372df74dcae5ab157ed9500176b60301c82927f64f04b3"
+    },
+    "building_0631/minneapolis_6": {
+      "config.gin": "0f0619df32167d5f7bc569faf0dbf56098f832652f68b674eb05d194b8a67d0e",
+      "floor_plan.npy": "a978cbad755b65947f4d2612badd0b846717eec1205c6795eef52f370a3b6fd0",
+      "zone_map.npy": "d89fb014516db60037372df74dcae5ab157ed9500176b60301c82927f64f04b3"
+    },
+    "building_0631/singapore_2": {
+      "config.gin": "95821d4d6b68caac5d99e881a1bec117a728e34e25a95384cfad5fcafb0fb8d5",
+      "floor_plan.npy": "a978cbad755b65947f4d2612badd0b846717eec1205c6795eef52f370a3b6fd0",
+      "zone_map.npy": "d89fb014516db60037372df74dcae5ab157ed9500176b60301c82927f64f04b3"
+    },
+    "building_0632/fairbanks_6": {
+      "config.gin": "6266db1b9cc5365a2077f1bf8ab0ac3fbb2933f21a3d99f2dcb89588cb79b5b4",
+      "floor_plan.npy": "db626579f8c995fcd59c12e4c5077c4c9b76fb9e48bf70c282ab3ad7be9420ff",
+      "zone_map.npy": "93ea8aaf1157694df0b42b8222a220d1ed5c84e2c0bb0260e76e20b920cbb355"
+    },
+    "building_0632/minneapolis_6": {
+      "config.gin": "ff81500280092ff4d27d9eff74fae676e10700ffeee599a9122f329a18bdd1bf",
+      "floor_plan.npy": "db626579f8c995fcd59c12e4c5077c4c9b76fb9e48bf70c282ab3ad7be9420ff",
+      "zone_map.npy": "93ea8aaf1157694df0b42b8222a220d1ed5c84e2c0bb0260e76e20b920cbb355"
+    },
+    "building_0632/singapore_2": {
+      "config.gin": "8a39a9264ce22ddc2e0ec6194d0aa56724e0d20d845665cf325d1187dff45240",
+      "floor_plan.npy": "db626579f8c995fcd59c12e4c5077c4c9b76fb9e48bf70c282ab3ad7be9420ff",
+      "zone_map.npy": "93ea8aaf1157694df0b42b8222a220d1ed5c84e2c0bb0260e76e20b920cbb355"
+    },
+    "building_0633/fairbanks_6": {
+      "config.gin": "ecd4422435b204a40545a05477723b13f2de34a42ac1722205a8b3b73e88aae6",
+      "floor_plan.npy": "5e92a506fae26e82893cb2e50305f2e94669d9ee4ef7a8dd7b3e9ef12a563829",
+      "zone_map.npy": "547c8963a8d532af4b44a61961e1e581c3c6695ec5c18e0771c3bef26344f649"
+    },
+    "building_0633/minneapolis_6": {
+      "config.gin": "73998888345a4bc79a32e15dd454c3e90ab23919141b0c6ae89184dc995adf7d",
+      "floor_plan.npy": "5e92a506fae26e82893cb2e50305f2e94669d9ee4ef7a8dd7b3e9ef12a563829",
+      "zone_map.npy": "547c8963a8d532af4b44a61961e1e581c3c6695ec5c18e0771c3bef26344f649"
+    },
+    "building_0633/singapore_2": {
+      "config.gin": "27573bf9235467ed0805e1d9cf07f8b323e94f94999e3dc5de823d45a5ea8e8d",
+      "floor_plan.npy": "5e92a506fae26e82893cb2e50305f2e94669d9ee4ef7a8dd7b3e9ef12a563829",
+      "zone_map.npy": "547c8963a8d532af4b44a61961e1e581c3c6695ec5c18e0771c3bef26344f649"
+    },
+    "building_0740/fairbanks_6": {
+      "config.gin": "57e0a0fe77eec9959fb25506e5af84be5e71298a4d39893416862116b44a8de4",
+      "floor_plan.npy": "eaf18bdfe7e1031e00c76429f770ff9c66a0d57af7e1f9ebc0848b11df93d768",
+      "zone_map.npy": "9bcac52a9781e1ade74154a507385654544469ba62b2c8494962d33d427ed2fe"
+    },
+    "building_0740/minneapolis_6": {
+      "config.gin": "65913bf35c997efa9c952861fa61e6dbf83e7abaccc87f0a9e4a39ebae70ba61",
+      "floor_plan.npy": "eaf18bdfe7e1031e00c76429f770ff9c66a0d57af7e1f9ebc0848b11df93d768",
+      "zone_map.npy": "9bcac52a9781e1ade74154a507385654544469ba62b2c8494962d33d427ed2fe"
+    },
+    "building_0740/singapore_2": {
+      "config.gin": "e1283338b6bdb3c9484d59179e1955440d80adccbd1ac4397cb42f9c86864fbe",
+      "floor_plan.npy": "eaf18bdfe7e1031e00c76429f770ff9c66a0d57af7e1f9ebc0848b11df93d768",
+      "zone_map.npy": "9bcac52a9781e1ade74154a507385654544469ba62b2c8494962d33d427ed2fe"
+    },
+    "building_0635/fairbanks_6": {
+      "config.gin": "7e190295c6ed5025639211f66178d0f89d6648891abe2cb1e395d61ee3927f10",
+      "floor_plan.npy": "652e129d38829e29c03708fe3b234a81b23344cc86580f6bab8b98b08acb9b07",
+      "zone_map.npy": "54958da4a58411cbb7e39673e4c62a50bec510dabb56bea8f29acd7c8252cb25"
+    },
+    "building_0635/minneapolis_6": {
+      "config.gin": "5832b1df1dc6532af60b51087f30afa6bdb50cdf8017d04da554a2365e02033e",
+      "floor_plan.npy": "652e129d38829e29c03708fe3b234a81b23344cc86580f6bab8b98b08acb9b07",
+      "zone_map.npy": "54958da4a58411cbb7e39673e4c62a50bec510dabb56bea8f29acd7c8252cb25"
+    },
+    "building_0635/singapore_2": {
+      "config.gin": "736d9bd842d249838295f2454c66f697b584aeabc682edcb80db8c09edaeeaf2",
+      "floor_plan.npy": "652e129d38829e29c03708fe3b234a81b23344cc86580f6bab8b98b08acb9b07",
+      "zone_map.npy": "54958da4a58411cbb7e39673e4c62a50bec510dabb56bea8f29acd7c8252cb25"
+    }
+  }
+}

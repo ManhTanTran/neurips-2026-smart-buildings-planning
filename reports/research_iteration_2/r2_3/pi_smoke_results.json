@@ -1,0 +1,106 @@
+{
+  "kind": "smoke",
+  "validated_count": 4,
+  "episodes": [
+    {
+      "policy_id": "reference_zone_pi",
+      "scenario": "building_train_8/atlanta_1",
+      "manifest_sha256": "40338e3d65d62726a5105b8c81b11705012b3119017c7e9e4236cd0a837c5c60",
+      "steps": 12,
+      "attempt": "runs\\reference_zone_pi\\building_train_8__atlanta_1\\attempts\\cab5cf81dff54f43a1fd39e916fd7859",
+      "status": "validated",
+      "errors": [],
+      "exit_code": 0,
+      "wall_seconds": 10.235,
+      "total_reward": 0.0,
+      "output_dir": "runs\\reference_zone_pi\\building_train_8__atlanta_1\\attempts\\cab5cf81dff54f43a1fd39e916fd7859\\results\\building_train_8\\atlanta_1\\reference_zone_pi",
+      "artifact_sha256": {
+        "summary.json": "57412ea948020beab3e0b0c84146ced214cd1e25021c76aaa8e29173605d3064",
+        "timeseries.csv": "35b54163dbdd2d4762e45da949d2e7add3eb62f0c11aa76418291dc74d2aa39e",
+        "reward_components.csv": "3fb435e7a5788800aa565518d6b3eeae6b50ef2916227e384172d05d068e9ed3",
+        "ahu_log.csv": "d60b5436c6271ebd1b24aab2fb8e8f9c772f1e5650a5262b81c1f20e09a29cbd"
+      },
+      "components": {
+        "total_normalized_productivity_regret": 0.0,
+        "total_normalized_energy_cost": 0.0,
+        "total_normalized_carbon_emission": 0.0
+      },
+      "action_telemetry_sha256": "f7b34e4ce2debcde1872b08e860e348aee718e02132c6d88dde5638d3a56cab8"
+    },
+    {
+      "policy_id": "zone_pi_offhours",
+      "scenario": "building_train_8/atlanta_1",
+      "manifest_sha256": "40338e3d65d62726a5105b8c81b11705012b3119017c7e9e4236cd0a837c5c60",
+      "steps": 12,
+      "attempt": "runs\\zone_pi_offhours\\building_train_8__atlanta_1\\attempts\\24091cfbcd4544d38fdc1f34857983e2",
+      "status": "validated",
+      "errors": [],
+      "exit_code": 0,
+      "wall_seconds": 10.375,
+      "total_reward": 0.0,
+      "output_dir": "runs\\zone_pi_offhours\\building_train_8__atlanta_1\\attempts\\24091cfbcd4544d38fdc1f34857983e2\\results\\building_train_8\\atlanta_1\\zone_pi_offhours",
+      "artifact_sha256": {
+        "summary.json": "9e8ed2ae584beccdc82a18480c0f48fdfcede43659380d4d422d46b220417abd",
+        "timeseries.csv": "35b54163dbdd2d4762e45da949d2e7add3eb62f0c11aa76418291dc74d2aa39e",
+        "reward_components.csv": "3fb435e7a5788800aa565518d6b3eeae6b50ef2916227e384172d05d068e9ed3",
+        "ahu_log.csv": "d60b5436c6271ebd1b24aab2fb8e8f9c772f1e5650a5262b81c1f20e09a29cbd"
+      },
+      "components": {
+        "total_normalized_productivity_regret": 0.0,
+        "total_normalized_energy_cost": 0.0,
+        "total_normalized_carbon_emission": 0.0
+      },
+      "action_telemetry_sha256": "ad75e19948a55d8cf81daaae40abf45ccebdc757e0488a88e49533f3acff8b26"
+    },
+    {
+      "policy_id": "reference_zone_pi",
+      "scenario": "building_train_2/atlanta_3",
+      "manifest_sha256": "40338e3d65d62726a5105b8c81b11705012b3119017c7e9e4236cd0a837c5c60",
+      "steps": 12,
+      "attempt": "runs\\reference_zone_pi\\building_train_2__atlanta_3\\attempts\\940ea2aa4f7c46ed8ed9191be55ecb26",
+      "status": "validated",
+      "errors": [],
+      "exit_code": 0,
+      "wall_seconds": 20.938,
+      "total_reward": 0.0,
+      "output_dir": "runs\\reference_zone_pi\\building_train_2__atlanta_3\\attempts\\940ea2aa4f7c46ed8ed9191be55ecb26\\results\\building_train_2\\atlanta_3\\reference_zone_pi",
+      "artifact_sha256": {
+        "summary.json": "21b145ae7f4e7328dd09a0391d6566153d26938980fe662a951eee990052330d",
+        "timeseries.csv": "7f5272aa35ce644a6971e4727910cbe9cc882850bb9f9a9e7e4724a68d5b41bc",
+        "reward_components.csv": "d63cbda95322ed2efef67bcc8baec7e41b6b27fb250154e448cefbc4201ef709",
+        "ahu_log.csv": "4532aae59bd50cce35c045b3988deed70df633ae67747bc70cf2b0ea4ca1995a"
+      },
+      "components": {
+        "total_normalized_productivity_regret": 0.0,
+        "total_normalized_energy_cost": 0.0,
+        "total_normalized_carbon_emission": 0.0
+      },
+      "action_telemetry_sha256": "22043a34d46606a5cfa1069c7b91e05e1ddfc63233873d8bd919e7b3508cf1b7"
+    },
+    {
+      "policy_id": "zone_pi_offhours",
+      "scenario": "building_train_2/atlanta_3",
+      "manifest_sha256": "40338e3d65d62726a5105b8c81b11705012b3119017c7e9e4236cd0a837c5c60",
+      "steps": 12,
+      "attempt": "runs\\zone_pi_offhours\\building_train_2__atlanta_3\\attempts\\14e0280f20ee4c45993dbdaa384c3da0",
+      "status": "validated",
+      "errors": [],
+      "exit_code": 0,
+      "wall_seconds": 20.36,
+      "total_reward": 0.0,
+      "output_dir": "runs\\zone_pi_offhours\\building_train_2__atlanta_3\\attempts\\14e0280f20ee4c45993dbdaa384c3da0\\results\\building_train_2\\atlanta_3\\zone_pi_offhours",
+      "artifact_sha256": {
+        "summary.json": "070cd8a693d2b082d28df0b0082f10c6186012b83d53806eb2be3af06b9bae2b",
+        "timeseries.csv": "7f5272aa35ce644a6971e4727910cbe9cc882850bb9f9a9e7e4724a68d5b41bc",
+        "reward_components.csv": "d63cbda95322ed2efef67bcc8baec7e41b6b27fb250154e448cefbc4201ef709",
+        "ahu_log.csv": "4532aae59bd50cce35c045b3988deed70df633ae67747bc70cf2b0ea4ca1995a"
+      },
+      "components": {
+        "total_normalized_productivity_regret": 0.0,
+        "total_normalized_energy_cost": 0.0,
+        "total_normalized_carbon_emission": 0.0
+      },
+      "action_telemetry_sha256": "b99d6cf72f955d6d6c6b89c04bc250abb780429c50efdb561da190f3b717d8a6"
+    }
+  ]
+}
