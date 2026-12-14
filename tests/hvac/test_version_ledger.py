@@ -45,6 +45,19 @@ def test_receipts_and_owner_scores():
     assert rows["P6_hbd"]["kaggle"]["public"] != rows["P6_cold"]["kaggle"]["public"]
 
 
+def test_scores_confirmed_by_owner_without_ids():
+    history = read_history()
+    rows = validate(history)
+    public = "\n".join(update_versions.results(history)).split("<details>", 1)[0]
+    for key, notebook in (("t12_p1", "t12_p1_v23c"), ("v23d_t11", "t11_v23d_1p5k")):
+        kg = rows[key]["kaggle"]
+        assert (kg["status"], kg["public"]) == ("COMPLETE", 0.00936)
+        assert not submission_ids(kg)
+        assert notebook in kg["evidence"] and "ảnh Kaggle" in kg["evidence"]
+        line, = [line for line in public.splitlines() if notebook + ".ipynb" in line]
+        assert "| 0.00936 |" in line and line.endswith("| — |")
+
+
 def test_unknown_file_and_pending_scores():
     rows = validate(read_history())
     for key, ref in (("v23d", 59853340), ("v23c_A", 59854779), ("v23c_D1", 59847507), ("early15", 59849789)):
@@ -53,7 +66,6 @@ def test_unknown_file_and_pending_scores():
     assert h2["kaggle"]["notebook"] is None
     assert h2["kaggle"]["notebook_status"] == "chưa xác định"
     assert len({p["sha256"] for p in h2["references"]}) == 2
-    assert rows["v23d_t11"]["kaggle"]["submission_id"] is None
     for row in rows.values():
         if row["kaggle"]["status"] == "PENDING":
             assert row["kaggle"]["public"] is None

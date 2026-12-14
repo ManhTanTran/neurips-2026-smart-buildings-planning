@@ -18,6 +18,8 @@
 | **[v23c + T11 1,5 K](../kaggle_submission/t11_v23c_1p5k.ipynb)** | **0.00934** | −0.744% | v23c | 59840485 |
 | [v23c + D1](../kaggle_submission/v23c/D1.ipynb) | 0.00935 | −0.638% | v23c | 59847507 |
 | [v23c · g01-02](../kaggle_submission/v23c_t6_g01_02.ipynb) | 0.00936 | −0.531% | v6 | — |
+| [T12 P1](../kaggle_submission/t12_p1_v23c.ipynb) | 0.00936 | −0.531% | v23c | — |
+| [v23d + T11 1,5 K](../kaggle_submission/t11_v23d_1p5k.ipynb) | 0.00936 | −0.531% | v23d | — |
 | [v23c + T13-N2](../kaggle_submission/v23c_t13_n2.ipynb) | 0.00937 | −0.425% | v23c | 59833911 |
 | [v12](../kaggle_submission/v12_per_ahu_preheat.ipynb) | 0.00940 | −0.106% | v6 | — |
 | [v6](../kaggle_submission/v6_rule.ipynb) | 0.00941 | Mốc | v3 | 59612289 |
@@ -25,12 +27,11 @@
 Tên phiên bản dẫn đến notebook. [Biên nhận Kaggle](experiments/kaggle-results.md) ghi nguồn xác nhận điểm. Bảng chỉ gồm các bản dùng hằng số do nhóm hiệu chỉnh.
 
 <details>
-<summary><strong>Chưa có điểm công khai (4)</strong></summary>
+<summary><strong>Chưa có điểm công khai (3)</strong></summary>
 
 | Phiên bản | Nhánh | Mã bài | Trạng thái |
 |:---|:---|---:|:---|
 | v23d H2 | T10 | 59853340 | Chờ điểm |
-| v23d + T11 1,5 K | T10 + T11 | — | Chưa xác nhận mã bài |
 | [v23c + A](../kaggle_submission/v23c/A.ipynb) | dev14 | 59854779 | Chờ điểm |
 | [Early15](../kaggle_submission/t14_1_v23c_early15.ipynb) | T14.1 | 59849789 | Chờ điểm |
 
@@ -51,7 +52,8 @@ Trong phép thử riêng trên 8 ca kéo dài 10 ngày, mức thay đổi khi th
 <details>
 <summary>Nguồn điểm và cách đối chiếu</summary>
 
-- Điểm v23c + T11 được xác nhận bằng ảnh Kaggle do chủ dự án cung cấp.
+- Chủ dự án xác nhận điểm v23c + T11, T12 P1 và v23d + T11 bằng ảnh Kaggle.
+- Liên kết v23d + T11 dẫn đến notebook đối chiếu K2. Ảnh xác nhận điểm, chưa xác minh SHA-256 của tệp nộp.
 - H2 dùng ngưỡng −5 °C và độ trễ 4 K. Hai notebook cho cùng lệnh điều khiển. Tệp nộp cho bài 59853340 chưa xác định.
 - Dấu — nghĩa là chưa xác nhận được mã bài. K2 và Kaggle dùng hai tập chấm riêng.
 
@@ -86,7 +88,7 @@ Trong phép thử riêng trên 8 ca kéo dài 10 ngày, mức thay đổi khi th
 | v6 | 0.01033479 | 0.018017345 | 0.00941 |
 | v6_t11 | — | 0.017999997 | — |
 | v23d | 0.01023318 | — | — |
-| v23d_t11 | 0.01021239 | — | — |
+| v23d_t11 | 0.01021239 | — | 0.00936 |
 
 [Hồi phục](../reports/tracks/t11_recovery.md) chỉ đo trên nền v6. [Early15](../reports/tracks/t14_1.md) dùng 6 lượt train riêng của T14.1, đạt 0.01618914, -0.0214% so với v23c trên cùng mẫu. T14.2 là một thí nghiệm khác.
 
@@ -141,7 +143,7 @@ Kế thừa nghĩa là dùng lại điểm của nền đã đối chiếu. Mộ
 | `v23d` | v6 | T10 | v23d H2 · ngưỡng −5 °C, trễ 4 K | 59853340 | PENDING | — | [Nguồn](../reports/refactor/dot1.md) |
 | `v6_t11` | v6 | T11 | v6 + T11 1,5 K · hồi phục | — | Chưa có điểm | — | [Nguồn](../reports/tracks/t11_recovery.md) |
 | `v23c_t11` | v23c | T11 | v23c + T11 1,5 K | 59840485 | COMPLETE | 0.00934 | [Nguồn](../reports/refactor/dot1.md) |
-| `v23d_t11` | v23d | T10 + T11 | v23d + T11 1,5 K | — | PENDING | — | [Nguồn](../reports/tracks/t10_k2p2t11.json) |
+| `v23d_t11` | v23d | T10 + T11 | v23d + T11 1,5 K | — | COMPLETE | 0.00936 | [Nguồn](experiments/kaggle-results.md) |
 | `v11` | v6 | T1 | Xung sưởi theo AHU | — | Nghiên cứu | — | [Nguồn](../reports/tracks/t1.md) |
 | `v12` | v6 | T2 | Khởi động từng AHU | — | COMPLETE | 0.00940 | [Nguồn](experiments/kaggle-results.md) |
 | `v15a` | v6 | T5 | Căn chỉnh chi phí | — | Nghiên cứu | — | [Nguồn](../reports/tracks/t5.md) |
@@ -157,7 +159,7 @@ Kế thừa nghĩa là dùng lại điểm của nền đã đối chiếu. Mộ
 | `v23c_D1` | v23c | dev14 | D1 | 59847507 | COMPLETE | 0.00935 | [Nguồn](../reports/v23c/kaggle.csv) |
 | `early15` | v23c | T14.1 | Early15 | 59849789 | PENDING | — | [Nguồn](../reports/t14/README.md) |
 | `v6ML` | v3 | Pilot | Học thời điểm xả gió | 59612270 | COMPLETE | 0.00941 | [Nguồn](experiments/kaggle-results.md) |
-| `t12_p1` | v23c | T12 | P1 hồi nhiệt theo phòng | — | Chưa có điểm | — | [Nguồn](../reports/tracks/t12.md) |
+| `t12_p1` | v23c | T12 | P1 hồi nhiệt theo phòng | — | COMPLETE | 0.00936 | [Nguồn](experiments/kaggle-results.md) |
 | `v23c_t13_n2` | v23c | T13 | Trữ lạnh theo phòng N2 | 59833911 | COMPLETE | 0.00937 | [Nguồn](../reports/tracks/t13_submission.json) |
 | `t14_lead` | v23c | T14.2 | Học lịch khởi động | — | Ứng viên | — | [Nguồn](../reports/tracks/t14_2.md) |
 | `S21` | v12 | Dò | Lưới áp suất và chi phí theo giờ | — | Chưa nộp | — | Dòng dò · 1223259 |
@@ -217,7 +219,7 @@ Mã băm tính trên byte gốc. Tệp dựng lại và tệp đối chiếu kh�
 | `v23c_D1` | [D1.ipynb](../kaggle_submission/v23c/D1.ipynb) | Theo sổ Kaggle | `201fcd8878a0a09d92b916bfb206d917d721c4f65cc68d49f087ded462b6f74f` |
 | `early15` | [t14_1_v23c_early15.ipynb](../kaggle_submission/t14_1_v23c_early15.ipynb) | Theo sổ Kaggle | `098cf614a3817af3d08dd9652da2edd443bf6bb413e4a4ace88366e1c64b8ac9` |
 | `v6ML` | [v6_ml.ipynb](../kaggle_submission/v6_ml.ipynb) | Theo sổ Kaggle | `94ce56b7ce6e011606effcbd9d685223bd8b58fbb4379bd681ebbd6b7dc2e94c` |
-| `t12_p1` | [t12_p1_v23c.ipynb](../kaggle_submission/t12_p1_v23c.ipynb) | Chưa có điểm | `ac0fa1d7252f603ea342d5d46e124d6aa91e054705daa5d8a84586fda0aa8c60` |
+| `t12_p1` | [t12_p1_v23c.ipynb](../kaggle_submission/t12_p1_v23c.ipynb) | Theo sổ Kaggle | `ac0fa1d7252f603ea342d5d46e124d6aa91e054705daa5d8a84586fda0aa8c60` |
 | `v23c_t13_n2` | [v23c_t13_n2.ipynb](../kaggle_submission/v23c_t13_n2.ipynb) | Theo sổ Kaggle | `31d7d5368c289421277ccd058594b9478e4c6cc6caf24da5fff3ac3b98188514` |
 | `t14_lead` | [t14_2_lead_candidate.ipynb](../kaggle_submission/t14_2_lead_candidate.ipynb) | Ứng viên | `0f7ad5510da0d74b068e6a64438726c4bed5094656546a39f19e253d01641aff` |
 | `S21` | [v21_submission.ipynb](../kaggle_submission/v21_submission.ipynb) | Chưa nộp | `eea73bae074b0b65846dbe3a4836fdf3a27fe5297501450e77f3038a72ca0cf1` |

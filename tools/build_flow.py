@@ -208,7 +208,7 @@ def render(history=None):
         f"- Điểm thay đổi {gain_text} so với {first['ten']} ({points(first['kaggle'])}).",
         f"- Trong {len(rows)} thử nghiệm, có {count('hoa', 'loai', 'dung')} đã kết luận hòa, loại hoặc dừng, "
         f"{count('cho_diem')} bài chờ điểm có mã nộp.",
-        "- PENDING khi chưa có mã bài chỉ ghi nhận thiếu điểm công khai. K2 là phép đo nội bộ.",
+        "- Dấu — ở cột mã bài nghĩa là chưa xác nhận được ID, kể cả khi đã có điểm công khai. K2 là phép đo nội bộ.",
         "- [Đối chiếu tập chấm và SHA-256](VERSIONS.md) · [Báo cáo T1–T15](../reports/tracks/README.md)", "",
         "## Một ý tưởng đi qua những bước nào", "",
         "```mermaid", "flowchart LR",

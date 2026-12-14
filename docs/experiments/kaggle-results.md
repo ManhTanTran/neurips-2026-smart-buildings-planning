@@ -24,7 +24,7 @@ Kế thừa nghĩa là dùng lại điểm của nền đã đối chiếu. Mộ
 | `v23d` | v6 | T10 | v23d H2 · ngưỡng −5 °C, trễ 4 K | 59853340 | PENDING | — | [Nguồn](../../reports/refactor/dot1.md) |
 | `v6_t11` | v6 | T11 | v6 + T11 1,5 K · hồi phục | — | Chưa có điểm | — | [Nguồn](../../reports/tracks/t11_recovery.md) |
 | `v23c_t11` | v23c | T11 | v23c + T11 1,5 K | 59840485 | COMPLETE | 0.00934 | [Nguồn](../../reports/refactor/dot1.md) |
-| `v23d_t11` | v23d | T10 + T11 | v23d + T11 1,5 K | — | PENDING | — | [Nguồn](../../reports/tracks/t10_k2p2t11.json) |
+| `v23d_t11` | v23d | T10 + T11 | v23d + T11 1,5 K | — | COMPLETE | 0.00936 | Chủ dự án xác nhận bằng ảnh Kaggle · t11_v23d_1p5k · V1 · Public Score |
 | `v11` | v6 | T1 | Xung sưởi theo AHU | — | Nghiên cứu | — | [Nguồn](../../reports/tracks/t1.md) |
 | `v12` | v6 | T2 | Khởi động từng AHU | — | COMPLETE | 0.00940 | Bảng gốc bên dưới |
 | `v15a` | v6 | T5 | Căn chỉnh chi phí | — | Nghiên cứu | — | [Nguồn](../../reports/tracks/t5.md) |
@@ -40,7 +40,7 @@ Kế thừa nghĩa là dùng lại điểm của nền đã đối chiếu. Mộ
 | `v23c_D1` | v23c | dev14 | D1 | 59847507 | COMPLETE | 0.00935 | [Nguồn](../../reports/v23c/kaggle.csv) |
 | `early15` | v23c | T14.1 | Early15 | 59849789 | PENDING | — | [Nguồn](../../reports/t14/README.md) |
 | `v6ML` | v3 | Pilot | Học thời điểm xả gió | 59612270 | COMPLETE | 0.00941 | Bảng gốc bên dưới |
-| `t12_p1` | v23c | T12 | P1 hồi nhiệt theo phòng | — | Chưa có điểm | — | [Nguồn](../../reports/tracks/t12.md) |
+| `t12_p1` | v23c | T12 | P1 hồi nhiệt theo phòng | — | COMPLETE | 0.00936 | Chủ dự án xác nhận bằng ảnh Kaggle · t12_p1_v23c · Version 1 · Succeeded |
 | `v23c_t13_n2` | v23c | T13 | Trữ lạnh theo phòng N2 | 59833911 | COMPLETE | 0.00937 | [Nguồn](../../reports/tracks/t13_submission.json) |
 | `t14_lead` | v23c | T14.2 | Học lịch khởi động | — | Ứng viên | — | [Nguồn](../../reports/tracks/t14_2.md) |
 | `S21` | v12 | Dò | Lưới áp suất và chi phí theo giờ | — | Chưa nộp | — | Dòng dò · 1223259 |

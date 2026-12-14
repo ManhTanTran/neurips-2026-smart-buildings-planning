@@ -2059,11 +2059,12 @@
       },
       "kaggle": {
         "submission_id": null,
-        "status": "PENDING",
-        "public": null,
+        "status": "COMPLETE",
+        "public": 0.00936,
         "notebook": null,
         "sha256": null,
-        "source": "reports/tracks/t10_k2p2t11.json"
+        "source": "docs/experiments/kaggle-results.md",
+        "evidence": "Chủ dự án xác nhận bằng ảnh Kaggle · t11_v23d_1p5k · V1 · Public Score"
       },
       "references": [
         {
@@ -2517,11 +2518,12 @@
       "holdout": null,
       "kaggle": {
         "submission_id": null,
-        "status": "NO_SCORE",
-        "public": null,
+        "status": "COMPLETE",
+        "public": 0.00936,
         "notebook": "kaggle_submission/t12_p1_v23c.ipynb",
         "sha256": "ac0fa1d7252f603ea342d5d46e124d6aa91e054705daa5d8a84586fda0aa8c60",
-        "source": "reports/tracks/t12.md"
+        "source": "docs/experiments/kaggle-results.md",
+        "evidence": "Chủ dự án xác nhận bằng ảnh Kaggle · t12_p1_v23c · Version 1 · Succeeded"
       },
       "pilot": {
         "cases": 1,
@@ -3048,6 +3050,7 @@
     "v6",
     "v12",
     "v23c",
+    "t12_p1",
     "v23c_t13_n2",
     "v23c_t11",
     "v23d",
