@@ -8,9 +8,11 @@ Dự án xây bộ điều khiển HVAC để giữ tiện nghi trong khi giảm
 
 ## Thử nghiệm học tăng cường với Residual PPO
 
-Nhóm thử dùng Proximal Policy Optimization (PPO) để tinh chỉnh lệnh của Hybrid P5 qua ba lần huấn luyện. Trên hai ca D3, seed 11 giảm điểm 0,50%, seed 23 giảm 0,66% và seed 47 tăng 1,08%. **Nhóm dừng trước D4** vì mức giảm tốt nhất chưa đạt ngưỡng 5% và kết quả thiếu nhất quán giữa các seed.
+Nhóm dùng Proximal Policy Optimization (PPO) để tinh chỉnh các lệnh liên tục của Hybrid P5. **Nhóm dừng thử nghiệm ở D3** vì seed tốt nhất chỉ giảm 0,662% so với mục tiêu 5%, còn seed 47 làm điểm tăng 1,081%. Không seed nào chuyển sang D4.
 
-[Thí nghiệm, sơ đồ và kết quả D3](research/rl/README.md) · [Mã PPO](research/rl/ppo_numpy.py) · [Bảng điểm CSV](reports/research_iteration_2/r7_4/d3_scores.csv) · [Kiểm tra lại điểm](research/rl/report_d3.py)
+Sau quyết định này, nhóm nộp riêng cả ba seed lên Kaggle. **Seed 23 đạt 0.05848**, thấp hơn Hybrid P5 (0.05893) khoảng 0,764%. Seed 11 đạt 0.05874 và seed 47 đạt 0.05918. Các điểm public chỉ dùng để đối chiếu vì Kaggle có thể thay đổi tập ca ẩn giữa các lần nộp.
+
+[So sánh ba seed với P5 và lý do dừng](research/rl/README.md) · [Mã PPO](research/rl/ppo_numpy.py) · [Điểm D3](reports/research_iteration_2/r7_4/d3_scores.csv) · [Điểm Kaggle](reports/research_iteration_2/r7_4/ppo_public.csv) · [Tính lại điểm D3](research/rl/report_d3.py)
 
 <!-- hvac-versions:start -->
 ## Kết quả chính

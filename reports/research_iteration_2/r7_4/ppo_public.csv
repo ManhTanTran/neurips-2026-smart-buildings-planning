@@ -1,0 +1,5 @@
+policy,notebook_version,submission_id,status,public_score,delta_score_vs_p5,delta_pct_vs_p5,source
+base_zero,2,59212572,COMPLETE,0.05893,0.00000,0.000,kaggle_cli
+seed_11,1,,Succeeded,0.05874,-0.00019,-0.322,kaggle_screenshot
+seed_23,1,,Succeeded,0.05848,-0.00045,-0.764,kaggle_screenshot
+seed_47,1,,Succeeded,0.05918,0.00025,0.424,kaggle_screenshot
